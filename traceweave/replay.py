@@ -1,4 +1,4 @@
-"""只读复算已评分开发池中的一窗。只比较提议，不读私图或计算命中率。"""
+"""只读复算已评分开发池。只比较提议，不读私图或计算命中率。"""
 
 import ast
 import hashlib
@@ -15,17 +15,20 @@ RUNS = "20261224/follow/revisit/mediation/old/runs_old"
 SCORED = "5edf695b87f8452c4133ea88ef99cc6eb80fd557996858808541df04040ebb1f"
 METHODS = ("near", "content", "syntax", "parallel", "native", "h12", "hend", "hidden", "geo")
 DEFAULT_SHA = "01152c527507"
+ROLLUP = "a960a956aa01101c901a4b5573602b5fbbae842b368959903be65fb214407fe9"
 
 
 def register(subparsers):
     p = subparsers.add_parser(
-        "replay", help="按输入摘要离线复算旧池单窗排名",
+        "replay", help="离线复算旧池单窗或全池排名",
         description="核对旧池封印，用已封词片和偏移重放 locate.py。只报告排名一致性，不评分。",
         allow_abbrev=False,
     )
     p.add_argument("--source", type=Path, default=SOURCE, help="研究根目录，默认仓库旁的 OpenO1")
     p.add_argument("--cache", type=Path, default=CACHE, help="采集缓存根目录，默认 D:/OpenO1-research")
-    p.add_argument("--sha", default=DEFAULT_SHA, help=f"输入 SHA-256 前缀，默认 {DEFAULT_SHA}")
+    selection = p.add_mutually_exclusive_group()
+    selection.add_argument("--sha", default=DEFAULT_SHA, help=f"输入 SHA-256 前缀，默认 {DEFAULT_SHA}")
+    selection.add_argument("--all", action="store_true", help="逐窗复算已评分旧池的全部排名，缺任一文件即失败")
     p.add_argument("--model", choices=MODELS, help="只验此模型，默认四个模型")
     p.set_defaults(handler=run)
 
@@ -47,7 +50,7 @@ def _read(root, rel, digest):
     return parse_json(_bytes(root, rel, digest))
 
 
-def _open_pool(med, prefix):
+def _open_pool(med):
     old = below(med, "old")
     scored = _read(old, "scored.json", SCORED)
     blind = _read(old, "blind.json", scored["blind"])
@@ -64,10 +67,7 @@ def _open_pool(med, prefix):
              and all(lock["code"][k] == v for k, v in states["pins"].items())
              and lock["scripts"] == {k: criteria[k] for k in ("surface.py", "locate.py")},
              "采集或提议代码登记不符")
-    matches = [k for k in plan["order"] if k.startswith(prefix)]
-    if len(matches) != 1:
-        raise ValueError(f"旧池匹配 {len(matches)} 个输入，请指定唯一的 SHA-256 前缀")
-    return matches[0], blind, states, lock
+    return plan["order"], blind, states, lock
 
 
 def _native(cache, key, model, state, lock):
@@ -174,21 +174,13 @@ def _compare(actual, frozen, model):
                 preceding_word={"eligible": eligible, "hidden_mediator_top_tie_inclusive": agreement})
 
 
-def run(args):
-    prefix = sha_prefix(args.sha)
-    if args.model is not None and args.model not in MODELS:
-        raise ValueError("不支持的旧池模型")
-    models = (args.model,) if args.model is not None else MODELS
-    med = below(Path(args.source), MED)
-    key, blind, states, lock = _open_pool(med, prefix)
-    old = below(med, "old")
+def _one(key, models, old, cache, blind, states, lock, process):
     raw = _bytes(old, f"text/{key}.txt", key)
-    process = _process(med, lock["scripts"])
     results = []
     for model in models:
         state = states["models"][model]
         frozen, digest = _proposal(old, key, model, blind, state, lock)
-        data, out = _native(Path(args.cache), key, model, state, lock)
+        data, out = _native(cache, key, model, state, lock)
         data["input.txt"] = raw
         window = _Window(key, data, out)
         try:
@@ -204,3 +196,43 @@ def run(args):
                 forward_calls=0, tokenization="sealed_ids_offsets", methods=list(METHODS),
                 rank_lists=sum(row["rank_lists"] for row in results), models=results,
                 comparison="最近一个已结束的英文词是否在 hidden 中介首位集合内，含并列。未对私图评分。")
+
+
+def run(args):
+    prefix = None if args.all else sha_prefix(args.sha)
+    if args.model is not None and args.model not in MODELS:
+        raise ValueError("不支持的旧池模型")
+    models = (args.model,) if args.model is not None else MODELS
+    med = below(Path(args.source), MED)
+    old = below(med, "old")
+    keys, blind, states, lock = _open_pool(med)
+    if prefix is not None:
+        keys = [k for k in keys if k.startswith(prefix)]
+        if len(keys) != 1:
+            raise ValueError(f"旧池匹配 {len(keys)} 个输入，请指定唯一的 SHA-256 前缀")
+    process = _process(med, lock["scripts"])
+    cache = Path(args.cache)
+    if not args.all:
+        return _one(keys[0], models, old, cache, blind, states, lock, process)
+    _require(len(keys) > 0 and keys == sorted(set(keys)), "旧池顺序或去重不符")
+    total = 0
+    summary = hashlib.sha256()
+    for i, key in enumerate(keys):
+        try:
+            result = _one(key, models, old, cache, blind, states, lock, process)
+        except Problem as exc:
+            raise Problem(exc.code, str(exc), exc.exit_code,
+                          {"input": key, "finished": i, "cause": exc.detail}) from exc
+        except FileNotFoundError as exc:
+            raise Problem("not_found", "全池回放缺少原件", 3,
+                          {"input": key, "finished": i, "file": exc.filename}) from exc
+        total += result["rank_lists"]
+        row = dict(input=key, rank_lists=result["rank_lists"], models=len(models), forward_calls=0)
+        summary.update((canonical(row) + "\n").encode())
+    sig = summary.hexdigest()
+    if models == MODELS:
+        _require(sig == ROLLUP, "全池逐窗计数摘要不符", got=sig)
+    return dict(pool="mediation/old", windows=len(keys), models=list(models), observations=len(keys)*len(models),
+                rank_lists=total, forward_calls=0, rankings_equal=True, scored_sha256=SCORED,
+                tokenization="sealed_ids_offsets", methods=list(METHODS), counts_sha256=sig,
+                counts_pinned=models == MODELS, comparison="只核各窗完整提议与计数，未对私图评分。")

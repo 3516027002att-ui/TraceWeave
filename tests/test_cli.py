@@ -71,7 +71,8 @@ class CLITest(unittest.TestCase):
             self.assertIn(option, help_text)
 
     def test_usage_errors_unknown_and_abbreviated_options_do_not_print_plaintext(self):
-        cases = [(), ("bogus",), ("evidence", "--unknown"), ("evidence", "--qu", "Token"),
+        cases = [(), ("bogus",), ("replay", "--all", "--sha", "01152c52"),
+                 ("evidence", "--unknown"), ("evidence", "--qu", "Token"),
                  ("evidence", "--limit", "x"), ("evidence", "--id", "1", "--query", "取证")]
         for i, args in enumerate(cases):
             with self.subTest(args=args):

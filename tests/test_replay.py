@@ -105,6 +105,37 @@ class ReplayTest(unittest.TestCase):
         with patch.object(Path, "read_bytes", lambda path: fs[path]), patch.object(replay, "SCORED", root):
             return args.handler(args)
 
+    def all_windows(self, args=(), fault=None):
+        fs, root = fixture(fault)
+        req = self.parser.parse_args(["replay", "--source", "source", "--cache", "cache",
+                                      "--all", *args])
+        with patch.object(Path, "read_bytes", lambda path: fs[path]), patch.object(replay, "SCORED", root):
+            return req.handler(req)
+
+    def test_all_with_model_is_counted_but_does_not_claim_all_model_pin(self):
+        report = self.all_windows(["--model", "qwen"])
+        self.assertFalse(report["counts_pinned"])
+        self.assertEqual((report["observations"], report["rank_lists"]), (1, 27))
+        expected = '{"forward_calls":0,"input":"' + KEY + '","models":1,"rank_lists":27}\n'
+        self.assertEqual(report["counts_sha256"], sha(expected.encode()))
+        self.assertEqual(report["forward_calls"], 0)
+        self.assertTrue(report["rankings_equal"])
+        self.assertNotIn("Alpha", str(report))
+
+    def test_all_fails_on_mismatch_at_non_top_rank_and_identifies_window(self):
+        with self.assertRaises(Problem) as caught:
+            self.all_windows(["--model", "qwen"], "rank")
+        self.assertEqual(caught.exception.detail["input"], KEY)
+        self.assertEqual(caught.exception.detail["finished"], 0)
+
+    def test_all_model_counts_must_match_pin(self):
+        with patch.object(replay, "_one", return_value={"rank_lists": 1}):
+            with self.assertRaises(Problem) as caught:
+                self.all_windows()
+            self.assertIn("计数", str(caught.exception))
+            with patch.object(replay, "ROLLUP", caught.exception.detail["got"]):
+                self.assertTrue(self.all_windows()["counts_pinned"])
+
     def test_full_window_with_sealed_offsets_and_no_hooks(self):
         before = sys.path[:]
         with patch.object(sys, "addaudithook", side_effect=AssertionError("不应安装全局钩子")):

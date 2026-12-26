@@ -32,6 +32,8 @@ def register(subparsers):
     ls.add_argument('--limit', type=int, default=10)
     ls.add_argument('--offset', type=int, default=0)
     ls.add_argument('--inputs', action='store_true', help='包含完整窗口 SHA-256')
+    audit = sub.add_parser('audit', help='离线核对当前清单与独立分包计划')
+    audit.add_argument('--require-complete', action='store_true', help='缺包返回非零')
     sub.add_parser('remote', help='联网，逐份比较 GitHub 私有 Release 的大小和 SHA-256')
     for op, label in [('verify', '离线核验本地密文'), ('restore', '离线解密、校验后恢复'),
                       ('fetch', '联网，下载并校验，可选直接恢复')]:
@@ -287,6 +289,9 @@ def payload(args, info, tmp):
 
 def run(args):
     items = catalog()
+    if args.op == 'audit':
+        from .coverage import audit
+        return audit(items, args.require_complete)
     if args.op == 'list':
         return listing(items, args)
     if args.op == 'remote':

@@ -21,6 +21,7 @@ python -B tw.py replay --source .traceweave/demo/source --cache .traceweave/demo
 ## 批量、按需与中断接续
 
 ```sh
+python -B tw.py data audit --require-complete
 python -B tw.py data remote
 python -B tw.py data list --group mediation/old --limit 50
 python -B tw.py data plan --group mediation/old --dest .traceweave/dev --reserve-bytes 10737418240
@@ -28,6 +29,7 @@ python -B tw.py data sync --sha 01152c527507 --dest .traceweave/dev --max-downlo
 python -B tw.py data plan --all --dest .traceweave/full
 ```
 
+- `data audit` 离线比对清单与[独立分包计划](layout.sha256)。计划依据采集收据索引、旧池分组、各批分包记录、历史数组及来源目录建立。每包对 `name group models windows observations inputs files unpacked` 八个字段按键排序、无多余空白的 UTF-8 JSON 计算 SHA-256。预期 302 包，其中标准观测 279 包、历史数组 20 包、目录 3 包。`--require-complete` 在缺包时返回 4。更换模型、输入、分组或展开大小会使校验失败。该检查只覆盖清单布局。远端附件用 `data remote` 检查，恢复到本地后再由 `data sync` 核验各文件。
 - `plan` 只读，`sync` 才执行。必须显式选择 `--package`、`--group`、`--sha` 或 `--all`。包名和分组可同类重复。前缀至少八位，匹配多个输入时要求消歧。相同输入可出现在多个模型或批次，下载单位是整个包。
 - `download_bytes` 计本次缺少的密文字节。`peak_extra_bytes` 按未完成包的展开量、每包收据上界、串行暂存和 16 MiB 余量保守估算。公共收据可能跨包重复，文件系统分配量另计。建议指定 `--reserve-bytes` 和 `--max-download-bytes`。先指定恢复目录所在卷，再看估算。空间不足返回 5。
 - 下载后检查密文 SHA-256 和长度，流式解密、解压，逐文件核验清单。仅安装到目标目录，冲突文件不覆盖。该目录的文件系统须支持硬链接。独立目录下 `source/` 和 `cache/` 保留原来两卷的相对路径，`provenance/` 为来源与早期数组清单。

@@ -53,7 +53,20 @@ python -B tw.py replay --sha 01152c527507
 - `reuse` 在使用前重核原文、收据链、原生输出、八组 FP32 数组的形状和文件摘要。输入摘要前缀至少 8 位。同输入存在不同采集结果或配方时，补 `--batch` 或完整 `--state` 消歧。可用完整 `--weight --tokenizer --worker --config --recipe` 摘要逐项约束，或指定 `--chunk 0` 表示整窗。成功返回路径、模型标识和形状。缺数组或越界位置时返回重采数组的字节估算。权重和分词器使用采集时收据，不读取本机模型文件。
 - `probe` 沿用复用校验。指定一个或多个零基 `--position` 或 Unicode 码点半开区间 `--span 3:15`，最多 64 个词片。按跨度相交选取，允许多个词片覆盖同一字符。默认只输出位置、概率和指定数组的统计，`--text` 才包含覆盖文字。第 i 个词片的 `observed` 来自位置 i−1，首词片为 null。`logp` 用自然对数，`surprisal_bits` 用比特，`rank` 从 1 开始。`next_best_logp` 是读完当前位置后对下一词片的最大对数概率。
 - `--array` 可重复指定 `h0 q12 k12 h12 qend kend hend norm`。每行给出展平后的均值、L2 范数和原始字节 SHA-256，保留行形状。完整性校验读全文件，向量统计仅定位所需行。单点惊奇度、向量大小及相关性均不能直接当作语义增量或因果边。
-- `replay` 只复算已评分旧中介池的指定单窗。默认首窗及四模型，可用 `--model` 限定。重用原生词号和偏移，检查完整排名与并列。不会重新分词、打开私图或计算正确率。
+- `replay` 复算已评分旧中介池。默认首窗及四模型，可用 `--model` 限定。选择 `--sha` 指定单窗或 `--all` 核对全池。重用原生词号和偏移，检查完整排名与并列。不会重新分词、打开私图或计算正确率。
+
+## 复现全池
+
+```sh
+python -B tw.py data audit
+python -B tw.py data plan --group mediation/old --dest .traceweave/old
+python -B tw.py data sync --group mediation/old --dest .traceweave/old --max-download-bytes 7000000000
+python -B tw.py replay --source .traceweave/old/source --cache .traceweave/old/cache --all
+```
+
+完整旧池 11 包共 6,965,365,474 字节密文。逐窗检查封存的原文、原生输出、内部状态和提议。任一文件缺失或名次有异即失败，`error.detail` 标出出错窗口及之前通过的窗口数。成功时四模型共 242 窗、968 份状态、261,144 份完整排名。每份排名对应一处数字、一种读法、一个角色、一份模型输入。计数不合并成研究样本量。
+
+四模型全池 `counts_sha256` 应为 `a960a956aa01101c901a4b5573602b5fbbae842b368959903be65fb214407fe9`。它绑定逐窗计数及输入摘要，排名本身逐项与历史提议比较。仅指定单个模型时 `counts_pinned=false`，仍比较该模型全部提议。
 
 ## 从输入追溯原文和历史数组
 
