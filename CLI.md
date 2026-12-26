@@ -55,6 +55,26 @@ python -B tw.py replay --sha 01152c527507
 - `--array` 可重复指定 `h0 q12 k12 h12 qend kend hend norm`。每行给出展平后的均值、L2 范数和原始字节 SHA-256，保留行形状。完整性校验读全文件，向量统计仅定位所需行。单点惊奇度、向量大小及相关性均不能直接当作语义增量或因果边。
 - `replay` 只复算已评分旧中介池的指定单窗。默认首窗及四模型，可用 `--model` 限定。重用原生词号和偏移，检查完整排名与并列。不会重新分词、打开私图或计算正确率。
 
+## 从输入追溯原文和历史数组
+
+```sh
+python -B tw.py data sync --group provenance --dest .traceweave/refs --max-download-bytes 700000
+python -B tw.py origin --root .traceweave/refs --sha 01152c527507
+python -B tw.py origin --root .traceweave/refs --doi 10.1371/journal.pone.0269256 --attribution
+python -B tw.py origin --root .traceweave/refs --all --limit 1 --xml-root ../OpenO1/研究主线/复核
+python -B tw.py legacy --root .traceweave/refs --path observations.npz --limit 1
+python -B tw.py data plan --package legacy-calibration-001 --dest .traceweave/refs
+python -B tw.py data sync --package legacy-calibration-001 --dest .traceweave/refs --max-download-bytes 9000000
+python -B tw.py legacy --root .traceweave/refs --kind calibration --check-dir .traceweave/refs
+```
+
+仅上述两条 `data sync` 会联网。两种查询使用标准库，先按包内清单摘要核验来源文件。`--limit` 范围 1–500，`--offset` 从零开始。计数与显式校验覆盖筛选后的全部条目，分页只影响输出项。
+
+- `origin` 需要 `sources` 和 `window-sources`。按完整 DOI、输入 SHA-256 唯一前缀或 `--all` 检索，可再加 `--batch`。每行对应一对批次和输入，`package` 给出含该输入的观测包。相同输入可能跨批复用。`unique`、`multiple`、`unmatched` 分别计有一处、多处和无来源匹配的行数。`sources` 按 XML 摘要列出书目信息，`--attribution` 附完整原始署名。查询已登记却未入窗的 DOI 可得到空的 `items`。
+- `--xml-root` 需要保留原目录的本地 XML。先查版本、长度和 DOI，再按对应的历史渲染规则重建指定区间，比较 UTF-8 字节的 SHA-256。未指定时 `verification=null`。坐标和例子见[数据说明](data/README.md)。
+- `legacy` 需要 `legacy-index`。可按 `--kind`、`--volume`、`--path` 子串或 `--sha` 历史文件摘要前缀筛选，后者允许多条命中。按目录次序和每包 950 MiB 上限复算各类别的包内清单摘要。`packages` 可交给 `data plan`，`package_bytes` 为整包密文去重后的字节数。传 `--check-dir` 才逐项验证已恢复文件。
+- 两种查询的 `missing_packages` 表示命中记录中尚无对应包的条数。源目录和映射文件可以独立取回，命中目录不代表观测已下载。
+
 ## 开跑前估算
 
 ```sh

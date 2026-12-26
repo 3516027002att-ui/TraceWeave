@@ -4,7 +4,7 @@ import os
 import sqlite3
 import sys
 
-from . import __version__, budget, data, evidence, index, replay, study
+from . import __version__, budget, data, evidence, index, legacy, origin, replay, study
 from .common import Problem, canonical
 
 
@@ -27,7 +27,7 @@ class Parser(argparse.ArgumentParser):
 def make_parser():
     parser = Parser(prog='traceweave', description='迹织 · Agent 研究端。默认离线，无交互输入。')
     subs = parser.add_subparsers(dest='command', required=True)
-    for module in (evidence, budget, study, replay, data, index):
+    for module in (evidence, budget, study, replay, data, index, origin, legacy):
         module.register(subs)
     return parser
 

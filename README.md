@@ -52,6 +52,17 @@ python -B tw.py probe --db .traceweave/demo/index.sqlite3 --sha 01152c527507 --m
 
 预期 `rank_lists=864`，`forward_calls=0`。九种读法中只有四种属于[精简状态留存实验](研究主线/研究平台取舍与状态留存.md)，该项分母为 384。前者检验重放是否一致，后者检验保留部分读数的效果。二者都无法单独判定逻辑关系是否正确。
 
+## 只取目录，先查出处和包大小
+
+```sh
+python -B tw.py data sync --group provenance --dest .traceweave/refs --max-download-bytes 700000
+python -B tw.py origin --root .traceweave/refs --sha 01152c527507
+python -B tw.py legacy --root .traceweave/refs --kind calibration
+python -B tw.py data plan --package mediation-demo --dest .traceweave/demo
+```
+
+三个目录包合计约 660 KB。给出输入摘要可查到论文 DOI、XML 版本、原文位置和观测包名。反查 DOI 可区分同文多版本及跨批复用。历史数组按文件摘要或路径定位。核验细节见[数据说明](data/README.md)。
+
 ## 本地查证
 
 使用 Python 3.12，在仓库根目录运行。以下命令只依赖标准库，无需联网、模型、GPU 或原始数据盘。
