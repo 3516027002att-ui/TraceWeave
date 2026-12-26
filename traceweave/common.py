@@ -65,16 +65,23 @@ def linked(p: Path) -> bool:
     return p.is_symlink() or (hasattr(p, 'is_junction') and p.is_junction())
 
 
-def below(root: Path, rel: str) -> Path:
-    """跨平台的相对文件名，拒绝 Windows 盘符、ADS、跳转及路径穿越。"""
+def parts(rel: str):
+    """只验证文件名，不访问磁盘。"""
     if not rel or '\\' in rel or ':' in rel or '\x00' in rel:
         raise ValueError('无效路径')
-    p = root
-    for name in rel.split('/'):
+    names = rel.split('/')
+    for name in names:
         if name in ('', '.', '..') or name.endswith((' ', '.')) or (
             os.name == 'nt' and Path(name).is_reserved()
         ):
             raise ValueError('无效路径分量')
+    return names
+
+
+def below(root: Path, rel: str) -> Path:
+    """跨平台的相对文件名，拒绝 Windows 盘符、ADS、跳转及路径穿越。"""
+    p = root
+    for name in parts(rel):
         p = p / name
         if linked(p):
             raise Problem('unsafe_path', f'拒绝链接路径 {rel}')

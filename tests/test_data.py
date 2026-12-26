@@ -164,6 +164,27 @@ class DataTest(unittest.TestCase):
             self.file.write_bytes(broken)
             self.fail_with("integrity", "verify", SLUG, "--file", self.file)
 
+    def test_verify_contents_does_not_create_directories_or_write_plaintext(self):
+        before = set(self.base.rglob("*"))
+        with patch.object(data, "decrypt", side_effect=self.unpack) as call:
+            result = self.invoke("verify", SLUG, "--file", self.file, "--age", self.exe, "--contents")
+        self.assertIsNone(call.call_args.args[1])
+        self.assertFalse(result["installed"])
+        self.assertEqual(result["verified"], "ciphertext+manifest+files")
+        self.assertEqual((result["files"], result["unpacked"]), (2, 6))
+        self.assertEqual(set(self.base.rglob("*")), before)
+        self.gh.assert_not_called()
+
+    def test_verify_contents_rejects_damaged_members_or_invalid_paths(self):
+        for entries in (FILES, [("source/../bad", b"one")], [("cache/a", b"one")] * 2):
+            self.tar, info = archive(entries)
+            self.catalog(info)
+            if entries == FILES:
+                self.tar = self.tar.replace(b"one", b"bad", 1)
+            with self.subTest(entries=entries), patch.object(data, "decrypt", side_effect=self.unpack):
+                with self.assertRaises((Problem, ValueError)):
+                    self.invoke("verify", SLUG, "--file", self.file, "--age", self.exe, "--contents")
+
     def test_remote_checks_each_page_and_reports_extras(self):
         row = dict(name=self.info["name"], id=5, size=len(CIPHER), state="uploaded",
                    digest="sha256:" + sha(CIPHER))

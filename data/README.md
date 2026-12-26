@@ -41,10 +41,11 @@ python -B tw.py data plan --all --dest .traceweave/full
 ```sh
 python -B tw.py data sync --package mediation-demo --dest .traceweave/encrypted --encrypted-only
 python -B tw.py data verify mediation-demo --file .traceweave/encrypted/mediation-demo.tar.zst.age
+python -B tw.py data verify mediation-demo --file .traceweave/encrypted/mediation-demo.tar.zst.age --contents
 python -B tw.py data sync --package mediation-demo --from-dir .traceweave/encrypted --dest .traceweave/offline
 ```
 
-单包命令为 `data fetch PACKAGE --dest DIR [--encrypted-only]` 和 `data restore PACKAGE --file FILE --dest DIR`。仅核验密文和下载密文无需解密工具或身份。
+单包命令为 `data fetch PACKAGE --dest DIR [--encrypted-only]` 和 `data restore PACKAGE --file FILE --dest DIR`。仅核验密文和下载密文无需解密工具或身份。加 `--contents` 要求本机解密工具与身份文件，按顺序解密并核对包内清单、成员路径、大小和 SHA-256。结果中的 `installed=false` 表示未将明文成员写入磁盘。
 
 ## 研究范围和隔离
 

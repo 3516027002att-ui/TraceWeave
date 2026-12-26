@@ -1,7 +1,7 @@
 """独立实验包的定位、校验和按需恢复。只允许从固定私库显式下载。"""
 from __future__ import annotations
 
-from contextlib import contextmanager
+from contextlib import contextmanager, nullcontext
 import hashlib
 import os
 from pathlib import Path
@@ -11,7 +11,7 @@ import subprocess
 import tarfile
 import tempfile
 
-from .common import HEX, ROOT, Problem, below, digest, linked, parse_json, read_json, sha_prefix
+from .common import HEX, ROOT, Problem, below, digest, linked, parse_json, parts, read_json, sha_prefix
 
 REPO = '3516027002att-ui/TraceWeave'
 RELEASE = 497999844
@@ -41,10 +41,12 @@ def register(subparsers):
         item.add_argument('package', help='包名，例如 mediation-demo')
         if op != 'fetch':
             item.add_argument('--file', required=True, type=Path)
-        if op != 'verify':
+        if op == 'verify':
+            item.add_argument('--contents', action='store_true', help='流式解密并核对全部成员，不写出明文')
+        else:
             item.add_argument('--dest', required=True, type=Path, help='独立恢复目录，已有文件只允许同摘要')
-            item.add_argument('--identity', type=Path, default=IDENTITY, help='age 身份文件路径')
-            item.add_argument('--age', type=Path, help='age 可执行文件')
+        item.add_argument('--identity', type=Path, default=IDENTITY, help='age 身份文件路径')
+        item.add_argument('--age', type=Path, help='age 可执行文件')
         if op == 'fetch':
             item.add_argument('--encrypted-only', action='store_true', help='只下载密文，不需要密钥')
     from . import sync
@@ -183,7 +185,7 @@ def age_tool(specified):
 
 
 def _stream(ar, folder, info):
-    """不调用 extractall。只允许常规文件，在新建目录中逐项限长、核 SHA。"""
+    """只读常规文件，逐项限长、核 SHA。folder 为 None 时不创建任何文件。"""
     members = {}
     size = 0
     manifest = None
@@ -201,15 +203,23 @@ def _stream(ar, folder, info):
             size += member.size
             check(name.startswith(('source/', 'cache/', 'provenance/', 'derived/'))
                   and size <= info['unpacked'] and len(members) < info['files'], '包内成员越界')
-            path = below(folder, name)
-            check(not path.exists(), '重复文件名', member=name)
-            path.parent.mkdir(parents=True, exist_ok=True)
+            check(name not in members, '重复文件名', member=name)
+            if folder is None:
+                parts(name)
+                path = None
+            else:
+                path = below(folder, name)
+                check(not path.exists(), '重复文件名', member=name)
+                path.parent.mkdir(parents=True, exist_ok=True)
             h = hashlib.sha256()
-            with path.open('xb') as dest:
+            received = 0
+            with (path.open('xb') if path is not None else nullcontext()) as dest:
                 while block := src.read(1 << 20):
-                    dest.write(block)
+                    if dest is not None:
+                        dest.write(block)
+                    received += len(block)
                     h.update(block)
-            check(path.stat().st_size == member.size, '恢复长度不符')
+            check(received == member.size and (path is None or path.stat().st_size == member.size), '成员长度不符')
             members[name] = [member.size, h.hexdigest()]
     check(len(members) == info['files'] and size == info['unpacked'] and
           manifest == {'schema': 1, 'package': info['name'].removesuffix(SUFFIX), 'files': members},
@@ -308,6 +318,10 @@ def transfer(args, info, *, receipt=False):
     result = dict(package=args.package, sha256=info['sha256'], bytes=info['bytes'])
     if args.op == 'verify':
         check_cipher(args.file, info)
+        if args.contents:
+            members = decrypt(args.file, None, info, age_tool(args.age), args.identity)
+            return dict(**result, verified='ciphertext+manifest+files', files=len(members),
+                        unpacked=info['unpacked'], installed=False)
         return dict(**result, verified='ciphertext')
     only = args.op == 'fetch' and args.encrypted_only
     if not only:
