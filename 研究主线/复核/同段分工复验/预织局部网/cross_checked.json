@@ -1,0 +1,37 @@
+{
+ "files": {
+  "predictions.lock.json": "6f99aeceb1f30c8ccff30b14b91ffd2171e3f772fb7f47e3169ccdd89b557070",
+  "results.lock.json": "6d5ea2a6cf4d3b018aab88dc6b4482a8bedaee5a78b73666ad94e4db62c9f9ef",
+  "cross1/run.json": "28fed7b37a895790d313f2810c7a3fa6d71ffdec9aef9ee50f183cbed40acba4",
+  "cross1/output/receipt.json": "f994bd4b6b3db90c9c22378ac3005b0c6c040a8c3570c5ef2132b76d7829cf72",
+  "compare.py": "e7ee91c48dcb4990aa08ba7b0cb7ed4cbc49700669cabce929e54de579bfffda"
+ },
+ "scores": 28224,
+ "max_diff": 2.9976021664879227e-15,
+ "stats": {
+  "qwen": {
+   "scores": 7056,
+   "max_diff": 2.3314683517128287e-15,
+   "comparisons": 35280,
+   "changes": 0
+  },
+  "dec": {
+   "scores": 7056,
+   "max_diff": 2.4424906541753444e-15,
+   "comparisons": 35280,
+   "changes": 0
+  },
+  "bloom": {
+   "scores": 7056,
+   "max_diff": 1.6653345369377348e-15,
+   "comparisons": 35280,
+   "changes": 0
+  },
+  "smol": {
+   "scores": 7056,
+   "max_diff": 2.9976021664879227e-15,
+   "comparisons": 35280,
+   "changes": 0
+  }
+ }
+}

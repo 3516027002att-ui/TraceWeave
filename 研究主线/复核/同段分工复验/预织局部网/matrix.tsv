@@ -1,0 +1,265 @@
+﻿model	method	task	n	forward	reverse	both	changed_answer	abstain_of_2n	theme_both	role_given_theme_both	later_both_of_2	flip_pairs_of_4	top2_both	worst_rank	text_plus_second	mean_of_orders	same_slot_of_n	missed_when_both_required	changed_at_1e-6
+text	word1	R	8	6	6	6	0	0	6	7	1		7	3	7	6	0	RCd! RCd*	
+text	word1	M	8	6	6	6	0	0	6	8	1		8	2	8	6	0	MCd! MCd*	
+text	word1	F	12	6	6	6	0	0	12	6		0	6	5	6	6	0	FCb1 FCb2 FPb1 FPb2 FPs1 FPs2	
+text	word2	R	8	5	5	5	0	0	7	5	0		7	5	6	5	0	RCd! RCd* RPd*	
+text	word2	M	8	5	5	5	0	0	7	5	0		7	5	6	5	0	MCd! MCd* MPd*	
+text	word2	F	12	6	6	6	0	0	12	6		0	8	5	8	6	0	FCb1 FCb2 FPb1 FPb2 FPs1 FPs2	
+text	symbol	R	8	6	6	6	0	4	6	6	2		6	6	8	6	0	RCs! RPs!	
+text	symbol	M	8	0	0	0	0	16	0	0	0		0	6	6	0	0	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	
+text	symbol	F	12	0	0	0	0	24	0	0		0	0	6	6	0	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+text	rule	R	8	8	8	8	0	0	8	8	2		8	1	8	8	0		
+text	rule	M	8	8	8	8	0	0	8	8	2		8	1	8	8	0		
+text	rule	F	12	12	12	12	0	0	12	12		4	12	1	12	12	0		
+qwen	mean0	R	8	1	1	1	0	0	4	2	0		4	5	6	1	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+qwen	mean0	M	8	4	4	4	0	0	4	7	1		6	4	7	4	0	MCb! MCd! MCd* MCs!	
+qwen	mean0	F	12	4	4	4	0	0	8	6		0	8	6	8	4	0	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+qwen	last0	R	8	1	1	1	0	0	4	2	0		2	6	6	1	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+qwen	last0	M	8	1	1	1	0	0	4	2	0		2	6	6	1	0	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	
+qwen	last0	F	12	2	2	2	0	0	6	4		0	4	6	8	2	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2	
+qwen	max0	R	8	3	3	3	0	0	4	6	0		6	3	6	3	0	RCb! RCd! RCd* RCs! RPd*	
+qwen	max0	M	8	3	3	3	0	0	4	6	0		6	3	6	3	0	MCb! MCd! MCd* MCs! MPd*	
+qwen	max0	F	12	4	4	4	0	0	12	4		0	8	4	8	4	0	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+qwen	mean4	R	8	2	2	1	6	0	4	1	0		1	6	6	2	3	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+qwen	mean4	M	8	3	3	1	7	0	4	1	0		3	6	6	4	2	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	
+qwen	mean4	F	12	2	2	0	12	0	1	0		0	0	6	6	6	1	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+qwen	last4	R	8	1	1	1	0	0	4	3	0		3	6	6	1	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+qwen	last4	M	8	0	1	0	4	0	2	2	0		2	6	6	0	0	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	
+qwen	last4	F	12	2	2	2	0	0	6	2		0	2	6	8	2	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2	
+qwen	max4	R	8	3	3	2	5	0	4	2	0		5	6	6	4	2	RCb! RCd! RCd* RCs! RPd! RPd*	
+qwen	max4	M	8	4	3	3	3	0	4	3	0		5	5	6	5	1	MCb! MCd! MCd* MCs! MPd*	
+qwen	max4	F	12	6	5	3	5	0	12	3		0	4	6	6	4	0	FCb1 FCb2 FCd1 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+qwen	change4	R	8	2	2	1	6	0	4	1	0		1	6	6	1	2	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+qwen	change4	M	8	4	3	1	5	0	4	2	0		3	6	6	4	1	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	
+qwen	change4	F	12	2	2	0	12	0	0	0		0	0	6	6	6	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+qwen	mass4	R	8	1	1	0	7	0	1	2	0		2	6	6	1	7	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	
+qwen	mass4	M	8	1	1	0	7	0	1	2	0		2	6	6	1	7	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	
+qwen	mass4	F	12	2	2	0	11	0	1	4		0	4	6	6	4	11	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+qwen	density4	R	8	1	1	0	7	0	1	1	0		1	6	6	1	7	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	
+qwen	density4	M	8	1	1	0	7	0	1	2	0		2	6	6	1	7	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	
+qwen	density4	F	12	2	2	0	12	0	0	4		0	4	6	6	2	12	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+qwen	mean8	R	8	3	3	1	7	0	4	1	0		4	6	6	5	2	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+qwen	mean8	M	8	5	3	2	5	0	4	4	0		4	6	6	5	1	MCb! MCd! MCd* MCs! MPb! MPd*	
+qwen	mean8	F	12	4	2	2	10	0	2	2		0	4	6	6	5	2	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+qwen	last8	R	8	1	2	1	6	0	1	1	0		1	6	7	2	0	RCb! RCd* RCs! RPb! RPd! RPd* RPs!	
+qwen	last8	M	8	0	2	0	4	0	4	0	0		3	6	6	2	1	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	
+qwen	last8	F	12	0	2	0	4	0	6	0		0	2	6	6	2	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+qwen	max8	R	8	6	3	3	3	0	4	5	0		5	6	6	4	1	RCb! RCd! RCd* RCs! RPd*	
+qwen	max8	M	8	6	3	3	3	0	4	5	0		5	6	6	4	1	MCb! MCd! MCd* MCs! MPd*	
+qwen	max8	F	12	4	5	2	10	0	6	2		0	4	6	6	4	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+qwen	change8	R	8	4	3	2	6	0	4	2	0		4	6	6	4	2	RCb! RCd! RCd* RCs! RPb! RPd*	
+qwen	change8	M	8	4	3	2	5	0	4	2	0		4	6	6	4	2	MCb! MCd! MCd* MCs! MPb! MPd*	
+qwen	change8	F	12	2	2	0	12	0	0	0		0	3	6	6	4	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+qwen	mass8	R	8	3	3	2	4	0	3	4	0		4	4	6	4	4	RCb! RCd! RCd* RCs! RPb! RPd*	
+qwen	mass8	M	8	3	3	2	4	0	3	3	0		3	5	6	3	4	MCb! MCd! MCd* MCs! MPd! MPd*	
+qwen	mass8	F	12	3	4	0	12	0	8	0		0	2	5	6	5	4	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+qwen	density8	R	8	3	3	1	7	0	2	3	0		4	5	6	4	6	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+qwen	density8	M	8	3	3	1	6	0	3	3	0		4	6	6	3	5	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	
+qwen	density8	F	12	4	4	0	12	0	12	0		0	2	5	6	3	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+qwen	mean12	R	8	3	2	1	6	0	5	1	0		3	6	6	4	1	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+qwen	mean12	M	8	4	2	1	6	0	4	2	0		3	6	6	4	1	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	
+qwen	mean12	F	12	3	3	1	10	0	8	1		0	3	6	6	4	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd2 FPs1 FPs2	
+qwen	last12	R	8	1	2	0	7	0	1	2	0		2	6	6	2	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	
+qwen	last12	M	8	1	3	0	7	0	2	2	0		2	6	6	2	3	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	
+qwen	last12	F	12	1	1	0	8	0	2	1		0	0	6	6	0	2	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+qwen	max12	R	8	6	3	3	3	0	4	4	0		5	6	6	3	1	RCb! RCd! RCd* RCs! RPd*	
+qwen	max12	M	8	5	3	3	2	0	4	4	0		5	6	6	4	1	MCb! MCd! MCd* MCs! MPd*	
+qwen	max12	F	12	4	4	2	10	0	5	2		0	4	6	6	4	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+qwen	change12	R	8	3	3	2	4	0	4	2	0		3	6	6	3	1	RCb! RCd! RCd* RCs! RPd! RPd*	
+qwen	change12	M	8	3	3	2	5	0	4	2	0		3	6	6	2	1	MCb! MCd! MCd* MCs! MPd! MPd*	
+qwen	change12	F	12	2	2	0	12	0	0	0		0	0	6	6	3	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+qwen	mass12	R	8	3	5	2	6	0	3	4	0		5	4	7	5	4	RCb! RCd* RCs! RPb! RPd! RPd*	
+qwen	mass12	M	8	2	3	1	6	0	2	2	0		2	5	6	3	4	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	
+qwen	mass12	F	12	4	3	1	7	0	10	1		0	5	5	6	4	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd2 FPs1 FPs2	
+qwen	density12	R	8	3	4	2	6	0	2	3	0		4	3	7	5	5	RCb! RCd* RCs! RPb! RPd! RPd*	
+qwen	density12	M	8	2	2	1	7	0	2	2	0		2	5	6	2	6	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	
+qwen	density12	F	12	2	4	0	10	0	12	0		0	7	5	7	4	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+dec	mean0	R	8	1	1	1	0	0	4	2	0		4	5	6	1	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+dec	mean0	M	8	4	4	4	0	0	4	7	1		6	4	7	4	0	MCb! MCd! MCd* MCs!	
+dec	mean0	F	12	4	4	4	0	0	8	6		0	8	6	8	4	0	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+dec	last0	R	8	1	1	1	0	0	4	2	0		2	6	6	1	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+dec	last0	M	8	1	1	1	0	0	4	2	0		2	6	6	1	0	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	
+dec	last0	F	12	2	2	2	0	0	6	4		0	4	6	8	2	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2	
+dec	max0	R	8	3	3	3	0	0	4	6	0		6	3	6	3	0	RCb! RCd! RCd* RCs! RPd*	
+dec	max0	M	8	3	3	3	0	0	4	6	0		6	3	6	3	0	MCb! MCd! MCd* MCs! MPd*	
+dec	max0	F	12	4	4	4	0	0	12	4		0	8	4	8	4	0	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+dec	mean4	R	8	2	2	1	6	0	4	1	0		1	6	6	1	3	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+dec	mean4	M	8	3	3	1	6	0	4	1	0		2	6	6	4	2	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	
+dec	mean4	F	12	2	2	0	12	0	1	0		0	0	6	6	6	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+dec	last4	R	8	2	1	0	6	0	2	2	0		0	6	6	0	3	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	
+dec	last4	M	8	2	2	0	8	0	0	4	0		3	6	7	3	8	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	
+dec	last4	F	12	1	2	0	10	0	4	2		0	2	6	7	1	4	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+dec	max4	R	8	3	3	2	5	0	4	2	0		5	6	6	4	2	RCb! RCd! RCd* RCs! RPd! RPd*	
+dec	max4	M	8	4	3	3	3	0	4	3	0		5	5	6	5	2	MCb! MCd! MCd* MCs! MPd*	
+dec	max4	F	12	6	6	4	4	0	12	4		0	4	6	6	4	0	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+dec	change4	R	8	2	1	1	4	0	4	1	0		1	6	6	1	2	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+dec	change4	M	8	3	3	1	6	0	4	1	0		3	6	6	4	2	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	
+dec	change4	F	12	2	2	0	12	0	0	0		0	0	6	6	5	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+dec	mass4	R	8	1	1	0	8	0	0	2	0		2	6	6	1	8	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	
+dec	mass4	M	8	1	1	0	8	0	0	2	0		2	6	6	1	8	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	
+dec	mass4	F	12	2	2	0	12	0	0	4		0	4	6	6	4	12	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+dec	density4	R	8	1	1	0	7	0	1	1	0		1	6	6	2	7	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	
+dec	density4	M	8	1	1	0	7	0	1	2	0		2	6	6	2	7	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	
+dec	density4	F	12	2	2	0	12	0	0	3		0	3	6	6	2	12	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+dec	mean8	R	8	3	3	1	7	0	4	2	0		4	6	6	5	2	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+dec	mean8	M	8	5	3	2	5	0	4	4	0		4	6	6	5	1	MCb! MCd! MCd* MCs! MPb! MPd*	
+dec	mean8	F	12	5	2	2	10	0	2	3		0	4	6	6	5	3	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+dec	last8	R	8	2	2	2	1	0	4	2	1		3	6	8	2	0	RCb! RCs! RPb! RPd! RPd* RPs!	
+dec	last8	M	8	2	2	2	0	0	4	3	1		2	6	8	2	0	MCb! MCs! MPb! MPd! MPd* MPs!	
+dec	last8	F	12	1	2	1	2	0	6	1		0	2	6	6	2	0	FCb1 FCb2 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+dec	max8	R	8	7	3	3	5	0	4	5	0		6	6	6	4	2	RCb! RCd! RCd* RCs! RPd*	
+dec	max8	M	8	7	3	3	4	0	4	5	0		5	6	6	4	2	MCb! MCd! MCd* MCs! MPd*	
+dec	max8	F	12	6	5	4	6	0	7	4		0	4	6	6	4	0	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+dec	change8	R	8	4	3	2	6	0	4	2	0		4	6	6	5	3	RCb! RCd! RCd* RCs! RPb! RPd*	
+dec	change8	M	8	4	3	2	5	0	4	3	0		4	6	6	4	2	MCb! MCd! MCd* MCs! MPb! MPd*	
+dec	change8	F	12	4	3	2	10	0	4	2		0	5	6	6	4	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+dec	mass8	R	8	2	4	1	7	0	2	3	0		3	5	6	4	6	RCb! RCd! RCd* RCs! RPb! RPd* RPs!	
+dec	mass8	M	8	2	3	1	6	0	2	3	0		2	6	6	3	4	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	
+dec	mass8	F	12	4	2	0	12	0	0	0		0	0	5	6	4	4	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+dec	density8	R	8	3	3	1	7	0	2	3	0		4	5	6	4	6	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+dec	density8	M	8	2	3	1	7	0	1	2	0		3	6	6	3	6	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	
+dec	density8	F	12	5	4	0	12	0	9	0		0	0	6	6	5	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+dec	mean12	R	8	4	4	2	6	0	5	2	0		4	6	6	7	1	RCb! RCd! RCd* RCs! RPb! RPd*	
+dec	mean12	M	8	4	3	2	5	0	6	3	0		4	6	6	4	1	MCd! MCd* MCs! MPb! MPd! MPd*	
+dec	mean12	F	12	3	5	1	11	0	8	1		0	4	6	6	4	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd2 FPs1 FPs2	
+dec	last12	R	8	3	3	1	6	0	1	3	0		2	6	7	3	1	RCb! RCd* RCs! RPb! RPd! RPd* RPs!	
+dec	last12	M	8	3	3	1	6	0	1	3	0		2	6	8	3	4	MCb! MCd* MCs! MPb! MPd! MPd* MPs!	
+dec	last12	F	12	2	2	0	5	0	4	2		0	2	6	6	2	5	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+dec	max12	R	8	7	3	3	4	0	4	5	0		6	6	7	5	2	RCb! RCd! RCd* RCs! RPd*	
+dec	max12	M	8	7	3	3	5	0	4	5	0		6	6	7	4	2	MCb! MCd! MCd* MCs! MPd*	
+dec	max12	F	12	4	5	2	10	0	7	2		0	4	6	6	4	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+dec	change12	R	8	3	3	2	5	0	5	2	0		3	6	6	5	2	RCb! RCd! RCd* RCs! RPd! RPd*	
+dec	change12	M	8	4	3	2	5	0	4	3	0		3	6	6	2	2	MCb! MCd! MCd* MCs! MPd! MPd*	
+dec	change12	F	12	2	4	0	12	0	5	0		0	0	6	6	6	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+dec	mass12	R	8	4	4	3	5	0	3	5	0		5	4	7	5	3	RCb! RCd* RCs! RPb! RPd*	
+dec	mass12	M	8	2	3	1	6	0	2	3	0		3	5	6	3	3	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	
+dec	mass12	F	12	5	4	4	2	0	12	4		0	6	5	6	4	0	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+dec	density12	R	8	4	4	2	6	0	2	5	0		6	4	7	6	4	RCb! RCd* RCs! RPb! RPd! RPd*	
+dec	density12	M	8	2	2	1	7	0	2	2	0		4	5	6	4	6	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	
+dec	density12	F	12	4	4	2	5	0	12	2		0	7	5	8	3	0	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+bloom	mean0	R	8	3	3	3	0	0	4	7	1		6	3	7	3	0	RCb! RCd! RCd* RCs! RPs!	
+bloom	mean0	M	8	3	3	3	0	0	4	7	1		6	3	7	3	0	MCb! MCd! MCd* MCs! MPs!	
+bloom	mean0	F	12	4	4	4	0	0	12	4		0	6	4	8	4	0	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+bloom	last0	R	8	1	1	1	0	0	4	2	0		2	6	6	1	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+bloom	last0	M	8	1	1	1	0	0	4	2	0		2	6	6	1	0	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	
+bloom	last0	F	12	2	2	2	0	0	6	4		0	4	6	8	2	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2	
+bloom	max0	R	8	6	6	6	0	0	7	6	1		7	3	7	6	0	RCd! RPd*	
+bloom	max0	M	8	6	6	6	0	0	7	6	1		7	3	7	6	0	MCd! MPd*	
+bloom	max0	F	12	4	4	4	0	0	12	4		0	8	3	8	4	0	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+bloom	mean4	R	8	3	3	1	7	0	4	1	0		3	6	6	3	2	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+bloom	mean4	M	8	5	4	3	4	0	4	4	1		3	6	6	3	3	MCb! MCd! MCd* MCs! MPb!	
+bloom	mean4	F	12	6	4	4	4	0	8	4		0	4	6	6	4	0	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+bloom	last4	R	8	1	1	0	8	0	0	2	0		2	6	6	1	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	
+bloom	last4	M	8	1	1	0	8	0	0	2	0		2	6	6	1	0	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	
+bloom	last4	F	12	2	2	0	12	0	0	4		0	4	6	6	2	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+bloom	max4	R	8	6	5	5	2	0	7	5	1		7	3	7	6	0	RCd! RCs! RPd*	
+bloom	max4	M	8	6	5	5	1	0	7	5	1		7	3	7	6	0	MCd! MCs! MPd*	
+bloom	max4	F	12	6	4	4	4	0	12	4		0	4	3	6	4	0	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+bloom	change4	R	8	2	4	1	7	0	4	1	0		1	6	6	3	1	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+bloom	change4	M	8	3	4	1	7	0	4	2	0		2	6	6	4	2	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	
+bloom	change4	F	12	6	2	2	10	0	2	4		0	4	6	6	4	6	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+bloom	mass4	R	8	1	1	0	8	0	0	0	0		0	6	6	1	8	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	
+bloom	mass4	M	8	1	1	0	8	0	0	0	0		0	6	6	1	8	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	
+bloom	mass4	F	12	2	2	0	12	0	0	0		0	0	6	6	2	12	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+bloom	density4	R	8	1	1	0	8	0	0	0	0		0	6	6	1	8	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	
+bloom	density4	M	8	1	1	0	8	0	0	0	0		0	6	6	1	8	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	
+bloom	density4	F	12	2	2	0	12	0	0	0		0	0	6	6	2	12	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+bloom	mean8	R	8	2	3	1	7	0	4	1	0		1	6	6	4	2	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+bloom	mean8	M	8	3	3	1	7	0	4	1	0		2	6	6	4	3	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	
+bloom	mean8	F	12	2	2	0	12	0	2	0		0	0	6	6	4	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+bloom	last8	R	8	1	1	1	0	0	4	2	0		2	6	6	1	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+bloom	last8	M	8	1	1	1	0	0	4	2	0		2	6	6	1	0	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	
+bloom	last8	F	12	2	2	2	0	0	6	4		0	4	6	8	2	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2	
+bloom	max8	R	8	6	4	4	3	0	5	4	0		6	4	6	6	1	RCd! RCd* RCs! RPd*	
+bloom	max8	M	8	5	4	4	2	0	6	4	0		6	4	6	6	0	MCd! MCd* MCs! MPd*	
+bloom	max8	F	12	6	5	4	4	0	12	4		0	4	6	6	4	0	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+bloom	change8	R	8	3	3	1	7	0	3	1	0		1	6	6	3	3	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+bloom	change8	M	8	4	3	1	7	0	3	1	0		1	6	6	3	4	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	
+bloom	change8	F	12	3	2	0	12	0	0	0		0	0	6	6	3	7	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+bloom	mass8	R	8	1	1	0	8	0	0	2	0		2	6	6	2	8	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	
+bloom	mass8	M	8	1	1	0	8	0	0	2	0		2	6	6	2	8	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	
+bloom	mass8	F	12	2	2	0	12	0	0	4		0	4	6	6	2	12	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+bloom	density8	R	8	1	1	0	8	0	0	2	0		2	6	6	1	8	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	
+bloom	density8	M	8	1	1	0	8	0	0	2	0		2	6	6	1	8	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	
+bloom	density8	F	12	4	2	2	6	0	6	4		0	4	6	6	2	6	FCb1 FCb2 FCd1 FCd2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+bloom	mean12	R	8	1	2	0	8	0	0	1	0		1	6	6	2	6	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	
+bloom	mean12	M	8	1	2	0	8	0	0	1	0		1	6	6	2	6	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	
+bloom	mean12	F	12	2	2	0	12	0	0	0		0	0	6	6	2	10	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+bloom	last12	R	8	1	1	0	4	0	2	2	0		1	6	6	1	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	
+bloom	last12	M	8	1	1	0	4	0	2	1	0		1	6	6	1	0	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	
+bloom	last12	F	12	2	2	0	10	0	1	4		0	3	6	6	2	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+bloom	max12	R	8	3	4	1	7	0	5	1	0		5	5	6	6	2	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+bloom	max12	M	8	2	4	1	7	0	4	1	0		5	5	6	6	2	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	
+bloom	max12	F	12	2	5	0	11	0	9	0		0	4	6	6	4	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+bloom	change12	R	8	1	2	0	8	0	0	1	0		1	6	6	1	7	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	
+bloom	change12	M	8	1	2	0	8	0	0	1	0		1	6	6	1	7	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	
+bloom	change12	F	12	2	2	0	12	0	0	0		0	0	6	6	2	12	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+bloom	mass12	R	8	1	1	0	8	0	0	2	0		2	4	6	1	8	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	
+bloom	mass12	M	8	1	1	0	8	0	0	2	0		2	5	6	1	8	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	
+bloom	mass12	F	12	2	2	0	12	0	0	4		0	4	6	6	4	12	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+bloom	density12	R	8	1	1	0	8	0	0	2	0		2	4	6	1	8	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	
+bloom	density12	M	8	1	1	0	8	0	0	2	0		2	5	6	2	8	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	
+bloom	density12	F	12	2	2	0	12	0	0	2		0	2	5	6	2	12	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+smol	mean0	R	8	4	4	4	0	0	5	4	1		5	5	6	4	0	RCb! RCd! RCd* RPd!	
+smol	mean0	M	8	5	5	5	0	0	5	6	1		5	4	6	5	0	MCb! MCd! MCd*	
+smol	mean0	F	12	4	4	4	0	0	8	6		0	8	6	8	4	0	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+smol	last0	R	8	1	1	1	0	0	4	2	0		2	6	6	1	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+smol	last0	M	8	1	1	1	0	0	4	2	0		2	6	6	1	0	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	
+smol	last0	F	12	2	2	2	0	0	6	4		0	4	6	8	2	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2	
+smol	max0	R	8	6	6	6	0	0	7	6	1		7	3	7	6	0	RCd! RPd*	
+smol	max0	M	8	6	6	6	0	0	7	6	1		7	3	7	6	0	MCd! MPd*	
+smol	max0	F	12	4	4	4	0	0	12	4		0	8	4	8	4	0	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+smol	mean4	R	8	2	3	1	4	0	5	1	0		2	6	6	2	1	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+smol	mean4	M	8	5	4	3	4	0	5	4	0		4	6	6	4	1	MCd! MCd* MCs! MPb! MPd*	
+smol	mean4	F	12	4	2	2	6	0	10	2		0	2	6	6	2	2	FCb1 FCb2 FCd1 FCs1 FCs2 FPb1 FPb2 FPd1 FPs1 FPs2	
+smol	last4	R	8	1	1	1	0	0	4	2	0		2	6	6	1	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+smol	last4	M	8	1	1	1	0	0	4	2	0		2	6	6	1	0	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	
+smol	last4	F	12	2	2	2	0	0	6	4		0	4	6	8	2	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2	
+smol	max4	R	8	5	5	4	2	0	6	4	0		6	4	6	6	1	RCd! RCd* RCs! RPd*	
+smol	max4	M	8	5	5	4	2	0	7	4	0		6	4	6	6	0	MCd! MCd* MCs! MPd*	
+smol	max4	F	12	6	4	4	4	0	12	4		0	4	4	6	4	0	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+smol	change4	R	8	2	3	1	4	0	5	1	0		2	6	6	2	1	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+smol	change4	M	8	5	4	3	4	0	5	4	0		4	6	6	4	1	MCd! MCd* MCs! MPb! MPd*	
+smol	change4	F	12	4	2	2	6	0	10	2		0	2	6	6	2	2	FCb1 FCb2 FCd1 FCs1 FCs2 FPb1 FPb2 FPd1 FPs1 FPs2	
+smol	mass4	R	8	1	1	1	0	0	4	1	0		1	6	6	1	0	RCb! RCd! RCd* RCs! RPd! RPd* RPs!	
+smol	mass4	M	8	1	1	1	0	0	4	1	0		1	6	6	1	0	MCb! MCd! MCd* MCs! MPd! MPd* MPs!	
+smol	mass4	F	12	2	2	2	0	0	6	2		0	2	6	8	2	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPd1 FPd2 FPs1 FPs2	
+smol	density4	R	8	1	1	1	0	0	4	1	0		1	6	6	1	0	RCb! RCd! RCd* RCs! RPd! RPd* RPs!	
+smol	density4	M	8	1	1	1	0	0	4	1	0		1	6	6	1	0	MCb! MCd! MCd* MCs! MPd! MPd* MPs!	
+smol	density4	F	12	2	2	2	0	0	6	2		0	2	6	8	2	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPd1 FPd2 FPs1 FPs2	
+smol	mean8	R	8	2	2	1	7	0	4	1	0		1	6	6	2	2	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+smol	mean8	M	8	5	3	1	6	0	4	1	0		3	6	6	3	2	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	
+smol	mean8	F	12	4	2	1	9	0	10	1		0	2	6	6	2	2	FCb1 FCb2 FCd1 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+smol	last8	R	8	2	2	2	0	0	4	4	1		4	6	8	2	0	RCb! RCs! RPb! RPd! RPd* RPs!	
+smol	last8	M	8	2	2	2	0	0	4	3	1		3	6	8	2	0	MCb! MCs! MPb! MPd! MPd* MPs!	
+smol	last8	F	12	2	2	2	0	0	6	4		0	4	6	6	2	0	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+smol	max8	R	8	5	5	4	3	0	7	4	0		7	4	6	6	0	RCd! RCd* RCs! RPd*	
+smol	max8	M	8	5	5	4	2	0	7	4	0		6	3	6	6	0	MCd! MCd* MCs! MPd*	
+smol	max8	F	12	5	4	3	5	0	12	3		0	4	6	6	4	0	FCb1 FCb2 FCd1 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+smol	change8	R	8	4	2	1	7	0	4	1	0		4	6	6	5	3	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+smol	change8	M	8	4	3	2	5	0	4	3	0		4	6	6	5	3	MCb! MCd! MCd* MCs! MPb! MPd*	
+smol	change8	F	12	4	2	0	8	0	12	0		0	4	6	6	4	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+smol	mass8	R	8	1	1	0	8	0	0	2	0		2	6	6	1	8	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	
+smol	mass8	M	8	1	1	0	8	0	0	2	0		2	6	6	1	8	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	
+smol	mass8	F	12	2	2	0	12	0	0	4		0	4	6	6	2	12	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+smol	density8	R	8	1	1	0	8	0	0	2	0		2	5	6	1	8	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	
+smol	density8	M	8	1	1	0	8	0	0	2	0		2	5	6	1	8	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	
+smol	density8	F	12	2	2	0	12	0	0	4		0	4	6	6	2	12	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+smol	mean12	R	8	3	1	1	6	0	4	1	0		1	6	6	1	2	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	
+smol	mean12	M	8	4	4	2	5	0	5	2	0		3	6	6	3	2	MCb! MCd! MCd* MCs! MPb! MPd*	
+smol	mean12	F	12	3	2	0	8	0	12	0		0	2	6	6	3	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+smol	last12	R	8	2	2	2	0	0	4	4	1		4	6	8	2	0	RCb! RCs! RPb! RPd! RPd* RPs!	
+smol	last12	M	8	2	2	2	0	0	4	4	1		4	6	8	2	0	MCb! MCs! MPb! MPd! MPd* MPs!	
+smol	last12	F	12	2	2	2	0	0	6	4		0	3	6	6	2	0	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+smol	max12	R	8	4	5	3	4	0	6	3	0		6	3	6	6	1	RCb! RCd! RCd* RCs! RPd*	
+smol	max12	M	8	4	5	3	3	0	7	3	0		6	4	6	6	0	MCb! MCd! MCd* MCs! MPd*	
+smol	max12	F	12	5	4	3	5	0	12	3		0	4	6	6	4	0	FCb1 FCb2 FCd1 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2	
+smol	change12	R	8	4	3	2	6	0	3	2	0		3	6	6	4	4	RCb! RCd! RCd* RCs! RPb! RPd*	
+smol	change12	M	8	4	3	1	5	0	3	3	0		3	6	6	5	1	MCb! MCd! MCd* MCs! MPb! MPd* MPs!	
+smol	change12	F	12	4	3	0	12	0	8	0		0	3	6	6	3	0	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+smol	mass12	R	8	1	1	0	8	0	0	2	0		2	6	6	1	8	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	
+smol	mass12	M	8	1	1	0	8	0	0	2	0		2	6	6	1	8	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	
+smol	mass12	F	12	2	2	0	12	0	0	4		0	4	6	6	2	12	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	
+smol	density12	R	8	1	1	0	8	0	0	2	0		2	5	6	1	8	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	
+smol	density12	M	8	1	1	0	8	0	0	2	0		2	6	6	1	8	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	
+smol	density12	F	12	2	2	0	12	0	0	4		0	4	6	6	2	12	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2	

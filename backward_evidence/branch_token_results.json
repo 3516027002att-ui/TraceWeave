@@ -1,0 +1,365 @@
+{
+ "task": "12-record lexicon, trivalent withdrawal, branch-local proof tokens, identical question",
+ "tokenizer_revision": "1ea54127d3bd52f6d753d9257b32a6380b873907",
+ "tokenizer_sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+ "tokenizers": "0.23.2",
+ "script_hash": "c868cdeb6dcc2da3f8b7591c181b1d151e68e19e67c67a23b139ff68f2f96878",
+ "corpus_hash": "105f34d61181ebfc1a17ea78f0a838ec0db437372cb5c0f4f033d9cd28c44c02",
+ "worlds": 32,
+ "counts": {
+  "same_value_different_chain": 16,
+  "pairs": 192,
+  "full_positions_both_sides": 10752,
+  "shared_prefix_positions_once_per_pair": 3840,
+  "flip": 112,
+  "unknown_transition": 32,
+  "ignored": 32
+ },
+ "per_edit": {
+  "select": {
+   "same_value_different_chain": 16,
+   "flip": 16
+  },
+  "local_negation": {
+   "flip": 32
+  },
+  "global_assumption": {
+   "flip": 32
+  },
+  "retract_source": {
+   "unknown_transition": 32
+  },
+  "vote_a": {
+   "flip": 16,
+   "ignored": 16
+  },
+  "vote_b": {
+   "ignored": 16,
+   "flip": 16
+  }
+ },
+ "distinct_edit_texts": 12,
+ "edit_text_only_best_correct": 192,
+ "joint_correct": 384,
+ "sibling_id_errors": 0,
+ "proof_memo_evaluations": 960,
+ "examples": {
+  "select_same_value_different_chain": {
+   "prefix": "甲组反对。乙组反对。采用甲组。本地取正。假设为真。",
+   "alternatives": [
+    "采用甲组。",
+    "采用乙组。"
+   ],
+   "query": "项目能通过吗？",
+   "changed_index_zero_based": 21,
+   "changed_ids": [
+    96927,
+    97753
+   ],
+   "changed_tokens": [
+    "甲",
+    "乙"
+   ],
+   "answers": [
+    0,
+    0
+   ],
+   "trace_ids": [
+    [
+     6,
+     1,
+     4,
+     5
+    ],
+    [
+     7,
+     2,
+     4,
+     5
+    ]
+   ]
+  },
+  "local_negation_flip": {
+   "prefix": "甲组反对。乙组反对。采用甲组。本地取正。假设为真。",
+   "alternatives": [
+    "本地取正。",
+    "本地取反。"
+   ],
+   "query": "项目能通过吗？",
+   "changed_index_zero_based": 22,
+   "changed_ids": [
+    96110,
+    96392
+   ],
+   "changed_tokens": [
+    "正",
+    "反"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "trace_ids": [
+    [
+     3,
+     1,
+     6,
+     5
+    ],
+    [
+     3,
+     1,
+     7,
+     5
+    ]
+   ]
+  },
+  "global_assumption_flip": {
+   "prefix": "甲组反对。乙组反对。采用甲组。本地取正。假设为真。",
+   "alternatives": [
+    "假设为真。",
+    "假设为假。"
+   ],
+   "query": "项目能通过吗？",
+   "changed_index_zero_based": 22,
+   "changed_ids": [
+    96196,
+    96798
+   ],
+   "changed_tokens": [
+    "真",
+    "假"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "trace_ids": [
+    [
+     3,
+     1,
+     4,
+     6
+    ],
+    [
+     3,
+     1,
+     4,
+     7
+    ]
+   ]
+  },
+  "retract_source_unknown_transition": {
+   "prefix": "甲组反对。乙组反对。采用甲组。本地取正。假设为真。",
+   "alternatives": [
+    "甲组撤回。",
+    "乙组撤回。"
+   ],
+   "query": "项目能通过吗？",
+   "changed_index_zero_based": 20,
+   "changed_ids": [
+    96927,
+    97753
+   ],
+   "changed_tokens": [
+    "甲",
+    "乙"
+   ],
+   "answers": [
+    null,
+    0
+   ],
+   "trace_ids": [
+    [
+     3,
+     6,
+     4,
+     5
+    ],
+    [
+     3,
+     1,
+     4,
+     5
+    ]
+   ]
+  },
+  "vote_a_flip": {
+   "prefix": "甲组反对。乙组反对。采用甲组。本地取正。假设为真。",
+   "alternatives": [
+    "甲组反对。",
+    "甲组赞成。"
+   ],
+   "query": "项目能通过吗？",
+   "changed_index_zero_based": 22,
+   "changed_ids": [
+    108999,
+    125828
+   ],
+   "changed_tokens": [
+    "反对",
+    "赞成"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "trace_ids": [
+    [
+     3,
+     6,
+     4,
+     5
+    ],
+    [
+     3,
+     7,
+     4,
+     5
+    ]
+   ]
+  },
+  "vote_b_ignored": {
+   "prefix": "甲组反对。乙组反对。采用甲组。本地取正。假设为真。",
+   "alternatives": [
+    "乙组反对。",
+    "乙组赞成。"
+   ],
+   "query": "项目能通过吗？",
+   "changed_index_zero_based": 22,
+   "changed_ids": [
+    108999,
+    125828
+   ],
+   "changed_tokens": [
+    "反对",
+    "赞成"
+   ],
+   "answers": [
+    0,
+    0
+   ],
+   "trace_ids": [
+    [
+     3,
+     1,
+     4,
+     5
+    ],
+    [
+     3,
+     1,
+     4,
+     5
+    ]
+   ]
+  },
+  "vote_a_ignored": {
+   "prefix": "甲组反对。乙组反对。采用乙组。本地取正。假设为真。",
+   "alternatives": [
+    "甲组反对。",
+    "甲组赞成。"
+   ],
+   "query": "项目能通过吗？",
+   "changed_index_zero_based": 22,
+   "changed_ids": [
+    108999,
+    125828
+   ],
+   "changed_tokens": [
+    "反对",
+    "赞成"
+   ],
+   "answers": [
+    0,
+    0
+   ],
+   "trace_ids": [
+    [
+     3,
+     2,
+     4,
+     5
+    ],
+    [
+     3,
+     2,
+     4,
+     5
+    ]
+   ]
+  },
+  "vote_b_flip": {
+   "prefix": "甲组反对。乙组反对。采用乙组。本地取正。假设为真。",
+   "alternatives": [
+    "乙组反对。",
+    "乙组赞成。"
+   ],
+   "query": "项目能通过吗？",
+   "changed_index_zero_based": 22,
+   "changed_ids": [
+    108999,
+    125828
+   ],
+   "changed_tokens": [
+    "反对",
+    "赞成"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "trace_ids": [
+    [
+     3,
+     6,
+     4,
+     5
+    ],
+    [
+     3,
+     7,
+     4,
+     5
+    ]
+   ]
+  },
+  "select_flip": {
+   "prefix": "甲组反对。乙组赞成。采用甲组。本地取正。假设为真。",
+   "alternatives": [
+    "采用甲组。",
+    "采用乙组。"
+   ],
+   "query": "项目能通过吗？",
+   "changed_index_zero_based": 21,
+   "changed_ids": [
+    96927,
+    97753
+   ],
+   "changed_tokens": [
+    "甲",
+    "乙"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "trace_ids": [
+    [
+     6,
+     1,
+     4,
+     5
+    ],
+    [
+     7,
+     2,
+     4,
+     5
+    ]
+   ]
+  }
+ },
+ "elapsed_s": 0.4880127999931574,
+ "peak_working_set_mib": 220.8046875
+}

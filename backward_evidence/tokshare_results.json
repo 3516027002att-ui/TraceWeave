@@ -1,0 +1,448 @@
+{
+  "inputs": {
+    "1": "380bad7c88f5b02ad91b06fbaa4c47a1ea6fe02d6c7841c5bc41f5623a680bab",
+    "5": "c09fad796aaf546d6fcbfc77ecf91f935ffed3c936c2b0e96f4aa57211fad842"
+  },
+  "revision": "1ea54127d3bd52f6d753d9257b32a6380b873907",
+  "tokenizer": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+  "regex": "(?i:'s|'t|'re|'ve|'m|'ll|'d)|[^\\r\\n\\p{L}\\p{N}]?\\p{L}+|\\p{N}| ?[^\\s\\p{L}\\p{N}]+[\\r\\n]*|\\s*[\\r\\n]+|\\s+(?!\\S)|\\s+",
+  "seed": 401831,
+  "reps": 7,
+  "batch": 16,
+  "cpu": [
+    2
+  ],
+  "python": "3.12.10",
+  "tokenizers": "0.23.2",
+  "load_ms": 445.2999,
+  "resources": [
+    {
+      "available_MiB": 2916.51,
+      "peak_MiB": 38.66
+    },
+    {
+      "available_MiB": 2942.18,
+      "peak_MiB": 38.66
+    },
+    {
+      "available_MiB": 2916.42,
+      "peak_MiB": 223.21
+    },
+    {
+      "available_MiB": 2856.86,
+      "peak_MiB": 223.21
+    },
+    {
+      "available_MiB": 2899.14,
+      "peak_MiB": 223.21
+    },
+    {
+      "available_MiB": 2900.58,
+      "peak_MiB": 223.21
+    }
+  ],
+  "d1": {
+    "documents": 2607,
+    "characters": 959777,
+    "terms": 87,
+    "pieces": 226212,
+    "no_cache": 731329,
+    "per_document": 200194,
+    "global_unique": 356,
+    "by_width": {
+      "1": {
+        "private": 356,
+        "wave_reset": 200194,
+        "entries": 87
+      },
+      "2": {
+        "private": 712,
+        "wave_reset": 164063,
+        "entries": 174
+      },
+      "4": {
+        "private": 1424,
+        "wave_reset": 122009,
+        "entries": 348
+      },
+      "8": {
+        "private": 2836,
+        "wave_reset": 81084,
+        "entries": 693
+      },
+      "16": {
+        "private": 5638,
+        "wave_reset": 48152,
+        "entries": 1376
+      }
+    },
+    "sha": "bfa4a4848777ceb78ed0a37feb137a6baf40d3789d48b2016714bdfee3397990",
+    "ids": 228448,
+    "orders": [
+      [
+        "slots",
+        "batch",
+        "pieces",
+        "native"
+      ],
+      [
+        "native",
+        "batch",
+        "slots",
+        "pieces"
+      ],
+      [
+        "batch",
+        "native",
+        "slots",
+        "pieces"
+      ],
+      [
+        "pieces",
+        "native",
+        "batch",
+        "slots"
+      ],
+      [
+        "batch",
+        "slots",
+        "native",
+        "pieces"
+      ],
+      [
+        "pieces",
+        "slots",
+        "batch",
+        "native"
+      ],
+      [
+        "batch",
+        "native",
+        "pieces",
+        "slots"
+      ]
+    ],
+    "elapsed_ms": [
+      {
+        "slots": 50.9327,
+        "batch": 303.2318,
+        "pieces": 104.3408,
+        "native": 307.1495
+      },
+      {
+        "native": 286.4396,
+        "batch": 298.1669,
+        "slots": 48.5975,
+        "pieces": 101.5767
+      },
+      {
+        "batch": 298.0398,
+        "native": 318.2917,
+        "slots": 38.7293,
+        "pieces": 106.8786
+      },
+      {
+        "pieces": 101.8912,
+        "native": 288.4739,
+        "batch": 288.2749,
+        "slots": 47.5711
+      },
+      {
+        "batch": 312.679,
+        "slots": 49.7021,
+        "native": 297.1261,
+        "pieces": 99.207
+      },
+      {
+        "pieces": 102.5098,
+        "slots": 45.1475,
+        "batch": 280.8223,
+        "native": 297.8442
+      },
+      {
+        "batch": 310.754,
+        "native": 304.2417,
+        "pieces": 109.271,
+        "slots": 47.657
+      }
+    ],
+    "diag": {
+      "slots": {
+        "calls": 137,
+        "ids": 194,
+        "fallbacks": 0,
+        "head": 9,
+        "tail": 128
+      }
+    },
+    "median_ms": {
+      "native": 297.8442,
+      "batch": 298.1669,
+      "pieces": 102.5098,
+      "slots": 47.657
+    },
+    "ratios": {
+      "native": [
+        1.0129198190954904,
+        1.0,
+        1.0679503207289764,
+        1.0006903133085816,
+        1.0,
+        1.0606144882368673,
+        1.0
+      ],
+      "batch": [
+        1.0,
+        1.0409416156146007,
+        1.0,
+        1.0,
+        1.0523444423091743,
+        1.0,
+        1.0214050210737056
+      ],
+      "pieces": [
+        0.34409583691420226,
+        0.3546182161963639,
+        0.35860512589258214,
+        0.353451514509241,
+        0.3338885409258897,
+        0.3650344007580595,
+        0.35915852429170625
+      ],
+      "slots": [
+        0.16796622253998425,
+        0.16966054972845934,
+        0.12994673865705184,
+        0.16501991675307146,
+        0.16727611610020124,
+        0.16076892753887423,
+        0.15664190674716846
+      ]
+    }
+  },
+  "d5": {
+    "documents": 948,
+    "characters": 570357,
+    "terms": 84,
+    "pieces": 132458,
+    "no_cache": 436570,
+    "per_document": 89855,
+    "global_unique": 346,
+    "by_width": {
+      "1": {
+        "private": 346,
+        "wave_reset": 89855,
+        "entries": 84
+      },
+      "2": {
+        "private": 692,
+        "wave_reset": 71313,
+        "entries": 168
+      },
+      "4": {
+        "private": 1384,
+        "wave_reset": 51353,
+        "entries": 336
+      },
+      "8": {
+        "private": 2764,
+        "wave_reset": 33000,
+        "entries": 670
+      },
+      "16": {
+        "private": 5505,
+        "wave_reset": 19050,
+        "entries": 1331
+      }
+    },
+    "sha": "1248c0d277564a0e5f7dcd172b5667e0329910453f47844968923c0081687d71",
+    "ids": 133787,
+    "orders": [
+      [
+        "frozen",
+        "pieces",
+        "batch",
+        "slots",
+        "native"
+      ],
+      [
+        "batch",
+        "native",
+        "slots",
+        "pieces",
+        "frozen"
+      ],
+      [
+        "frozen",
+        "batch",
+        "native",
+        "pieces",
+        "slots"
+      ],
+      [
+        "pieces",
+        "slots",
+        "frozen",
+        "batch",
+        "native"
+      ],
+      [
+        "native",
+        "slots",
+        "pieces",
+        "batch",
+        "frozen"
+      ],
+      [
+        "slots",
+        "native",
+        "pieces",
+        "frozen",
+        "batch"
+      ],
+      [
+        "native",
+        "slots",
+        "pieces",
+        "batch",
+        "frozen"
+      ]
+    ],
+    "elapsed_ms": [
+      {
+        "frozen": 27.354,
+        "pieces": 52.6052,
+        "batch": 163.3104,
+        "slots": 21.9363,
+        "native": 165.3623
+      },
+      {
+        "batch": 166.2369,
+        "native": 162.819,
+        "slots": 27.9128,
+        "pieces": 57.2785,
+        "frozen": 29.0383
+      },
+      {
+        "frozen": 22.0063,
+        "batch": 193.7496,
+        "native": 176.147,
+        "pieces": 61.6625,
+        "slots": 30.4001
+      },
+      {
+        "pieces": 54.6709,
+        "slots": 27.8964,
+        "frozen": 20.8357,
+        "batch": 164.2616,
+        "native": 162.7024
+      },
+      {
+        "native": 171.9176,
+        "slots": 25.7046,
+        "pieces": 59.5544,
+        "batch": 164.3711,
+        "frozen": 25.6735
+      },
+      {
+        "slots": 21.8719,
+        "native": 172.9156,
+        "pieces": 64.1054,
+        "frozen": 22.4846,
+        "batch": 180.5926
+      },
+      {
+        "native": 163.1007,
+        "slots": 27.4631,
+        "pieces": 53.0929,
+        "batch": 163.6983,
+        "frozen": 26.5575
+      }
+    ],
+    "diag": {
+      "frozen": {
+        "calls": 0,
+        "ids": 0,
+        "fallbacks": 0,
+        "head": 9,
+        "tail": 128
+      },
+      "slots": {
+        "calls": 134,
+        "ids": 190,
+        "fallbacks": 0,
+        "head": 6,
+        "tail": 128
+      }
+    },
+    "median_ms": {
+      "native": 165.3623,
+      "batch": 164.3711,
+      "pieces": 57.2785,
+      "slots": 27.4631,
+      "frozen": 25.6735
+    },
+    "ratios": {
+      "native": [
+        1.0125644172079673,
+        1.0,
+        1.0,
+        1.0,
+        1.0459113554633386,
+        1.0,
+        1.0
+      ],
+      "batch": [
+        1.0,
+        1.0209920218156359,
+        1.0999313073739547,
+        1.009583140752687,
+        1.0,
+        1.0443973823067438,
+        1.0036639940846361
+      ],
+      "pieces": [
+        0.32211788104125644,
+        0.3517924812214791,
+        0.350062731695686,
+        0.33601778461780524,
+        0.3623167332943565,
+        0.3707323110234126,
+        0.3255222080591929
+      ],
+      "slots": [
+        0.13432273755988597,
+        0.17143453773822467,
+        0.17258369430078288,
+        0.17145659805878707,
+        0.1563815050212598,
+        0.12648887665427525,
+        0.16838125158261125
+      ],
+      "frozen": [
+        0.1674969873320989,
+        0.17834712165042163,
+        0.12493144930086802,
+        0.1280601884176263,
+        0.15619229901120085,
+        0.13003222381323604,
+        0.16282885358554564
+      ]
+    }
+  },
+  "checks": {
+    "n": 1052,
+    "online_fallback": 541,
+    "frozen_fallback": 1052
+  },
+  "table": {
+    "build_ms": 43.6146,
+    "restore_ms": 0.1433,
+    "bytes": 3143,
+    "sha256": "58c992a6b43a3cf46720bf81353c7caef00c45ad6286d6465e3f6d35b5db30ab"
+  },
+  "files": {
+    "tokshare_core.py": "f60bed1c22295513359367f7362aefe418d17a77c8dc92a53a7750c4761ffd2e",
+    "tokshare_bench.py": "aabcb5f9ca6188cf1ade3cfc63c9d4a39380a8db4ab2e9370b6f7879dc4b8892"
+  }
+}

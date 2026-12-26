@@ -1,0 +1,211 @@
+{
+ "lock": "82ea17f8fc181ae328a54b4402c87cd6926a82a1abe50b1cd2f9d83491785ea4",
+ "graph": "a80fd61bb611db625731dba8b1c2700fc6c437be22aa30ee0a558f3a8ea22fe1",
+ "receipts": {
+  "qwen": "c65d30601b40bc66c690127dc8120514557dd3140451e5125211ccfbef1869b7",
+  "dec": "09b078709c7f89b5307d6942a30c5d038e879d48fb5d9a9d87f4b0de5e4e3a3a"
+ },
+ "results": {
+  "qwen": {
+   "score": "a2eaa0d6021d7c1e834418b8231c4527eb11a11f051f787d6060ab358b5851db",
+   "meets": true,
+   "point": {
+    "n": 142,
+    "papers": 35,
+    "macro": {
+     "word": 0.15576923076923077,
+     "near": 0.04880952380952381,
+     "early": 0.23779696493982203,
+     "strong": 0.1698168498168498,
+     "match": 0.24403762903762904,
+     "cross": 0.3583573569287855,
+     "row": 0.3482182103610675,
+     "tree": 0.39867132867132865,
+     "anchor": 0.3985038770753056,
+     "native": 0.4042181627895914,
+     "a12": 0.3566117216117216,
+     "endatt": 0.289403453689168,
+     "tree12": 0.5501182151182151,
+     "treeend": 0.5145097759383475,
+     "native12": 0.5272054136339851,
+     "nativeend": 0.5757342657342658
+    },
+    "hits": {
+     "word": 19,
+     "near": 5,
+     "early": 29,
+     "strong": 22,
+     "match": 36,
+     "cross": 47,
+     "row": 41,
+     "tree": 58,
+     "anchor": 63,
+     "native": 64,
+     "a12": 58,
+     "endatt": 41,
+     "tree12": 85,
+     "treeend": 81,
+     "native12": 82,
+     "nativeend": 89
+    },
+    "best": "native",
+    "gap": 0.1715161029446744,
+    "vs_max": [
+     0.06536564625850347,
+     0.25600635079206513
+    ],
+    "control_available": true,
+    "meets": true
+   },
+   "group": {
+    "n": 34,
+    "papers": 31,
+    "macro": {
+     "word": 0.0,
+     "near": 0.03225806451612903,
+     "early": 0.06451612903225806,
+     "strong": 0.0,
+     "match": 0.04838709677419355,
+     "cross": 0.14516129032258066,
+     "row": 0.16129032258064516,
+     "tree": 0.20967741935483872,
+     "anchor": 0.1774193548387097,
+     "native": 0.1774193548387097,
+     "a12": 0.11290322580645161,
+     "endatt": 0.06451612903225806,
+     "tree12": 0.3225806451612903,
+     "treeend": 0.24193548387096775,
+     "native12": 0.25806451612903225,
+     "nativeend": 0.3387096774193548
+    },
+    "hits": {
+     "word": 0,
+     "near": 1,
+     "early": 2,
+     "strong": 0,
+     "match": 2,
+     "cross": 5,
+     "row": 5,
+     "tree": 7,
+     "anchor": 6,
+     "native": 6,
+     "a12": 4,
+     "endatt": 2,
+     "tree12": 11,
+     "treeend": 8,
+     "native12": 9,
+     "nativeend": 11
+    },
+    "best": "tree",
+    "gap": 0.1290322580645161,
+    "vs_max": [
+     0.032258064516129004,
+     0.22580645161290325
+    ],
+    "control_available": true,
+    "meets": true
+   }
+  },
+  "dec": {
+   "score": "f537e113fdc417bbf3fbe6c4294dd54da8b58f61095bf3c71d57fef4bdc2cdf7",
+   "meets": true,
+   "point": {
+    "n": 140,
+    "papers": 35,
+    "macro": {
+     "word": 0.1345238095238095,
+     "near": 0.041666666666666664,
+     "early": 0.21006802721088436,
+     "strong": 0.13095238095238093,
+     "match": 0.21564935064935065,
+     "cross": 0.3154112554112554,
+     "row": 0.31649659863945573,
+     "tree": 0.34993506493506493,
+     "anchor": 0.34115955473098325,
+     "native": 0.3556833642547928,
+     "a12": 0.3630272108843538,
+     "endatt": 0.33346938775510204,
+     "tree12": 0.536295609152752,
+     "treeend": 0.48485776128633273,
+     "native12": 0.5319882498453927,
+     "nativeend": 0.5084508348794063
+    },
+    "hits": {
+     "word": 16,
+     "near": 4,
+     "early": 26,
+     "strong": 16,
+     "match": 32,
+     "cross": 41,
+     "row": 38,
+     "tree": 53,
+     "anchor": 56,
+     "native": 59,
+     "a12": 56,
+     "endatt": 41,
+     "tree12": 79,
+     "treeend": 76,
+     "native12": 78,
+     "nativeend": 79
+    },
+    "best": "native",
+    "gap": 0.15276747062461354,
+    "vs_max": [
+     0.045238095238095244,
+     0.24401445578231296
+    ],
+    "control_available": true,
+    "meets": true
+   },
+   "group": {
+    "n": 35,
+    "papers": 32,
+    "macro": {
+     "word": 0.0,
+     "near": 0.03125,
+     "early": 0.03125,
+     "strong": 0.0,
+     "match": 0.046875,
+     "cross": 0.140625,
+     "row": 0.125,
+     "tree": 0.171875,
+     "anchor": 0.140625,
+     "native": 0.140625,
+     "a12": 0.125,
+     "endatt": 0.09375,
+     "tree12": 0.28125,
+     "treeend": 0.25,
+     "native12": 0.28125,
+     "nativeend": 0.3125
+    },
+    "hits": {
+     "word": 0,
+     "near": 1,
+     "early": 1,
+     "strong": 0,
+     "match": 2,
+     "cross": 5,
+     "row": 4,
+     "tree": 6,
+     "anchor": 5,
+     "native": 5,
+     "a12": 5,
+     "endatt": 3,
+     "tree12": 10,
+     "treeend": 9,
+     "native12": 10,
+     "nativeend": 11
+    },
+    "best": "tree",
+    "gap": 0.140625,
+    "vs_max": [
+     0.03125,
+     0.265625
+    ],
+    "control_available": true,
+    "meets": true
+   }
+  }
+ },
+ "passes": true
+}

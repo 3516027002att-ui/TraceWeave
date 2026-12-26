@@ -1,0 +1,137 @@
+﻿text	model	reader	unique_top1	in_top2	joint_top2	top1_hits	joint_hits
+w01	qwen	previous	0	0	0		
+w01	qwen	word	4	6	0	Cb! Pb! Pd! Ps!	
+w01	qwen	id	4	4	0	Cb! Pb! Pd! Ps!	
+w01	qwen	copy	1	2	0	Pb!	
+w01	qwen	predicted	1	2	0	Pb!	
+w01	qwen	confidence	1	3	0	Pb!	
+w01	qwen	input	1	2	1	Pb!	practice_addends
+w01	qwen	mean12	2	5	0	Pb! Pd!	
+w01	qwen	mass12	3	4	1	Cd! Pb! Ps!	confidence_addends
+w01	qwen	density12	3	6	1	Cd! Pd! Ps!	confidence_addends
+w01	qwen	prior12	3	6	1	Cd! Pd! Ps!	confidence_addends
+w01	qwen	weighted12	4	6	1	Cd! Pb! Pd! Ps!	confidence_addends
+w01	qwen	meanend	3	3	1	Cd! Pb! Pd!	practice_addends
+w01	qwen	massend	1	1	1	Pb!	practice_addends
+w01	qwen	densityend	2	3	1	Cd! Pb!	practice_addends
+w01	qwen	priorend	2	3	2	Cd! Pb!	confidence_addends practice_addends
+w01	qwen	weightedend	2	3	2	Cd! Pb!	confidence_addends practice_addends
+w01	dec	previous	0	0	0		
+w01	dec	word	4	6	0	Cb! Pb! Pd! Ps!	
+w01	dec	id	4	4	0	Cb! Pb! Pd! Ps!	
+w01	dec	copy	1	2	0	Pb!	
+w01	dec	predicted	2	3	0	Pb! Pd!	
+w01	dec	confidence	1	3	0	Pb!	
+w01	dec	input	1	2	1	Pb!	practice_addends
+w01	dec	mean12	2	5	0	Pb! Pd!	
+w01	dec	mass12	3	4	1	Cd! Pb! Ps!	confidence_addends
+w01	dec	density12	4	5	1	Cb! Cd! Pd! Ps!	confidence_addends
+w01	dec	prior12	4	5	1	Cb! Cd! Pd! Ps!	confidence_addends
+w01	dec	weighted12	4	5	1	Cd! Pb! Pd! Ps!	confidence_addends
+w01	dec	meanend	3	4	0	Cb! Cd! Pd!	
+w01	dec	massend	1	1	1	Pb!	practice_addends
+w01	dec	densityend	2	3	2	Cd! Pb!	confidence_addends practice_addends
+w01	dec	priorend	2	3	2	Cd! Pb!	confidence_addends practice_addends
+w01	dec	weightedend	2	3	2	Cd! Pb!	confidence_addends practice_addends
+w01	bloom	previous	0	0	0		
+w01	bloom	word	4	6	0	Cb! Pb! Pd! Ps!	
+w01	bloom	id	3	4	0	Cb! Pb! Pd!	
+w01	bloom	copy	1	3	0	Pb!	
+w01	bloom	predicted	2	2	0	Pb! Pd!	
+w01	bloom	confidence	2	3	0	Pb! Pd!	
+w01	bloom	input	2	3	1	Pb! Pd!	practice_addends
+w01	bloom	mean12	4	6	0	Cb! Cd! Pb! Pd!	
+w01	bloom	mass12	0	0	0		
+w01	bloom	density12	0	0	0		
+w01	bloom	prior12	0	0	0		
+w01	bloom	weighted12	0	0	0		
+w01	bloom	meanend	2	5	0	Cd! Pb!	
+w01	bloom	massend	0	0	3		cited_together confidence_addends practice_addends
+w01	bloom	densityend	0	0	3		cited_together confidence_addends practice_addends
+w01	bloom	priorend	0	0	3		cited_together confidence_addends practice_addends
+w01	bloom	weightedend	0	0	3		cited_together confidence_addends practice_addends
+w01	smol	previous	0	0	0		
+w01	smol	word	4	6	0	Cb! Pb! Pd! Ps!	
+w01	smol	id	4	4	0	Cb! Pb! Pd! Ps!	
+w01	smol	copy	1	2	0	Pb!	
+w01	smol	predicted	1	1	0	Pb!	
+w01	smol	confidence	1	1	0	Pb!	
+w01	smol	input	1	1	1	Pb!	practice_addends
+w01	smol	mean12	1	2	1	Pb!	practice_addends
+w01	smol	mass12	0	0	0		
+w01	smol	density12	0	0	0		
+w01	smol	prior12	0	0	0		
+w01	smol	weighted12	0	0	0		
+w01	smol	meanend	3	6	1	Cb! Cd! Pg	practice_addends
+w01	smol	massend	0	0	0		
+w01	smol	densityend	0	0	0		
+w01	smol	priorend	0	0	0		
+w01	smol	weightedend	0	0	0		
+w19	qwen	previous	5	5	0	forward_claim magnitude_subject omitted_predicate paper_choice reverse_test_scope	
+w19	qwen	word	1	1	0	paper_choice	
+w19	qwen	id	1	1	0	paper_choice	
+w19	qwen	copy	2	2	0	direction_detail paper_choice	
+w19	qwen	predicted	1	2	0	paper_choice	
+w19	qwen	confidence	1	3	0	paper_choice	
+w19	qwen	input	1	2	0	paper_choice	
+w19	qwen	mean12	2	3	1	magnitude_subject paper_choice	same_correlation
+w19	qwen	mass12	3	6	0	direction_detail forward_claim magnitude_subject	
+w19	qwen	density12	3	5	2	magnitude_subject omitted_predicate paper_choice	same_correlation two_way_claim
+w19	qwen	prior12	3	5	2	magnitude_subject omitted_predicate paper_choice	same_correlation two_way_claim
+w19	qwen	weighted12	3	5	2	magnitude_subject omitted_predicate paper_choice	same_correlation two_way_claim
+w19	qwen	meanend	2	2	2	magnitude_subject paper_choice	same_correlation two_way_claim
+w19	qwen	massend	2	5	0	forward_claim magnitude_subject	
+w19	qwen	densityend	3	6	2	forward_claim omitted_predicate paper_choice	same_correlation two_way_claim
+w19	qwen	priorend	4	6	2	forward_claim magnitude_subject omitted_predicate paper_choice	same_correlation two_way_claim
+w19	qwen	weightedend	3	5	2	forward_claim omitted_predicate paper_choice	same_correlation two_way_claim
+w19	dec	previous	5	5	0	forward_claim magnitude_subject omitted_predicate paper_choice reverse_test_scope	
+w19	dec	word	1	1	0	paper_choice	
+w19	dec	id	1	1	0	paper_choice	
+w19	dec	copy	2	2	0	direction_detail paper_choice	
+w19	dec	predicted	1	2	0	paper_choice	
+w19	dec	confidence	1	2	0	paper_choice	
+w19	dec	input	1	2	0	paper_choice	
+w19	dec	mean12	2	3	1	magnitude_subject paper_choice	same_correlation
+w19	dec	mass12	2	6	0	direction_detail magnitude_subject	
+w19	dec	density12	3	5	2	magnitude_subject omitted_predicate paper_choice	same_correlation two_way_claim
+w19	dec	prior12	3	5	2	magnitude_subject omitted_predicate paper_choice	same_correlation two_way_claim
+w19	dec	weighted12	3	5	2	magnitude_subject omitted_predicate paper_choice	same_correlation two_way_claim
+w19	dec	meanend	2	3	2	magnitude_subject paper_choice	same_correlation two_way_claim
+w19	dec	massend	2	4	0	forward_claim magnitude_subject	
+w19	dec	densityend	3	6	2	forward_claim omitted_predicate paper_choice	same_correlation two_way_claim
+w19	dec	priorend	3	6	2	forward_claim omitted_predicate paper_choice	same_correlation two_way_claim
+w19	dec	weightedend	3	6	2	forward_claim omitted_predicate paper_choice	same_correlation two_way_claim
+w19	bloom	previous	5	5	0	forward_claim magnitude_subject omitted_predicate paper_choice reverse_test_scope	
+w19	bloom	word	1	1	0	paper_choice	
+w19	bloom	id	1	1	0	paper_choice	
+w19	bloom	copy	1	1	0	paper_choice	
+w19	bloom	predicted	1	2	0	paper_choice	
+w19	bloom	confidence	1	2	0	paper_choice	
+w19	bloom	input	2	2	0	magnitude_subject paper_choice	
+w19	bloom	mean12	2	3	1	magnitude_subject paper_choice	same_correlation
+w19	bloom	mass12	2	5	0	forward_claim magnitude_subject	
+w19	bloom	density12	4	5	1	forward_claim magnitude_subject omitted_predicate reverse_test_scope	same_correlation
+w19	bloom	prior12	5	5	1	forward_claim magnitude_subject omitted_predicate paper_choice reverse_test_scope	same_correlation
+w19	bloom	weighted12	4	5	1	forward_claim magnitude_subject omitted_predicate paper_choice	same_correlation
+w19	bloom	meanend	3	3	1	direction_detail magnitude_subject paper_choice	same_correlation
+w19	bloom	massend	4	6	1	forward_claim magnitude_subject omitted_predicate paper_choice	same_correlation
+w19	bloom	densityend	5	6	1	forward_claim magnitude_subject omitted_predicate paper_choice reverse_test_scope	same_correlation
+w19	bloom	priorend	5	6	1	forward_claim magnitude_subject omitted_predicate paper_choice reverse_test_scope	same_correlation
+w19	bloom	weightedend	5	6	1	forward_claim magnitude_subject omitted_predicate paper_choice reverse_test_scope	same_correlation
+w19	smol	previous	5	5	0	forward_claim magnitude_subject omitted_predicate paper_choice reverse_test_scope	
+w19	smol	word	1	1	0	paper_choice	
+w19	smol	id	1	1	0	paper_choice	
+w19	smol	copy	2	2	0	direction_detail paper_choice	
+w19	smol	predicted	1	2	0	paper_choice	
+w19	smol	confidence	1	3	0	paper_choice	
+w19	smol	input	1	2	0	paper_choice	
+w19	smol	mean12	2	2	0	magnitude_subject paper_choice	
+w19	smol	mass12	0	1	0		
+w19	smol	density12	1	1	0	paper_choice	
+w19	smol	prior12	1	1	0	paper_choice	
+w19	smol	weighted12	1	1	0	paper_choice	
+w19	smol	meanend	2	3	2	magnitude_subject paper_choice	same_correlation two_way_claim
+w19	smol	massend	0	4	0		
+w19	smol	densityend	0	5	0		
+w19	smol	priorend	0	5	0		
+w19	smol	weightedend	0	5	0		

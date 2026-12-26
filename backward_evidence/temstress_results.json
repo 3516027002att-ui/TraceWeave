@@ -1,0 +1,8510 @@
+{
+ "config_hash": "75ba3541c21bc364a93113da3da91bbcaf7831906a2f6d629b90ee2de864412d",
+ "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "cpu_affinity": [
+  19
+ ],
+ "fields": [
+  "sources",
+  "atoms",
+  "groundings",
+  "attempts",
+  "state_changes",
+  "events",
+  "target_s",
+  "target_p",
+  "all_s",
+  "all_p",
+  "final_s",
+  "final_p",
+  "peak_s",
+  "peak_p"
+ ],
+ "oracle": {
+  "structured": 18,
+  "world_prefixes": 31489,
+  "events": 2020,
+  "grouped_sources": 1241,
+  "random": 300
+ },
+ "measurements": [
+  {
+   "kind": "facts",
+   "k": 8,
+   "layout_cold_ns": 46400,
+   "metrics": {
+    "sources": 8,
+    "atoms": 8,
+    "groundings": 8,
+    "attempts": 8,
+    "state_changes": 8,
+    "events": 8,
+    "target_s": 1,
+    "target_p": 0,
+    "all_s": 8,
+    "all_p": 0,
+    "final_s": 8,
+    "final_p": 0,
+    "peak_s": 8,
+    "peak_p": 0,
+    "single_memberships_emitted": 8,
+    "pair_memberships_emitted": 0,
+    "read_bound": 0,
+    "target_events": 1,
+    "packed_worlds": 37,
+    "packed_state_cells": 296,
+    "packed_incidence_capacity_bits": 592,
+    "sparse_single_capacity_bits": 64,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 8
+   },
+   "timing": {
+    "inner": 48,
+    "rounds": 5,
+    "us": {
+     "warm_packed/all": {
+      "median": 26.93125,
+      "samples": [
+       25.76875,
+       26.26875,
+       27.125,
+       26.93125,
+       27.17083333333333
+      ]
+     },
+     "warm_packed/target": {
+      "median": 13.28125,
+      "samples": [
+       12.366666666666665,
+       13.322916666666666,
+       13.302083333333334,
+       13.28125,
+       13.020833333333334
+      ]
+     },
+     "sparse/target": {
+      "median": 9.933333333333334,
+      "samples": [
+       8.86875,
+       10.541666666666666,
+       9.933333333333334,
+       9.564583333333333,
+       11.116666666666665
+      ]
+     },
+     "sparse/state": {
+      "median": 7.297916666666667,
+      "samples": [
+       6.404166666666667,
+       7.002083333333333,
+       7.641666666666667,
+       7.297916666666667,
+       7.30625
+      ]
+     },
+     "sparse/all": {
+      "median": 15.016666666666666,
+      "samples": [
+       13.083333333333334,
+       16.554166666666667,
+       15.016666666666666,
+       15.077083333333334,
+       15.014583333333334
+      ]
+     },
+     "warm_packed/state": {
+      "median": 8.466666666666667,
+      "samples": [
+       7.591666666666667,
+       8.497916666666667,
+       8.466666666666667,
+       8.49375,
+       8.354166666666666
+      ]
+     }
+    }
+   },
+   "peak_so_far": 31125504
+  },
+  {
+   "kind": "facts",
+   "k": 16,
+   "layout_cold_ns": 97100,
+   "metrics": {
+    "sources": 16,
+    "atoms": 16,
+    "groundings": 16,
+    "attempts": 16,
+    "state_changes": 16,
+    "events": 16,
+    "target_s": 1,
+    "target_p": 0,
+    "all_s": 16,
+    "all_p": 0,
+    "final_s": 16,
+    "final_p": 0,
+    "peak_s": 16,
+    "peak_p": 0,
+    "single_memberships_emitted": 16,
+    "pair_memberships_emitted": 0,
+    "read_bound": 0,
+    "target_events": 1,
+    "packed_worlds": 137,
+    "packed_state_cells": 2192,
+    "packed_incidence_capacity_bits": 4384,
+    "sparse_single_capacity_bits": 256,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 16
+   },
+   "timing": {
+    "inner": 24,
+    "rounds": 5,
+    "us": {
+     "warm_packed/target": {
+      "median": 18.89166666666667,
+      "samples": [
+       21.32916666666667,
+       18.84166666666667,
+       19.84166666666667,
+       18.89166666666667,
+       18.354166666666668
+      ]
+     },
+     "sparse/state": {
+      "median": 12.108333333333334,
+      "samples": [
+       13.329166666666666,
+       13.325,
+       12.108333333333334,
+       11.8125,
+       11.883333333333335
+      ]
+     },
+     "sparse/all": {
+      "median": 25.854166666666668,
+      "samples": [
+       28.1125,
+       25.65833333333333,
+       25.854166666666668,
+       25.0625,
+       28.4375
+      ]
+     },
+     "warm_packed/all": {
+      "median": 53.56666666666666,
+      "samples": [
+       53.56666666666666,
+       67.57916666666667,
+       60.15416666666666,
+       46.833333333333336,
+       49.05
+      ]
+     },
+     "warm_packed/state": {
+      "median": 13.595833333333333,
+      "samples": [
+       14.708333333333334,
+       13.595833333333333,
+       13.066666666666666,
+       13.2875,
+       15.066666666666666
+      ]
+     },
+     "sparse/target": {
+      "median": 16.0,
+      "samples": [
+       17.4375,
+       16.0,
+       16.045833333333334,
+       15.591666666666667,
+       14.8875
+      ]
+     }
+    }
+   },
+   "peak_so_far": 31125504
+  },
+  {
+   "kind": "facts",
+   "k": 32,
+   "layout_cold_ns": 250500,
+   "metrics": {
+    "sources": 32,
+    "atoms": 32,
+    "groundings": 32,
+    "attempts": 32,
+    "state_changes": 32,
+    "events": 32,
+    "target_s": 1,
+    "target_p": 0,
+    "all_s": 32,
+    "all_p": 0,
+    "final_s": 32,
+    "final_p": 0,
+    "peak_s": 32,
+    "peak_p": 0,
+    "single_memberships_emitted": 32,
+    "pair_memberships_emitted": 0,
+    "read_bound": 0,
+    "target_events": 1,
+    "packed_worlds": 529,
+    "packed_state_cells": 16928,
+    "packed_incidence_capacity_bits": 33856,
+    "sparse_single_capacity_bits": 1024,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 32
+   },
+   "timing": {
+    "inner": 12,
+    "rounds": 5,
+    "us": {
+     "sparse/all": {
+      "median": 52.641666666666666,
+      "samples": [
+       49.74166666666667,
+       52.641666666666666,
+       56.24166666666667,
+       53.05,
+       51.891666666666666
+      ]
+     },
+     "sparse/target": {
+      "median": 29.458333333333332,
+      "samples": [
+       29.458333333333332,
+       29.15833333333333,
+       29.95,
+       27.416666666666668,
+       38.55833333333334
+      ]
+     },
+     "warm_packed/state": {
+      "median": 27.39166666666667,
+      "samples": [
+       34.65,
+       26.116666666666667,
+       27.39166666666667,
+       26.791666666666668,
+       27.758333333333333
+      ]
+     },
+     "warm_packed/all": {
+      "median": 102.05833333333332,
+      "samples": [
+       107.05,
+       99.60833333333333,
+       102.05833333333332,
+       104.25,
+       98.34166666666667
+      ]
+     },
+     "sparse/state": {
+      "median": 24.883333333333333,
+      "samples": [
+       27.575,
+       24.78333333333333,
+       24.883333333333333,
+       23.758333333333333,
+       25.725
+      ]
+     },
+     "warm_packed/target": {
+      "median": 35.15833333333334,
+      "samples": [
+       35.78333333333334,
+       34.8,
+       35.6,
+       35.15833333333334,
+       33.5
+      ]
+     }
+    }
+   },
+   "peak_so_far": 31125504
+  },
+  {
+   "kind": "facts",
+   "k": 64,
+   "layout_cold_ns": 1004700,
+   "metrics": {
+    "sources": 64,
+    "atoms": 64,
+    "groundings": 64,
+    "attempts": 64,
+    "state_changes": 64,
+    "events": 64,
+    "target_s": 1,
+    "target_p": 0,
+    "all_s": 64,
+    "all_p": 0,
+    "final_s": 64,
+    "final_p": 0,
+    "peak_s": 64,
+    "peak_p": 0,
+    "single_memberships_emitted": 64,
+    "pair_memberships_emitted": 0,
+    "read_bound": 0,
+    "target_events": 1,
+    "packed_worlds": 2081,
+    "packed_state_cells": 133184,
+    "packed_incidence_capacity_bits": 266368,
+    "sparse_single_capacity_bits": 4096,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 64
+   },
+   "timing": {
+    "inner": 6,
+    "rounds": 5,
+    "us": {
+     "sparse/all": {
+      "median": 116.03333333333333,
+      "samples": [
+       116.03333333333333,
+       106.66666666666667,
+       200.55,
+       119.11666666666667,
+       109.08333333333333
+      ]
+     },
+     "warm_packed/state": {
+      "median": 55.05,
+      "samples": [
+       57.75,
+       53.8,
+       55.05,
+       69.65,
+       53.8
+      ]
+     },
+     "warm_packed/target": {
+      "median": 64.83333333333334,
+      "samples": [
+       68.26666666666667,
+       63.983333333333334,
+       67.1,
+       64.83333333333334,
+       63.15
+      ]
+     },
+     "sparse/target": {
+      "median": 56.61666666666667,
+      "samples": [
+       56.016666666666666,
+       55.61666666666667,
+       56.61666666666667,
+       56.766666666666666,
+       56.916666666666664
+      ]
+     },
+     "sparse/state": {
+      "median": 47.86666666666667,
+      "samples": [
+       49.766666666666666,
+       47.86666666666667,
+       46.93333333333334,
+       48.916666666666664,
+       47.35
+      ]
+     },
+     "warm_packed/all": {
+      "median": 238.48333333333335,
+      "samples": [
+       241.0,
+       232.56666666666666,
+       238.48333333333335,
+       247.46666666666667,
+       228.43333333333334
+      ]
+     }
+    }
+   },
+   "peak_so_far": 31125504
+  },
+  {
+   "kind": "facts",
+   "k": 96,
+   "layout_cold_ns": 2825700,
+   "metrics": {
+    "sources": 96,
+    "atoms": 96,
+    "groundings": 96,
+    "attempts": 96,
+    "state_changes": 96,
+    "events": 96,
+    "target_s": 1,
+    "target_p": 0,
+    "all_s": 96,
+    "all_p": 0,
+    "final_s": 96,
+    "final_p": 0,
+    "peak_s": 96,
+    "peak_p": 0,
+    "single_memberships_emitted": 96,
+    "pair_memberships_emitted": 0,
+    "read_bound": 0,
+    "target_events": 1,
+    "packed_worlds": 4657,
+    "packed_state_cells": 447072,
+    "packed_incidence_capacity_bits": 894144,
+    "sparse_single_capacity_bits": 9216,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 96
+   },
+   "timing": {
+    "inner": 4,
+    "rounds": 5,
+    "us": {
+     "warm_packed/all": {
+      "median": 457.8,
+      "samples": [
+       419.25,
+       465.675,
+       457.8,
+       454.8,
+       462.875
+      ]
+     },
+     "sparse/state": {
+      "median": 73.3,
+      "samples": [
+       65.15,
+       91.225,
+       74.975,
+       73.3,
+       71.875
+      ]
+     },
+     "warm_packed/target": {
+      "median": 107.45,
+      "samples": [
+       96.25,
+       103.925,
+       107.5,
+       112.875,
+       107.45
+      ]
+     },
+     "sparse/all": {
+      "median": 166.55,
+      "samples": [
+       149.175,
+       167.725,
+       168.175,
+       166.55,
+       165.975
+      ]
+     },
+     "warm_packed/state": {
+      "median": 92.75,
+      "samples": [
+       105.1,
+       90.525,
+       177.975,
+       88.0,
+       92.75
+      ]
+     },
+     "sparse/target": {
+      "median": 83.925,
+      "samples": [
+       83.925,
+       82.375,
+       85.9,
+       84.25,
+       83.15
+      ]
+     }
+    }
+   },
+   "peak_so_far": 31125504
+  },
+  {
+   "kind": "facts",
+   "k": 128,
+   "layout_cold_ns": 6318100,
+   "metrics": {
+    "sources": 128,
+    "atoms": 128,
+    "groundings": 128,
+    "attempts": 128,
+    "state_changes": 128,
+    "events": 128,
+    "target_s": 1,
+    "target_p": 0,
+    "all_s": 128,
+    "all_p": 0,
+    "final_s": 128,
+    "final_p": 0,
+    "peak_s": 128,
+    "peak_p": 0,
+    "single_memberships_emitted": 128,
+    "pair_memberships_emitted": 0,
+    "read_bound": 0,
+    "target_events": 1,
+    "packed_worlds": 8257,
+    "packed_state_cells": 1056896,
+    "packed_incidence_capacity_bits": 2113792,
+    "sparse_single_capacity_bits": 16384,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 128
+   },
+   "timing": {
+    "inner": 3,
+    "rounds": 5,
+    "us": {
+     "warm_packed/state": {
+      "median": 119.86666666666667,
+      "samples": [
+       120.63333333333333,
+       113.96666666666667,
+       119.86666666666667,
+       120.43333333333332,
+       114.33333333333333
+      ]
+     },
+     "warm_packed/target": {
+      "median": 134.7,
+      "samples": [
+       134.7,
+       137.03333333333333,
+       134.53333333333333,
+       130.93333333333334,
+       140.56666666666666
+      ]
+     },
+     "sparse/state": {
+      "median": 86.86666666666667,
+      "samples": [
+       93.06666666666668,
+       84.4,
+       89.93333333333332,
+       86.86666666666667,
+       84.73333333333333
+      ]
+     },
+     "sparse/all": {
+      "median": 204.63333333333335,
+      "samples": [
+       201.63333333333335,
+       205.4,
+       204.63333333333335,
+       206.06666666666666,
+       201.5
+      ]
+     },
+     "sparse/target": {
+      "median": 98.3,
+      "samples": [
+       98.0,
+       147.73333333333335,
+       98.3,
+       97.43333333333332,
+       101.33333333333333
+      ]
+     },
+     "warm_packed/all": {
+      "median": 647.8333333333334,
+      "samples": [
+       647.8333333333334,
+       650.0,
+       653.4333333333334,
+       631.4,
+       645.0666666666666
+      ]
+     }
+    }
+   },
+   "peak_so_far": 31125504
+  },
+  {
+   "kind": "facts",
+   "k": 192,
+   "layout_cold_ns": 19139100,
+   "metrics": {
+    "sources": 192,
+    "atoms": 192,
+    "groundings": 192,
+    "attempts": 192,
+    "state_changes": 192,
+    "events": 192,
+    "target_s": 1,
+    "target_p": 0,
+    "all_s": 192,
+    "all_p": 0,
+    "final_s": 192,
+    "final_p": 0,
+    "peak_s": 192,
+    "peak_p": 0,
+    "single_memberships_emitted": 192,
+    "pair_memberships_emitted": 0,
+    "read_bound": 0,
+    "target_events": 1,
+    "packed_worlds": 18529,
+    "packed_state_cells": 3557568,
+    "packed_incidence_capacity_bits": 7115136,
+    "sparse_single_capacity_bits": 36864,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 192
+   },
+   "timing": {
+    "inner": 2,
+    "rounds": 5,
+    "us": {
+     "warm_packed/target": {
+      "median": 241.25,
+      "samples": [
+       218.65,
+       297.4,
+       219.5,
+       293.6,
+       241.25
+      ]
+     },
+     "warm_packed/state": {
+      "median": 204.4,
+      "samples": [
+       192.4,
+       199.2,
+       212.35,
+       229.0,
+       204.4
+      ]
+     },
+     "warm_packed/all": {
+      "median": 1290.5,
+      "samples": [
+       1356.1,
+       1290.5,
+       1261.55,
+       1341.35,
+       1266.75
+      ]
+     },
+     "sparse/target": {
+      "median": 154.9,
+      "samples": [
+       160.65,
+       157.0,
+       147.45,
+       149.35,
+       154.9
+      ]
+     },
+     "sparse/all": {
+      "median": 300.65,
+      "samples": [
+       299.85,
+       293.2,
+       300.65,
+       314.05,
+       303.15
+      ]
+     },
+     "sparse/state": {
+      "median": 138.3,
+      "samples": [
+       132.9,
+       128.85,
+       143.5,
+       156.7,
+       138.3
+      ]
+     }
+    }
+   },
+   "peak_so_far": 32903168
+  },
+  {
+   "kind": "facts",
+   "k": 256,
+   "layout_cold_ns": 47986000,
+   "metrics": {
+    "sources": 256,
+    "atoms": 256,
+    "groundings": 256,
+    "attempts": 256,
+    "state_changes": 256,
+    "events": 256,
+    "target_s": 1,
+    "target_p": 0,
+    "all_s": 256,
+    "all_p": 0,
+    "final_s": 256,
+    "final_p": 0,
+    "peak_s": 256,
+    "peak_p": 0,
+    "single_memberships_emitted": 256,
+    "pair_memberships_emitted": 0,
+    "read_bound": 0,
+    "target_events": 1,
+    "packed_worlds": 32897,
+    "packed_state_cells": 8421632,
+    "packed_incidence_capacity_bits": 16843264,
+    "sparse_single_capacity_bits": 65536,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 256
+   },
+   "timing": {
+    "inner": 1,
+    "rounds": 5,
+    "us": {
+     "warm_packed/state": {
+      "median": 1041.0,
+      "samples": [
+       1041.0,
+       1162.7,
+       1146.9,
+       945.6,
+       773.3
+      ]
+     },
+     "warm_packed/target": {
+      "median": 1111.1,
+      "samples": [
+       1417.8,
+       1063.5,
+       1175.3,
+       1111.1,
+       895.3
+      ]
+     },
+     "sparse/state": {
+      "median": 225.3,
+      "samples": [
+       252.1,
+       188.3,
+       225.3,
+       233.7,
+       186.1
+      ]
+     },
+     "sparse/target": {
+      "median": 200.2,
+      "samples": [
+       428.8,
+       200.2,
+       211.9,
+       198.9,
+       198.4
+      ]
+     },
+     "warm_packed/all": {
+      "median": 3314.7,
+      "samples": [
+       3551.9,
+       3376.2,
+       3157.6,
+       3314.7,
+       3141.6
+      ]
+     },
+     "sparse/all": {
+      "median": 479.5,
+      "samples": [
+       485.3,
+       429.1,
+       575.2,
+       431.5,
+       479.5
+      ]
+     }
+    }
+   },
+   "peak_so_far": 37773312
+  },
+  {
+   "kind": "facts",
+   "k": 384,
+   "layout_cold_ns": 189488700,
+   "metrics": {
+    "sources": 384,
+    "atoms": 384,
+    "groundings": 384,
+    "attempts": 384,
+    "state_changes": 384,
+    "events": 384,
+    "target_s": 1,
+    "target_p": 0,
+    "all_s": 384,
+    "all_p": 0,
+    "final_s": 384,
+    "final_p": 0,
+    "peak_s": 384,
+    "peak_p": 0,
+    "single_memberships_emitted": 384,
+    "pair_memberships_emitted": 0,
+    "read_bound": 0,
+    "target_events": 1,
+    "packed_worlds": 73921,
+    "packed_state_cells": 28385664,
+    "packed_incidence_capacity_bits": 56771328,
+    "sparse_single_capacity_bits": 147456,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 384
+   },
+   "timing": {
+    "inner": 1,
+    "rounds": 5,
+    "us": {
+     "sparse/target": {
+      "median": 519.9,
+      "samples": [
+       417.5,
+       1135.2,
+       544.0,
+       396.8,
+       519.9
+      ]
+     },
+     "sparse/state": {
+      "median": 341.0,
+      "samples": [
+       1612.2,
+       372.8,
+       341.0,
+       321.3,
+       334.3
+      ]
+     },
+     "warm_packed/all": {
+      "median": 8236.2,
+      "samples": [
+       8300.1,
+       8033.3,
+       8272.4,
+       8236.2,
+       8027.9
+      ]
+     },
+     "sparse/all": {
+      "median": 822.3,
+      "samples": [
+       794.0,
+       914.7,
+       824.9,
+       822.3,
+       730.9
+      ]
+     },
+     "warm_packed/state": {
+      "median": 2858.9,
+      "samples": [
+       2530.7,
+       2887.4,
+       2708.5,
+       2858.9,
+       2874.6
+      ]
+     },
+     "warm_packed/target": {
+      "median": 2887.4,
+      "samples": [
+       2931.3,
+       2673.4,
+       2836.0,
+       2887.4,
+       3185.8
+      ]
+     }
+    }
+   },
+   "peak_so_far": 60641280
+  },
+  {
+   "kind": "facts",
+   "k": 512,
+   "layout_cold_ns": 554178100,
+   "metrics": {
+    "sources": 512,
+    "atoms": 512,
+    "groundings": 512,
+    "attempts": 512,
+    "state_changes": 512,
+    "events": 512,
+    "target_s": 1,
+    "target_p": 0,
+    "all_s": 512,
+    "all_p": 0,
+    "final_s": 512,
+    "final_p": 0,
+    "peak_s": 512,
+    "peak_p": 0,
+    "single_memberships_emitted": 512,
+    "pair_memberships_emitted": 0,
+    "read_bound": 0,
+    "target_events": 1,
+    "packed_worlds": 131329,
+    "packed_state_cells": 67240448,
+    "packed_incidence_capacity_bits": 134480896,
+    "sparse_single_capacity_bits": 262144,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 512
+   },
+   "timing": {
+    "inner": 1,
+    "rounds": 5,
+    "us": {
+     "sparse/target": {
+      "median": 560.6,
+      "samples": [
+       560.6,
+       475.0,
+       556.2,
+       3901.7,
+       648.6
+      ]
+     },
+     "warm_packed/target": {
+      "median": 7459.0,
+      "samples": [
+       7459.0,
+       10398.7,
+       6867.9,
+       7224.8,
+       9039.8
+      ]
+     },
+     "sparse/all": {
+      "median": 1085.2,
+      "samples": [
+       1153.1,
+       1085.1,
+       993.9,
+       1085.2,
+       1883.5
+      ]
+     },
+     "warm_packed/all": {
+      "median": 18675.0,
+      "samples": [
+       19485.5,
+       18101.9,
+       18675.0,
+       18244.3,
+       20270.2
+      ]
+     },
+     "sparse/state": {
+      "median": 624.5,
+      "samples": [
+       524.7,
+       624.5,
+       394.5,
+       886.4,
+       646.8
+      ]
+     },
+     "warm_packed/state": {
+      "median": 7226.8,
+      "samples": [
+       7226.8,
+       7020.5,
+       6670.4,
+       7671.3,
+       10476.4
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "twin",
+   "k": 2,
+   "layout_cold_ns": 38000,
+   "metrics": {
+    "sources": 4,
+    "atoms": 3,
+    "groundings": 4,
+    "attempts": 4,
+    "state_changes": 4,
+    "events": 4,
+    "target_s": 2,
+    "target_p": 4,
+    "all_s": 4,
+    "all_p": 4,
+    "final_s": 2,
+    "final_p": 4,
+    "peak_s": 4,
+    "peak_p": 4,
+    "single_memberships_emitted": 4,
+    "pair_memberships_emitted": 4,
+    "read_bound": 2,
+    "target_events": 2,
+    "packed_worlds": 11,
+    "packed_state_cells": 33,
+    "packed_incidence_capacity_bits": 88,
+    "sparse_single_capacity_bits": 12,
+    "sparse_pair_occurrence_capacity_bits": 16,
+    "sparse_peak_independent_maxima_not_joint": 8
+   },
+   "timing": {
+    "inner": 96,
+    "rounds": 5,
+    "us": {
+     "warm_packed/state": {
+      "median": 5.166666666666667,
+      "samples": [
+       5.160416666666667,
+       7.332291666666667,
+       5.267708333333333,
+       5.133333333333333,
+       5.166666666666667
+      ]
+     },
+     "sparse/target": {
+      "median": 10.519791666666666,
+      "samples": [
+       10.55,
+       10.998958333333334,
+       10.519791666666666,
+       10.211458333333335,
+       10.434375
+      ]
+     },
+     "warm_packed/all": {
+      "median": 17.81875,
+      "samples": [
+       20.054166666666667,
+       21.703125,
+       16.70104166666667,
+       16.953125,
+       17.81875
+      ]
+     },
+     "warm_packed/target": {
+      "median": 13.589583333333334,
+      "samples": [
+       15.288541666666665,
+       16.477083333333333,
+       13.391666666666666,
+       13.204166666666666,
+       13.589583333333334
+      ]
+     },
+     "sparse/state": {
+      "median": 6.775,
+      "samples": [
+       8.719791666666666,
+       6.5625,
+       6.775,
+       6.884375,
+       6.577083333333333
+      ]
+     },
+     "sparse/all": {
+      "median": 13.771875,
+      "samples": [
+       15.046875,
+       15.453125,
+       11.479166666666666,
+       13.771875,
+       11.452083333333334
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "twin",
+   "k": 3,
+   "layout_cold_ns": 39700,
+   "metrics": {
+    "sources": 6,
+    "atoms": 5,
+    "groundings": 6,
+    "attempts": 6,
+    "state_changes": 6,
+    "events": 6,
+    "target_s": 3,
+    "target_p": 9,
+    "all_s": 9,
+    "all_p": 9,
+    "final_s": 6,
+    "final_p": 9,
+    "peak_s": 9,
+    "peak_p": 9,
+    "single_memberships_emitted": 9,
+    "pair_memberships_emitted": 9,
+    "read_bound": 4,
+    "target_events": 2,
+    "packed_worlds": 22,
+    "packed_state_cells": 110,
+    "packed_incidence_capacity_bits": 264,
+    "sparse_single_capacity_bits": 30,
+    "sparse_pair_occurrence_capacity_bits": 54,
+    "sparse_peak_independent_maxima_not_joint": 18
+   },
+   "timing": {
+    "inner": 64,
+    "rounds": 5,
+    "us": {
+     "warm_packed/state": {
+      "median": 6.8234375,
+      "samples": [
+       6.93125,
+       7.053125,
+       6.6984375,
+       6.6125,
+       6.8234375
+      ]
+     },
+     "sparse/all": {
+      "median": 16.7625,
+      "samples": [
+       23.0328125,
+       17.6671875,
+       16.7625,
+       16.3234375,
+       16.428125
+      ]
+     },
+     "warm_packed/all": {
+      "median": 25.090625,
+      "samples": [
+       25.1859375,
+       24.996875,
+       25.090625,
+       23.9734375,
+       26.56875
+      ]
+     },
+     "warm_packed/target": {
+      "median": 17.1046875,
+      "samples": [
+       16.7890625,
+       17.5703125,
+       18.14375,
+       17.1046875,
+       16.7921875
+      ]
+     },
+     "sparse/state": {
+      "median": 9.41875,
+      "samples": [
+       9.41875,
+       9.5265625,
+       11.0578125,
+       8.99375,
+       8.678125
+      ]
+     },
+     "sparse/target": {
+      "median": 13.7640625,
+      "samples": [
+       13.7859375,
+       13.7640625,
+       13.5875,
+       13.71875,
+       14.178125
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "twin",
+   "k": 4,
+   "layout_cold_ns": 49300,
+   "metrics": {
+    "sources": 8,
+    "atoms": 7,
+    "groundings": 8,
+    "attempts": 8,
+    "state_changes": 8,
+    "events": 8,
+    "target_s": 4,
+    "target_p": 16,
+    "all_s": 16,
+    "all_p": 16,
+    "final_s": 12,
+    "final_p": 16,
+    "peak_s": 16,
+    "peak_p": 16,
+    "single_memberships_emitted": 16,
+    "pair_memberships_emitted": 16,
+    "read_bound": 6,
+    "target_events": 2,
+    "packed_worlds": 37,
+    "packed_state_cells": 259,
+    "packed_incidence_capacity_bits": 592,
+    "sparse_single_capacity_bits": 56,
+    "sparse_pair_occurrence_capacity_bits": 128,
+    "sparse_peak_independent_maxima_not_joint": 32
+   },
+   "timing": {
+    "inner": 48,
+    "rounds": 5,
+    "us": {
+     "warm_packed/state": {
+      "median": 9.391666666666666,
+      "samples": [
+       9.391666666666666,
+       10.641666666666666,
+       8.341666666666667,
+       8.40625,
+       9.43125
+      ]
+     },
+     "sparse/all": {
+      "median": 25.552083333333332,
+      "samples": [
+       25.808333333333334,
+       26.0625,
+       25.552083333333332,
+       24.445833333333333,
+       25.18541666666667
+      ]
+     },
+     "sparse/target": {
+      "median": 19.960416666666667,
+      "samples": [
+       20.116666666666667,
+       20.645833333333332,
+       19.525,
+       18.0375,
+       19.960416666666667
+      ]
+     },
+     "sparse/state": {
+      "median": 13.31875,
+      "samples": [
+       12.152083333333334,
+       13.31875,
+       12.964583333333334,
+       13.43125,
+       13.364583333333334
+      ]
+     },
+     "warm_packed/all": {
+      "median": 40.09166666666666,
+      "samples": [
+       40.09166666666666,
+       40.579166666666666,
+       44.84583333333334,
+       39.59791666666666,
+       39.452083333333334
+      ]
+     },
+     "warm_packed/target": {
+      "median": 25.11875,
+      "samples": [
+       24.43958333333333,
+       29.947916666666668,
+       23.8375,
+       25.11875,
+       25.4625
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "twin",
+   "k": 6,
+   "layout_cold_ns": 72500,
+   "metrics": {
+    "sources": 12,
+    "atoms": 11,
+    "groundings": 12,
+    "attempts": 12,
+    "state_changes": 12,
+    "events": 12,
+    "target_s": 6,
+    "target_p": 36,
+    "all_s": 36,
+    "all_p": 36,
+    "final_s": 30,
+    "final_p": 36,
+    "peak_s": 36,
+    "peak_p": 36,
+    "single_memberships_emitted": 36,
+    "pair_memberships_emitted": 36,
+    "read_bound": 10,
+    "target_events": 2,
+    "packed_worlds": 79,
+    "packed_state_cells": 869,
+    "packed_incidence_capacity_bits": 1896,
+    "sparse_single_capacity_bits": 132,
+    "sparse_pair_occurrence_capacity_bits": 432,
+    "sparse_peak_independent_maxima_not_joint": 72
+   },
+   "timing": {
+    "inner": 32,
+    "rounds": 5,
+    "us": {
+     "warm_packed/all": {
+      "median": 72.296875,
+      "samples": [
+       72.296875,
+       75.45625,
+       65.809375,
+       67.1125,
+       74.25
+      ]
+     },
+     "warm_packed/state": {
+      "median": 13.015625,
+      "samples": [
+       13.253125,
+       13.76875,
+       12.00625,
+       11.309375,
+       13.015625
+      ]
+     },
+     "sparse/all": {
+      "median": 42.146875,
+      "samples": [
+       47.071875,
+       42.146875,
+       40.56875,
+       40.0125,
+       46.35625
+      ]
+     },
+     "warm_packed/target": {
+      "median": 40.48125,
+      "samples": [
+       43.109375,
+       40.48125,
+       36.671875,
+       37.671875,
+       43.05625
+      ]
+     },
+     "sparse/target": {
+      "median": 32.51875,
+      "samples": [
+       32.51875,
+       33.528125,
+       31.7125,
+       40.7125,
+       30.75625
+      ]
+     },
+     "sparse/state": {
+      "median": 21.83125,
+      "samples": [
+       22.06875,
+       21.83125,
+       20.56875,
+       19.884375,
+       24.290625
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "twin",
+   "k": 8,
+   "layout_cold_ns": 110300,
+   "metrics": {
+    "sources": 16,
+    "atoms": 15,
+    "groundings": 16,
+    "attempts": 16,
+    "state_changes": 16,
+    "events": 16,
+    "target_s": 8,
+    "target_p": 64,
+    "all_s": 64,
+    "all_p": 64,
+    "final_s": 56,
+    "final_p": 64,
+    "peak_s": 64,
+    "peak_p": 64,
+    "single_memberships_emitted": 64,
+    "pair_memberships_emitted": 64,
+    "read_bound": 14,
+    "target_events": 2,
+    "packed_worlds": 137,
+    "packed_state_cells": 2055,
+    "packed_incidence_capacity_bits": 4384,
+    "sparse_single_capacity_bits": 240,
+    "sparse_pair_occurrence_capacity_bits": 1024,
+    "sparse_peak_independent_maxima_not_joint": 128
+   },
+   "timing": {
+    "inner": 24,
+    "rounds": 5,
+    "us": {
+     "warm_packed/state": {
+      "median": 15.4375,
+      "samples": [
+       17.65416666666667,
+       17.2375,
+       15.254166666666666,
+       15.2875,
+       15.4375
+      ]
+     },
+     "warm_packed/target": {
+      "median": 54.72083333333334,
+      "samples": [
+       59.425,
+       54.72083333333334,
+       51.31666666666666,
+       52.53333333333334,
+       62.85
+      ]
+     },
+     "sparse/state": {
+      "median": 30.17083333333333,
+      "samples": [
+       79.43333333333332,
+       30.17083333333333,
+       28.695833333333333,
+       27.9375,
+       32.13333333333333
+      ]
+     },
+     "sparse/all": {
+      "median": 64.61666666666666,
+      "samples": [
+       67.45416666666667,
+       64.61666666666666,
+       60.99583333333334,
+       58.82083333333333,
+       66.61666666666667
+      ]
+     },
+     "warm_packed/all": {
+      "median": 99.78333333333333,
+      "samples": [
+       115.2,
+       96.86666666666667,
+       99.78333333333333,
+       96.45833333333333,
+       106.77083333333333
+      ]
+     },
+     "sparse/target": {
+      "median": 48.0875,
+      "samples": [
+       50.34166666666666,
+       48.0875,
+       47.025,
+       43.6375,
+       50.541666666666664
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "twin",
+   "k": 12,
+   "layout_cold_ns": 153300,
+   "metrics": {
+    "sources": 24,
+    "atoms": 23,
+    "groundings": 24,
+    "attempts": 24,
+    "state_changes": 24,
+    "events": 24,
+    "target_s": 12,
+    "target_p": 144,
+    "all_s": 144,
+    "all_p": 144,
+    "final_s": 132,
+    "final_p": 144,
+    "peak_s": 144,
+    "peak_p": 144,
+    "single_memberships_emitted": 144,
+    "pair_memberships_emitted": 144,
+    "read_bound": 22,
+    "target_events": 2,
+    "packed_worlds": 301,
+    "packed_state_cells": 6923,
+    "packed_incidence_capacity_bits": 14448,
+    "sparse_single_capacity_bits": 552,
+    "sparse_pair_occurrence_capacity_bits": 3456,
+    "sparse_peak_independent_maxima_not_joint": 288
+   },
+   "timing": {
+    "inner": 16,
+    "rounds": 5,
+    "us": {
+     "warm_packed/target": {
+      "median": 108.09375,
+      "samples": [
+       120.35,
+       120.94375,
+       108.09375,
+       96.30625,
+       96.1125
+      ]
+     },
+     "warm_packed/state": {
+      "median": 23.775,
+      "samples": [
+       27.49375,
+       21.825,
+       23.775,
+       42.35625,
+       21.4375
+      ]
+     },
+     "warm_packed/all": {
+      "median": 206.40625,
+      "samples": [
+       196.6875,
+       216.44375,
+       213.8,
+       206.40625,
+       187.025
+      ]
+     },
+     "sparse/target": {
+      "median": 79.0625,
+      "samples": [
+       82.4375,
+       79.0625,
+       94.9375,
+       76.24375,
+       77.66875
+      ]
+     },
+     "sparse/state": {
+      "median": 49.725,
+      "samples": [
+       49.025,
+       49.26875,
+       54.1625,
+       52.98125,
+       49.725
+      ]
+     },
+     "sparse/all": {
+      "median": 122.8,
+      "samples": [
+       113.025,
+       122.8,
+       124.45625,
+       123.91875,
+       108.64375
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "twin",
+   "k": 16,
+   "layout_cold_ns": 256800,
+   "metrics": {
+    "sources": 32,
+    "atoms": 31,
+    "groundings": 32,
+    "attempts": 32,
+    "state_changes": 32,
+    "events": 32,
+    "target_s": 16,
+    "target_p": 256,
+    "all_s": 256,
+    "all_p": 256,
+    "final_s": 240,
+    "final_p": 256,
+    "peak_s": 256,
+    "peak_p": 256,
+    "single_memberships_emitted": 256,
+    "pair_memberships_emitted": 256,
+    "read_bound": 30,
+    "target_events": 2,
+    "packed_worlds": 529,
+    "packed_state_cells": 16399,
+    "packed_incidence_capacity_bits": 33856,
+    "sparse_single_capacity_bits": 992,
+    "sparse_pair_occurrence_capacity_bits": 8192,
+    "sparse_peak_independent_maxima_not_joint": 512
+   },
+   "timing": {
+    "inner": 12,
+    "rounds": 5,
+    "us": {
+     "sparse/all": {
+      "median": 215.86666666666665,
+      "samples": [
+       215.86666666666665,
+       204.25,
+       218.175,
+       238.06666666666666,
+       199.88333333333335
+      ]
+     },
+     "sparse/target": {
+      "median": 146.09166666666667,
+      "samples": [
+       146.775,
+       148.575,
+       146.09166666666667,
+       143.89166666666665,
+       143.9
+      ]
+     },
+     "warm_packed/state": {
+      "median": 29.808333333333334,
+      "samples": [
+       29.808333333333334,
+       28.458333333333332,
+       30.958333333333332,
+       29.833333333333332,
+       28.90833333333333
+      ]
+     },
+     "warm_packed/target": {
+      "median": 172.775,
+      "samples": [
+       172.43333333333334,
+       172.775,
+       192.04166666666666,
+       172.53333333333333,
+       189.79166666666666
+      ]
+     },
+     "warm_packed/all": {
+      "median": 321.9,
+      "samples": [
+       339.0416666666667,
+       321.0,
+       511.45,
+       318.3,
+       321.9
+      ]
+     },
+     "sparse/state": {
+      "median": 94.19166666666668,
+      "samples": [
+       101.6,
+       93.09166666666667,
+       94.19166666666668,
+       91.30833333333332,
+       98.04166666666667
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "twin",
+   "k": 24,
+   "layout_cold_ns": 589800,
+   "metrics": {
+    "sources": 48,
+    "atoms": 47,
+    "groundings": 48,
+    "attempts": 48,
+    "state_changes": 48,
+    "events": 48,
+    "target_s": 24,
+    "target_p": 576,
+    "all_s": 576,
+    "all_p": 576,
+    "final_s": 552,
+    "final_p": 576,
+    "peak_s": 576,
+    "peak_p": 576,
+    "single_memberships_emitted": 576,
+    "pair_memberships_emitted": 576,
+    "read_bound": 46,
+    "target_events": 2,
+    "packed_worlds": 1177,
+    "packed_state_cells": 55319,
+    "packed_incidence_capacity_bits": 112992,
+    "sparse_single_capacity_bits": 2256,
+    "sparse_pair_occurrence_capacity_bits": 27648,
+    "sparse_peak_independent_maxima_not_joint": 1152
+   },
+   "timing": {
+    "inner": 8,
+    "rounds": 5,
+    "us": {
+     "sparse/state": {
+      "median": 205.5875,
+      "samples": [
+       194.8875,
+       194.9625,
+       205.5875,
+       227.35,
+       209.25
+      ]
+     },
+     "warm_packed/state": {
+      "median": 43.25,
+      "samples": [
+       43.25,
+       43.2625,
+       42.225,
+       43.375,
+       42.9375
+      ]
+     },
+     "warm_packed/all": {
+      "median": 792.1875,
+      "samples": [
+       996.2625,
+       818.55,
+       790.9375,
+       751.1875,
+       792.1875
+      ]
+     },
+     "sparse/target": {
+      "median": 344.725,
+      "samples": [
+       331.9875,
+       349.6375,
+       330.45,
+       348.1625,
+       344.725
+      ]
+     },
+     "sparse/all": {
+      "median": 469.1125,
+      "samples": [
+       458.075,
+       817.3375,
+       452.025,
+       469.1125,
+       478.0875
+      ]
+     },
+     "warm_packed/target": {
+      "median": 408.3625,
+      "samples": [
+       400.1625,
+       408.3625,
+       410.9875,
+       401.5875,
+       410.85
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "twin",
+   "k": 32,
+   "layout_cold_ns": 1048700,
+   "metrics": {
+    "sources": 64,
+    "atoms": 63,
+    "groundings": 64,
+    "attempts": 64,
+    "state_changes": 64,
+    "events": 64,
+    "target_s": 32,
+    "target_p": 1024,
+    "all_s": 1024,
+    "all_p": 1024,
+    "final_s": 992,
+    "final_p": 1024,
+    "peak_s": 1024,
+    "peak_p": 1024,
+    "single_memberships_emitted": 1024,
+    "pair_memberships_emitted": 1024,
+    "read_bound": 62,
+    "target_events": 2,
+    "packed_worlds": 2081,
+    "packed_state_cells": 131103,
+    "packed_incidence_capacity_bits": 266368,
+    "sparse_single_capacity_bits": 4032,
+    "sparse_pair_occurrence_capacity_bits": 65536,
+    "sparse_peak_independent_maxima_not_joint": 2048
+   },
+   "timing": {
+    "inner": 6,
+    "rounds": 5,
+    "us": {
+     "sparse/target": {
+      "median": 679.9833333333333,
+      "samples": [
+       673.05,
+       899.8833333333333,
+       730.7666666666667,
+       664.7333333333333,
+       679.9833333333333
+      ]
+     },
+     "warm_packed/all": {
+      "median": 1669.4333333333332,
+      "samples": [
+       1577.8666666666668,
+       2223.7166666666667,
+       1739.25,
+       1669.4333333333332,
+       1651.5
+      ]
+     },
+     "warm_packed/target": {
+      "median": 979.1833333333334,
+      "samples": [
+       1148.5833333333333,
+       977.8,
+       979.1833333333334,
+       1287.1666666666667,
+       887.1666666666666
+      ]
+     },
+     "sparse/all": {
+      "median": 938.0,
+      "samples": [
+       1057.9166666666667,
+       1062.1833333333332,
+       886.1,
+       925.35,
+       938.0
+      ]
+     },
+     "warm_packed/state": {
+      "median": 62.4,
+      "samples": [
+       76.16666666666667,
+       60.166666666666664,
+       62.4,
+       60.75,
+       66.66666666666667
+      ]
+     },
+     "sparse/state": {
+      "median": 404.68333333333334,
+      "samples": [
+       370.81666666666666,
+       469.7666666666667,
+       542.5,
+       404.68333333333334,
+       396.1
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "twin",
+   "k": 48,
+   "layout_cold_ns": 2835600,
+   "metrics": {
+    "sources": 96,
+    "atoms": 95,
+    "groundings": 96,
+    "attempts": 96,
+    "state_changes": 96,
+    "events": 96,
+    "target_s": 48,
+    "target_p": 2304,
+    "all_s": 2304,
+    "all_p": 2304,
+    "final_s": 2256,
+    "final_p": 2304,
+    "peak_s": 2304,
+    "peak_p": 2304,
+    "single_memberships_emitted": 2304,
+    "pair_memberships_emitted": 2304,
+    "read_bound": 94,
+    "target_events": 2,
+    "packed_worlds": 4657,
+    "packed_state_cells": 442415,
+    "packed_incidence_capacity_bits": 894144,
+    "sparse_single_capacity_bits": 9120,
+    "sparse_pair_occurrence_capacity_bits": 221184,
+    "sparse_peak_independent_maxima_not_joint": 4608
+   },
+   "timing": {
+    "inner": 4,
+    "rounds": 5,
+    "us": {
+     "sparse/state": {
+      "median": 934.4,
+      "samples": [
+       853.35,
+       934.4,
+       894.1,
+       939.925,
+       1518.525
+      ]
+     },
+     "sparse/target": {
+      "median": 1514.275,
+      "samples": [
+       1514.275,
+       1542.025,
+       1477.15,
+       1436.55,
+       1522.025
+      ]
+     },
+     "warm_packed/state": {
+      "median": 119.275,
+      "samples": [
+       119.275,
+       138.975,
+       127.7,
+       116.925,
+       113.45
+      ]
+     },
+     "warm_packed/all": {
+      "median": 5016.55,
+      "samples": [
+       6155.3,
+       4806.575,
+       6524.4,
+       5016.55,
+       4742.4
+      ]
+     },
+     "warm_packed/target": {
+      "median": 2582.7,
+      "samples": [
+       2507.45,
+       2673.875,
+       3694.625,
+       2582.7,
+       2474.75
+      ]
+     },
+     "sparse/all": {
+      "median": 2385.65,
+      "samples": [
+       2385.65,
+       2343.275,
+       2532.1,
+       2135.175,
+       2440.0
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "twin",
+   "k": 64,
+   "layout_cold_ns": 6132800,
+   "metrics": {
+    "sources": 128,
+    "atoms": 127,
+    "groundings": 128,
+    "attempts": 128,
+    "state_changes": 128,
+    "events": 128,
+    "target_s": 64,
+    "target_p": 4096,
+    "all_s": 4096,
+    "all_p": 4096,
+    "final_s": 4032,
+    "final_p": 4096,
+    "peak_s": 4096,
+    "peak_p": 4096,
+    "single_memberships_emitted": 4096,
+    "pair_memberships_emitted": 4096,
+    "read_bound": 126,
+    "target_events": 2,
+    "packed_worlds": 8257,
+    "packed_state_cells": 1048639,
+    "packed_incidence_capacity_bits": 2113792,
+    "sparse_single_capacity_bits": 16256,
+    "sparse_pair_occurrence_capacity_bits": 524288,
+    "sparse_peak_independent_maxima_not_joint": 8192
+   },
+   "timing": {
+    "inner": 3,
+    "rounds": 5,
+    "us": {
+     "warm_packed/all": {
+      "median": 13446.733333333334,
+      "samples": [
+       13446.733333333334,
+       16191.466666666665,
+       13478.766666666666,
+       12578.666666666666,
+       13225.166666666666
+      ]
+     },
+     "sparse/state": {
+      "median": 1827.8,
+      "samples": [
+       1708.0666666666668,
+       2600.3,
+       1630.7666666666667,
+       3051.2666666666664,
+       1827.8
+      ]
+     },
+     "sparse/all": {
+      "median": 6724.4,
+      "samples": [
+       4520.633333333333,
+       4633.066666666667,
+       7088.266666666667,
+       6724.4,
+       12476.3
+      ]
+     },
+     "sparse/target": {
+      "median": 4095.3,
+      "samples": [
+       3643.6666666666665,
+       3669.7,
+       4173.266666666666,
+       7591.166666666667,
+       4095.3
+      ]
+     },
+     "warm_packed/target": {
+      "median": 7285.533333333333,
+      "samples": [
+       7822.866666666667,
+       7173.233333333333,
+       7285.533333333333,
+       7336.1,
+       7104.066666666667
+      ]
+     },
+     "warm_packed/state": {
+      "median": 180.2,
+      "samples": [
+       237.6,
+       169.23333333333335,
+       195.33333333333334,
+       180.2,
+       175.16666666666666
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "twin",
+   "k": 80,
+   "layout_cold_ns": 11278200,
+   "metrics": {
+    "sources": 160,
+    "atoms": 159,
+    "groundings": 160,
+    "attempts": 160,
+    "state_changes": 160,
+    "events": 160,
+    "target_s": 80,
+    "target_p": 6400,
+    "all_s": 6400,
+    "all_p": 6400,
+    "final_s": 6320,
+    "final_p": 6400,
+    "peak_s": 6400,
+    "peak_p": 6400,
+    "single_memberships_emitted": 6400,
+    "pair_memberships_emitted": 6400,
+    "read_bound": 158,
+    "target_events": 2,
+    "packed_worlds": 12881,
+    "packed_state_cells": 2048079,
+    "packed_incidence_capacity_bits": 4121920,
+    "sparse_single_capacity_bits": 25440,
+    "sparse_pair_occurrence_capacity_bits": 1024000,
+    "sparse_peak_independent_maxima_not_joint": 12800
+   },
+   "timing": {
+    "inner": 1,
+    "rounds": 5,
+    "us": {
+     "warm_packed/state": {
+      "median": 310.2,
+      "samples": [
+       395.3,
+       353.3,
+       310.2,
+       306.0,
+       276.7
+      ]
+     },
+     "sparse/target": {
+      "median": 6883.0,
+      "samples": [
+       9230.5,
+       6883.0,
+       6938.8,
+       6361.1,
+       6870.4
+      ]
+     },
+     "warm_packed/target": {
+      "median": 15214.4,
+      "samples": [
+       19023.8,
+       15467.5,
+       14738.1,
+       15214.4,
+       14728.5
+      ]
+     },
+     "sparse/state": {
+      "median": 3891.4,
+      "samples": [
+       4590.0,
+       3892.2,
+       3891.4,
+       3439.8,
+       3743.9
+      ]
+     },
+     "warm_packed/all": {
+      "median": 24398.2,
+      "samples": [
+       24372.5,
+       24398.2,
+       26575.0,
+       27883.1,
+       24164.2
+      ]
+     },
+     "sparse/all": {
+      "median": 9718.0,
+      "samples": [
+       10391.2,
+       9718.0,
+       9252.1,
+       10868.1,
+       8441.6
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "twin",
+   "k": 96,
+   "layout_cold_ns": 18585900,
+   "metrics": {
+    "sources": 192,
+    "atoms": 191,
+    "groundings": 192,
+    "attempts": 192,
+    "state_changes": 192,
+    "events": 192,
+    "target_s": 96,
+    "target_p": 9216,
+    "all_s": 9216,
+    "all_p": 9216,
+    "final_s": 9120,
+    "final_p": 9216,
+    "peak_s": 9216,
+    "peak_p": 9216,
+    "single_memberships_emitted": 9216,
+    "pair_memberships_emitted": 9216,
+    "read_bound": 190,
+    "target_events": 2,
+    "packed_worlds": 18529,
+    "packed_state_cells": 3539039,
+    "packed_incidence_capacity_bits": 7115136,
+    "sparse_single_capacity_bits": 36672,
+    "sparse_pair_occurrence_capacity_bits": 1769472,
+    "sparse_peak_independent_maxima_not_joint": 18432
+   },
+   "timing": {
+    "inner": 1,
+    "rounds": 5,
+    "us": {
+     "sparse/target": {
+      "median": 9975.4,
+      "samples": [
+       9932.9,
+       16088.5,
+       9386.7,
+       10063.9,
+       9975.4
+      ]
+     },
+     "warm_packed/all": {
+      "median": 43379.6,
+      "samples": [
+       37653.5,
+       50630.4,
+       43379.6,
+       46362.5,
+       39847.2
+      ]
+     },
+     "sparse/state": {
+      "median": 4993.5,
+      "samples": [
+       7985.3,
+       4368.6,
+       4252.2,
+       4993.5,
+       5007.8
+      ]
+     },
+     "warm_packed/target": {
+      "median": 25565.1,
+      "samples": [
+       25615.6,
+       24294.0,
+       25565.1,
+       24803.7,
+       27573.9
+      ]
+     },
+     "warm_packed/state": {
+      "median": 514.3,
+      "samples": [
+       514.3,
+       619.2,
+       486.6,
+       460.0,
+       715.0
+      ]
+     },
+     "sparse/all": {
+      "median": 13583.9,
+      "samples": [
+       16016.5,
+       12281.9,
+       18638.0,
+       13583.9,
+       13249.6
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "twin",
+   "k": 128,
+   "layout_cold_ns": 44522600,
+   "metrics": {
+    "sources": 256,
+    "atoms": 255,
+    "groundings": 256,
+    "attempts": 256,
+    "state_changes": 256,
+    "events": 256,
+    "target_s": 128,
+    "target_p": 16384,
+    "all_s": 16384,
+    "all_p": 16384,
+    "final_s": 16256,
+    "final_p": 16384,
+    "peak_s": 16384,
+    "peak_p": 16384,
+    "single_memberships_emitted": 16384,
+    "pair_memberships_emitted": 16384,
+    "read_bound": 254,
+    "target_events": 2,
+    "packed_worlds": 32897,
+    "packed_state_cells": 8388735,
+    "packed_incidence_capacity_bits": 16843264,
+    "sparse_single_capacity_bits": 65280,
+    "sparse_pair_occurrence_capacity_bits": 4194304,
+    "sparse_peak_independent_maxima_not_joint": 32768
+   },
+   "timing": {
+    "inner": 1,
+    "rounds": 5,
+    "us": {
+     "sparse/state": {
+      "median": 13202.8,
+      "samples": [
+       13202.8,
+       13323.6,
+       9870.1,
+       24534.6,
+       9557.5
+      ]
+     },
+     "warm_packed/state": {
+      "median": 1069.0,
+      "samples": [
+       870.9,
+       1387.8,
+       708.3,
+       1069.0,
+       1268.9
+      ]
+     },
+     "sparse/target": {
+      "median": 29820.8,
+      "samples": [
+       29820.8,
+       30953.6,
+       22946.3,
+       22898.3,
+       42366.2
+      ]
+     },
+     "warm_packed/target": {
+      "median": 73286.1,
+      "samples": [
+       88114.9,
+       73286.1,
+       68727.7,
+       74816.8,
+       71461.4
+      ]
+     },
+     "warm_packed/all": {
+      "median": 117431.2,
+      "samples": [
+       110079.7,
+       118159.7,
+       117431.2,
+       129360.5,
+       111583.9
+      ]
+     },
+     "sparse/all": {
+      "median": 30508.3,
+      "samples": [
+       29757.2,
+       30828.5,
+       36466.5,
+       28506.5,
+       30508.3
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "twin",
+   "k": 160,
+   "layout_cold_ns": 100453500,
+   "metrics": {
+    "sources": 320,
+    "atoms": 319,
+    "groundings": 320,
+    "attempts": 320,
+    "state_changes": 320,
+    "events": 320,
+    "target_s": 160,
+    "target_p": 25600,
+    "all_s": 25600,
+    "all_p": 25600,
+    "final_s": 25440,
+    "final_p": 25600,
+    "peak_s": 25600,
+    "peak_p": 25600,
+    "single_memberships_emitted": 25600,
+    "pair_memberships_emitted": 25600,
+    "read_bound": 318,
+    "target_events": 2,
+    "packed_worlds": 51361,
+    "packed_state_cells": 16384159,
+    "packed_incidence_capacity_bits": 32871040,
+    "sparse_single_capacity_bits": 102080,
+    "sparse_pair_occurrence_capacity_bits": 8192000,
+    "sparse_peak_independent_maxima_not_joint": 51200
+   },
+   "timing": {
+    "inner": 1,
+    "rounds": 5,
+    "us": {
+     "sparse/target": {
+      "median": 47577.2,
+      "samples": [
+       52003.0,
+       41274.8,
+       45069.0,
+       49637.6,
+       47577.2
+      ]
+     },
+     "sparse/all": {
+      "median": 55760.1,
+      "samples": [
+       53117.2,
+       56827.7,
+       69974.9,
+       54828.9,
+       55760.1
+      ]
+     },
+     "warm_packed/target": {
+      "median": 159828.5,
+      "samples": [
+       164483.8,
+       155311.5,
+       179725.7,
+       158187.8,
+       159828.5
+      ]
+     },
+     "warm_packed/state": {
+      "median": 1629.5,
+      "samples": [
+       2423.0,
+       1561.4,
+       1706.0,
+       1629.5,
+       1529.3
+      ]
+     },
+     "sparse/state": {
+      "median": 20611.2,
+      "samples": [
+       18878.7,
+       20611.2,
+       23599.3,
+       24631.8,
+       19480.3
+      ]
+     },
+     "warm_packed/all": {
+      "median": 251524.5,
+      "samples": [
+       251524.5,
+       242505.8,
+       233185.8,
+       308128.7,
+       321020.0
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "fan",
+   "k": 3,
+   "layout_cold_ns": 52300,
+   "metrics": {
+    "sources": 6,
+    "atoms": 4,
+    "groundings": 6,
+    "attempts": 6,
+    "state_changes": 6,
+    "events": 6,
+    "target_s": 2,
+    "target_p": 4,
+    "all_s": 5,
+    "all_p": 4,
+    "final_s": 3,
+    "final_p": 0,
+    "peak_s": 4,
+    "peak_p": 4,
+    "single_memberships_emitted": 5,
+    "pair_memberships_emitted": 4,
+    "read_bound": 3,
+    "target_events": 3,
+    "packed_worlds": 22,
+    "packed_state_cells": 88,
+    "packed_incidence_capacity_bits": 264,
+    "sparse_single_capacity_bits": 24,
+    "sparse_pair_occurrence_capacity_bits": 24,
+    "sparse_peak_independent_maxima_not_joint": 8
+   },
+   "timing": {
+    "inner": 64,
+    "rounds": 5,
+    "us": {
+     "sparse/target": {
+      "median": 14.81875,
+      "samples": [
+       15.9109375,
+       14.81875,
+       15.2796875,
+       14.1984375,
+       14.346875
+      ]
+     },
+     "sparse/all": {
+      "median": 16.7796875,
+      "samples": [
+       16.7796875,
+       17.9546875,
+       16.7546875,
+       16.334375,
+       16.8453125
+      ]
+     },
+     "warm_packed/state": {
+      "median": 6.571875,
+      "samples": [
+       6.7640625,
+       9.0875,
+       6.3640625,
+       6.2890625,
+       6.571875
+      ]
+     },
+     "warm_packed/all": {
+      "median": 22.371875,
+      "samples": [
+       22.55,
+       22.55625,
+       22.371875,
+       21.46875,
+       21.48125
+      ]
+     },
+     "sparse/state": {
+      "median": 9.728125,
+      "samples": [
+       9.946875,
+       9.728125,
+       14.2125,
+       9.6875,
+       9.525
+      ]
+     },
+     "warm_packed/target": {
+      "median": 17.0125,
+      "samples": [
+       17.0125,
+       17.1875,
+       16.9640625,
+       16.478125,
+       17.0671875
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "fan",
+   "k": 4,
+   "layout_cold_ns": 40300,
+   "metrics": {
+    "sources": 8,
+    "atoms": 5,
+    "groundings": 8,
+    "attempts": 8,
+    "state_changes": 7,
+    "events": 7,
+    "target_s": 2,
+    "target_p": 4,
+    "all_s": 6,
+    "all_p": 4,
+    "final_s": 4,
+    "final_p": 0,
+    "peak_s": 4,
+    "peak_p": 4,
+    "single_memberships_emitted": 6,
+    "pair_memberships_emitted": 4,
+    "read_bound": 4,
+    "target_events": 3,
+    "packed_worlds": 37,
+    "packed_state_cells": 185,
+    "packed_incidence_capacity_bits": 592,
+    "sparse_single_capacity_bits": 40,
+    "sparse_pair_occurrence_capacity_bits": 32,
+    "sparse_peak_independent_maxima_not_joint": 8
+   },
+   "timing": {
+    "inner": 48,
+    "rounds": 5,
+    "us": {
+     "sparse/state": {
+      "median": 11.222916666666666,
+      "samples": [
+       11.0125,
+       11.479166666666666,
+       10.95,
+       11.222916666666666,
+       15.641666666666666
+      ]
+     },
+     "warm_packed/all": {
+      "median": 26.43541666666667,
+      "samples": [
+       27.447916666666668,
+       26.81041666666667,
+       26.43541666666667,
+       26.10833333333333,
+       25.54375
+      ]
+     },
+     "sparse/all": {
+      "median": 19.60625,
+      "samples": [
+       19.60625,
+       27.7,
+       19.36041666666667,
+       19.416666666666668,
+       20.31875
+      ]
+     },
+     "warm_packed/state": {
+      "median": 8.264583333333334,
+      "samples": [
+       7.91875,
+       8.35,
+       8.264583333333334,
+       8.070833333333333,
+       8.939583333333333
+      ]
+     },
+     "warm_packed/target": {
+      "median": 19.2875,
+      "samples": [
+       18.8125,
+       19.2875,
+       18.84375,
+       19.46875,
+       20.04791666666667
+      ]
+     },
+     "sparse/target": {
+      "median": 16.56041666666667,
+      "samples": [
+       16.39166666666667,
+       16.56041666666667,
+       16.8375,
+       15.758333333333335,
+       18.29375
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "fan",
+   "k": 6,
+   "layout_cold_ns": 67500,
+   "metrics": {
+    "sources": 12,
+    "atoms": 7,
+    "groundings": 12,
+    "attempts": 12,
+    "state_changes": 9,
+    "events": 9,
+    "target_s": 2,
+    "target_p": 4,
+    "all_s": 8,
+    "all_p": 4,
+    "final_s": 6,
+    "final_p": 0,
+    "peak_s": 6,
+    "peak_p": 4,
+    "single_memberships_emitted": 8,
+    "pair_memberships_emitted": 4,
+    "read_bound": 6,
+    "target_events": 3,
+    "packed_worlds": 79,
+    "packed_state_cells": 553,
+    "packed_incidence_capacity_bits": 1896,
+    "sparse_single_capacity_bits": 84,
+    "sparse_pair_occurrence_capacity_bits": 48,
+    "sparse_peak_independent_maxima_not_joint": 10
+   },
+   "timing": {
+    "inner": 32,
+    "rounds": 5,
+    "us": {
+     "sparse/target": {
+      "median": 20.00625,
+      "samples": [
+       21.728125,
+       22.825,
+       20.00625,
+       19.29375,
+       19.471875
+      ]
+     },
+     "sparse/all": {
+      "median": 25.075,
+      "samples": [
+       25.075,
+       26.25,
+       24.628125,
+       25.215625,
+       24.540625
+      ]
+     },
+     "sparse/state": {
+      "median": 14.29375,
+      "samples": [
+       14.29375,
+       13.73125,
+       13.921875,
+       14.29375,
+       16.05
+      ]
+     },
+     "warm_packed/all": {
+      "median": 35.83125,
+      "samples": [
+       35.83125,
+       477.45625,
+       102.034375,
+       35.540625,
+       33.459375
+      ]
+     },
+     "warm_packed/state": {
+      "median": 10.94375,
+      "samples": [
+       10.984375,
+       11.9125,
+       10.46875,
+       10.325,
+       10.94375
+      ]
+     },
+     "warm_packed/target": {
+      "median": 21.86875,
+      "samples": [
+       23.715625,
+       23.603125,
+       21.86875,
+       21.4375,
+       21.80625
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "fan",
+   "k": 8,
+   "layout_cold_ns": 78800,
+   "metrics": {
+    "sources": 16,
+    "atoms": 9,
+    "groundings": 16,
+    "attempts": 16,
+    "state_changes": 11,
+    "events": 11,
+    "target_s": 2,
+    "target_p": 4,
+    "all_s": 10,
+    "all_p": 4,
+    "final_s": 8,
+    "final_p": 0,
+    "peak_s": 8,
+    "peak_p": 4,
+    "single_memberships_emitted": 10,
+    "pair_memberships_emitted": 4,
+    "read_bound": 8,
+    "target_events": 3,
+    "packed_worlds": 137,
+    "packed_state_cells": 1233,
+    "packed_incidence_capacity_bits": 4384,
+    "sparse_single_capacity_bits": 144,
+    "sparse_pair_occurrence_capacity_bits": 64,
+    "sparse_peak_independent_maxima_not_joint": 12
+   },
+   "timing": {
+    "inner": 24,
+    "rounds": 5,
+    "us": {
+     "sparse/state": {
+      "median": 17.5125,
+      "samples": [
+       17.370833333333334,
+       18.275,
+       17.6,
+       17.5125,
+       17.058333333333334
+      ]
+     },
+     "sparse/target": {
+      "median": 23.64166666666667,
+      "samples": [
+       23.72083333333333,
+       23.379166666666666,
+       22.85,
+       23.64166666666667,
+       24.15
+      ]
+     },
+     "sparse/all": {
+      "median": 29.445833333333333,
+      "samples": [
+       29.20416666666667,
+       29.445833333333333,
+       30.3875,
+       29.27916666666667,
+       29.575
+      ]
+     },
+     "warm_packed/state": {
+      "median": 13.716666666666667,
+      "samples": [
+       13.1625,
+       13.716666666666667,
+       22.945833333333333,
+       13.8375,
+       13.145833333333334
+      ]
+     },
+     "warm_packed/all": {
+      "median": 41.979166666666664,
+      "samples": [
+       42.575,
+       41.979166666666664,
+       41.75416666666666,
+       41.69583333333333,
+       42.27916666666666
+      ]
+     },
+     "warm_packed/target": {
+      "median": 26.09166666666667,
+      "samples": [
+       26.09166666666667,
+       26.65416666666667,
+       29.48333333333333,
+       25.72083333333333,
+       25.258333333333333
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "fan",
+   "k": 12,
+   "layout_cold_ns": 141300,
+   "metrics": {
+    "sources": 24,
+    "atoms": 13,
+    "groundings": 24,
+    "attempts": 24,
+    "state_changes": 15,
+    "events": 15,
+    "target_s": 2,
+    "target_p": 4,
+    "all_s": 14,
+    "all_p": 4,
+    "final_s": 12,
+    "final_p": 0,
+    "peak_s": 12,
+    "peak_p": 4,
+    "single_memberships_emitted": 14,
+    "pair_memberships_emitted": 4,
+    "read_bound": 12,
+    "target_events": 3,
+    "packed_worlds": 301,
+    "packed_state_cells": 3913,
+    "packed_incidence_capacity_bits": 14448,
+    "sparse_single_capacity_bits": 312,
+    "sparse_pair_occurrence_capacity_bits": 96,
+    "sparse_peak_independent_maxima_not_joint": 16
+   },
+   "timing": {
+    "inner": 16,
+    "rounds": 5,
+    "us": {
+     "warm_packed/target": {
+      "median": 33.1375,
+      "samples": [
+       37.7,
+       33.9,
+       32.68125,
+       32.55625,
+       33.1375
+      ]
+     },
+     "sparse/all": {
+      "median": 40.95625,
+      "samples": [
+       43.04375,
+       40.69375,
+       41.575,
+       40.95625,
+       40.9125
+      ]
+     },
+     "warm_packed/state": {
+      "median": 19.68125,
+      "samples": [
+       19.68125,
+       20.11875,
+       19.61875,
+       20.925,
+       19.20625
+      ]
+     },
+     "sparse/state": {
+      "median": 24.175,
+      "samples": [
+       24.175,
+       24.84375,
+       24.4625,
+       23.85,
+       23.1875
+      ]
+     },
+     "warm_packed/all": {
+      "median": 60.5125,
+      "samples": [
+       61.175,
+       60.075,
+       60.5125,
+       60.15625,
+       74.125
+      ]
+     },
+     "sparse/target": {
+      "median": 31.20625,
+      "samples": [
+       31.7375,
+       30.575,
+       31.33125,
+       31.20625,
+       29.7375
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "fan",
+   "k": 16,
+   "layout_cold_ns": 237100,
+   "metrics": {
+    "sources": 32,
+    "atoms": 17,
+    "groundings": 32,
+    "attempts": 32,
+    "state_changes": 19,
+    "events": 19,
+    "target_s": 2,
+    "target_p": 4,
+    "all_s": 18,
+    "all_p": 4,
+    "final_s": 16,
+    "final_p": 0,
+    "peak_s": 16,
+    "peak_p": 4,
+    "single_memberships_emitted": 18,
+    "pair_memberships_emitted": 4,
+    "read_bound": 16,
+    "target_events": 3,
+    "packed_worlds": 529,
+    "packed_state_cells": 8993,
+    "packed_incidence_capacity_bits": 33856,
+    "sparse_single_capacity_bits": 544,
+    "sparse_pair_occurrence_capacity_bits": 128,
+    "sparse_peak_independent_maxima_not_joint": 20
+   },
+   "timing": {
+    "inner": 12,
+    "rounds": 5,
+    "us": {
+     "sparse/all": {
+      "median": 49.69166666666666,
+      "samples": [
+       53.05,
+       50.483333333333334,
+       49.69166666666666,
+       48.833333333333336,
+       48.68333333333334
+      ]
+     },
+     "warm_packed/state": {
+      "median": 23.8,
+      "samples": [
+       26.09166666666667,
+       23.916666666666668,
+       23.8,
+       23.35,
+       23.616666666666667
+      ]
+     },
+     "warm_packed/all": {
+      "median": 74.21666666666667,
+      "samples": [
+       78.20833333333333,
+       74.21666666666667,
+       97.78333333333333,
+       69.68333333333332,
+       71.26666666666667
+      ]
+     },
+     "warm_packed/target": {
+      "median": 36.88333333333333,
+      "samples": [
+       37.40833333333334,
+       47.4,
+       36.88333333333333,
+       36.65833333333334,
+       36.425
+      ]
+     },
+     "sparse/target": {
+      "median": 36.09166666666666,
+      "samples": [
+       36.425,
+       37.06666666666666,
+       36.09166666666666,
+       35.13333333333333,
+       35.61666666666667
+      ]
+     },
+     "sparse/state": {
+      "median": 28.075,
+      "samples": [
+       29.275,
+       29.316666666666666,
+       27.325,
+       28.075,
+       27.558333333333334
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "fan",
+   "k": 24,
+   "layout_cold_ns": 520000,
+   "metrics": {
+    "sources": 48,
+    "atoms": 25,
+    "groundings": 48,
+    "attempts": 48,
+    "state_changes": 27,
+    "events": 27,
+    "target_s": 2,
+    "target_p": 4,
+    "all_s": 26,
+    "all_p": 4,
+    "final_s": 24,
+    "final_p": 0,
+    "peak_s": 24,
+    "peak_p": 4,
+    "single_memberships_emitted": 26,
+    "pair_memberships_emitted": 4,
+    "read_bound": 24,
+    "target_events": 3,
+    "packed_worlds": 1177,
+    "packed_state_cells": 29425,
+    "packed_incidence_capacity_bits": 112992,
+    "sparse_single_capacity_bits": 1200,
+    "sparse_pair_occurrence_capacity_bits": 192,
+    "sparse_peak_independent_maxima_not_joint": 28
+   },
+   "timing": {
+    "inner": 8,
+    "rounds": 5,
+    "us": {
+     "warm_packed/target": {
+      "median": 48.2875,
+      "samples": [
+       50.0625,
+       48.2875,
+       49.1875,
+       47.8875,
+       48.2125
+      ]
+     },
+     "warm_packed/state": {
+      "median": 35.125,
+      "samples": [
+       34.6,
+       35.2,
+       35.125,
+       34.4125,
+       35.45
+      ]
+     },
+     "sparse/state": {
+      "median": 39.9,
+      "samples": [
+       39.9,
+       40.4875,
+       39.1125,
+       38.6875,
+       426.45
+      ]
+     },
+     "sparse/all": {
+      "median": 68.275,
+      "samples": [
+       68.225,
+       78.0125,
+       65.775,
+       68.275,
+       68.375
+      ]
+     },
+     "warm_packed/all": {
+      "median": 103.2125,
+      "samples": [
+       120.5625,
+       103.2,
+       100.6,
+       103.2125,
+       108.0
+      ]
+     },
+     "sparse/target": {
+      "median": 47.3375,
+      "samples": [
+       46.3875,
+       48.0375,
+       47.225,
+       47.3375,
+       48.5125
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "fan",
+   "k": 32,
+   "layout_cold_ns": 1079900,
+   "metrics": {
+    "sources": 64,
+    "atoms": 33,
+    "groundings": 64,
+    "attempts": 64,
+    "state_changes": 35,
+    "events": 35,
+    "target_s": 2,
+    "target_p": 4,
+    "all_s": 34,
+    "all_p": 4,
+    "final_s": 32,
+    "final_p": 0,
+    "peak_s": 32,
+    "peak_p": 4,
+    "single_memberships_emitted": 34,
+    "pair_memberships_emitted": 4,
+    "read_bound": 32,
+    "target_events": 3,
+    "packed_worlds": 2081,
+    "packed_state_cells": 68673,
+    "packed_incidence_capacity_bits": 266368,
+    "sparse_single_capacity_bits": 2112,
+    "sparse_pair_occurrence_capacity_bits": 256,
+    "sparse_peak_independent_maxima_not_joint": 36
+   },
+   "timing": {
+    "inner": 6,
+    "rounds": 5,
+    "us": {
+     "sparse/all": {
+      "median": 87.9,
+      "samples": [
+       89.15,
+       87.9,
+       85.63333333333333,
+       113.53333333333333,
+       87.65
+      ]
+     },
+     "sparse/state": {
+      "median": 53.86666666666667,
+      "samples": [
+       50.78333333333334,
+       54.766666666666666,
+       51.36666666666667,
+       54.03333333333334,
+       53.86666666666667
+      ]
+     },
+     "sparse/target": {
+      "median": 61.2,
+      "samples": [
+       59.43333333333334,
+       103.05,
+       67.58333333333333,
+       61.2,
+       60.416666666666664
+      ]
+     },
+     "warm_packed/all": {
+      "median": 152.2,
+      "samples": [
+       152.2,
+       157.08333333333334,
+       229.16666666666666,
+       143.8,
+       151.85
+      ]
+     },
+     "warm_packed/target": {
+      "median": 64.4,
+      "samples": [
+       64.4,
+       62.75,
+       65.73333333333333,
+       64.0,
+       64.98333333333333
+      ]
+     },
+     "warm_packed/state": {
+      "median": 49.766666666666666,
+      "samples": [
+       51.666666666666664,
+       52.083333333333336,
+       49.766666666666666,
+       48.18333333333334,
+       47.85
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "fan",
+   "k": 48,
+   "layout_cold_ns": 2779300,
+   "metrics": {
+    "sources": 96,
+    "atoms": 49,
+    "groundings": 96,
+    "attempts": 96,
+    "state_changes": 51,
+    "events": 51,
+    "target_s": 2,
+    "target_p": 4,
+    "all_s": 50,
+    "all_p": 4,
+    "final_s": 48,
+    "final_p": 0,
+    "peak_s": 48,
+    "peak_p": 4,
+    "single_memberships_emitted": 50,
+    "pair_memberships_emitted": 4,
+    "read_bound": 48,
+    "target_events": 3,
+    "packed_worlds": 4657,
+    "packed_state_cells": 228193,
+    "packed_incidence_capacity_bits": 894144,
+    "sparse_single_capacity_bits": 4704,
+    "sparse_pair_occurrence_capacity_bits": 384,
+    "sparse_peak_independent_maxima_not_joint": 52
+   },
+   "timing": {
+    "inner": 4,
+    "rounds": 5,
+    "us": {
+     "warm_packed/all": {
+      "median": 279.85,
+      "samples": [
+       271.85,
+       274.425,
+       279.85,
+       280.275,
+       291.6
+      ]
+     },
+     "warm_packed/state": {
+      "median": 90.575,
+      "samples": [
+       90.65,
+       85.575,
+       90.575,
+       93.9,
+       89.725
+      ]
+     },
+     "sparse/state": {
+      "median": 76.125,
+      "samples": [
+       76.125,
+       74.125,
+       86.35,
+       72.8,
+       80.075
+      ]
+     },
+     "sparse/target": {
+      "median": 84.025,
+      "samples": [
+       83.1,
+       83.95,
+       97.925,
+       84.025,
+       84.55
+      ]
+     },
+     "sparse/all": {
+      "median": 124.175,
+      "samples": [
+       119.7,
+       123.75,
+       124.175,
+       125.225,
+       141.05
+      ]
+     },
+     "warm_packed/target": {
+      "median": 112.6,
+      "samples": [
+       112.6,
+       106.825,
+       132.825,
+       108.1,
+       144.7
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "fan",
+   "k": 64,
+   "layout_cold_ns": 6498100,
+   "metrics": {
+    "sources": 128,
+    "atoms": 65,
+    "groundings": 128,
+    "attempts": 128,
+    "state_changes": 67,
+    "events": 67,
+    "target_s": 2,
+    "target_p": 4,
+    "all_s": 66,
+    "all_p": 4,
+    "final_s": 64,
+    "final_p": 0,
+    "peak_s": 64,
+    "peak_p": 4,
+    "single_memberships_emitted": 66,
+    "pair_memberships_emitted": 4,
+    "read_bound": 64,
+    "target_events": 3,
+    "packed_worlds": 8257,
+    "packed_state_cells": 536705,
+    "packed_incidence_capacity_bits": 2113792,
+    "sparse_single_capacity_bits": 8320,
+    "sparse_pair_occurrence_capacity_bits": 512,
+    "sparse_peak_independent_maxima_not_joint": 68
+   },
+   "timing": {
+    "inner": 3,
+    "rounds": 5,
+    "us": {
+     "sparse/state": {
+      "median": 98.96666666666667,
+      "samples": [
+       102.2,
+       98.96666666666667,
+       94.13333333333333,
+       93.9,
+       143.66666666666666
+      ]
+     },
+     "warm_packed/all": {
+      "median": 444.43333333333334,
+      "samples": [
+       440.0333333333333,
+       444.43333333333334,
+       418.06666666666666,
+       676.5666666666666,
+       528.4333333333334
+      ]
+     },
+     "sparse/all": {
+      "median": 166.36666666666665,
+      "samples": [
+       166.36666666666665,
+       161.7,
+       205.86666666666665,
+       157.1,
+       206.4
+      ]
+     },
+     "warm_packed/target": {
+      "median": 157.0,
+      "samples": [
+       873.6666666666666,
+       157.0,
+       151.13333333333335,
+       149.66666666666666,
+       205.06666666666666
+      ]
+     },
+     "sparse/target": {
+      "median": 107.96666666666667,
+      "samples": [
+       112.93333333333332,
+       107.96666666666667,
+       106.06666666666668,
+       103.53333333333333,
+       111.46666666666667
+      ]
+     },
+     "warm_packed/state": {
+      "median": 133.23333333333335,
+      "samples": [
+       132.56666666666666,
+       134.66666666666666,
+       133.23333333333335,
+       132.9,
+       198.23333333333335
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "fan",
+   "k": 96,
+   "layout_cold_ns": 23804500,
+   "metrics": {
+    "sources": 192,
+    "atoms": 97,
+    "groundings": 192,
+    "attempts": 192,
+    "state_changes": 99,
+    "events": 99,
+    "target_s": 2,
+    "target_p": 4,
+    "all_s": 98,
+    "all_p": 4,
+    "final_s": 96,
+    "final_p": 0,
+    "peak_s": 96,
+    "peak_p": 4,
+    "single_memberships_emitted": 98,
+    "pair_memberships_emitted": 4,
+    "read_bound": 96,
+    "target_events": 3,
+    "packed_worlds": 18529,
+    "packed_state_cells": 1797313,
+    "packed_incidence_capacity_bits": 7115136,
+    "sparse_single_capacity_bits": 18624,
+    "sparse_pair_occurrence_capacity_bits": 768,
+    "sparse_peak_independent_maxima_not_joint": 100
+   },
+   "timing": {
+    "inner": 2,
+    "rounds": 5,
+    "us": {
+     "sparse/target": {
+      "median": 227.55,
+      "samples": [
+       233.8,
+       227.55,
+       230.35,
+       150.8,
+       204.15
+      ]
+     },
+     "sparse/state": {
+      "median": 204.25,
+      "samples": [
+       207.75,
+       228.3,
+       145.0,
+       204.25,
+       187.3
+      ]
+     },
+     "sparse/all": {
+      "median": 325.85,
+      "samples": [
+       330.55,
+       361.6,
+       223.6,
+       229.35,
+       325.85
+      ]
+     },
+     "warm_packed/all": {
+      "median": 1173.7,
+      "samples": [
+       1139.25,
+       1176.45,
+       1173.7,
+       884.8,
+       1549.2
+      ]
+     },
+     "warm_packed/state": {
+      "median": 392.4,
+      "samples": [
+       392.4,
+       416.45,
+       413.4,
+       375.05,
+       378.75
+      ]
+     },
+     "warm_packed/target": {
+      "median": 401.85,
+      "samples": [
+       417.55,
+       446.2,
+       287.65,
+       279.1,
+       401.85
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "fan",
+   "k": 128,
+   "layout_cold_ns": 46366200,
+   "metrics": {
+    "sources": 256,
+    "atoms": 129,
+    "groundings": 256,
+    "attempts": 256,
+    "state_changes": 131,
+    "events": 131,
+    "target_s": 2,
+    "target_p": 4,
+    "all_s": 130,
+    "all_p": 4,
+    "final_s": 128,
+    "final_p": 0,
+    "peak_s": 128,
+    "peak_p": 4,
+    "single_memberships_emitted": 130,
+    "pair_memberships_emitted": 4,
+    "read_bound": 128,
+    "target_events": 3,
+    "packed_worlds": 32897,
+    "packed_state_cells": 4243713,
+    "packed_incidence_capacity_bits": 16843264,
+    "sparse_single_capacity_bits": 33024,
+    "sparse_pair_occurrence_capacity_bits": 1024,
+    "sparse_peak_independent_maxima_not_joint": 132
+   },
+   "timing": {
+    "inner": 1,
+    "rounds": 5,
+    "us": {
+     "sparse/state": {
+      "median": 196.9,
+      "samples": [
+       212.4,
+       180.1,
+       181.6,
+       197.8,
+       196.9
+      ]
+     },
+     "warm_packed/target": {
+      "median": 532.2,
+      "samples": [
+       562.2,
+       635.3,
+       532.2,
+       530.4,
+       532.2
+      ]
+     },
+     "warm_packed/all": {
+      "median": 1475.1,
+      "samples": [
+       1516.9,
+       1431.2,
+       1521.9,
+       1475.1,
+       1418.2
+      ]
+     },
+     "sparse/target": {
+      "median": 214.9,
+      "samples": [
+       228.1,
+       231.4,
+       193.4,
+       207.5,
+       214.9
+      ]
+     },
+     "warm_packed/state": {
+      "median": 502.6,
+      "samples": [
+       538.5,
+       573.1,
+       474.9,
+       502.6,
+       500.2
+      ]
+     },
+     "sparse/all": {
+      "median": 312.8,
+      "samples": [
+       503.5,
+       305.0,
+       322.9,
+       312.8,
+       305.6
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "fan",
+   "k": 192,
+   "layout_cold_ns": 172642100,
+   "metrics": {
+    "sources": 384,
+    "atoms": 193,
+    "groundings": 384,
+    "attempts": 384,
+    "state_changes": 195,
+    "events": 195,
+    "target_s": 2,
+    "target_p": 4,
+    "all_s": 194,
+    "all_p": 4,
+    "final_s": 192,
+    "final_p": 0,
+    "peak_s": 192,
+    "peak_p": 4,
+    "single_memberships_emitted": 194,
+    "pair_memberships_emitted": 4,
+    "read_bound": 192,
+    "target_events": 3,
+    "packed_worlds": 73921,
+    "packed_state_cells": 14266753,
+    "packed_incidence_capacity_bits": 56771328,
+    "sparse_single_capacity_bits": 74112,
+    "sparse_pair_occurrence_capacity_bits": 1536,
+    "sparse_peak_independent_maxima_not_joint": 196
+   },
+   "timing": {
+    "inner": 1,
+    "rounds": 5,
+    "us": {
+     "warm_packed/all": {
+      "median": 4313.6,
+      "samples": [
+       6699.7,
+       4313.6,
+       4426.8,
+       3908.0,
+       4152.2
+      ]
+     },
+     "sparse/state": {
+      "median": 304.9,
+      "samples": [
+       321.8,
+       310.3,
+       297.2,
+       304.9,
+       301.3
+      ]
+     },
+     "warm_packed/target": {
+      "median": 1768.4,
+      "samples": [
+       1878.7,
+       1768.4,
+       1633.2,
+       1510.2,
+       1785.8
+      ]
+     },
+     "sparse/all": {
+      "median": 483.8,
+      "samples": [
+       483.6,
+       510.9,
+       467.4,
+       496.6,
+       483.8
+      ]
+     },
+     "sparse/target": {
+      "median": 311.0,
+      "samples": [
+       290.5,
+       389.9,
+       308.9,
+       311.0,
+       332.9
+      ]
+     },
+     "warm_packed/state": {
+      "median": 1693.7,
+      "samples": [
+       1693.7,
+       2554.5,
+       1931.1,
+       1569.0,
+       1339.7
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "fan",
+   "k": 256,
+   "layout_cold_ns": 470649300,
+   "metrics": {
+    "sources": 512,
+    "atoms": 257,
+    "groundings": 512,
+    "attempts": 512,
+    "state_changes": 259,
+    "events": 259,
+    "target_s": 2,
+    "target_p": 4,
+    "all_s": 258,
+    "all_p": 4,
+    "final_s": 256,
+    "final_p": 0,
+    "peak_s": 256,
+    "peak_p": 4,
+    "single_memberships_emitted": 258,
+    "pair_memberships_emitted": 4,
+    "read_bound": 256,
+    "target_events": 3,
+    "packed_worlds": 131329,
+    "packed_state_cells": 33751553,
+    "packed_incidence_capacity_bits": 134480896,
+    "sparse_single_capacity_bits": 131584,
+    "sparse_pair_occurrence_capacity_bits": 2048,
+    "sparse_peak_independent_maxima_not_joint": 260
+   },
+   "timing": {
+    "inner": 1,
+    "rounds": 5,
+    "us": {
+     "sparse/target": {
+      "median": 435.3,
+      "samples": [
+       435.3,
+       398.1,
+       498.6,
+       403.2,
+       532.3
+      ]
+     },
+     "warm_packed/target": {
+      "median": 6408.6,
+      "samples": [
+       6008.4,
+       6408.6,
+       6351.8,
+       6436.9,
+       6697.9
+      ]
+     },
+     "warm_packed/all": {
+      "median": 12234.6,
+      "samples": [
+       11114.6,
+       13739.5,
+       11604.0,
+       26951.7,
+       12234.6
+      ]
+     },
+     "sparse/state": {
+      "median": 453.7,
+      "samples": [
+       434.2,
+       391.6,
+       514.1,
+       453.7,
+       489.1
+      ]
+     },
+     "warm_packed/state": {
+      "median": 6178.3,
+      "samples": [
+       6275.4,
+       5551.3,
+       5807.3,
+       6178.3,
+       6441.5
+      ]
+     },
+     "sparse/all": {
+      "median": 775.2,
+      "samples": [
+       798.0,
+       684.9,
+       775.2,
+       658.1,
+       818.8
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "shared",
+   "k": 3,
+   "layout_cold_ns": 31700,
+   "metrics": {
+    "sources": 5,
+    "atoms": 7,
+    "groundings": 9,
+    "attempts": 9,
+    "state_changes": 9,
+    "events": 7,
+    "target_s": 2,
+    "target_p": 0,
+    "all_s": 11,
+    "all_p": 0,
+    "final_s": 11,
+    "final_p": 0,
+    "peak_s": 11,
+    "peak_p": 0,
+    "single_memberships_emitted": 11,
+    "pair_memberships_emitted": 0,
+    "read_bound": 6,
+    "target_events": 1,
+    "packed_worlds": 16,
+    "packed_state_cells": 112,
+    "packed_incidence_capacity_bits": 160,
+    "sparse_single_capacity_bits": 35,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 11
+   },
+   "timing": {
+    "inner": 76,
+    "rounds": 5,
+    "us": {
+     "warm_packed/target": {
+      "median": 13.177631578947368,
+      "samples": [
+       13.213157894736842,
+       13.12236842105263,
+       13.177631578947368,
+       12.8,
+       16.58421052631579
+      ]
+     },
+     "sparse/target": {
+      "median": 13.892105263157895,
+      "samples": [
+       14.525,
+       13.272368421052631,
+       13.892105263157895,
+       12.628947368421054,
+       14.819736842105263
+      ]
+     },
+     "warm_packed/all": {
+      "median": 26.638157894736842,
+      "samples": [
+       23.823684210526316,
+       36.83815789473684,
+       26.638157894736842,
+       23.15921052631579,
+       31.17236842105263
+      ]
+     },
+     "warm_packed/state": {
+      "median": 8.267105263157895,
+      "samples": [
+       8.267105263157895,
+       8.371052631578946,
+       8.155263157894737,
+       7.746052631578947,
+       11.376315789473685
+      ]
+     },
+     "sparse/all": {
+      "median": 18.40921052631579,
+      "samples": [
+       17.80657894736842,
+       23.905263157894737,
+       18.40921052631579,
+       17.719736842105263,
+       23.14078947368421
+      ]
+     },
+     "sparse/state": {
+      "median": 14.030263157894737,
+      "samples": [
+       11.614473684210527,
+       37.651315789473685,
+       15.776315789473685,
+       10.263157894736842,
+       14.030263157894737
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "shared",
+   "k": 4,
+   "layout_cold_ns": 33200,
+   "metrics": {
+    "sources": 6,
+    "atoms": 9,
+    "groundings": 12,
+    "attempts": 12,
+    "state_changes": 11,
+    "events": 9,
+    "target_s": 2,
+    "target_p": 0,
+    "all_s": 14,
+    "all_p": 0,
+    "final_s": 14,
+    "final_p": 0,
+    "peak_s": 14,
+    "peak_p": 0,
+    "single_memberships_emitted": 14,
+    "pair_memberships_emitted": 0,
+    "read_bound": 8,
+    "target_events": 1,
+    "packed_worlds": 22,
+    "packed_state_cells": 198,
+    "packed_incidence_capacity_bits": 264,
+    "sparse_single_capacity_bits": 54,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 14
+   },
+   "timing": {
+    "inner": 64,
+    "rounds": 5,
+    "us": {
+     "sparse/state": {
+      "median": 17.00625,
+      "samples": [
+       17.00625,
+       11.996875,
+       16.3359375,
+       17.378125,
+       17.03125
+      ]
+     },
+     "sparse/all": {
+      "median": 30.9625,
+      "samples": [
+       33.2046875,
+       21.5390625,
+       21.0546875,
+       30.9625,
+       31.7859375
+      ]
+     },
+     "warm_packed/state": {
+      "median": 13.8609375,
+      "samples": [
+       10.6,
+       9.6171875,
+       18.1765625,
+       13.8609375,
+       14.2609375
+      ]
+     },
+     "warm_packed/target": {
+      "median": 19.6,
+      "samples": [
+       14.521875,
+       14.746875,
+       19.6,
+       20.09375,
+       24.821875
+      ]
+     },
+     "sparse/target": {
+      "median": 20.8375,
+      "samples": [
+       15.259375,
+       15.659375,
+       20.8375,
+       22.3578125,
+       21.059375
+      ]
+     },
+     "warm_packed/all": {
+      "median": 32.790625,
+      "samples": [
+       28.615625,
+       29.709375,
+       32.790625,
+       39.5953125,
+       40.33125
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "shared",
+   "k": 6,
+   "layout_cold_ns": 44100,
+   "metrics": {
+    "sources": 8,
+    "atoms": 13,
+    "groundings": 18,
+    "attempts": 18,
+    "state_changes": 15,
+    "events": 13,
+    "target_s": 2,
+    "target_p": 0,
+    "all_s": 20,
+    "all_p": 0,
+    "final_s": 20,
+    "final_p": 0,
+    "peak_s": 20,
+    "peak_p": 0,
+    "single_memberships_emitted": 20,
+    "pair_memberships_emitted": 0,
+    "read_bound": 12,
+    "target_events": 1,
+    "packed_worlds": 37,
+    "packed_state_cells": 481,
+    "packed_incidence_capacity_bits": 592,
+    "sparse_single_capacity_bits": 104,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 20
+   },
+   "timing": {
+    "inner": 48,
+    "rounds": 5,
+    "us": {
+     "sparse/target": {
+      "median": 19.01458333333333,
+      "samples": [
+       27.927083333333332,
+       19.01458333333333,
+       18.76875,
+       18.520833333333332,
+       20.70625
+      ]
+     },
+     "warm_packed/all": {
+      "median": 42.11875,
+      "samples": [
+       62.28125,
+       41.84791666666666,
+       41.989583333333336,
+       42.31458333333334,
+       42.11875
+      ]
+     },
+     "sparse/state": {
+      "median": 15.64375,
+      "samples": [
+       23.58125,
+       23.160416666666666,
+       15.36875,
+       15.522916666666665,
+       15.64375
+      ]
+     },
+     "warm_packed/state": {
+      "median": 13.172916666666666,
+      "samples": [
+       20.160416666666666,
+       13.172916666666666,
+       13.277083333333334,
+       12.93125,
+       13.1625
+      ]
+     },
+     "warm_packed/target": {
+      "median": 18.695833333333333,
+      "samples": [
+       27.2,
+       23.7625,
+       18.695833333333333,
+       18.63958333333333,
+       18.3375
+      ]
+     },
+     "sparse/all": {
+      "median": 29.258333333333333,
+      "samples": [
+       41.77291666666667,
+       38.766666666666666,
+       28.9625,
+       27.727083333333333,
+       29.258333333333333
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "shared",
+   "k": 8,
+   "layout_cold_ns": 35200,
+   "metrics": {
+    "sources": 10,
+    "atoms": 17,
+    "groundings": 24,
+    "attempts": 24,
+    "state_changes": 19,
+    "events": 17,
+    "target_s": 2,
+    "target_p": 0,
+    "all_s": 26,
+    "all_p": 0,
+    "final_s": 26,
+    "final_p": 0,
+    "peak_s": 26,
+    "peak_p": 0,
+    "single_memberships_emitted": 26,
+    "pair_memberships_emitted": 0,
+    "read_bound": 16,
+    "target_events": 1,
+    "packed_worlds": 56,
+    "packed_state_cells": 952,
+    "packed_incidence_capacity_bits": 1120,
+    "sparse_single_capacity_bits": 170,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 26
+   },
+   "timing": {
+    "inner": 38,
+    "rounds": 5,
+    "us": {
+     "warm_packed/target": {
+      "median": 23.763157894736842,
+      "samples": [
+       23.128947368421052,
+       22.657894736842106,
+       23.763157894736842,
+       25.00263157894737,
+       24.126315789473683
+      ]
+     },
+     "warm_packed/all": {
+      "median": 57.64736842105263,
+      "samples": [
+       54.973684210526315,
+       55.334210526315786,
+       57.64736842105263,
+       58.75526315789474,
+       58.084210526315786
+      ]
+     },
+     "warm_packed/state": {
+      "median": 17.194736842105264,
+      "samples": [
+       16.707894736842107,
+       17.194736842105264,
+       17.428947368421053,
+       22.83157894736842,
+       16.9
+      ]
+     },
+     "sparse/state": {
+      "median": 20.913157894736845,
+      "samples": [
+       20.25,
+       21.171052631578945,
+       20.913157894736845,
+       20.805263157894736,
+       22.344736842105263
+      ]
+     },
+     "sparse/all": {
+      "median": 37.80526315789474,
+      "samples": [
+       41.69736842105263,
+       37.742105263157896,
+       37.276315789473685,
+       43.33684210526316,
+       37.80526315789474
+      ]
+     },
+     "sparse/target": {
+      "median": 24.610526315789475,
+      "samples": [
+       23.43421052631579,
+       24.33421052631579,
+       24.610526315789475,
+       25.44736842105263,
+       25.705263157894738
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "shared",
+   "k": 12,
+   "layout_cold_ns": 85000,
+   "metrics": {
+    "sources": 14,
+    "atoms": 25,
+    "groundings": 36,
+    "attempts": 36,
+    "state_changes": 27,
+    "events": 25,
+    "target_s": 2,
+    "target_p": 0,
+    "all_s": 38,
+    "all_p": 0,
+    "final_s": 38,
+    "final_p": 0,
+    "peak_s": 38,
+    "peak_p": 0,
+    "single_memberships_emitted": 38,
+    "pair_memberships_emitted": 0,
+    "read_bound": 24,
+    "target_events": 1,
+    "packed_worlds": 106,
+    "packed_state_cells": 2650,
+    "packed_incidence_capacity_bits": 2968,
+    "sparse_single_capacity_bits": 350,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 38
+   },
+   "timing": {
+    "inner": 27,
+    "rounds": 5,
+    "us": {
+     "sparse/all": {
+      "median": 55.833333333333336,
+      "samples": [
+       58.67407407407407,
+       57.544444444444444,
+       55.43333333333334,
+       55.833333333333336,
+       55.785185185185185
+      ]
+     },
+     "sparse/state": {
+      "median": 29.18888888888889,
+      "samples": [
+       27.05925925925926,
+       29.103703703703705,
+       29.18888888888889,
+       30.31851851851852,
+       29.25925925925926
+      ]
+     },
+     "warm_packed/all": {
+      "median": 85.35925925925926,
+      "samples": [
+       83.3074074074074,
+       95.24444444444444,
+       85.35925925925926,
+       88.82592592592593,
+       83.55925925925925
+      ]
+     },
+     "warm_packed/target": {
+      "median": 31.24814814814815,
+      "samples": [
+       30.24074074074074,
+       31.24814814814815,
+       31.04814814814815,
+       31.54074074074074,
+       33.53333333333334
+      ]
+     },
+     "warm_packed/state": {
+      "median": 25.003703703703703,
+      "samples": [
+       23.68888888888889,
+       24.31111111111111,
+       25.003703703703703,
+       26.0,
+       25.337037037037035
+      ]
+     },
+     "sparse/target": {
+      "median": 34.27037037037037,
+      "samples": [
+       34.27037037037037,
+       35.62592592592593,
+       34.60740740740741,
+       32.9,
+       33.84444444444445
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "shared",
+   "k": 16,
+   "layout_cold_ns": 118100,
+   "metrics": {
+    "sources": 18,
+    "atoms": 33,
+    "groundings": 48,
+    "attempts": 48,
+    "state_changes": 35,
+    "events": 33,
+    "target_s": 2,
+    "target_p": 0,
+    "all_s": 50,
+    "all_p": 0,
+    "final_s": 50,
+    "final_p": 0,
+    "peak_s": 50,
+    "peak_p": 0,
+    "single_memberships_emitted": 50,
+    "pair_memberships_emitted": 0,
+    "read_bound": 32,
+    "target_events": 1,
+    "packed_worlds": 172,
+    "packed_state_cells": 5676,
+    "packed_incidence_capacity_bits": 6192,
+    "sparse_single_capacity_bits": 594,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 50
+   },
+   "timing": {
+    "inner": 21,
+    "rounds": 5,
+    "us": {
+     "warm_packed/all": {
+      "median": 114.87619047619047,
+      "samples": [
+       119.85714285714286,
+       115.46190476190476,
+       104.33809523809524,
+       103.69047619047619,
+       114.87619047619047
+      ]
+     },
+     "warm_packed/state": {
+      "median": 33.17142857142857,
+      "samples": [
+       34.74285714285715,
+       33.17142857142857,
+       32.57142857142857,
+       30.847619047619045,
+       35.96190476190476
+      ]
+     },
+     "sparse/state": {
+      "median": 37.2,
+      "samples": [
+       38.86666666666667,
+       38.385714285714286,
+       33.957142857142856,
+       34.095238095238095,
+       37.2
+      ]
+     },
+     "sparse/all": {
+      "median": 70.26190476190476,
+      "samples": [
+       73.13333333333333,
+       73.59047619047618,
+       70.10952380952382,
+       64.0904761904762,
+       70.26190476190476
+      ]
+     },
+     "sparse/target": {
+      "median": 44.72857142857143,
+      "samples": [
+       44.72857142857143,
+       59.285714285714285,
+       38.3,
+       38.69523809523809,
+       44.99523809523809
+      ]
+     },
+     "warm_packed/target": {
+      "median": 42.023809523809526,
+      "samples": [
+       42.023809523809526,
+       41.338095238095235,
+       45.07142857142857,
+       36.9,
+       42.44285714285714
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "shared",
+   "k": 24,
+   "layout_cold_ns": 154000,
+   "metrics": {
+    "sources": 26,
+    "atoms": 49,
+    "groundings": 72,
+    "attempts": 72,
+    "state_changes": 51,
+    "events": 49,
+    "target_s": 2,
+    "target_p": 0,
+    "all_s": 74,
+    "all_p": 0,
+    "final_s": 74,
+    "final_p": 0,
+    "peak_s": 74,
+    "peak_p": 0,
+    "single_memberships_emitted": 74,
+    "pair_memberships_emitted": 0,
+    "read_bound": 48,
+    "target_events": 1,
+    "packed_worlds": 352,
+    "packed_state_cells": 17248,
+    "packed_incidence_capacity_bits": 18304,
+    "sparse_single_capacity_bits": 1274,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 74
+   },
+   "timing": {
+    "inner": 14,
+    "rounds": 5,
+    "us": {
+     "sparse/target": {
+      "median": 59.32142857142857,
+      "samples": [
+       62.15,
+       61.83571428571428,
+       59.32142857142857,
+       58.621428571428574,
+       58.01428571428572
+      ]
+     },
+     "warm_packed/target": {
+      "median": 58.25,
+      "samples": [
+       57.41428571428572,
+       57.721428571428575,
+       58.25,
+       58.32142857142857,
+       59.957142857142856
+      ]
+     },
+     "sparse/state": {
+      "median": 54.67142857142857,
+      "samples": [
+       55.47857142857143,
+       53.114285714285714,
+       54.67142857142857,
+       55.07142857142857,
+       53.714285714285715
+      ]
+     },
+     "sparse/all": {
+      "median": 103.94285714285715,
+      "samples": [
+       119.62857142857143,
+       103.94285714285715,
+       99.45714285714286,
+       101.52857142857144,
+       122.58571428571429
+      ]
+     },
+     "warm_packed/all": {
+      "median": 178.87142857142857,
+      "samples": [
+       185.40714285714287,
+       175.55,
+       189.06428571428572,
+       178.87142857142857,
+       175.89285714285714
+      ]
+     },
+     "warm_packed/state": {
+      "median": 48.65,
+      "samples": [
+       49.32857142857143,
+       48.25714285714285,
+       48.285714285714285,
+       52.40714285714286,
+       48.65
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "shared",
+   "k": 32,
+   "layout_cold_ns": 287800,
+   "metrics": {
+    "sources": 34,
+    "atoms": 65,
+    "groundings": 96,
+    "attempts": 96,
+    "state_changes": 67,
+    "events": 65,
+    "target_s": 2,
+    "target_p": 0,
+    "all_s": 98,
+    "all_p": 0,
+    "final_s": 98,
+    "final_p": 0,
+    "peak_s": 98,
+    "peak_p": 0,
+    "single_memberships_emitted": 98,
+    "pair_memberships_emitted": 0,
+    "read_bound": 64,
+    "target_events": 1,
+    "packed_worlds": 596,
+    "packed_state_cells": 38740,
+    "packed_incidence_capacity_bits": 40528,
+    "sparse_single_capacity_bits": 2210,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 98
+   },
+   "timing": {
+    "inner": 11,
+    "rounds": 5,
+    "us": {
+     "warm_packed/target": {
+      "median": 83.06363636363636,
+      "samples": [
+       83.06363636363636,
+       85.64545454545454,
+       73.4090909090909,
+       78.80909090909091,
+       91.42727272727272
+      ]
+     },
+     "sparse/state": {
+      "median": 76.48181818181817,
+      "samples": [
+       78.4,
+       76.48181818181817,
+       76.4090909090909,
+       81.28181818181818,
+       74.0909090909091
+      ]
+     },
+     "warm_packed/all": {
+      "median": 246.28181818181818,
+      "samples": [
+       246.28181818181818,
+       247.8090909090909,
+       211.10909090909092,
+       246.24545454545455,
+       266.9090909090909
+      ]
+     },
+     "sparse/target": {
+      "median": 88.43636363636364,
+      "samples": [
+       82.83636363636363,
+       89.45454545454545,
+       88.43636363636364,
+       89.22727272727272,
+       84.00909090909092
+      ]
+     },
+     "sparse/all": {
+      "median": 146.73636363636365,
+      "samples": [
+       145.98181818181817,
+       147.98181818181817,
+       137.37272727272727,
+       153.42727272727274,
+       146.73636363636365
+      ]
+     },
+     "warm_packed/state": {
+      "median": 69.27272727272728,
+      "samples": [
+       74.5,
+       70.7,
+       68.77272727272728,
+       67.50909090909092,
+       69.27272727272728
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "shared",
+   "k": 48,
+   "layout_cold_ns": 615000,
+   "metrics": {
+    "sources": 50,
+    "atoms": 97,
+    "groundings": 144,
+    "attempts": 144,
+    "state_changes": 99,
+    "events": 97,
+    "target_s": 2,
+    "target_p": 0,
+    "all_s": 146,
+    "all_p": 0,
+    "final_s": 146,
+    "final_p": 0,
+    "peak_s": 146,
+    "peak_p": 0,
+    "single_memberships_emitted": 146,
+    "pair_memberships_emitted": 0,
+    "read_bound": 96,
+    "target_events": 1,
+    "packed_worlds": 1276,
+    "packed_state_cells": 123772,
+    "packed_incidence_capacity_bits": 127600,
+    "sparse_single_capacity_bits": 4850,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 146
+   },
+   "timing": {
+    "inner": 7,
+    "rounds": 5,
+    "us": {
+     "warm_packed/all": {
+      "median": 362.9,
+      "samples": [
+       383.4428571428572,
+       362.9,
+       398.7857142857143,
+       345.51428571428573,
+       350.92857142857144
+      ]
+     },
+     "sparse/state": {
+      "median": 103.58571428571429,
+      "samples": [
+       106.24285714285715,
+       103.58571428571429,
+       96.97142857142856,
+       101.58571428571429,
+       108.35714285714286
+      ]
+     },
+     "warm_packed/state": {
+      "median": 99.7,
+      "samples": [
+       95.12857142857143,
+       115.47142857142856,
+       95.04285714285714,
+       100.22857142857143,
+       99.7
+      ]
+     },
+     "sparse/target": {
+      "median": 111.37142857142857,
+      "samples": [
+       118.4857142857143,
+       121.57142857142857,
+       110.87142857142857,
+       111.37142857142857,
+       110.21428571428571
+      ]
+     },
+     "warm_packed/target": {
+      "median": 118.81428571428572,
+      "samples": [
+       121.0142857142857,
+       118.81428571428572,
+       111.24285714285715,
+       107.47142857142856,
+       195.37142857142857
+      ]
+     },
+     "sparse/all": {
+      "median": 203.5285714285714,
+      "samples": [
+       211.44285714285712,
+       203.5285714285714,
+       203.24285714285713,
+       209.74285714285713,
+       191.7
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "shared",
+   "k": 64,
+   "layout_cold_ns": 1216400,
+   "metrics": {
+    "sources": 66,
+    "atoms": 129,
+    "groundings": 192,
+    "attempts": 192,
+    "state_changes": 131,
+    "events": 129,
+    "target_s": 2,
+    "target_p": 0,
+    "all_s": 194,
+    "all_p": 0,
+    "final_s": 194,
+    "final_p": 0,
+    "peak_s": 194,
+    "peak_p": 0,
+    "single_memberships_emitted": 194,
+    "pair_memberships_emitted": 0,
+    "read_bound": 128,
+    "target_events": 1,
+    "packed_worlds": 2212,
+    "packed_state_cells": 285348,
+    "packed_incidence_capacity_bits": 291984,
+    "sparse_single_capacity_bits": 8514,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 194
+   },
+   "timing": {
+    "inner": 5,
+    "rounds": 5,
+    "us": {
+     "warm_packed/state": {
+      "median": 130.36,
+      "samples": [
+       140.16,
+       129.48,
+       131.56,
+       130.36,
+       122.1
+      ]
+     },
+     "warm_packed/all": {
+      "median": 490.08,
+      "samples": [
+       490.08,
+       510.78,
+       571.86,
+       483.16,
+       474.26
+      ]
+     },
+     "sparse/state": {
+      "median": 128.52,
+      "samples": [
+       137.28,
+       128.52,
+       127.1,
+       134.48,
+       124.52
+      ]
+     },
+     "sparse/target": {
+      "median": 150.96,
+      "samples": [
+       160.12,
+       141.8,
+       150.96,
+       160.96,
+       137.58
+      ]
+     },
+     "sparse/all": {
+      "median": 264.98,
+      "samples": [
+       269.88,
+       264.98,
+       254.82,
+       281.14,
+       255.94
+      ]
+     },
+     "warm_packed/target": {
+      "median": 145.06,
+      "samples": [
+       159.22,
+       145.06,
+       145.22,
+       140.42,
+       143.46
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "shared",
+   "k": 96,
+   "layout_cold_ns": 3263000,
+   "metrics": {
+    "sources": 98,
+    "atoms": 193,
+    "groundings": 288,
+    "attempts": 288,
+    "state_changes": 195,
+    "events": 193,
+    "target_s": 2,
+    "target_p": 0,
+    "all_s": 290,
+    "all_p": 0,
+    "final_s": 290,
+    "final_p": 0,
+    "peak_s": 290,
+    "peak_p": 0,
+    "single_memberships_emitted": 290,
+    "pair_memberships_emitted": 0,
+    "read_bound": 192,
+    "target_events": 1,
+    "packed_worlds": 4852,
+    "packed_state_cells": 936436,
+    "packed_incidence_capacity_bits": 950992,
+    "sparse_single_capacity_bits": 18914,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 290
+   },
+   "timing": {
+    "inner": 3,
+    "rounds": 5,
+    "us": {
+     "sparse/all": {
+      "median": 380.93333333333334,
+      "samples": [
+       393.1666666666667,
+       376.3333333333333,
+       373.8,
+       402.43333333333334,
+       380.93333333333334
+      ]
+     },
+     "sparse/state": {
+      "median": 188.56666666666666,
+      "samples": [
+       212.16666666666666,
+       234.93333333333334,
+       187.2,
+       188.56666666666666,
+       186.86666666666665
+      ]
+     },
+     "sparse/target": {
+      "median": 211.36666666666665,
+      "samples": [
+       213.36666666666665,
+       221.13333333333335,
+       207.8,
+       211.36666666666665,
+       210.33333333333334
+      ]
+     },
+     "warm_packed/all": {
+      "median": 998.9333333333334,
+      "samples": [
+       1244.1,
+       998.9333333333334,
+       987.2666666666667,
+       950.9666666666666,
+       1061.7333333333333
+      ]
+     },
+     "warm_packed/target": {
+      "median": 277.3333333333333,
+      "samples": [
+       289.7333333333333,
+       277.3333333333333,
+       365.43333333333334,
+       271.5333333333333,
+       275.9666666666667
+      ]
+     },
+     "warm_packed/state": {
+      "median": 252.96666666666667,
+      "samples": [
+       266.5333333333333,
+       251.8,
+       252.96666666666667,
+       254.33333333333334,
+       251.63333333333335
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "shared",
+   "k": 128,
+   "layout_cold_ns": 6364200,
+   "metrics": {
+    "sources": 130,
+    "atoms": 257,
+    "groundings": 384,
+    "attempts": 384,
+    "state_changes": 259,
+    "events": 257,
+    "target_s": 2,
+    "target_p": 0,
+    "all_s": 386,
+    "all_p": 0,
+    "final_s": 386,
+    "final_p": 0,
+    "peak_s": 386,
+    "peak_p": 0,
+    "single_memberships_emitted": 386,
+    "pair_memberships_emitted": 0,
+    "read_bound": 256,
+    "target_events": 1,
+    "packed_worlds": 8516,
+    "packed_state_cells": 2188612,
+    "packed_incidence_capacity_bits": 2214160,
+    "sparse_single_capacity_bits": 33410,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 386
+   },
+   "timing": {
+    "inner": 2,
+    "rounds": 5,
+    "us": {
+     "warm_packed/state": {
+      "median": 427.45,
+      "samples": [
+       448.8,
+       570.0,
+       403.7,
+       427.45,
+       416.1
+      ]
+     },
+     "warm_packed/all": {
+      "median": 1899.8,
+      "samples": [
+       1676.25,
+       1658.95,
+       1899.8,
+       1929.25,
+       6423.9
+      ]
+     },
+     "sparse/target": {
+      "median": 315.4,
+      "samples": [
+       314.0,
+       367.1,
+       347.4,
+       315.4,
+       303.7
+      ]
+     },
+     "sparse/all": {
+      "median": 544.15,
+      "samples": [
+       713.1,
+       525.05,
+       529.35,
+       747.7,
+       544.15
+      ]
+     },
+     "warm_packed/target": {
+      "median": 470.65,
+      "samples": [
+       457.7,
+       470.65,
+       453.65,
+       1175.45,
+       483.6
+      ]
+     },
+     "sparse/state": {
+      "median": 285.7,
+      "samples": [
+       267.05,
+       318.25,
+       273.3,
+       291.1,
+       285.7
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "shared",
+   "k": 192,
+   "layout_cold_ns": 23974800,
+   "metrics": {
+    "sources": 194,
+    "atoms": 385,
+    "groundings": 576,
+    "attempts": 576,
+    "state_changes": 387,
+    "events": 385,
+    "target_s": 2,
+    "target_p": 0,
+    "all_s": 578,
+    "all_p": 0,
+    "final_s": 578,
+    "final_p": 0,
+    "peak_s": 578,
+    "peak_p": 0,
+    "single_memberships_emitted": 578,
+    "pair_memberships_emitted": 0,
+    "read_bound": 384,
+    "target_events": 1,
+    "packed_worlds": 18916,
+    "packed_state_cells": 7282660,
+    "packed_incidence_capacity_bits": 7339408,
+    "sparse_single_capacity_bits": 74690,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 578
+   },
+   "timing": {
+    "inner": 1,
+    "rounds": 5,
+    "us": {
+     "warm_packed/state": {
+      "median": 879.5,
+      "samples": [
+       882.8,
+       817.6,
+       879.5,
+       859.1,
+       931.6
+      ]
+     },
+     "warm_packed/target": {
+      "median": 1005.4,
+      "samples": [
+       1185.9,
+       1011.8,
+       1005.4,
+       903.2,
+       989.4
+      ]
+     },
+     "sparse/all": {
+      "median": 903.0,
+      "samples": [
+       938.6,
+       874.2,
+       908.8,
+       903.0,
+       800.5
+      ]
+     },
+     "sparse/target": {
+      "median": 495.9,
+      "samples": [
+       2447.3,
+       470.1,
+       495.9,
+       467.7,
+       552.1
+      ]
+     },
+     "warm_packed/all": {
+      "median": 3762.4,
+      "samples": [
+       3762.4,
+       3769.3,
+       3619.2,
+       3424.0,
+       4059.4
+      ]
+     },
+     "sparse/state": {
+      "median": 429.4,
+      "samples": [
+       505.5,
+       429.4,
+       573.4,
+       413.3,
+       412.2
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "shared",
+   "k": 256,
+   "layout_cold_ns": 44443300,
+   "metrics": {
+    "sources": 258,
+    "atoms": 513,
+    "groundings": 768,
+    "attempts": 768,
+    "state_changes": 515,
+    "events": 513,
+    "target_s": 2,
+    "target_p": 0,
+    "all_s": 770,
+    "all_p": 0,
+    "final_s": 770,
+    "final_p": 0,
+    "peak_s": 770,
+    "peak_p": 0,
+    "single_memberships_emitted": 770,
+    "pair_memberships_emitted": 0,
+    "read_bound": 512,
+    "target_events": 1,
+    "packed_worlds": 33412,
+    "packed_state_cells": 17140356,
+    "packed_incidence_capacity_bits": 17240592,
+    "sparse_single_capacity_bits": 132354,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 770
+   },
+   "timing": {
+    "inner": 1,
+    "rounds": 5,
+    "us": {
+     "warm_packed/state": {
+      "median": 2593.9,
+      "samples": [
+       2593.9,
+       2398.5,
+       3119.1,
+       3753.9,
+       1628.3
+      ]
+     },
+     "warm_packed/target": {
+      "median": 2770.9,
+      "samples": [
+       4297.0,
+       2023.4,
+       2770.9,
+       6342.9,
+       1917.6
+      ]
+     },
+     "sparse/state": {
+      "median": 549.5,
+      "samples": [
+       574.8,
+       589.7,
+       547.5,
+       516.2,
+       549.5
+      ]
+     },
+     "sparse/target": {
+      "median": 654.8,
+      "samples": [
+       534.1,
+       654.8,
+       1213.6,
+       747.5,
+       559.0
+      ]
+     },
+     "sparse/all": {
+      "median": 1131.8,
+      "samples": [
+       1053.2,
+       1131.8,
+       1096.1,
+       1575.2,
+       1227.8
+      ]
+     },
+     "warm_packed/all": {
+      "median": 8180.5,
+      "samples": [
+       6528.9,
+       8180.5,
+       10890.5,
+       8184.1,
+       7009.3
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "shared",
+   "k": 384,
+   "layout_cold_ns": 163432600,
+   "metrics": {
+    "sources": 386,
+    "atoms": 769,
+    "groundings": 1152,
+    "attempts": 1152,
+    "state_changes": 771,
+    "events": 769,
+    "target_s": 2,
+    "target_p": 0,
+    "all_s": 1154,
+    "all_p": 0,
+    "final_s": 1154,
+    "final_p": 0,
+    "peak_s": 1154,
+    "peak_p": 0,
+    "single_memberships_emitted": 1154,
+    "pair_memberships_emitted": 0,
+    "read_bound": 768,
+    "target_events": 1,
+    "packed_worlds": 74692,
+    "packed_state_cells": 57438148,
+    "packed_incidence_capacity_bits": 57662224,
+    "sparse_single_capacity_bits": 296834,
+    "sparse_pair_occurrence_capacity_bits": 0,
+    "sparse_peak_independent_maxima_not_joint": 1154
+   },
+   "timing": {
+    "inner": 1,
+    "rounds": 5,
+    "us": {
+     "warm_packed/state": {
+      "median": 7604.2,
+      "samples": [
+       9238.0,
+       8336.7,
+       7604.2,
+       6392.3,
+       6706.4
+      ]
+     },
+     "warm_packed/all": {
+      "median": 19674.7,
+      "samples": [
+       20988.1,
+       20384.7,
+       19674.7,
+       19105.0,
+       19624.3
+      ]
+     },
+     "sparse/target": {
+      "median": 1071.9,
+      "samples": [
+       1081.3,
+       1043.5,
+       1140.3,
+       1071.9,
+       1020.9
+      ]
+     },
+     "sparse/state": {
+      "median": 859.0,
+      "samples": [
+       809.0,
+       859.0,
+       917.7,
+       893.2,
+       812.9
+      ]
+     },
+     "sparse/all": {
+      "median": 1925.3,
+      "samples": [
+       2143.4,
+       1754.5,
+       1728.3,
+       4117.5,
+       1925.3
+      ]
+     },
+     "warm_packed/target": {
+      "median": 8611.6,
+      "samples": [
+       9151.2,
+       9146.3,
+       8611.6,
+       7399.7,
+       7555.2
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "tail",
+   "k": 2,
+   "layout_cold_ns": 26800,
+   "metrics": {
+    "sources": 5,
+    "atoms": 4,
+    "groundings": 5,
+    "attempts": 5,
+    "state_changes": 5,
+    "events": 5,
+    "target_s": 1,
+    "target_p": 4,
+    "all_s": 5,
+    "all_p": 8,
+    "final_s": 3,
+    "final_p": 8,
+    "peak_s": 4,
+    "peak_p": 8,
+    "single_memberships_emitted": 5,
+    "pair_memberships_emitted": 8,
+    "read_bound": 3,
+    "target_events": 1,
+    "packed_worlds": 16,
+    "packed_state_cells": 64,
+    "packed_incidence_capacity_bits": 160,
+    "sparse_single_capacity_bits": 20,
+    "sparse_pair_occurrence_capacity_bits": 40,
+    "sparse_peak_independent_maxima_not_joint": 12
+   },
+   "timing": {
+    "inner": 76,
+    "rounds": 5,
+    "us": {
+     "warm_packed/target": {
+      "median": 11.811842105263159,
+      "samples": [
+       12.096052631578946,
+       11.727631578947369,
+       11.817105263157895,
+       11.811842105263159,
+       11.62763157894737
+      ]
+     },
+     "warm_packed/all": {
+      "median": 20.896052631578947,
+      "samples": [
+       20.84736842105263,
+       21.59078947368421,
+       20.896052631578947,
+       21.521052631578947,
+       20.32763157894737
+      ]
+     },
+     "sparse/state": {
+      "median": 8.589473684210526,
+      "samples": [
+       8.764473684210527,
+       10.35,
+       8.418421052631578,
+       8.468421052631578,
+       8.589473684210526
+      ]
+     },
+     "sparse/all": {
+      "median": 14.543421052631578,
+      "samples": [
+       14.952631578947368,
+       14.70921052631579,
+       14.536842105263158,
+       14.53421052631579,
+       14.543421052631578
+      ]
+     },
+     "sparse/target": {
+      "median": 11.432894736842105,
+      "samples": [
+       11.432894736842105,
+       11.868421052631579,
+       11.51842105263158,
+       11.24736842105263,
+       11.35
+      ]
+     },
+     "warm_packed/state": {
+      "median": 6.272368421052632,
+      "samples": [
+       6.344736842105263,
+       6.272368421052632,
+       5.864473684210527,
+       6.035526315789474,
+       10.307894736842105
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "tail",
+   "k": 3,
+   "layout_cold_ns": 27200,
+   "metrics": {
+    "sources": 7,
+    "atoms": 6,
+    "groundings": 7,
+    "attempts": 7,
+    "state_changes": 7,
+    "events": 7,
+    "target_s": 1,
+    "target_p": 9,
+    "all_s": 10,
+    "all_p": 18,
+    "final_s": 7,
+    "final_p": 18,
+    "peak_s": 9,
+    "peak_p": 18,
+    "single_memberships_emitted": 10,
+    "pair_memberships_emitted": 18,
+    "read_bound": 5,
+    "target_events": 1,
+    "packed_worlds": 29,
+    "packed_state_cells": 174,
+    "packed_incidence_capacity_bits": 406,
+    "sparse_single_capacity_bits": 42,
+    "sparse_pair_occurrence_capacity_bits": 126,
+    "sparse_peak_independent_maxima_not_joint": 27
+   },
+   "timing": {
+    "inner": 54,
+    "rounds": 5,
+    "us": {
+     "warm_packed/all": {
+      "median": 30.505555555555556,
+      "samples": [
+       30.505555555555556,
+       30.22222222222222,
+       30.079629629629633,
+       32.43518518518518,
+       30.835185185185185
+      ]
+     },
+     "warm_packed/state": {
+      "median": 7.537037037037037,
+      "samples": [
+       7.537037037037037,
+       7.3462962962962965,
+       7.698148148148148,
+       7.6,
+       7.387037037037038
+      ]
+     },
+     "sparse/state": {
+      "median": 11.455555555555554,
+      "samples": [
+       11.455555555555554,
+       18.151851851851852,
+       11.420370370370371,
+       11.607407407407408,
+       11.342592592592593
+      ]
+     },
+     "sparse/all": {
+      "median": 21.40740740740741,
+      "samples": [
+       21.374074074074073,
+       21.335185185185185,
+       21.70185185185185,
+       23.82037037037037,
+       21.40740740740741
+      ]
+     },
+     "warm_packed/target": {
+      "median": 15.327777777777778,
+      "samples": [
+       15.407407407407407,
+       15.305555555555555,
+       15.327777777777778,
+       21.598148148148148,
+       15.025925925925925
+      ]
+     },
+     "sparse/target": {
+      "median": 15.459259259259259,
+      "samples": [
+       15.587037037037037,
+       15.103703703703705,
+       15.459259259259259,
+       15.15,
+       15.535185185185185
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "tail",
+   "k": 4,
+   "layout_cold_ns": 35700,
+   "metrics": {
+    "sources": 10,
+    "atoms": 9,
+    "groundings": 10,
+    "attempts": 10,
+    "state_changes": 10,
+    "events": 10,
+    "target_s": 2,
+    "target_p": 16,
+    "all_s": 19,
+    "all_p": 48,
+    "final_s": 15,
+    "final_p": 48,
+    "peak_s": 16,
+    "peak_p": 48,
+    "single_memberships_emitted": 19,
+    "pair_memberships_emitted": 48,
+    "read_bound": 8,
+    "target_events": 1,
+    "packed_worlds": 56,
+    "packed_state_cells": 504,
+    "packed_incidence_capacity_bits": 1120,
+    "sparse_single_capacity_bits": 90,
+    "sparse_pair_occurrence_capacity_bits": 480,
+    "sparse_peak_independent_maxima_not_joint": 64
+   },
+   "timing": {
+    "inner": 38,
+    "rounds": 5,
+    "us": {
+     "warm_packed/target": {
+      "median": 22.08421052631579,
+      "samples": [
+       22.613157894736844,
+       21.986842105263158,
+       22.08421052631579,
+       22.271052631578947,
+       21.76842105263158
+      ]
+     },
+     "sparse/target": {
+      "median": 23.61842105263158,
+      "samples": [
+       24.305263157894736,
+       24.98157894736842,
+       23.53684210526316,
+       23.61842105263158,
+       23.38421052631579
+      ]
+     },
+     "warm_packed/state": {
+      "median": 9.723684210526315,
+      "samples": [
+       9.723684210526315,
+       9.921052631578947,
+       9.597368421052632,
+       9.707894736842105,
+       9.786842105263158
+      ]
+     },
+     "sparse/all": {
+      "median": 38.73947368421052,
+      "samples": [
+       38.73947368421052,
+       36.53684210526316,
+       38.902631578947364,
+       46.915789473684214,
+       35.876315789473686
+      ]
+     },
+     "warm_packed/all": {
+      "median": 56.16842105263158,
+      "samples": [
+       60.68421052631579,
+       58.3,
+       55.86315789473684,
+       56.16842105263158,
+       54.857894736842105
+      ]
+     },
+     "sparse/state": {
+      "median": 18.15263157894737,
+      "samples": [
+       19.33157894736842,
+       18.15263157894737,
+       18.71578947368421,
+       18.00526315789474,
+       17.73157894736842
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "tail",
+   "k": 6,
+   "layout_cold_ns": 71100,
+   "metrics": {
+    "sources": 15,
+    "atoms": 14,
+    "groundings": 15,
+    "attempts": 15,
+    "state_changes": 15,
+    "events": 15,
+    "target_s": 3,
+    "target_p": 36,
+    "all_s": 42,
+    "all_p": 144,
+    "final_s": 36,
+    "final_p": 144,
+    "peak_s": 36,
+    "peak_p": 144,
+    "single_memberships_emitted": 42,
+    "pair_memberships_emitted": 144,
+    "read_bound": 13,
+    "target_events": 1,
+    "packed_worlds": 121,
+    "packed_state_cells": 1694,
+    "packed_incidence_capacity_bits": 3630,
+    "sparse_single_capacity_bits": 210,
+    "sparse_pair_occurrence_capacity_bits": 2160,
+    "sparse_peak_independent_maxima_not_joint": 180
+   },
+   "timing": {
+    "inner": 25,
+    "rounds": 5,
+    "us": {
+     "warm_packed/all": {
+      "median": 119.628,
+      "samples": [
+       118.552,
+       136.504,
+       119.628,
+       121.952,
+       116.76
+      ]
+     },
+     "warm_packed/target": {
+      "median": 36.776,
+      "samples": [
+       34.62,
+       38.392,
+       36.776,
+       39.06,
+       36.004
+      ]
+     },
+     "sparse/state": {
+      "median": 34.648,
+      "samples": [
+       34.648,
+       35.276,
+       33.512,
+       35.136,
+       33.848
+      ]
+     },
+     "sparse/all": {
+      "median": 76.828,
+      "samples": [
+       76.828,
+       80.372,
+       75.988,
+       79.82,
+       75.648
+      ]
+     },
+     "warm_packed/state": {
+      "median": 14.028,
+      "samples": [
+       14.168,
+       14.368,
+       13.936,
+       13.82,
+       14.028
+      ]
+     },
+     "sparse/target": {
+      "median": 45.972,
+      "samples": [
+       45.62,
+       45.972,
+       43.772,
+       52.44,
+       47.284
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "tail",
+   "k": 8,
+   "layout_cold_ns": 104000,
+   "metrics": {
+    "sources": 20,
+    "atoms": 19,
+    "groundings": 20,
+    "attempts": 20,
+    "state_changes": 20,
+    "events": 20,
+    "target_s": 4,
+    "target_p": 64,
+    "all_s": 74,
+    "all_p": 320,
+    "final_s": 66,
+    "final_p": 320,
+    "peak_s": 66,
+    "peak_p": 320,
+    "single_memberships_emitted": 74,
+    "pair_memberships_emitted": 320,
+    "read_bound": 18,
+    "target_events": 1,
+    "packed_worlds": 211,
+    "packed_state_cells": 4009,
+    "packed_incidence_capacity_bits": 8440,
+    "sparse_single_capacity_bits": 380,
+    "sparse_pair_occurrence_capacity_bits": 6400,
+    "sparse_peak_independent_maxima_not_joint": 386
+   },
+   "timing": {
+    "inner": 19,
+    "rounds": 5,
+    "us": {
+     "sparse/all": {
+      "median": 136.86315789473684,
+      "samples": [
+       136.86315789473684,
+       130.87894736842105,
+       138.5842105263158,
+       130.81578947368422,
+       138.61052631578946
+      ]
+     },
+     "warm_packed/all": {
+      "median": 214.2263157894737,
+      "samples": [
+       217.8736842105263,
+       224.97894736842105,
+       214.2263157894737,
+       213.47894736842105,
+       208.36315789473684
+      ]
+     },
+     "sparse/state": {
+      "median": 58.7,
+      "samples": [
+       59.43684210526316,
+       61.4,
+       58.11052631578947,
+       58.53157894736842,
+       58.7
+      ]
+     },
+     "sparse/target": {
+      "median": 72.89473684210526,
+      "samples": [
+       76.00526315789473,
+       72.89473684210526,
+       71.83684210526316,
+       72.30526315789473,
+       80.63157894736842
+      ]
+     },
+     "warm_packed/state": {
+      "median": 18.542105263157893,
+      "samples": [
+       18.56842105263158,
+       18.705263157894738,
+       17.81578947368421,
+       17.94736842105263,
+       18.542105263157893
+      ]
+     },
+     "warm_packed/target": {
+      "median": 51.13157894736842,
+      "samples": [
+       51.13157894736842,
+       51.01052631578948,
+       51.10526315789474,
+       52.71052631578947,
+       58.247368421052634
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "tail",
+   "k": 12,
+   "layout_cold_ns": 195000,
+   "metrics": {
+    "sources": 30,
+    "atoms": 29,
+    "groundings": 30,
+    "attempts": 30,
+    "state_changes": 30,
+    "events": 30,
+    "target_s": 6,
+    "target_p": 144,
+    "all_s": 165,
+    "all_p": 1008,
+    "final_s": 153,
+    "final_p": 1008,
+    "peak_s": 153,
+    "peak_p": 1008,
+    "single_memberships_emitted": 165,
+    "pair_memberships_emitted": 1008,
+    "read_bound": 28,
+    "target_events": 1,
+    "packed_worlds": 466,
+    "packed_state_cells": 13514,
+    "packed_incidence_capacity_bits": 27960,
+    "sparse_single_capacity_bits": 870,
+    "sparse_pair_occurrence_capacity_bits": 30240,
+    "sparse_peak_independent_maxima_not_joint": 1161
+   },
+   "timing": {
+    "inner": 12,
+    "rounds": 5,
+    "us": {
+     "sparse/target": {
+      "median": 175.74166666666665,
+      "samples": [
+       177.54166666666666,
+       175.74166666666665,
+       223.64166666666665,
+       174.69166666666666,
+       171.74166666666665
+      ]
+     },
+     "warm_packed/all": {
+      "median": 592.2833333333334,
+      "samples": [
+       575.025,
+       602.2416666666667,
+       603.1916666666666,
+       592.2833333333334,
+       589.8416666666666
+      ]
+     },
+     "sparse/state": {
+      "median": 149.25833333333335,
+      "samples": [
+       153.95,
+       148.8,
+       152.8,
+       149.25833333333335,
+       146.19166666666666
+      ]
+     },
+     "warm_packed/target": {
+      "median": 100.70833333333333,
+      "samples": [
+       97.05,
+       104.2,
+       100.70833333333333,
+       102.79166666666667,
+       96.09166666666667
+      ]
+     },
+     "sparse/all": {
+      "median": 351.325,
+      "samples": [
+       377.1,
+       342.5416666666667,
+       351.325,
+       384.0333333333333,
+       346.0833333333333
+      ]
+     },
+     "warm_packed/state": {
+      "median": 26.60833333333333,
+      "samples": [
+       27.866666666666667,
+       25.64166666666667,
+       26.308333333333334,
+       26.60833333333333,
+       31.55
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "tail",
+   "k": 16,
+   "layout_cold_ns": 396700,
+   "metrics": {
+    "sources": 40,
+    "atoms": 39,
+    "groundings": 40,
+    "attempts": 40,
+    "state_changes": 40,
+    "events": 40,
+    "target_s": 8,
+    "target_p": 256,
+    "all_s": 292,
+    "all_p": 2304,
+    "final_s": 276,
+    "final_p": 2304,
+    "peak_s": 276,
+    "peak_p": 2304,
+    "single_memberships_emitted": 292,
+    "pair_memberships_emitted": 2304,
+    "read_bound": 38,
+    "target_events": 1,
+    "packed_worlds": 821,
+    "packed_state_cells": 32019,
+    "packed_incidence_capacity_bits": 65680,
+    "sparse_single_capacity_bits": 1560,
+    "sparse_pair_occurrence_capacity_bits": 92160,
+    "sparse_peak_independent_maxima_not_joint": 2580
+   },
+   "timing": {
+    "inner": 9,
+    "rounds": 5,
+    "us": {
+     "warm_packed/state": {
+      "median": 36.766666666666666,
+      "samples": [
+       36.52222222222222,
+       35.97777777777778,
+       38.61111111111111,
+       38.5,
+       36.766666666666666
+      ]
+     },
+     "warm_packed/all": {
+      "median": 1466.6333333333332,
+      "samples": [
+       1433.5777777777778,
+       1466.6333333333332,
+       1470.1333333333332,
+       1466.2444444444445,
+       1527.2333333333333
+      ]
+     },
+     "sparse/state": {
+      "median": 398.67777777777775,
+      "samples": [
+       429.65555555555557,
+       396.67777777777775,
+       450.6333333333333,
+       398.67777777777775,
+       394.4
+      ]
+     },
+     "sparse/target": {
+      "median": 468.0444444444444,
+      "samples": [
+       467.5888888888889,
+       468.0444444444444,
+       476.27777777777777,
+       475.2666666666667,
+       466.3333333333333
+      ]
+     },
+     "sparse/all": {
+      "median": 977.5,
+      "samples": [
+       947.7555555555555,
+       1359.911111111111,
+       930.9777777777778,
+       977.5,
+       1021.9555555555555
+      ]
+     },
+     "warm_packed/target": {
+      "median": 184.25555555555556,
+      "samples": [
+       237.92222222222222,
+       183.28888888888886,
+       184.25555555555556,
+       177.48888888888888,
+       185.31111111111113
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "tail",
+   "k": 24,
+   "layout_cold_ns": 997400,
+   "metrics": {
+    "sources": 60,
+    "atoms": 59,
+    "groundings": 60,
+    "attempts": 60,
+    "state_changes": 60,
+    "events": 60,
+    "target_s": 12,
+    "target_p": 576,
+    "all_s": 654,
+    "all_p": 7488,
+    "final_s": 630,
+    "final_p": 7488,
+    "peak_s": 630,
+    "peak_p": 7488,
+    "single_memberships_emitted": 654,
+    "pair_memberships_emitted": 7488,
+    "read_bound": 58,
+    "target_events": 1,
+    "packed_worlds": 1831,
+    "packed_state_cells": 108029,
+    "packed_incidence_capacity_bits": 219720,
+    "sparse_single_capacity_bits": 3540,
+    "sparse_pair_occurrence_capacity_bits": 449280,
+    "sparse_peak_independent_maxima_not_joint": 8118
+   },
+   "timing": {
+    "inner": 1,
+    "rounds": 5,
+    "us": {
+     "sparse/state": {
+      "median": 1479.8,
+      "samples": [
+       1674.5,
+       1568.2,
+       1362.9,
+       1307.2,
+       1479.8
+      ]
+     },
+     "sparse/target": {
+      "median": 1583.6,
+      "samples": [
+       1515.3,
+       1691.6,
+       1583.6,
+       1419.7,
+       2037.6
+      ]
+     },
+     "sparse/all": {
+      "median": 3975.0,
+      "samples": [
+       3648.3,
+       4006.6,
+       4458.0,
+       3975.0,
+       3806.3
+      ]
+     },
+     "warm_packed/state": {
+      "median": 70.5,
+      "samples": [
+       70.5,
+       94.4,
+       61.1,
+       59.8,
+       85.3
+      ]
+     },
+     "warm_packed/all": {
+      "median": 6379.5,
+      "samples": [
+       5865.1,
+       6670.5,
+       6428.1,
+       6379.5,
+       5721.6
+      ]
+     },
+     "warm_packed/target": {
+      "median": 477.1,
+      "samples": [
+       477.1,
+       499.4,
+       491.7,
+       418.2,
+       476.7
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "tail",
+   "k": 32,
+   "layout_cold_ns": 1501600,
+   "metrics": {
+    "sources": 80,
+    "atoms": 79,
+    "groundings": 80,
+    "attempts": 80,
+    "state_changes": 80,
+    "events": 80,
+    "target_s": 16,
+    "target_p": 1024,
+    "all_s": 1160,
+    "all_p": 17408,
+    "final_s": 1128,
+    "final_p": 17408,
+    "peak_s": 1128,
+    "peak_p": 17408,
+    "single_memberships_emitted": 1160,
+    "pair_memberships_emitted": 17408,
+    "read_bound": 78,
+    "target_events": 1,
+    "packed_worlds": 3241,
+    "packed_state_cells": 256039,
+    "packed_incidence_capacity_bits": 518560,
+    "sparse_single_capacity_bits": 6320,
+    "sparse_pair_occurrence_capacity_bits": 1392640,
+    "sparse_peak_independent_maxima_not_joint": 18536
+   },
+   "timing": {
+    "inner": 1,
+    "rounds": 5,
+    "us": {
+     "warm_packed/target": {
+      "median": 1070.6,
+      "samples": [
+       1070.6,
+       1178.4,
+       1004.9,
+       1109.5,
+       1062.6
+      ]
+     },
+     "warm_packed/all": {
+      "median": 17310.2,
+      "samples": [
+       17488.3,
+       17020.4,
+       16857.2,
+       17650.6,
+       17310.2
+      ]
+     },
+     "sparse/state": {
+      "median": 3941.6,
+      "samples": [
+       3926.3,
+       3897.5,
+       4099.2,
+       3941.6,
+       3962.6
+      ]
+     },
+     "sparse/all": {
+      "median": 11355.0,
+      "samples": [
+       11173.8,
+       11355.0,
+       11125.5,
+       11847.0,
+       30752.6
+      ]
+     },
+     "warm_packed/state": {
+      "median": 127.1,
+      "samples": [
+       125.7,
+       130.7,
+       127.1,
+       88.9,
+       134.8
+      ]
+     },
+     "sparse/target": {
+      "median": 4364.3,
+      "samples": [
+       4220.7,
+       4152.5,
+       4379.9,
+       4364.3,
+       5114.9
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "tail",
+   "k": 48,
+   "layout_cold_ns": 5135000,
+   "metrics": {
+    "sources": 120,
+    "atoms": 119,
+    "groundings": 120,
+    "attempts": 120,
+    "state_changes": 120,
+    "events": 120,
+    "target_s": 24,
+    "target_p": 2304,
+    "all_s": 2604,
+    "all_p": 57600,
+    "final_s": 2556,
+    "final_p": 57600,
+    "peak_s": 2556,
+    "peak_p": 57600,
+    "single_memberships_emitted": 2604,
+    "pair_memberships_emitted": 57600,
+    "read_bound": 118,
+    "target_events": 1,
+    "packed_worlds": 7261,
+    "packed_state_cells": 864059,
+    "packed_incidence_capacity_bits": 1742640,
+    "sparse_single_capacity_bits": 14280,
+    "sparse_pair_occurrence_capacity_bits": 6912000,
+    "sparse_peak_independent_maxima_not_joint": 60156
+   },
+   "timing": {
+    "inner": 1,
+    "rounds": 5,
+    "us": {
+     "sparse/target": {
+      "median": 15454.7,
+      "samples": [
+       14445.7,
+       15454.7,
+       32244.2,
+       17658.7,
+       14986.4
+      ]
+     },
+     "sparse/all": {
+      "median": 37413.7,
+      "samples": [
+       43620.6,
+       37413.7,
+       36292.2,
+       36003.4,
+       39560.8
+      ]
+     },
+     "sparse/state": {
+      "median": 15341.0,
+      "samples": [
+       31423.7,
+       21862.1,
+       13873.5,
+       15341.0,
+       14600.0
+      ]
+     },
+     "warm_packed/state": {
+      "median": 218.5,
+      "samples": [
+       218.5,
+       250.7,
+       181.3,
+       150.0,
+       226.5
+      ]
+     },
+     "warm_packed/target": {
+      "median": 3322.0,
+      "samples": [
+       3207.8,
+       3322.0,
+       3365.9,
+       3260.0,
+       3467.7
+      ]
+     },
+     "warm_packed/all": {
+      "median": 93623.0,
+      "samples": [
+       91496.1,
+       93623.0,
+       101836.5,
+       89019.4,
+       96849.9
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "tail",
+   "k": 64,
+   "layout_cold_ns": 10651900,
+   "metrics": {
+    "sources": 160,
+    "atoms": 159,
+    "groundings": 160,
+    "attempts": 160,
+    "state_changes": 160,
+    "events": 160,
+    "target_s": 32,
+    "target_p": 4096,
+    "all_s": 4624,
+    "all_p": 135168,
+    "final_s": 4560,
+    "final_p": 135168,
+    "peak_s": 4560,
+    "peak_p": 135168,
+    "single_memberships_emitted": 4624,
+    "pair_memberships_emitted": 135168,
+    "read_bound": 158,
+    "target_events": 1,
+    "packed_worlds": 12881,
+    "packed_state_cells": 2048079,
+    "packed_incidence_capacity_bits": 4121920,
+    "sparse_single_capacity_bits": 25440,
+    "sparse_pair_occurrence_capacity_bits": 21626880,
+    "sparse_peak_independent_maxima_not_joint": 139728
+   },
+   "timing": {
+    "inner": 1,
+    "rounds": 3,
+    "us": {
+     "warm_packed/state": {
+      "median": 308.9,
+      "samples": [
+       308.1,
+       314.5,
+       308.9
+      ]
+     },
+     "sparse/state": {
+      "median": 41832.2,
+      "samples": [
+       41832.2,
+       40424.4,
+       51116.2
+      ]
+     },
+     "sparse/target": {
+      "median": 39711.6,
+      "samples": [
+       52049.5,
+       39656.8,
+       39711.6
+      ]
+     },
+     "warm_packed/all": {
+      "median": 265815.7,
+      "samples": [
+       265815.7,
+       264384.7,
+       267700.3
+      ]
+     },
+     "sparse/all": {
+      "median": 101885.6,
+      "samples": [
+       102926.3,
+       98686.7,
+       101885.6
+      ]
+     },
+     "warm_packed/target": {
+      "median": 7584.3,
+      "samples": [
+       8205.6,
+       7584.3,
+       7221.4
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "rescue",
+   "k": 2,
+   "layout_cold_ns": 31000,
+   "metrics": {
+    "sources": 6,
+    "atoms": 4,
+    "groundings": 6,
+    "attempts": 7,
+    "state_changes": 7,
+    "events": 7,
+    "target_s": 1,
+    "target_p": 4,
+    "all_s": 5,
+    "all_p": 8,
+    "final_s": 3,
+    "final_p": 0,
+    "peak_s": 4,
+    "peak_p": 8,
+    "single_memberships_emitted": 6,
+    "pair_memberships_emitted": 8,
+    "read_bound": 4,
+    "target_events": 2,
+    "packed_worlds": 22,
+    "packed_state_cells": 88,
+    "packed_incidence_capacity_bits": 264,
+    "sparse_single_capacity_bits": 24,
+    "sparse_pair_occurrence_capacity_bits": 48,
+    "sparse_peak_independent_maxima_not_joint": 12
+   },
+   "timing": {
+    "inner": 64,
+    "rounds": 5,
+    "us": {
+     "sparse/all": {
+      "median": 21.0484375,
+      "samples": [
+       22.303125,
+       20.9265625,
+       21.0484375,
+       20.990625,
+       21.7078125
+      ]
+     },
+     "sparse/target": {
+      "median": 16.765625,
+      "samples": [
+       16.753125,
+       16.765625,
+       16.6890625,
+       17.0703125,
+       16.90625
+      ]
+     },
+     "warm_packed/target": {
+      "median": 15.390625,
+      "samples": [
+       15.84375,
+       15.48125,
+       15.390625,
+       15.1078125,
+       15.3875
+      ]
+     },
+     "sparse/state": {
+      "median": 11.809375,
+      "samples": [
+       11.7671875,
+       11.903125,
+       11.809375,
+       11.915625,
+       11.4578125
+      ]
+     },
+     "warm_packed/state": {
+      "median": 6.903125,
+      "samples": [
+       6.903125,
+       6.8515625,
+       6.925,
+       6.815625,
+       6.9828125
+      ]
+     },
+     "warm_packed/all": {
+      "median": 26.7390625,
+      "samples": [
+       25.021875,
+       26.7390625,
+       27.3421875,
+       25.678125,
+       30.690625
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "rescue",
+   "k": 3,
+   "layout_cold_ns": 26500,
+   "metrics": {
+    "sources": 8,
+    "atoms": 6,
+    "groundings": 8,
+    "attempts": 9,
+    "state_changes": 9,
+    "events": 9,
+    "target_s": 1,
+    "target_p": 9,
+    "all_s": 10,
+    "all_p": 18,
+    "final_s": 7,
+    "final_p": 0,
+    "peak_s": 9,
+    "peak_p": 18,
+    "single_memberships_emitted": 11,
+    "pair_memberships_emitted": 18,
+    "read_bound": 6,
+    "target_events": 2,
+    "packed_worlds": 37,
+    "packed_state_cells": 222,
+    "packed_incidence_capacity_bits": 592,
+    "sparse_single_capacity_bits": 48,
+    "sparse_pair_occurrence_capacity_bits": 144,
+    "sparse_peak_independent_maxima_not_joint": 27
+   },
+   "timing": {
+    "inner": 48,
+    "rounds": 5,
+    "us": {
+     "sparse/target": {
+      "median": 23.39166666666667,
+      "samples": [
+       22.6,
+       23.504166666666666,
+       21.504166666666666,
+       24.508333333333333,
+       23.39166666666667
+      ]
+     },
+     "warm_packed/all": {
+      "median": 38.3875,
+      "samples": [
+       37.947916666666664,
+       47.65208333333334,
+       38.3875,
+       38.208333333333336,
+       38.84583333333334
+      ]
+     },
+     "sparse/all": {
+      "median": 30.2625,
+      "samples": [
+       29.60833333333333,
+       30.2625,
+       28.7,
+       75.5,
+       30.79583333333333
+      ]
+     },
+     "sparse/state": {
+      "median": 15.8125,
+      "samples": [
+       16.98125,
+       15.8125,
+       15.320833333333335,
+       15.464583333333334,
+       21.760416666666668
+      ]
+     },
+     "warm_packed/target": {
+      "median": 20.52916666666667,
+      "samples": [
+       20.152083333333334,
+       20.52916666666667,
+       20.745833333333334,
+       20.91875,
+       19.85
+      ]
+     },
+     "warm_packed/state": {
+      "median": 8.633333333333335,
+      "samples": [
+       8.541666666666666,
+       8.633333333333335,
+       10.252083333333333,
+       8.65,
+       8.402083333333334
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "rescue",
+   "k": 4,
+   "layout_cold_ns": 61200,
+   "metrics": {
+    "sources": 11,
+    "atoms": 9,
+    "groundings": 11,
+    "attempts": 13,
+    "state_changes": 13,
+    "events": 13,
+    "target_s": 2,
+    "target_p": 16,
+    "all_s": 19,
+    "all_p": 48,
+    "final_s": 15,
+    "final_p": 0,
+    "peak_s": 16,
+    "peak_p": 48,
+    "single_memberships_emitted": 22,
+    "pair_memberships_emitted": 48,
+    "read_bound": 10,
+    "target_events": 2,
+    "packed_worlds": 67,
+    "packed_state_cells": 603,
+    "packed_incidence_capacity_bits": 1474,
+    "sparse_single_capacity_bits": 99,
+    "sparse_pair_occurrence_capacity_bits": 528,
+    "sparse_peak_independent_maxima_not_joint": 64
+   },
+   "timing": {
+    "inner": 34,
+    "rounds": 5,
+    "us": {
+     "warm_packed/target": {
+      "median": 29.902941176470588,
+      "samples": [
+       30.93529411764706,
+       29.902941176470588,
+       29.991176470588233,
+       29.13235294117647,
+       28.208823529411767
+      ]
+     },
+     "sparse/state": {
+      "median": 25.85,
+      "samples": [
+       30.41176470588235,
+       25.11470588235294,
+       26.144117647058824,
+       25.808823529411764,
+       25.85
+      ]
+     },
+     "warm_packed/all": {
+      "median": 71.6735294117647,
+      "samples": [
+       74.15294117647059,
+       70.3294117647059,
+       71.6735294117647,
+       82.90294117647059,
+       68.65
+      ]
+     },
+     "sparse/all": {
+      "median": 53.37647058823529,
+      "samples": [
+       60.185294117647054,
+       53.06764705882353,
+       53.86764705882353,
+       51.82941176470588,
+       53.37647058823529
+      ]
+     },
+     "sparse/target": {
+      "median": 35.464705882352945,
+      "samples": [
+       34.747058823529414,
+       39.73823529411765,
+       35.464705882352945,
+       37.1,
+       34.47941176470588
+      ]
+     },
+     "warm_packed/state": {
+      "median": 11.411764705882353,
+      "samples": [
+       11.56764705882353,
+       11.411764705882353,
+       12.076470588235294,
+       11.352941176470587,
+       11.358823529411763
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "rescue",
+   "k": 6,
+   "layout_cold_ns": 70000,
+   "metrics": {
+    "sources": 16,
+    "atoms": 14,
+    "groundings": 16,
+    "attempts": 19,
+    "state_changes": 19,
+    "events": 19,
+    "target_s": 3,
+    "target_p": 36,
+    "all_s": 42,
+    "all_p": 144,
+    "final_s": 36,
+    "final_p": 0,
+    "peak_s": 36,
+    "peak_p": 144,
+    "single_memberships_emitted": 48,
+    "pair_memberships_emitted": 144,
+    "read_bound": 16,
+    "target_events": 2,
+    "packed_worlds": 137,
+    "packed_state_cells": 1918,
+    "packed_incidence_capacity_bits": 4384,
+    "sparse_single_capacity_bits": 224,
+    "sparse_pair_occurrence_capacity_bits": 2304,
+    "sparse_peak_independent_maxima_not_joint": 180
+   },
+   "timing": {
+    "inner": 24,
+    "rounds": 5,
+    "us": {
+     "warm_packed/all": {
+      "median": 148.87916666666666,
+      "samples": [
+       153.9125,
+       149.4375,
+       144.6,
+       147.65416666666667,
+       148.87916666666666
+      ]
+     },
+     "warm_packed/state": {
+      "median": 16.441666666666666,
+      "samples": [
+       15.758333333333335,
+       17.0625,
+       16.441666666666666,
+       25.379166666666666,
+       16.233333333333334
+      ]
+     },
+     "sparse/state": {
+      "median": 50.266666666666666,
+      "samples": [
+       49.416666666666664,
+       58.25,
+       48.80833333333334,
+       169.03333333333333,
+       50.266666666666666
+      ]
+     },
+     "sparse/target": {
+      "median": 64.69166666666666,
+      "samples": [
+       63.25833333333333,
+       63.22083333333334,
+       67.55416666666667,
+       64.69166666666666,
+       69.34583333333333
+      ]
+     },
+     "sparse/all": {
+      "median": 112.34166666666667,
+      "samples": [
+       107.00416666666668,
+       106.65416666666667,
+       112.34166666666667,
+       113.4,
+       118.07916666666667
+      ]
+     },
+     "warm_packed/target": {
+      "median": 45.858333333333334,
+      "samples": [
+       45.854166666666664,
+       45.858333333333334,
+       49.21666666666666,
+       48.6375,
+       44.87083333333334
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "rescue",
+   "k": 8,
+   "layout_cold_ns": 107000,
+   "metrics": {
+    "sources": 21,
+    "atoms": 19,
+    "groundings": 21,
+    "attempts": 25,
+    "state_changes": 25,
+    "events": 25,
+    "target_s": 4,
+    "target_p": 64,
+    "all_s": 74,
+    "all_p": 320,
+    "final_s": 66,
+    "final_p": 0,
+    "peak_s": 66,
+    "peak_p": 320,
+    "single_memberships_emitted": 84,
+    "pair_memberships_emitted": 320,
+    "read_bound": 22,
+    "target_events": 2,
+    "packed_worlds": 232,
+    "packed_state_cells": 4408,
+    "packed_incidence_capacity_bits": 9744,
+    "sparse_single_capacity_bits": 399,
+    "sparse_pair_occurrence_capacity_bits": 6720,
+    "sparse_peak_independent_maxima_not_joint": 386
+   },
+   "timing": {
+    "inner": 18,
+    "rounds": 5,
+    "us": {
+     "warm_packed/target": {
+      "median": 67.05555555555556,
+      "samples": [
+       76.56666666666668,
+       67.05555555555556,
+       66.84444444444443,
+       66.63333333333333,
+       70.65555555555557
+      ]
+     },
+     "sparse/target": {
+      "median": 106.78333333333333,
+      "samples": [
+       115.00555555555556,
+       105.9,
+       106.78333333333333,
+       104.94444444444444,
+       108.35
+      ]
+     },
+     "warm_packed/all": {
+      "median": 268.13888888888886,
+      "samples": [
+       265.34444444444443,
+       261.76666666666665,
+       272.80555555555554,
+       268.13888888888886,
+       292.7888888888889
+      ]
+     },
+     "sparse/all": {
+      "median": 201.76111111111112,
+      "samples": [
+       201.76111111111112,
+       202.95555555555555,
+       212.3722222222222,
+       192.32222222222222,
+       201.34444444444443
+      ]
+     },
+     "warm_packed/state": {
+      "median": 21.977777777777778,
+      "samples": [
+       24.116666666666667,
+       23.183333333333334,
+       21.93888888888889,
+       21.977777777777778,
+       20.63888888888889
+      ]
+     },
+     "sparse/state": {
+      "median": 89.42777777777778,
+      "samples": [
+       85.36666666666667,
+       94.27222222222223,
+       97.8111111111111,
+       89.42777777777778,
+       85.08888888888889
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "rescue",
+   "k": 12,
+   "layout_cold_ns": 217800,
+   "metrics": {
+    "sources": 31,
+    "atoms": 29,
+    "groundings": 31,
+    "attempts": 37,
+    "state_changes": 37,
+    "events": 37,
+    "target_s": 6,
+    "target_p": 144,
+    "all_s": 165,
+    "all_p": 1008,
+    "final_s": 153,
+    "final_p": 0,
+    "peak_s": 153,
+    "peak_p": 1008,
+    "single_memberships_emitted": 186,
+    "pair_memberships_emitted": 1008,
+    "read_bound": 34,
+    "target_events": 2,
+    "packed_worlds": 497,
+    "packed_state_cells": 14413,
+    "packed_incidence_capacity_bits": 30814,
+    "sparse_single_capacity_bits": 899,
+    "sparse_pair_occurrence_capacity_bits": 31248,
+    "sparse_peak_independent_maxima_not_joint": 1161
+   },
+   "timing": {
+    "inner": 12,
+    "rounds": 5,
+    "us": {
+     "sparse/state": {
+      "median": 226.525,
+      "samples": [
+       216.25833333333335,
+       228.475,
+       226.525,
+       219.36666666666665,
+       545.9583333333334
+      ]
+     },
+     "sparse/all": {
+      "median": 569.6166666666667,
+      "samples": [
+       892.4416666666666,
+       583.8833333333333,
+       550.8416666666666,
+       533.275,
+       569.6166666666667
+      ]
+     },
+     "sparse/target": {
+      "median": 265.275,
+      "samples": [
+       269.0083333333333,
+       282.3416666666667,
+       265.275,
+       261.14166666666665,
+       261.125
+      ]
+     },
+     "warm_packed/target": {
+      "median": 134.36666666666665,
+      "samples": [
+       137.39166666666665,
+       134.36666666666665,
+       126.1,
+       156.31666666666666,
+       131.25833333333335
+      ]
+     },
+     "warm_packed/state": {
+      "median": 33.125,
+      "samples": [
+       44.416666666666664,
+       33.125,
+       33.50833333333333,
+       31.133333333333333,
+       31.425
+      ]
+     },
+     "warm_packed/all": {
+      "median": 762.05,
+      "samples": [
+       784.8833333333333,
+       745.3166666666666,
+       761.7833333333334,
+       785.2166666666666,
+       762.05
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "rescue",
+   "k": 16,
+   "layout_cold_ns": 377300,
+   "metrics": {
+    "sources": 41,
+    "atoms": 39,
+    "groundings": 41,
+    "attempts": 49,
+    "state_changes": 49,
+    "events": 49,
+    "target_s": 8,
+    "target_p": 256,
+    "all_s": 292,
+    "all_p": 2304,
+    "final_s": 276,
+    "final_p": 0,
+    "peak_s": 276,
+    "peak_p": 2304,
+    "single_memberships_emitted": 328,
+    "pair_memberships_emitted": 2304,
+    "read_bound": 46,
+    "target_events": 2,
+    "packed_worlds": 862,
+    "packed_state_cells": 33618,
+    "packed_incidence_capacity_bits": 70684,
+    "sparse_single_capacity_bits": 1599,
+    "sparse_pair_occurrence_capacity_bits": 94464,
+    "sparse_peak_independent_maxima_not_joint": 2580
+   },
+   "timing": {
+    "inner": 9,
+    "rounds": 5,
+    "us": {
+     "warm_packed/all": {
+      "median": 1845.5444444444445,
+      "samples": [
+       1844.7555555555555,
+       4000.2,
+       1845.5444444444445,
+       1871.9333333333332,
+       1789.4444444444446
+      ]
+     },
+     "sparse/state": {
+      "median": 614.6111111111111,
+      "samples": [
+       621.7,
+       586.9222222222222,
+       636.8111111111111,
+       602.0666666666666,
+       614.6111111111111
+      ]
+     },
+     "sparse/all": {
+      "median": 1485.9666666666667,
+      "samples": [
+       1476.011111111111,
+       1493.988888888889,
+       1475.9666666666667,
+       1500.7,
+       1485.9666666666667
+      ]
+     },
+     "warm_packed/target": {
+      "median": 235.4777777777778,
+      "samples": [
+       274.6333333333333,
+       228.72222222222223,
+       235.4777777777778,
+       519.0111111111112,
+       219.68888888888887
+      ]
+     },
+     "warm_packed/state": {
+      "median": 43.24444444444445,
+      "samples": [
+       42.81111111111111,
+       43.34444444444445,
+       43.24444444444445,
+       43.11111111111111,
+       43.74444444444445
+      ]
+     },
+     "sparse/target": {
+      "median": 716.4222222222222,
+      "samples": [
+       707.2444444444445,
+       699.0222222222222,
+       716.4222222222222,
+       4184.788888888889,
+       758.7111111111111
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "rescue",
+   "k": 24,
+   "layout_cold_ns": 1778100,
+   "metrics": {
+    "sources": 61,
+    "atoms": 59,
+    "groundings": 61,
+    "attempts": 73,
+    "state_changes": 73,
+    "events": 73,
+    "target_s": 12,
+    "target_p": 576,
+    "all_s": 654,
+    "all_p": 7488,
+    "final_s": 630,
+    "final_p": 0,
+    "peak_s": 630,
+    "peak_p": 7488,
+    "single_memberships_emitted": 732,
+    "pair_memberships_emitted": 7488,
+    "read_bound": 70,
+    "target_events": 2,
+    "packed_worlds": 1892,
+    "packed_state_cells": 111628,
+    "packed_incidence_capacity_bits": 230824,
+    "sparse_single_capacity_bits": 3599,
+    "sparse_pair_occurrence_capacity_bits": 456768,
+    "sparse_peak_independent_maxima_not_joint": 8118
+   },
+   "timing": {
+    "inner": 1,
+    "rounds": 5,
+    "us": {
+     "sparse/all": {
+      "median": 5667.7,
+      "samples": [
+       5403.2,
+       5441.7,
+       5907.0,
+       5667.7,
+       6169.6
+      ]
+     },
+     "sparse/target": {
+      "median": 2328.1,
+      "samples": [
+       2089.3,
+       2518.5,
+       2448.7,
+       2125.7,
+       2328.1
+      ]
+     },
+     "warm_packed/state": {
+      "median": 82.4,
+      "samples": [
+       79.4,
+       82.4,
+       64.4,
+       83.6,
+       86.0
+      ]
+     },
+     "sparse/state": {
+      "median": 2090.4,
+      "samples": [
+       1852.0,
+       2090.4,
+       2131.4,
+       2163.6,
+       1932.2
+      ]
+     },
+     "warm_packed/target": {
+      "median": 615.3,
+      "samples": [
+       690.5,
+       588.8,
+       708.2,
+       615.3,
+       569.8
+      ]
+     },
+     "warm_packed/all": {
+      "median": 7310.1,
+      "samples": [
+       7196.6,
+       7006.6,
+       7730.1,
+       7363.0,
+       7310.1
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "rescue",
+   "k": 32,
+   "layout_cold_ns": 1798100,
+   "metrics": {
+    "sources": 81,
+    "atoms": 79,
+    "groundings": 81,
+    "attempts": 97,
+    "state_changes": 97,
+    "events": 97,
+    "target_s": 16,
+    "target_p": 1024,
+    "all_s": 1160,
+    "all_p": 17408,
+    "final_s": 1128,
+    "final_p": 0,
+    "peak_s": 1128,
+    "peak_p": 17408,
+    "single_memberships_emitted": 1296,
+    "pair_memberships_emitted": 17408,
+    "read_bound": 94,
+    "target_events": 2,
+    "packed_worlds": 3322,
+    "packed_state_cells": 262438,
+    "packed_incidence_capacity_bits": 538164,
+    "sparse_single_capacity_bits": 6399,
+    "sparse_pair_occurrence_capacity_bits": 1410048,
+    "sparse_peak_independent_maxima_not_joint": 18536
+   },
+   "timing": {
+    "inner": 1,
+    "rounds": 5,
+    "us": {
+     "warm_packed/all": {
+      "median": 22045.5,
+      "samples": [
+       22045.5,
+       23260.2,
+       19849.4,
+       22346.3,
+       21094.3
+      ]
+     },
+     "warm_packed/target": {
+      "median": 1172.8,
+      "samples": [
+       1320.4,
+       1122.9,
+       1172.8,
+       1150.6,
+       1204.1
+      ]
+     },
+     "sparse/state": {
+      "median": 5329.3,
+      "samples": [
+       5349.1,
+       5215.8,
+       5329.3,
+       4942.8,
+       5592.1
+      ]
+     },
+     "warm_packed/state": {
+      "median": 140.4,
+      "samples": [
+       114.7,
+       140.4,
+       141.9,
+       119.0,
+       140.4
+      ]
+     },
+     "sparse/target": {
+      "median": 6006.7,
+      "samples": [
+       6006.7,
+       5604.1,
+       5763.4,
+       24005.7,
+       7651.2
+      ]
+     },
+     "sparse/all": {
+      "median": 15714.5,
+      "samples": [
+       15585.9,
+       15714.5,
+       16555.8,
+       20281.3,
+       15143.8
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "rescue",
+   "k": 48,
+   "layout_cold_ns": 5666000,
+   "metrics": {
+    "sources": 121,
+    "atoms": 119,
+    "groundings": 121,
+    "attempts": 145,
+    "state_changes": 145,
+    "events": 145,
+    "target_s": 24,
+    "target_p": 2304,
+    "all_s": 2604,
+    "all_p": 57600,
+    "final_s": 2556,
+    "final_p": 0,
+    "peak_s": 2556,
+    "peak_p": 57600,
+    "single_memberships_emitted": 2904,
+    "pair_memberships_emitted": 57600,
+    "read_bound": 142,
+    "target_events": 2,
+    "packed_worlds": 7382,
+    "packed_state_cells": 878458,
+    "packed_incidence_capacity_bits": 1786444,
+    "sparse_single_capacity_bits": 14399,
+    "sparse_pair_occurrence_capacity_bits": 6969600,
+    "sparse_peak_independent_maxima_not_joint": 60156
+   },
+   "timing": {
+    "inner": 1,
+    "rounds": 5,
+    "us": {
+     "sparse/all": {
+      "median": 57767.4,
+      "samples": [
+       54496.6,
+       56061.3,
+       63135.1,
+       69471.2,
+       57767.4
+      ]
+     },
+     "sparse/target": {
+      "median": 19679.8,
+      "samples": [
+       19849.1,
+       19679.8,
+       23020.0,
+       19535.1,
+       19355.8
+      ]
+     },
+     "warm_packed/all": {
+      "median": 98362.1,
+      "samples": [
+       91540.4,
+       98297.7,
+       102066.6,
+       98362.1,
+       103656.0
+      ]
+     },
+     "warm_packed/target": {
+      "median": 3694.1,
+      "samples": [
+       3647.0,
+       4297.4,
+       3646.8,
+       3773.7,
+       3694.1
+      ]
+     },
+     "warm_packed/state": {
+      "median": 235.5,
+      "samples": [
+       193.6,
+       235.5,
+       213.0,
+       253.3,
+       278.5
+      ]
+     },
+     "sparse/state": {
+      "median": 18210.3,
+      "samples": [
+       17584.0,
+       18557.8,
+       18196.0,
+       18814.6,
+       18210.3
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  },
+  {
+   "kind": "rescue",
+   "k": 64,
+   "layout_cold_ns": 11510600,
+   "metrics": {
+    "sources": 161,
+    "atoms": 159,
+    "groundings": 161,
+    "attempts": 193,
+    "state_changes": 193,
+    "events": 193,
+    "target_s": 32,
+    "target_p": 4096,
+    "all_s": 4624,
+    "all_p": 135168,
+    "final_s": 4560,
+    "final_p": 0,
+    "peak_s": 4560,
+    "peak_p": 135168,
+    "single_memberships_emitted": 5152,
+    "pair_memberships_emitted": 135168,
+    "read_bound": 190,
+    "target_events": 2,
+    "packed_worlds": 13042,
+    "packed_state_cells": 2073678,
+    "packed_incidence_capacity_bits": 4199524,
+    "sparse_single_capacity_bits": 25599,
+    "sparse_pair_occurrence_capacity_bits": 21762048,
+    "sparse_peak_independent_maxima_not_joint": 139728
+   },
+   "timing": {
+    "inner": 1,
+    "rounds": 3,
+    "us": {
+     "sparse/all": {
+      "median": 168897.3,
+      "samples": [
+       168897.3,
+       173645.1,
+       136935.4
+      ]
+     },
+     "warm_packed/target": {
+      "median": 8862.4,
+      "samples": [
+       9209.0,
+       8630.1,
+       8862.4
+      ]
+     },
+     "sparse/state": {
+      "median": 48970.0,
+      "samples": [
+       53693.6,
+       48970.0,
+       48148.2
+      ]
+     },
+     "warm_packed/all": {
+      "median": 293341.1,
+      "samples": [
+       293341.1,
+       302528.1,
+       286984.1
+      ]
+     },
+     "sparse/target": {
+      "median": 54514.4,
+      "samples": [
+       67241.1,
+       54514.4,
+       51941.3
+      ]
+     },
+     "warm_packed/state": {
+      "median": 360.7,
+      "samples": [
+       360.7,
+       369.9,
+       325.2
+      ]
+     }
+    }
+   },
+   "peak_so_far": 92057600
+  }
+ ],
+ "rss_fresh": [
+  {
+   "kind": "facts",
+   "k": 512,
+   "alg": "sparse",
+   "mode": "state",
+   "base": {
+    "rss": 25452544,
+    "peak": 25452544,
+    "private": 15474688
+   },
+   "warm": {
+    "rss": 25456640,
+    "peak": 25456640,
+    "private": 15474688
+   },
+   "end": {
+    "rss": 25460736,
+    "peak": 25460736,
+    "private": 15474688
+   },
+   "setup_ns": 500,
+   "call_ns": 402300,
+   "affinity": [
+    19
+   ],
+   "logical_len": 512,
+   "sampled_peak": 25354240,
+   "min_system_available": 1865715712
+  },
+  {
+   "kind": "facts",
+   "k": 512,
+   "alg": "sparse",
+   "mode": "target",
+   "base": {
+    "rss": 25264128,
+    "peak": 25264128,
+    "private": 15093760
+   },
+   "warm": {
+    "rss": 25268224,
+    "peak": 25268224,
+    "private": 15093760
+   },
+   "end": {
+    "rss": 25272320,
+    "peak": 25272320,
+    "private": 15093760
+   },
+   "setup_ns": 600,
+   "call_ns": 465500,
+   "affinity": [
+    19
+   ],
+   "logical_len": 512,
+   "sampled_peak": 24850432,
+   "min_system_available": 1875562496
+  },
+  {
+   "kind": "facts",
+   "k": 512,
+   "alg": "sparse",
+   "mode": "all",
+   "base": {
+    "rss": 25280512,
+    "peak": 25280512,
+    "private": 15310848
+   },
+   "warm": {
+    "rss": 25284608,
+    "peak": 25284608,
+    "private": 15310848
+   },
+   "end": {
+    "rss": 25505792,
+    "peak": 25505792,
+    "private": 15310848
+   },
+   "setup_ns": 700,
+   "call_ns": 1283800,
+   "affinity": [
+    19
+   ],
+   "logical_len": 512,
+   "sampled_peak": 24215552,
+   "min_system_available": 1889464320
+  },
+  {
+   "kind": "facts",
+   "k": 512,
+   "alg": "warm_packed",
+   "mode": "state",
+   "base": {
+    "rss": 25169920,
+    "peak": 25169920,
+    "private": 15093760
+   },
+   "warm": {
+    "rss": 85676032,
+    "peak": 85676032,
+    "private": 75685888
+   },
+   "end": {
+    "rss": 94715904,
+    "peak": 94715904,
+    "private": 85729280
+   },
+   "setup_ns": 523234800,
+   "call_ns": 8086600,
+   "affinity": [
+    19
+   ],
+   "logical_len": 512,
+   "sampled_peak": 85405696,
+   "min_system_available": 1838043136
+  },
+  {
+   "kind": "facts",
+   "k": 512,
+   "alg": "warm_packed",
+   "mode": "target",
+   "base": {
+    "rss": 25231360,
+    "peak": 25231360,
+    "private": 15142912
+   },
+   "warm": {
+    "rss": 83021824,
+    "peak": 83021824,
+    "private": 72916992
+   },
+   "end": {
+    "rss": 82460672,
+    "peak": 91615232,
+    "private": 73310208
+   },
+   "setup_ns": 509334000,
+   "call_ns": 28117700,
+   "affinity": [
+    19
+   ],
+   "logical_len": 512,
+   "sampled_peak": 83062784,
+   "min_system_available": 1868537856
+  },
+  {
+   "kind": "facts",
+   "k": 512,
+   "alg": "warm_packed",
+   "mode": "all",
+   "base": {
+    "rss": 25186304,
+    "peak": 25264128,
+    "private": 15339520
+   },
+   "warm": {
+    "rss": 82829312,
+    "peak": 82829312,
+    "private": 72720384
+   },
+   "end": {
+    "rss": 83210240,
+    "peak": 92213248,
+    "private": 73629696
+   },
+   "setup_ns": 563992800,
+   "call_ns": 18927400,
+   "affinity": [
+    19
+   ],
+   "logical_len": 512,
+   "sampled_peak": 83210240,
+   "min_system_available": 1867313152
+  },
+  {
+   "kind": "twin",
+   "k": 160,
+   "alg": "sparse",
+   "mode": "state",
+   "base": {
+    "rss": 24915968,
+    "peak": 24915968,
+    "private": 14991360
+   },
+   "warm": {
+    "rss": 24920064,
+    "peak": 24920064,
+    "private": 14991360
+   },
+   "end": {
+    "rss": 27275264,
+    "peak": 29376512,
+    "private": 16605184
+   },
+   "setup_ns": 700,
+   "call_ns": 20096900,
+   "affinity": [
+    19
+   ],
+   "logical_len": 319,
+   "sampled_peak": 29376512,
+   "min_system_available": 1921744896
+  },
+  {
+   "kind": "twin",
+   "k": 160,
+   "alg": "sparse",
+   "mode": "target",
+   "base": {
+    "rss": 25411584,
+    "peak": 25432064,
+    "private": 15593472
+   },
+   "warm": {
+    "rss": 25415680,
+    "peak": 25432064,
+    "private": 15593472
+   },
+   "end": {
+    "rss": 30707712,
+    "peak": 33480704,
+    "private": 21118976
+   },
+   "setup_ns": 600,
+   "call_ns": 42472800,
+   "affinity": [
+    19
+   ],
+   "logical_len": 319,
+   "sampled_peak": 30257152,
+   "min_system_available": 1927483392
+  },
+  {
+   "kind": "twin",
+   "k": 160,
+   "alg": "sparse",
+   "mode": "all",
+   "base": {
+    "rss": 25337856,
+    "peak": 25337856,
+    "private": 15441920
+   },
+   "warm": {
+    "rss": 25341952,
+    "peak": 25341952,
+    "private": 15441920
+   },
+   "end": {
+    "rss": 33861632,
+    "peak": 34914304,
+    "private": 23879680
+   },
+   "setup_ns": 1100,
+   "call_ns": 71164200,
+   "affinity": [
+    19
+   ],
+   "logical_len": 319,
+   "sampled_peak": 28987392,
+   "min_system_available": 1913425920
+  },
+  {
+   "kind": "twin",
+   "k": 160,
+   "alg": "warm_packed",
+   "mode": "state",
+   "base": {
+    "rss": 25141248,
+    "peak": 25210880,
+    "private": 15290368
+   },
+   "warm": {
+    "rss": 42311680,
+    "peak": 42311680,
+    "private": 32333824
+   },
+   "end": {
+    "rss": 44658688,
+    "peak": 44658688,
+    "private": 34807808
+   },
+   "setup_ns": 123352700,
+   "call_ns": 3598600,
+   "affinity": [
+    19
+   ],
+   "logical_len": 319,
+   "sampled_peak": 43921408,
+   "min_system_available": 1868312576
+  },
+  {
+   "kind": "twin",
+   "k": 160,
+   "alg": "warm_packed",
+   "mode": "target",
+   "base": {
+    "rss": 25264128,
+    "peak": 25264128,
+    "private": 15212544
+   },
+   "warm": {
+    "rss": 42729472,
+    "peak": 42729472,
+    "private": 32710656
+   },
+   "end": {
+    "rss": 47030272,
+    "peak": 50184192,
+    "private": 36986880
+   },
+   "setup_ns": 107017200,
+   "call_ns": 157481300,
+   "affinity": [
+    19
+   ],
+   "logical_len": 319,
+   "sampled_peak": 48009216,
+   "min_system_available": 1864564736
+  },
+  {
+   "kind": "twin",
+   "k": 160,
+   "alg": "warm_packed",
+   "mode": "all",
+   "base": {
+    "rss": 24895488,
+    "peak": 24895488,
+    "private": 14946304
+   },
+   "warm": {
+    "rss": 42520576,
+    "peak": 42520576,
+    "private": 32587776
+   },
+   "end": {
+    "rss": 49836032,
+    "peak": 51937280,
+    "private": 39489536
+   },
+   "setup_ns": 102319600,
+   "call_ns": 237494300,
+   "affinity": [
+    19
+   ],
+   "logical_len": 319,
+   "sampled_peak": 47267840,
+   "min_system_available": 1789849600
+  },
+  {
+   "kind": "fan",
+   "k": 256,
+   "alg": "sparse",
+   "mode": "state",
+   "base": {
+    "rss": 25194496,
+    "peak": 25255936,
+    "private": 15409152
+   },
+   "warm": {
+    "rss": 25198592,
+    "peak": 25255936,
+    "private": 15409152
+   },
+   "end": {
+    "rss": 25202688,
+    "peak": 25255936,
+    "private": 15409152
+   },
+   "setup_ns": 900,
+   "call_ns": 441900,
+   "affinity": [
+    19
+   ],
+   "logical_len": 257,
+   "sampled_peak": 25133056,
+   "min_system_available": 1843716096
+  },
+  {
+   "kind": "fan",
+   "k": 256,
+   "alg": "sparse",
+   "mode": "target",
+   "base": {
+    "rss": 25370624,
+    "peak": 25370624,
+    "private": 15405056
+   },
+   "warm": {
+    "rss": 25374720,
+    "peak": 25374720,
+    "private": 15405056
+   },
+   "end": {
+    "rss": 25378816,
+    "peak": 25378816,
+    "private": 15405056
+   },
+   "setup_ns": 800,
+   "call_ns": 489600,
+   "affinity": [
+    19
+   ],
+   "logical_len": 257,
+   "sampled_peak": 25317376,
+   "min_system_available": 1848414208
+  },
+  {
+   "kind": "fan",
+   "k": 256,
+   "alg": "sparse",
+   "mode": "all",
+   "base": {
+    "rss": 25186304,
+    "peak": 25186304,
+    "private": 15278080
+   },
+   "warm": {
+    "rss": 25190400,
+    "peak": 25190400,
+    "private": 15278080
+   },
+   "end": {
+    "rss": 25264128,
+    "peak": 25264128,
+    "private": 15278080
+   },
+   "setup_ns": 400,
+   "call_ns": 696400,
+   "affinity": [
+    19
+   ],
+   "logical_len": 257,
+   "sampled_peak": 25133056,
+   "min_system_available": 1850560512
+  },
+  {
+   "kind": "fan",
+   "k": 256,
+   "alg": "warm_packed",
+   "mode": "state",
+   "base": {
+    "rss": 25149440,
+    "peak": 25214976,
+    "private": 15278080
+   },
+   "warm": {
+    "rss": 84824064,
+    "peak": 84824064,
+    "private": 74821632
+   },
+   "end": {
+    "rss": 89391104,
+    "peak": 89391104,
+    "private": 80412672
+   },
+   "setup_ns": 553501200,
+   "call_ns": 5721500,
+   "affinity": [
+    19
+   ],
+   "logical_len": 257,
+   "sampled_peak": 84594688,
+   "min_system_available": 1765154816
+  },
+  {
+   "kind": "fan",
+   "k": 256,
+   "alg": "warm_packed",
+   "mode": "target",
+   "base": {
+    "rss": 25034752,
+    "peak": 25116672,
+    "private": 15134720
+   },
+   "warm": {
+    "rss": 83390464,
+    "peak": 83390464,
+    "private": 73322496
+   },
+   "end": {
+    "rss": 83140608,
+    "peak": 87949312,
+    "private": 74096640
+   },
+   "setup_ns": 584811500,
+   "call_ns": 6440000,
+   "affinity": [
+    19
+   ],
+   "logical_len": 257,
+   "sampled_peak": 83140608,
+   "min_system_available": 1819287552
+  },
+  {
+   "kind": "fan",
+   "k": 256,
+   "alg": "warm_packed",
+   "mode": "all",
+   "base": {
+    "rss": 25280512,
+    "peak": 25280512,
+    "private": 15253504
+   },
+   "warm": {
+    "rss": 84037632,
+    "peak": 84037632,
+    "private": 74059776
+   },
+   "end": {
+    "rss": 83410944,
+    "peak": 87994368,
+    "private": 74158080
+   },
+   "setup_ns": 535390400,
+   "call_ns": 13530600,
+   "affinity": [
+    19
+   ],
+   "logical_len": 257,
+   "sampled_peak": 78188544,
+   "min_system_available": 1928798208
+  },
+  {
+   "kind": "shared",
+   "k": 384,
+   "alg": "sparse",
+   "mode": "state",
+   "base": {
+    "rss": 25378816,
+    "peak": 25378816,
+    "private": 15306752
+   },
+   "warm": {
+    "rss": 25382912,
+    "peak": 25382912,
+    "private": 15306752
+   },
+   "end": {
+    "rss": 25542656,
+    "peak": 25542656,
+    "private": 15306752
+   },
+   "setup_ns": 700,
+   "call_ns": 924500,
+   "affinity": [
+    19
+   ],
+   "logical_len": 769,
+   "sampled_peak": 25214976,
+   "min_system_available": 1982222336
+  },
+  {
+   "kind": "shared",
+   "k": 384,
+   "alg": "sparse",
+   "mode": "target",
+   "base": {
+    "rss": 25378816,
+    "peak": 25378816,
+    "private": 15425536
+   },
+   "warm": {
+    "rss": 25382912,
+    "peak": 25382912,
+    "private": 15425536
+   },
+   "end": {
+    "rss": 25522176,
+    "peak": 25522176,
+    "private": 15425536
+   },
+   "setup_ns": 1100,
+   "call_ns": 1047700,
+   "affinity": [
+    19
+   ],
+   "logical_len": 769,
+   "sampled_peak": 25214976,
+   "min_system_available": 1983815680
+  },
+  {
+   "kind": "shared",
+   "k": 384,
+   "alg": "sparse",
+   "mode": "all",
+   "base": {
+    "rss": 25292800,
+    "peak": 25292800,
+    "private": 15314944
+   },
+   "warm": {
+    "rss": 25296896,
+    "peak": 25296896,
+    "private": 15314944
+   },
+   "end": {
+    "rss": 25829376,
+    "peak": 25829376,
+    "private": 15314944
+   },
+   "setup_ns": 900,
+   "call_ns": 1754300,
+   "affinity": [
+    19
+   ],
+   "logical_len": 769,
+   "sampled_peak": 25128960,
+   "min_system_available": 1975840768
+  },
+  {
+   "kind": "shared",
+   "k": 384,
+   "alg": "warm_packed",
+   "mode": "state",
+   "base": {
+    "rss": 25370624,
+    "peak": 25370624,
+    "private": 15212544
+   },
+   "warm": {
+    "rss": 54226944,
+    "peak": 54226944,
+    "private": 44998656
+   },
+   "end": {
+    "rss": 62287872,
+    "peak": 62287872,
+    "private": 53248000
+   },
+   "setup_ns": 190051900,
+   "call_ns": 8692300,
+   "affinity": [
+    19
+   ],
+   "logical_len": 769,
+   "sampled_peak": 48099328,
+   "min_system_available": 1935020032
+  },
+  {
+   "kind": "shared",
+   "k": 384,
+   "alg": "warm_packed",
+   "mode": "target",
+   "base": {
+    "rss": 25333760,
+    "peak": 25333760,
+    "private": 15405056
+   },
+   "warm": {
+    "rss": 53833728,
+    "peak": 53833728,
+    "private": 44404736
+   },
+   "end": {
+    "rss": 53538816,
+    "peak": 61980672,
+    "private": 43696128
+   },
+   "setup_ns": 193347400,
+   "call_ns": 10336200,
+   "affinity": [
+    19
+   ],
+   "logical_len": 769,
+   "sampled_peak": 50106368,
+   "min_system_available": 1930358784
+  },
+  {
+   "kind": "shared",
+   "k": 384,
+   "alg": "warm_packed",
+   "mode": "all",
+   "base": {
+    "rss": 25554944,
+    "peak": 25554944,
+    "private": 15630336
+   },
+   "warm": {
+    "rss": 54648832,
+    "peak": 54648832,
+    "private": 45219840
+   },
+   "end": {
+    "rss": 54009856,
+    "peak": 63164416,
+    "private": 43655168
+   },
+   "setup_ns": 187653600,
+   "call_ns": 23384700,
+   "affinity": [
+    19
+   ],
+   "logical_len": 769,
+   "sampled_peak": 56631296,
+   "min_system_available": 1925390336
+  },
+  {
+   "kind": "tail",
+   "k": 64,
+   "alg": "sparse",
+   "mode": "state",
+   "base": {
+    "rss": 25341952,
+    "peak": 25341952,
+    "private": 15376384
+   },
+   "warm": {
+    "rss": 25346048,
+    "peak": 25346048,
+    "private": 15376384
+   },
+   "end": {
+    "rss": 30105600,
+    "peak": 30105600,
+    "private": 20107264
+   },
+   "setup_ns": 800,
+   "call_ns": 37467400,
+   "affinity": [
+    19
+   ],
+   "logical_len": 159,
+   "sampled_peak": 28561408,
+   "min_system_available": 1953058816
+  },
+  {
+   "kind": "tail",
+   "k": 64,
+   "alg": "sparse",
+   "mode": "target",
+   "base": {
+    "rss": 25387008,
+    "peak": 25387008,
+    "private": 15519744
+   },
+   "warm": {
+    "rss": 25391104,
+    "peak": 25391104,
+    "private": 15519744
+   },
+   "end": {
+    "rss": 25702400,
+    "peak": 30187520,
+    "private": 15433728
+   },
+   "setup_ns": 500,
+   "call_ns": 43336600,
+   "affinity": [
+    19
+   ],
+   "logical_len": 159,
+   "sampled_peak": 25755648,
+   "min_system_available": 1953411072
+  },
+  {
+   "kind": "tail",
+   "k": 64,
+   "alg": "sparse",
+   "mode": "all",
+   "base": {
+    "rss": 25198592,
+    "peak": 25198592,
+    "private": 15249408
+   },
+   "warm": {
+    "rss": 25202688,
+    "peak": 25202688,
+    "private": 15249408
+   },
+   "end": {
+    "rss": 39342080,
+    "peak": 44023808,
+    "private": 28762112
+   },
+   "setup_ns": 700,
+   "call_ns": 109823900,
+   "affinity": [
+    19
+   ],
+   "logical_len": 159,
+   "sampled_peak": 39510016,
+   "min_system_available": 1946382336
+  },
+  {
+   "kind": "tail",
+   "k": 64,
+   "alg": "warm_packed",
+   "mode": "state",
+   "base": {
+    "rss": 24903680,
+    "peak": 24903680,
+    "private": 14946304
+   },
+   "warm": {
+    "rss": 27623424,
+    "peak": 27623424,
+    "private": 16642048
+   },
+   "end": {
+    "rss": 28020736,
+    "peak": 28020736,
+    "private": 17055744
+   },
+   "setup_ns": 11870600,
+   "call_ns": 441400,
+   "affinity": [
+    19
+   ],
+   "logical_len": 159,
+   "sampled_peak": 24850432,
+   "min_system_available": 1915904000
+  },
+  {
+   "kind": "tail",
+   "k": 64,
+   "alg": "warm_packed",
+   "mode": "target",
+   "base": {
+    "rss": 25047040,
+    "peak": 25296896,
+    "private": 15028224
+   },
+   "warm": {
+    "rss": 27357184,
+    "peak": 27357184,
+    "private": 16433152
+   },
+   "end": {
+    "rss": 28499968,
+    "peak": 28499968,
+    "private": 18419712
+   },
+   "setup_ns": 12951300,
+   "call_ns": 10944400,
+   "affinity": [
+    19
+   ],
+   "logical_len": 159,
+   "sampled_peak": 28348416,
+   "min_system_available": 1866190848
+  },
+  {
+   "kind": "tail",
+   "k": 64,
+   "alg": "warm_packed",
+   "mode": "all",
+   "base": {
+    "rss": 25346048,
+    "peak": 25346048,
+    "private": 15380480
+   },
+   "warm": {
+    "rss": 28094464,
+    "peak": 28094464,
+    "private": 17215488
+   },
+   "end": {
+    "rss": 42549248,
+    "peak": 46977024,
+    "private": 33239040
+   },
+   "setup_ns": 13801200,
+   "call_ns": 288201400,
+   "affinity": [
+    19
+   ],
+   "logical_len": 159,
+   "sampled_peak": 42549248,
+   "min_system_available": 1853366272
+  },
+  {
+   "kind": "rescue",
+   "k": 64,
+   "alg": "sparse",
+   "mode": "state",
+   "base": {
+    "rss": 25387008,
+    "peak": 25387008,
+    "private": 15396864
+   },
+   "warm": {
+    "rss": 25391104,
+    "peak": 25391104,
+    "private": 15396864
+   },
+   "end": {
+    "rss": 25456640,
+    "peak": 30158848,
+    "private": 15515648
+   },
+   "setup_ns": 500,
+   "call_ns": 50540200,
+   "affinity": [
+    19
+   ],
+   "logical_len": 159,
+   "sampled_peak": 30027776,
+   "min_system_available": 1839607808
+  },
+  {
+   "kind": "rescue",
+   "k": 64,
+   "alg": "sparse",
+   "mode": "target",
+   "base": {
+    "rss": 25202688,
+    "peak": 25255936,
+    "private": 15405056
+   },
+   "warm": {
+    "rss": 25206784,
+    "peak": 25255936,
+    "private": 15405056
+   },
+   "end": {
+    "rss": 25518080,
+    "peak": 29978624,
+    "private": 15192064
+   },
+   "setup_ns": 500,
+   "call_ns": 54441200,
+   "affinity": [
+    19
+   ],
+   "logical_len": 159,
+   "sampled_peak": 29978624,
+   "min_system_available": 1837641728
+  },
+  {
+   "kind": "rescue",
+   "k": 64,
+   "alg": "sparse",
+   "mode": "all",
+   "base": {
+    "rss": 25337856,
+    "peak": 25337856,
+    "private": 15450112
+   },
+   "warm": {
+    "rss": 25341952,
+    "peak": 25341952,
+    "private": 15450112
+   },
+   "end": {
+    "rss": 39305216,
+    "peak": 44023808,
+    "private": 28778496
+   },
+   "setup_ns": 600,
+   "call_ns": 153596300,
+   "affinity": [
+    19
+   ],
+   "logical_len": 159,
+   "sampled_peak": 43614208,
+   "min_system_available": 1853284352
+  },
+  {
+   "kind": "rescue",
+   "k": 64,
+   "alg": "warm_packed",
+   "mode": "state",
+   "base": {
+    "rss": 25260032,
+    "peak": 25260032,
+    "private": 15245312
+   },
+   "warm": {
+    "rss": 27938816,
+    "peak": 27938816,
+    "private": 17051648
+   },
+   "end": {
+    "rss": 28270592,
+    "peak": 28270592,
+    "private": 17395712
+   },
+   "setup_ns": 11582100,
+   "call_ns": 434500,
+   "affinity": [
+    19
+   ],
+   "logical_len": 159,
+   "sampled_peak": 25206784,
+   "min_system_available": 1855967232
+  },
+  {
+   "kind": "rescue",
+   "k": 64,
+   "alg": "warm_packed",
+   "mode": "target",
+   "base": {
+    "rss": 25350144,
+    "peak": 25350144,
+    "private": 15409152
+   },
+   "warm": {
+    "rss": 27996160,
+    "peak": 27996160,
+    "private": 17158144
+   },
+   "end": {
+    "rss": 29085696,
+    "peak": 29085696,
+    "private": 19132416
+   },
+   "setup_ns": 16622000,
+   "call_ns": 8771400,
+   "affinity": [
+    19
+   ],
+   "logical_len": 159,
+   "sampled_peak": 26759168,
+   "min_system_available": 1906036736
+  },
+  {
+   "kind": "rescue",
+   "k": 64,
+   "alg": "warm_packed",
+   "mode": "all",
+   "base": {
+    "rss": 25366528,
+    "peak": 25366528,
+    "private": 15454208
+   },
+   "warm": {
+    "rss": 27926528,
+    "peak": 27926528,
+    "private": 17100800
+   },
+   "end": {
+    "rss": 42356736,
+    "peak": 46759936,
+    "private": 32329728
+   },
+   "setup_ns": 12238600,
+   "call_ns": 317196100,
+   "affinity": [
+    19
+   ],
+   "logical_len": 159,
+   "sampled_peak": 46346240,
+   "min_system_available": 1892409344
+  }
+ ],
+ "duration_s": 33.4723129,
+ "parent_cpu_s": 19.171875,
+ "parent_mem": {
+  "rss": 42520576,
+  "peak": 92057600,
+  "private": 29847552
+ }
+}

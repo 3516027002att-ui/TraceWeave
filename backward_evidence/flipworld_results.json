@@ -1,0 +1,328 @@
+{
+ "benchmark_lock": "3e2d9160c65206ac39e1217f554a720b8e02a015ddcaec70ef44b97f444213c5",
+ "audit_lock": "64966e1da30973406b2f42699570e0cfb7cfb87a3af52badddaef91da3cc9890",
+ "index": "15450d558ee01b3f5c8b178c687da246a170fe0dec69e14ac78dc231da0036cd",
+ "examples": "b202fe1520b64d123e75a9b344731f839b0e7240c21f26e3cba94a54b66061b8",
+ "details": "d0d7936d2ae83793851be7d2783d3d5b7cde7a66a46b0013b65421bb6ab2ac46",
+ "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "affinity": [
+  19
+ ],
+ "stats": {
+  "docs": {
+   "queries": 20030,
+   "distinct_unsigned_goals": 16359,
+   "queries_any_single_effect": 10372,
+   "queries_any_joint_only": 1577,
+   "queries_joint_but_no_single_anywhere": 24
+  },
+  "worlds1": {
+   "total": 16898,
+   "any_change": 9549
+  },
+  "worlds2": {
+   "total": 165694,
+   "any_change": 133510
+  },
+  "single": {
+   "tested": 340080,
+   "transition_TT": 80052,
+   "control_exact_state": 329990,
+   "control_false_change": 85,
+   "control_missed_change": 2716,
+   "both_changed_wrong_state": 7289,
+   "control_predict_change": 40532,
+   "unchanged": 296917,
+   "transition_TF": 3674,
+   "reversal": 7287,
+   "changed": 43163,
+   "transition_FF": 80056,
+   "transition_FT": 3613,
+   "transition_TU": 16594,
+   "loss": 33158,
+   "transition_FU": 16564,
+   "transition_UU": 136809,
+   "transition_UT": 206,
+   "gain": 494,
+   "transition_TC": 1068,
+   "conflict": 2224,
+   "transition_FC": 1155,
+   "transition_UF": 288,
+   "transition_UC": 1
+  },
+  "role_fact": {
+   "unchanged": 128905,
+   "reversal": 1011,
+   "loss": 7624,
+   "gain": 294,
+   "conflict": 376
+  },
+  "op_del": {
+   "unchanged": 33519,
+   "reversal": 552,
+   "gain": 346,
+   "conflict": 111,
+   "loss": 380
+  },
+  "op_ins": {
+   "reversal": 6735,
+   "unchanged": 263398,
+   "loss": 32778,
+   "gain": 148,
+   "conflict": 2113
+  },
+  "role_head": {
+   "unchanged": 89634,
+   "reversal": 6276,
+   "loss": 12980,
+   "conflict": 1770,
+   "gain": 36
+  },
+  "role_premise": {
+   "unchanged": 78378,
+   "loss": 12554,
+   "gain": 164,
+   "conflict": 78
+  },
+  "pair": {
+   "tested": 3197476,
+   "transition_TT": 636985,
+   "control_exact_state": 3019201,
+   "control_false_change": 12000,
+   "control_missed_change": 47129,
+   "both_changed_wrong_state": 119146,
+   "control_predict_change": 687971,
+   "unchanged": 2474376,
+   "neither_single_changes": 2462128,
+   "transition_TF": 59759,
+   "reversal": 118740,
+   "changed": 723100,
+   "transition_FF": 636897,
+   "transition_FT": 58981,
+   "transition_TU": 278698,
+   "loss": 556825,
+   "transition_FU": 278127,
+   "transition_UU": 1200494,
+   "transition_UT": 3616,
+   "gain": 8597,
+   "transition_TC": 18722,
+   "conflict": 38938,
+   "transition_FC": 20159,
+   "joint_only": 4068,
+   "joint_only_loss": 3727,
+   "joint_only_conflict": 250,
+   "transition_UF": 4981,
+   "joint_only_same_source": 133,
+   "joint_only_reversal": 26,
+   "transition_UC": 57,
+   "joint_only_gain": 65
+  },
+  "role_fact+fact": {
+   "unchanged": 454649,
+   "reversal": 7331,
+   "loss": 56658,
+   "gain": 2104,
+   "conflict": 3324
+  },
+  "op_del+del": {
+   "unchanged": 60161,
+   "reversal": 1775,
+   "gain": 984,
+   "conflict": 301,
+   "loss": 1205
+  },
+  "op_del+ins": {
+   "reversal": 14912,
+   "unchanged": 365847,
+   "loss": 52029,
+   "gain": 5460,
+   "conflict": 3000
+  },
+  "role_fact+head": {
+   "unchanged": 659734,
+   "reversal": 54664,
+   "loss": 148676,
+   "gain": 2093,
+   "conflict": 18017
+  },
+  "role_fact+premise": {
+   "unchanged": 548252,
+   "reversal": 5303,
+   "loss": 122303,
+   "gain": 2453,
+   "conflict": 2237
+  },
+  "op_ins+ins": {
+   "reversal": 102053,
+   "unchanged": 2048368,
+   "loss": 503591,
+   "gain": 2153,
+   "conflict": 35637
+  },
+  "role_head+premise": {
+   "unchanged": 422333,
+   "loss": 112224,
+   "reversal": 23314,
+   "gain": 1109,
+   "conflict": 6866
+  },
+  "role_head+head": {
+   "unchanged": 221097,
+   "reversal": 28062,
+   "loss": 67966,
+   "conflict": 8243,
+   "gain": 180
+  },
+  "role_premise+premise": {
+   "unchanged": 168311,
+   "loss": 48998,
+   "gain": 658,
+   "conflict": 251,
+   "reversal": 66
+  },
+  "same_source": {
+   "unchanged": 74813,
+   "loss": 11265,
+   "gain": 93,
+   "conflict": 122,
+   "reversal": 1
+  }
+ },
+ "timings_ns": {
+  "single_q1": {
+   "world": 127746900,
+   "compact": 34702200,
+   "closure": 34153000,
+   "read": 535000,
+   "expand": 3481500,
+   "mask": 37658000,
+   "documents": 948,
+   "questions": 948,
+   "worlds": 17846,
+   "cells": 17846,
+   "mask_wins": 948,
+   "compact_wins": 948
+  },
+  "single_all": {
+   "world": 172748400,
+   "compact": 36848800,
+   "closure": 34885700,
+   "read": 1943700,
+   "expand": 33094200,
+   "mask": 68245600,
+   "documents": 948,
+   "questions": 20030,
+   "worlds": 17846,
+   "cells": 360110,
+   "mask_wins": 945,
+   "compact_wins": 948
+  },
+  "single_q4": {
+   "world": 135135400,
+   "compact": 35305800,
+   "closure": 34484800,
+   "read": 818800,
+   "expand": 9055300,
+   "mask": 43624900,
+   "documents": 948,
+   "questions": 3792,
+   "worlds": 17846,
+   "cells": 71384,
+   "mask_wins": 948,
+   "compact_wins": 948
+  },
+  "one_q1": {
+   "world": 15606600,
+   "compact": 16872100,
+   "closure": 16361700,
+   "read": 510000,
+   "expand": 2619100,
+   "mask": 18990600,
+   "documents": 948,
+   "questions": 948,
+   "worlds": 1896,
+   "cells": 1896,
+   "mask_wins": 6,
+   "compact_wins": 114
+  },
+  "one_all": {
+   "compact": 18602800,
+   "closure": 16845800,
+   "read": 1751800,
+   "expand": 24503500,
+   "mask": 41485900,
+   "world": 22403300,
+   "documents": 948,
+   "questions": 20030,
+   "worlds": 1896,
+   "cells": 40060,
+   "mask_wins": 0,
+   "compact_wins": 919
+  },
+  "one_q4": {
+   "compact": 17362200,
+   "closure": 16614700,
+   "read": 739600,
+   "expand": 6632100,
+   "mask": 23289800,
+   "world": 16897800,
+   "documents": 948,
+   "questions": 3792,
+   "worlds": 1896,
+   "cells": 7584,
+   "mask_wins": 2,
+   "compact_wins": 367
+  },
+  "full_q1": {
+   "world": 1271166800,
+   "compact": 53022200,
+   "closure": 52400900,
+   "read": 607100,
+   "expand": 9856600,
+   "mask": 62405200,
+   "documents": 948,
+   "questions": 948,
+   "worlds": 183540,
+   "cells": 183540,
+   "mask_wins": 948,
+   "compact_wins": 948
+  },
+  "full_all": {
+   "compact": 57909500,
+   "closure": 55505200,
+   "read": 2382800,
+   "expand": 121708800,
+   "mask": 177719700,
+   "independent": 24214237900,
+   "world": 1693388000,
+   "documents": 948,
+   "questions": 20030,
+   "worlds": 183540,
+   "cells": 3557586,
+   "mask_wins": 948,
+   "compact_wins": 948
+  },
+  "full_q4": {
+   "world": 1341875100,
+   "compact": 53424700,
+   "closure": 52497700,
+   "read": 905800,
+   "expand": 30450100,
+   "mask": 83140700,
+   "documents": 948,
+   "questions": 3792,
+   "worlds": 183540,
+   "cells": 734160,
+   "mask_wins": 948,
+   "compact_wins": 948
+  }
+ },
+ "end": {
+  "rss": 36134912,
+  "peak": 52432896,
+  "available": 3681755136
+ },
+ "seconds": 55.6902178,
+ "cpu": 51.84375
+}

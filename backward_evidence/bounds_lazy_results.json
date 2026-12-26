@@ -1,0 +1,108 @@
+{
+ "hashes": {
+  "bounds_bm25.py": "3dcd7275eaa5626b367cf6ad6890b30f6c53a2d15aa2322e96fba2f914e8462c",
+  "bounds_tight.py": "2aec6fb1cded8478881be27d2f9e5a858b752fec48971f7cb649cf5dc02cdd97",
+  "bounds_lazy.py": "49cbbdf642b4c15e6172060c7902436b2e3c89bba01ce5cd6be733024ad1e5b0"
+ },
+ "scope": "Each time point has its own cache reset per law. No reuse across time points. Counts include only historical postings advanced on demand. Cold contains first-use updates. Warm includes cache version checks. Single process. All 243 × 2 compared to full row scores.",
+ "phases": {
+  "at_reference": {
+   "counts": {
+    "queries": 243,
+    "verified": 243,
+    "used_terms": 3428,
+    "postings_advanced": 45927,
+    "updated_term_batches": 5866,
+    "max_extra_python_bytes": 862976,
+    "batch_final_limb_bytes": 3043248
+   },
+   "times": {
+    "first_postings": {
+     "count": 243,
+     "sum_ms": 41.2153,
+     "avg_us": 169.61,
+     "p50_us": 77.9,
+     "p90_us": 453.3
+    },
+    "first_lazy_update": {
+     "count": 243,
+     "sum_ms": 23.214,
+     "avg_us": 95.531,
+     "p50_us": 48.5,
+     "p90_us": 265.5
+    },
+    "first_lazy_total": {
+     "count": 243,
+     "sum_ms": 47.5544,
+     "avg_us": 195.697,
+     "p50_us": 125.8,
+     "p90_us": 456.4
+    },
+    "warm_lazy": {
+     "count": 243,
+     "sum_ms": 19.9512,
+     "avg_us": 82.104,
+     "p50_us": 54.4,
+     "p90_us": 179.2
+    },
+    "warm_postings": {
+     "count": 243,
+     "sum_ms": 31.8112,
+     "avg_us": 130.91,
+     "p50_us": 66.3,
+     "p90_us": 334.3
+    }
+   }
+  },
+  "sentence_end": {
+   "counts": {
+    "queries": 243,
+    "verified": 243,
+    "used_terms": 5092,
+    "postings_advanced": 56682,
+    "updated_term_batches": 9609,
+    "max_extra_python_bytes": 1158212,
+    "batch_final_limb_bytes": 4227980
+   },
+   "times": {
+    "first_lazy_update": {
+     "count": 243,
+     "sum_ms": 27.4112,
+     "avg_us": 112.803,
+     "p50_us": 72.8,
+     "p90_us": 259.6
+    },
+    "first_lazy_total": {
+     "count": 243,
+     "sum_ms": 57.5717,
+     "avg_us": 236.921,
+     "p50_us": 179.7,
+     "p90_us": 459.8
+    },
+    "first_postings": {
+     "count": 243,
+     "sum_ms": 45.1639,
+     "avg_us": 185.86,
+     "p50_us": 110.7,
+     "p90_us": 493.8
+    },
+    "warm_lazy": {
+     "count": 243,
+     "sum_ms": 26.8145,
+     "avg_us": 110.348,
+     "p50_us": 83.3,
+     "p90_us": 224.1
+    },
+    "warm_postings": {
+     "count": 243,
+     "sum_ms": 38.4146,
+     "avg_us": 158.085,
+     "p50_us": 94.4,
+     "p90_us": 373.5
+    }
+   }
+  }
+ },
+ "wall_s": 1.7485525000000002,
+ "peak_process_mib": 45.90625
+}

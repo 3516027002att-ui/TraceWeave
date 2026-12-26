@@ -1,0 +1,180 @@
+{
+  "standalone": false,
+  "counts": {
+    "delete": {
+      "documents": 421,
+      "edits": 1550,
+      "inconsistent": 0,
+      "given": 590,
+      "empty_skipped": 527
+    },
+    "all": {
+      "documents": 948,
+      "edits": 16898,
+      "inconsistent": 0,
+      "given": 9832
+    }
+  },
+  "work": {
+    "delete": {
+      "changed_rule_pairs": 6476,
+      "variants": 2004,
+      "variant_closures": 7730,
+      "reference_closures": 3239
+    },
+    "all": {
+      "changed_rule_pairs": 171740,
+      "variants": 35925,
+      "variant_closures": 196394,
+      "reference_closures": 36706
+    }
+  },
+  "results": {
+    "delete": {
+      "atoms": {
+        "kept": 1093,
+        "singleton": 1091,
+        "completions": 1334,
+        "failed_residual": 3,
+        "minimal_failures": 1093,
+        "higher_order": 0,
+        "tied": 2,
+        "optima": 423,
+        "fixed_across_optima": 1091,
+        "provided_cuts": 1093,
+        "lex_proven": 421,
+        "delete_kept": 1093,
+        "max_free": 6,
+        "max_ties": 2,
+        "replayed": 1093,
+        "nonempty": 0,
+        "input_literals": 0,
+        "reference_conflicts": 0,
+        "new_conflicts": 150,
+        "largest_input": 0
+      },
+      "compatible": {
+        "kept": 1395,
+        "singleton": 1394,
+        "completions": 605,
+        "failed_residual": 1,
+        "minimal_failures": 1395,
+        "higher_order": 0,
+        "tied": 1,
+        "optima": 422,
+        "fixed_across_optima": 1394,
+        "provided_cuts": 1395,
+        "lex_proven": 421,
+        "delete_kept": 1395,
+        "max_free": 3,
+        "max_ties": 2,
+        "replayed": 1395,
+        "nonempty": 304,
+        "input_literals": 537,
+        "reference_conflicts": 0,
+        "new_conflicts": 188,
+        "largest_input": 2
+      },
+      "any": {
+        "kept": 1494,
+        "singleton": 1494,
+        "completions": 486,
+        "failed_residual": 0,
+        "minimal_failures": 1494,
+        "higher_order": 0,
+        "tied": 0,
+        "optima": 421,
+        "fixed_across_optima": 1494,
+        "provided_cuts": 1494,
+        "lex_proven": 421,
+        "delete_kept": 1494,
+        "max_free": 3,
+        "max_ties": 1,
+        "replayed": 1494,
+        "nonempty": 403,
+        "input_literals": 711,
+        "reference_conflicts": 121,
+        "new_conflicts": 182,
+        "largest_input": 2
+      }
+    },
+    "all": {
+      "atoms": {
+        "kept": 14411,
+        "singleton": 14325,
+        "completions": 22548,
+        "failed_residual": 1597,
+        "minimal_failures": 14426,
+        "higher_order": 1,
+        "tied": 60,
+        "optima": 1037,
+        "fixed_across_optima": 14336,
+        "provided_cuts": 14418,
+        "lex_proven": 948,
+        "delete_kept": 1129,
+        "max_free": 9,
+        "max_ties": 8,
+        "replayed": 14418,
+        "nonempty": 0,
+        "input_literals": 0,
+        "reference_conflicts": 0,
+        "new_conflicts": 4622,
+        "largest_input": 0
+      },
+      "compatible": {
+        "kept": 15952,
+        "singleton": 15895,
+        "completions": 3772,
+        "failed_residual": 222,
+        "minimal_failures": 15962,
+        "higher_order": 0,
+        "tied": 47,
+        "optima": 997,
+        "fixed_across_optima": 15903,
+        "provided_cuts": 15957,
+        "lex_proven": 948,
+        "delete_kept": 1406,
+        "max_free": 6,
+        "max_ties": 4,
+        "replayed": 15957,
+        "nonempty": 1632,
+        "input_literals": 2825,
+        "reference_conflicts": 0,
+        "new_conflicts": 5012,
+        "largest_input": 2
+      },
+      "any": {
+        "kept": 16171,
+        "singleton": 16147,
+        "completions": 2887,
+        "failed_residual": 113,
+        "minimal_failures": 16179,
+        "higher_order": 0,
+        "tied": 17,
+        "optima": 965,
+        "fixed_across_optima": 16153,
+        "provided_cuts": 16174,
+        "lex_proven": 948,
+        "delete_kept": 1494,
+        "max_free": 6,
+        "max_ties": 2,
+        "replayed": 16174,
+        "nonempty": 1849,
+        "input_literals": 3220,
+        "reference_conflicts": 342,
+        "new_conflicts": 4950,
+        "largest_input": 2
+      }
+    }
+  },
+  "mask_sha256": "df0e209504bb5c5ae9edb416e7172f04d074cbc9c46a423a0ece2bb5bab7401c",
+  "files": {
+    "future_verify.py": "fe5c74603b2544a4ec3353e8bd6280037e51640578b47641bd668f278fd703d4",
+    "OWA-depth-5-meta-test.jsonl": "c09fad796aaf546d6fcbfc77ecf91f935ffed3c936c2b0e96f4aa57211fad842",
+    "flipworld_index.jsonl": "15450d558ee01b3f5c8b178c687da246a170fe0dec69e14ac78dc231da0036cd",
+    "robust_finish_trace.jsonl": "d88d15471a879fe6573e45f2d8ce1cc70a9dc6f107696f6b7424f9a51d975754",
+    "continuation_trace.jsonl": "d5c9d2ebe0c1195e80d7a49a3bd04ff987b9be1aeca67be768d7dd9c40ba8cb1"
+  },
+  "seconds": 6.187,
+  "rss_bytes": 30445568
+}

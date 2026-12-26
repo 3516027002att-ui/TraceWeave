@@ -1,0 +1,351 @@
+{
+ "lock": "9c5047e09ef6f822bc2d85a20210f0062bbda4c9ed7f66213e334a7055917c29",
+ "tokenizer_load_ns": 1003203200,
+ "after_tokenizer": {
+  "rss": 95207424,
+  "peak": 240017408,
+  "available": 2570186752
+ },
+ "datasets": {
+  "depth-2": {
+   "source": {
+    "name": "proofwriter-dataset-V2020.12.3/OWA/depth-2/meta-test.jsonl",
+    "start": 136882541,
+    "crc": "0xe13fce48",
+    "compressed": 1480796,
+    "bytes": 19488952,
+    "sha256": "579016c5b2aa7f4716ca82a40fe15c50bb5c42ddfa345c3fb307aeba9c01b9f7",
+    "payload_sha256": "c692454e0fa9dac46c002fce6b2bf64f89979d44eb005cb4ede48ab2822c1d5b"
+   },
+   "prior_count": 5957,
+   "counts": {
+    "docs": 1794,
+    "raw_questions": 19840,
+    "unique": 1794,
+    "unique_questions": 19840,
+    "parsed": 1794,
+    "parsed_questions": 19840,
+    "tokens": 177541,
+    "affirmative_lexical_verbs": 10548,
+    "all_edits": 23413,
+    "deletions": 3200,
+    "ready": 1794,
+    "ready_questions": 19840,
+    "audited_singletons": 23413,
+    "generic_attributes": 3717
+   },
+   "scope": {
+    "delete": {
+     "no_edits": 972,
+     "eligible": 822,
+     "edits": 3200,
+     "questions": 9266,
+     "cube_eligible": 822,
+     "finished": 822,
+     "goals": 7714,
+     "kept": 1025,
+     "final_unsafe": 2,
+     "capped": 0,
+     "stages": 3111,
+     "witnesses": 2814,
+     "high": 9,
+     "lower_visits": 3111,
+     "upper_visits": 3115,
+     "upper_steps": 113606,
+     "upper_split": 2,
+     "text_witnesses": 1038,
+     "ns": 1262263300,
+     "unsafe_pair": 8
+    },
+    "all": {
+     "eligible": 1788,
+     "edits": 23413,
+     "questions": 19768,
+     "cube_eligible": 1302,
+     "finished": 1788,
+     "goals": 16418,
+     "kept": 9839,
+     "final_unsafe": 45,
+     "capped": 0,
+     "stages": 6660,
+     "witnesses": 27179,
+     "high": 141,
+     "lower_visits": 6754,
+     "upper_visits": 6682,
+     "upper_steps": 232954,
+     "upper_split": 5,
+     "text_witnesses": 10082,
+     "ns": 6792744200,
+     "no_edits": 6,
+     "unsafe_pair": 109
+    }
+   },
+   "errors": {},
+   "failures": [],
+   "sizes": {
+    "all": {
+     "7": 112,
+     "27": 21,
+     "9": 113,
+     "5": 83,
+     "14": 75,
+     "4": 55,
+     "8": 102,
+     "6": 115,
+     "3": 42,
+     "11": 94,
+     "24": 41,
+     "16": 72,
+     "12": 88,
+     "21": 45,
+     "15": 87,
+     "18": 61,
+     "17": 69,
+     "19": 61,
+     "23": 27,
+     "13": 81,
+     "30": 15,
+     "10": 87,
+     "26": 24,
+     "22": 37,
+     "25": 35,
+     "2": 31,
+     "29": 17,
+     "20": 49,
+     "1": 17,
+     "34": 2,
+     "31": 5,
+     "33": 2,
+     "28": 17,
+     "38": 1,
+     "32": 5
+    },
+    "delete": {
+     "5": 101,
+     "4": 128,
+     "3": 144,
+     "1": 128,
+     "2": 135,
+     "6": 65,
+     "7": 55,
+     "8": 38,
+     "9": 15,
+     "10": 9,
+     "12": 2,
+     "14": 1,
+     "11": 1
+    }
+   },
+   "elapsed_s": 95.9774443
+  },
+  "birds-electricity": {
+   "source": {
+    "name": "proofwriter-dataset-V2020.12.3/OWA/birds-electricity/meta-test.jsonl",
+    "start": 152238165,
+    "crc": "0xb6ce1881",
+    "compressed": 52846,
+    "bytes": 1891892,
+    "sha256": "e34a864231444ee342cfddb1faeb299bc88e03ed66182ca47cd6a864ac1ba42f",
+    "payload_sha256": "cab7b7aff345ba7b0abf642297848b4b7254c4a13b15a402140b4dcb0b3cbde0"
+   },
+   "prior_count": 7751,
+   "counts": {
+    "docs": 140,
+    "raw_questions": 5270,
+    "unique": 140,
+    "unique_questions": 5270
+   },
+   "scope": {},
+   "errors": {
+    "parse_or_map": 140
+   },
+   "failures": [
+    [
+     0,
+     "AttPos-OWA-ElectricityRB1-1",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the switch"
+    ],
+    [
+     1,
+     "AttPos-OWA-ElectricityRB1-2",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the switch"
+    ],
+    [
+     2,
+     "AttPos-OWA-ElectricityRB1-3",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the bell"
+    ],
+    [
+     3,
+     "AttPos-OWA-ElectricityRB1-4",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the radio"
+    ],
+    [
+     4,
+     "AttPos-OWA-ElectricityRB1-5",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the light bulb"
+    ],
+    [
+     5,
+     "AttPos-OWA-ElectricityRB1-6",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the bell"
+    ],
+    [
+     6,
+     "AttPos-OWA-ElectricityRB1-7",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the radio"
+    ],
+    [
+     7,
+     "AttPos-OWA-ElectricityRB1-8",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the switch"
+    ],
+    [
+     8,
+     "AttPos-OWA-ElectricityRB1-9",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the light bulb"
+    ],
+    [
+     9,
+     "AttPos-OWA-ElectricityRB2-1",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the radio"
+    ],
+    [
+     10,
+     "AttPos-OWA-ElectricityRB2-2",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the switch"
+    ],
+    [
+     11,
+     "AttPos-OWA-ElectricityRB2-3",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the switch"
+    ],
+    [
+     12,
+     "AttPos-OWA-ElectricityRB2-4",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the light bulb"
+    ],
+    [
+     13,
+     "AttPos-OWA-ElectricityRB2-5",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the switch"
+    ],
+    [
+     14,
+     "AttPos-OWA-ElectricityRB2-6",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the bell"
+    ],
+    [
+     15,
+     "AttPos-OWA-ElectricityRB2-7",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the radio"
+    ],
+    [
+     16,
+     "AttPos-OWA-ElectricityRB2-8",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the light bulb"
+    ],
+    [
+     17,
+     "AttPos-OWA-ElectricityRB2-9",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the bell"
+    ],
+    [
+     18,
+     "AttPos-OWA-ElectricityRB3-1",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the battery"
+    ],
+    [
+     19,
+     "AttPos-OWA-ElectricityRB3-10",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the battery"
+    ],
+    [
+     20,
+     "AttPos-OWA-ElectricityRB3-11",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the bell"
+    ],
+    [
+     21,
+     "AttPos-OWA-ElectricityRB3-12",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the switch"
+    ],
+    [
+     22,
+     "AttPos-OWA-ElectricityRB3-13",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the battery"
+    ],
+    [
+     23,
+     "AttPos-OWA-ElectricityRB3-14",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the switch"
+    ],
+    [
+     24,
+     "AttPos-OWA-ElectricityRB3-15",
+     "parse_or_map",
+     "ValueError",
+     "The circuit has the battery"
+    ]
+   ],
+   "sizes": {},
+   "elapsed_s": 0.0275015
+  }
+ },
+ "trace": "b7be21791e5d1773113db85a5cb6b7565671e956ac16a607ebf4e1a3d106990e",
+ "elapsed_s": 100.9105969,
+ "cpu_s": 89.359375,
+ "end": {
+  "rss": 107724800,
+  "peak": 240017408,
+  "available": 2679996416
+ }
+}

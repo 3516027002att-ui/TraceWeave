@@ -1,0 +1,1389 @@
+{
+ "schemas": {
+  "0": {
+   "by": {
+    "q00": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 8192,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "q01": {
+     "rows": 256,
+     "atoms": 512,
+     "path_atoms": 512,
+     "lower": 512,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 1024,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q02": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q03": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q04": {
+     "rows": 256,
+     "atoms": 768,
+     "path_atoms": 768,
+     "lower": 768,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 2048,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q05": {
+     "rows": 256,
+     "atoms": 768,
+     "path_atoms": 768,
+     "lower": 768,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 2048,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q06": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q07": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q08": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q09": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q10": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q11": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q12": {
+     "rows": 256,
+     "atoms": 1024,
+     "path_atoms": 1024,
+     "lower": 1024,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 4096,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q13": {
+     "rows": 256,
+     "atoms": 640,
+     "path_atoms": 768,
+     "lower": 512,
+     "extra_path": 128,
+     "singleton_probes": 640,
+     "inspected_cubes": 1536,
+     "full_symbolic_cubes": 2048,
+     "ambiguous_source": 128,
+     "ambiguous_trace": 256,
+     "fallback": 192,
+     "witness": 64
+    },
+    "q14": {
+     "rows": 256,
+     "atoms": 512,
+     "path_atoms": 512,
+     "lower": 512,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 1024,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q15": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 13312,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "repeat_1": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 8192,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "mixed_1": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 8192,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "repeat_4": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 8192,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "mixed_4": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 10240,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "repeat_8": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 8192,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "mixed_8": {
+     "rows": 256,
+     "atoms": 1920,
+     "path_atoms": 1920,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 2368,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 15360,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "witness": 256
+    },
+    "repeat_16": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 8192,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "mixed_16": {
+     "rows": 256,
+     "atoms": 2048,
+     "path_atoms": 2048,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 2496,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 24576,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "witness": 256
+    },
+    "pairs": {
+     "rows": 30720,
+     "atoms": 110272,
+     "path_atoms": 113792,
+     "lower": 89088,
+     "extra_path": 2880,
+     "singleton_probes": 62144,
+     "inspected_cubes": 110720,
+     "full_symbolic_cubes": 555008,
+     "ambiguous_source": 14336,
+     "ambiguous_trace": 23424,
+     "bound": 9984,
+     "fallback": 7712,
+     "witness": 13024
+    }
+   },
+   "compile_all_batches_ns": 577600
+  },
+  "1": {
+   "by": {
+    "q00": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 8192,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "q01": {
+     "rows": 256,
+     "atoms": 512,
+     "path_atoms": 512,
+     "lower": 512,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 1024,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q02": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q03": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q04": {
+     "rows": 256,
+     "atoms": 768,
+     "path_atoms": 768,
+     "lower": 768,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 2048,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q05": {
+     "rows": 256,
+     "atoms": 768,
+     "path_atoms": 768,
+     "lower": 768,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 2048,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q06": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q07": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q08": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q09": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q10": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q11": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q12": {
+     "rows": 256,
+     "atoms": 1024,
+     "path_atoms": 1024,
+     "lower": 1024,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 4096,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q13": {
+     "rows": 256,
+     "atoms": 640,
+     "path_atoms": 768,
+     "lower": 512,
+     "extra_path": 128,
+     "singleton_probes": 640,
+     "inspected_cubes": 1536,
+     "full_symbolic_cubes": 2048,
+     "ambiguous_source": 128,
+     "ambiguous_trace": 256,
+     "fallback": 192,
+     "witness": 64
+    },
+    "q14": {
+     "rows": 256,
+     "atoms": 512,
+     "path_atoms": 512,
+     "lower": 512,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 1024,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q15": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 13312,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "repeat_1": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 8192,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "mixed_1": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 8192,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "repeat_4": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 8192,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "mixed_4": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 10240,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "repeat_8": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 8192,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "mixed_8": {
+     "rows": 256,
+     "atoms": 1920,
+     "path_atoms": 1920,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 2368,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 15360,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "witness": 256
+    },
+    "repeat_16": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 8192,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "mixed_16": {
+     "rows": 256,
+     "atoms": 2048,
+     "path_atoms": 2048,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 2496,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 24576,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "witness": 256
+    },
+    "pairs": {
+     "rows": 30720,
+     "atoms": 110272,
+     "path_atoms": 113792,
+     "lower": 89088,
+     "extra_path": 2880,
+     "singleton_probes": 63680,
+     "inspected_cubes": 110720,
+     "full_symbolic_cubes": 555008,
+     "ambiguous_source": 14336,
+     "ambiguous_trace": 23424,
+     "bound": 9984,
+     "fallback": 7712,
+     "witness": 13024
+    }
+   },
+   "compile_all_batches_ns": 439500
+  },
+  "2": {
+   "by": {
+    "q00": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 8192,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "q01": {
+     "rows": 256,
+     "atoms": 512,
+     "path_atoms": 512,
+     "lower": 512,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 1024,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q02": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q03": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q04": {
+     "rows": 256,
+     "atoms": 768,
+     "path_atoms": 768,
+     "lower": 768,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 2048,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q05": {
+     "rows": 256,
+     "atoms": 768,
+     "path_atoms": 768,
+     "lower": 768,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 2048,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q06": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q07": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q08": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q09": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q10": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q11": {
+     "rows": 256,
+     "atoms": 256,
+     "path_atoms": 256,
+     "lower": 256,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 512,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q12": {
+     "rows": 256,
+     "atoms": 1024,
+     "path_atoms": 1024,
+     "lower": 1024,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 4096,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q13": {
+     "rows": 256,
+     "atoms": 640,
+     "path_atoms": 768,
+     "lower": 512,
+     "extra_path": 128,
+     "singleton_probes": 640,
+     "inspected_cubes": 1536,
+     "full_symbolic_cubes": 2048,
+     "ambiguous_source": 128,
+     "ambiguous_trace": 256,
+     "fallback": 192,
+     "witness": 64
+    },
+    "q14": {
+     "rows": 256,
+     "atoms": 512,
+     "path_atoms": 512,
+     "lower": 512,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 1024,
+     "ambiguous_source": 256,
+     "ambiguous_trace": 256,
+     "bound": 256
+    },
+    "q15": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 13312,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "repeat_1": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 8192,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "mixed_1": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 8192,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "repeat_4": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 8192,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "mixed_4": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 10240,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "repeat_8": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 8192,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "mixed_8": {
+     "rows": 256,
+     "atoms": 1920,
+     "path_atoms": 1920,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 2368,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 15360,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "witness": 256
+    },
+    "repeat_16": {
+     "rows": 256,
+     "atoms": 1280,
+     "path_atoms": 1280,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 0,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 8192,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "bound": 256
+    },
+    "mixed_16": {
+     "rows": 256,
+     "atoms": 2048,
+     "path_atoms": 2048,
+     "lower": 1280,
+     "extra_path": 0,
+     "singleton_probes": 2496,
+     "inspected_cubes": 0,
+     "full_symbolic_cubes": 24576,
+     "ambiguous_source": 0,
+     "ambiguous_trace": 0,
+     "witness": 256
+    },
+    "pairs": {
+     "rows": 30720,
+     "atoms": 110272,
+     "path_atoms": 113792,
+     "lower": 89088,
+     "extra_path": 2880,
+     "singleton_probes": 64768,
+     "inspected_cubes": 110720,
+     "full_symbolic_cubes": 555008,
+     "ambiguous_source": 14336,
+     "ambiguous_trace": 23424,
+     "bound": 9984,
+     "fallback": 7712,
+     "witness": 13024
+    }
+   },
+   "compile_all_batches_ns": 432400
+  }
+ },
+ "timings": {
+  "repeat_1": {
+   "path": {
+    "us_median": 0.8875,
+    "samples": [
+     1.009375,
+     0.8875,
+     0.96875,
+     0.884375,
+     0.871875
+    ]
+   },
+   "bitset": {
+    "us_median": 51.340625,
+    "samples": [
+     51.925,
+     51.503125,
+     51.340625,
+     50.8375,
+     50.578125
+    ]
+   },
+   "symbolic": {
+    "us_median": 32.6875,
+    "samples": [
+     35.4125,
+     32.6875,
+     32.99375,
+     32.603125,
+     31.98125
+    ]
+   },
+   "gate": {
+    "us_median": 1.046875,
+    "samples": [
+     1.196875,
+     1.046875,
+     1.028125,
+     1.028125,
+     1.103125
+    ]
+   }
+  },
+  "mixed_1": {
+   "bitset": {
+    "us_median": 51.575,
+    "samples": [
+     51.575,
+     50.275,
+     51.096875,
+     52.66875,
+     55.05625
+    ]
+   },
+   "gate": {
+    "us_median": 1.078125,
+    "samples": [
+     1.078125,
+     1.04375,
+     1.028125,
+     1.184375,
+     1.159375
+    ]
+   },
+   "path": {
+    "us_median": 0.903125,
+    "samples": [
+     0.903125,
+     0.85625,
+     0.871875,
+     0.93125,
+     1.03125
+    ]
+   },
+   "symbolic": {
+    "us_median": 33.2875,
+    "samples": [
+     32.39375,
+     31.909375,
+     33.2875,
+     36.503125,
+     33.640625
+    ]
+   }
+  },
+  "repeat_4": {
+   "gate": {
+    "us_median": 1.184375,
+    "samples": [
+     1.184375,
+     1.5625,
+     1.06875,
+     1.05,
+     1.2
+    ]
+   },
+   "bitset": {
+    "us_median": 52.053125,
+    "samples": [
+     50.221875,
+     52.053125,
+     53.48125,
+     50.240625,
+     52.7375
+    ]
+   },
+   "path": {
+    "us_median": 0.865625,
+    "samples": [
+     0.871875,
+     0.865625,
+     0.83125,
+     0.96875,
+     0.85
+    ]
+   },
+   "symbolic": {
+    "us_median": 33.871875,
+    "samples": [
+     33.871875,
+     36.340625,
+     32.0125,
+     33.040625,
+     38.715625
+    ]
+   }
+  },
+  "mixed_4": {
+   "path": {
+    "us_median": 1.746875,
+    "samples": [
+     1.81875,
+     1.746875,
+     1.775,
+     1.7,
+     1.684375
+    ]
+   },
+   "symbolic": {
+    "us_median": 40.175,
+    "samples": [
+     52.3125,
+     40.175,
+     36.83125,
+     36.83125,
+     45.56875
+    ]
+   },
+   "gate": {
+    "us_median": 1.984375,
+    "samples": [
+     1.94375,
+     1.859375,
+     2.115625,
+     2.028125,
+     1.984375
+    ]
+   },
+   "bitset": {
+    "us_median": 53.409375,
+    "samples": [
+     53.471875,
+     51.446875,
+     52.7375,
+     53.409375,
+     53.715625
+    ]
+   }
+  },
+  "repeat_8": {
+   "gate": {
+    "us_median": 1.08125,
+    "samples": [
+     1.065625,
+     1.165625,
+     1.08125,
+     1.084375,
+     1.03125
+    ]
+   },
+   "path": {
+    "us_median": 0.921875,
+    "samples": [
+     0.821875,
+     0.953125,
+     0.8875,
+     1.034375,
+     0.921875
+    ]
+   },
+   "symbolic": {
+    "us_median": 32.9125,
+    "samples": [
+     32.825,
+     34.109375,
+     33.10625,
+     31.796875,
+     32.9125
+    ]
+   },
+   "bitset": {
+    "us_median": 51.278125,
+    "samples": [
+     51.278125,
+     49.89375,
+     50.275,
+     55.934375,
+     52.26875
+    ]
+   }
+  },
+  "mixed_8": {
+   "path": {
+    "us_median": 3.034375,
+    "samples": [
+     3.084375,
+     2.965625,
+     2.89375,
+     3.15625,
+     3.034375
+    ]
+   },
+   "gate": {
+    "us_median": 13.5625,
+    "samples": [
+     13.5625,
+     13.521875,
+     17.596875,
+     14.296875,
+     13.5625
+    ]
+   },
+   "symbolic": {
+    "us_median": 58.084375,
+    "samples": [
+     57.26875,
+     58.0625,
+     58.859375,
+     58.559375,
+     58.084375
+    ]
+   },
+   "bitset": {
+    "us_median": 64.09375,
+    "samples": [
+     64.475,
+     64.09375,
+     62.309375,
+     64.934375,
+     63.109375
+    ]
+   }
+  },
+  "repeat_16": {
+   "path": {
+    "us_median": 0.878125,
+    "samples": [
+     0.85625,
+     0.90625,
+     0.878125,
+     1.16875,
+     0.859375
+    ]
+   },
+   "symbolic": {
+    "us_median": 35.4375,
+    "samples": [
+     32.896875,
+     34.359375,
+     36.321875,
+     36.01875,
+     35.4375
+    ]
+   },
+   "gate": {
+    "us_median": 1.13125,
+    "samples": [
+     1.128125,
+     1.165625,
+     1.1625,
+     1.109375,
+     1.13125
+    ]
+   },
+   "bitset": {
+    "us_median": 51.215625,
+    "samples": [
+     51.215625,
+     50.625,
+     62.390625,
+     50.153125,
+     51.9625
+    ]
+   }
+  },
+  "mixed_16": {
+   "symbolic": {
+    "us_median": 84.571875,
+    "samples": [
+     84.571875,
+     87.725,
+     83.85625,
+     79.84375,
+     85.45625
+    ]
+   },
+   "bitset": {
+    "us_median": 64.421875,
+    "samples": [
+     67.25625,
+     64.421875,
+     65.365625,
+     63.7625,
+     63.83125
+    ]
+   },
+   "path": {
+    "us_median": 5.328125,
+    "samples": [
+     5.55625,
+     4.959375,
+     5.328125,
+     5.490625,
+     5.078125
+    ]
+   },
+   "gate": {
+    "us_median": 19.54375,
+    "samples": [
+     20.28125,
+     21.8375,
+     19.04375,
+     18.7875,
+     19.54375
+    ]
+   }
+  },
+  "pairs": {
+   "gate": {
+    "us_median": 8.724895833333333,
+    "samples": [
+     9.220677083333333,
+     8.724895833333333,
+     8.577864583333334,
+     8.705546875000001,
+     9.068307291666667
+    ]
+   },
+   "path": {
+    "us_median": 1.04328125,
+    "samples": [
+     1.082734375,
+     1.04328125,
+     1.0286979166666665,
+     1.0831770833333332,
+     1.001640625
+    ]
+   },
+   "bitset": {
+    "us_median": 27.148541666666667,
+    "samples": [
+     28.934479166666666,
+     27.148541666666667,
+     28.085026041666666,
+     26.879270833333333,
+     27.016848958333334
+    ]
+   },
+   "symbolic": {
+    "us_median": 20.792421875,
+    "samples": [
+     20.681796875,
+     20.779869791666666,
+     20.792421875,
+     29.5278125,
+     21.4746875
+    ]
+   }
+  }
+ },
+ "process_cpu_s": 4.234375,
+ "duration_s": 4.4425359,
+ "platform": "Windows-11-10.0.26300-SP0",
+ "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+ "peak_wset_mib": 44.39453125,
+ "lock": "1235b94c175e487f83bf238298eb225e2f94f890c1e05d259229666369681cbf"
+}

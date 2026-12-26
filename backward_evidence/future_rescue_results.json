@@ -1,0 +1,39 @@
+{
+ "previous": "1974471205f36e5a378c7664f2dca8d4b822579b12903b3c8d2e22dcc1d93aab",
+ "trace": "a11534c629f0407c61093730f2bc5896b1437b3de7707cc40ca0928b0a28c0dc",
+ "code": {
+  "future_rescue": "2111a2bbccabbd8de72e2dd8fd50debc891b30dd444146840a440f0466fcf074",
+  "future_interval_audit": "da917e22f436908482631e1eaf4b8ec869a10d66273c42930e876e3510f12cb7",
+  "future_theory_logic": "9a8f59ed01015765ba011ade56b1f3cb20b97ca2ae70e2cc9aa5bcca7d1dcf97"
+ },
+ "totals": {
+  "docs": 25,
+  "edits": 584,
+  "deletions": 146,
+  "questions": 198,
+  "distinct": 167
+ },
+ "checks": {
+  "texts": 605,
+  "compound": 21,
+  "nodes": 125,
+  "branched": 0,
+  "cuts": 1705,
+  "inputs": 1161
+ },
+ "extra_kept": {
+  "given": 101,
+  "atoms": 193,
+  "one": 393,
+  "compatible": 475,
+  "any": 534
+ },
+ "all_with_supplement": {
+  "given": 9449,
+  "atoms": 22064,
+  "one": 26216,
+  "compatible": 27539,
+  "any": 28469
+ },
+ "note": "Exploratory post-hoc rerun of 25 failed expanded records. No timing pooled with the locked run."
+}

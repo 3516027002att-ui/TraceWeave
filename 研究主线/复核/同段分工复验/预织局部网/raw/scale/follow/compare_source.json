@@ -1,0 +1,679 @@
+{
+ "replay": "a76b9aae8dc7ef8380b5e9a3d153f90a6d9239ddcc9b84b8011fba9946367691",
+ "source": "df041f63536efa578627a9a1391cd32779221976822873150d6a17c99f319739",
+ "full": {
+  "main": {
+   "counts": {
+    "articles": 249,
+    "kept": 361,
+    "with_rows": 41,
+    "selected": 32,
+    "full_strict": 7757,
+    "full_wider_missing": 815,
+    "primary_full": 17,
+    "primary_full_items": 131,
+    "window_strict": 285,
+    "window_wider_missing": 12,
+    "primary_window": 12,
+    "primary_window_items": 106,
+    "with_primary_full": 13,
+    "with_primary_window": 10,
+    "primary_other_window": 5,
+    "a_and_b": 9,
+    "a_or_b": 59
+   },
+   "issues": [
+    {
+     "doi": "10.1371/journal.pone.0323879",
+     "primary": [
+      68
+     ],
+     "matched": [
+      68
+     ],
+     "dropped": [],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0333616",
+     "primary": [
+      53,
+      57
+     ],
+     "matched": [
+      53
+     ],
+     "dropped": [
+      57
+     ],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0310815",
+     "primary": [
+      58
+     ],
+     "matched": [
+      58
+     ],
+     "dropped": [],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0311959",
+     "primary": [
+      44
+     ],
+     "matched": [],
+     "dropped": [
+      44
+     ],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0300574",
+     "primary": [
+      37
+     ],
+     "matched": [
+      37
+     ],
+     "dropped": [],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0281436",
+     "primary": [
+      33
+     ],
+     "matched": [
+      33
+     ],
+     "dropped": [],
+     "wider": [
+      [
+       33,
+       [
+        [
+         588,
+         592,
+         ".241"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "doi": "10.1371/journal.pone.0339778",
+     "primary": [
+      87,
+      88,
+      89
+     ],
+     "matched": [
+      87,
+      88,
+      89
+     ],
+     "dropped": [],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0327205",
+     "primary": [
+      45
+     ],
+     "matched": [],
+     "dropped": [
+      45
+     ],
+     "wider": [
+      [
+       41,
+       [
+        [
+         97,
+         101,
+         ".920"
+        ],
+        [
+         109,
+         113,
+         ".908"
+        ],
+        [
+         123,
+         127,
+         ".099"
+        ],
+        [
+         129,
+         132,
+         ".90"
+        ],
+        [
+         150,
+         153,
+         ".05"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "doi": "10.1371/journal.pone.0335610",
+     "primary": [
+      50
+     ],
+     "matched": [
+      50
+     ],
+     "dropped": [],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0322388",
+     "primary": [
+      64
+     ],
+     "matched": [
+      64
+     ],
+     "dropped": [],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0316802",
+     "primary": [
+      33,
+      36
+     ],
+     "matched": [
+      36
+     ],
+     "dropped": [
+      33
+     ],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0291089",
+     "primary": [
+      43
+     ],
+     "matched": [
+      43
+     ],
+     "dropped": [],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0300246",
+     "primary": [],
+     "matched": [],
+     "dropped": [],
+     "wider": [
+      [
+       61,
+       [
+        [
+         718,
+         721,
+         ".15"
+        ],
+        [
+         727,
+         731,
+         ".004"
+        ]
+       ]
+      ],
+      [
+       62,
+       [
+        [
+         550,
+         553,
+         ".27"
+        ],
+        [
+         559,
+         563,
+         ".001"
+        ],
+        [
+         714,
+         717,
+         ".24"
+        ],
+        [
+         723,
+         727,
+         ".001"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "doi": "10.1371/journal.pone.0307195",
+     "primary": [
+      82
+     ],
+     "matched": [],
+     "dropped": [
+      82
+     ],
+     "wider": []
+    }
+   ]
+  },
+  "extra": {
+   "counts": {
+    "articles": 275,
+    "kept": 444,
+    "with_rows": 51,
+    "selected": 40,
+    "full_strict": 9630,
+    "full_wider_missing": 3600,
+    "window_strict": 340,
+    "window_wider_missing": 30,
+    "primary_window": 13,
+    "with_primary_full": 16,
+    "with_primary_window": 11,
+    "primary_full": 24,
+    "primary_full_items": 164,
+    "primary_window_items": 91,
+    "primary_other_window": 10,
+    "primary_not_selected": 1,
+    "a_and_b": 8,
+    "a_or_b": 70
+   },
+   "issues": [
+    {
+     "doi": "10.1371/journal.pone.0299088",
+     "primary": [],
+     "matched": [],
+     "dropped": [],
+     "wider": [
+      [
+       48,
+       [
+        [
+         247,
+         251,
+         ".673"
+        ],
+        [
+         617,
+         621,
+         ".119"
+        ],
+        [
+         641,
+         645,
+         ".308"
+        ],
+        [
+         666,
+         670,
+         ".356"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "doi": "10.1371/journal.pone.0293932",
+     "primary": [
+      51,
+      56
+     ],
+     "matched": [
+      51
+     ],
+     "dropped": [
+      56
+     ],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0285837",
+     "primary": [
+      46
+     ],
+     "matched": [],
+     "dropped": [
+      46
+     ],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0276853",
+     "primary": [
+      44
+     ],
+     "matched": [
+      44
+     ],
+     "dropped": [],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0261573",
+     "primary": [
+      40,
+      42
+     ],
+     "matched": [],
+     "dropped": [
+      40,
+      42
+     ],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0275440",
+     "primary": [],
+     "matched": [],
+     "dropped": [],
+     "wider": [
+      [
+       75,
+       [
+        [
+         514,
+         517,
+         ".23"
+        ],
+        [
+         538,
+         542,
+         ".007"
+        ],
+        [
+         551,
+         554,
+         ".07"
+        ],
+        [
+         556,
+         559,
+         ".40"
+        ],
+        [
+         628,
+         631,
+         ".03"
+        ],
+        [
+         652,
+         655,
+         ".69"
+        ],
+        [
+         664,
+         668,
+         "-.13"
+        ],
+        [
+         670,
+         673,
+         ".20"
+        ],
+        [
+         848,
+         851,
+         ".16"
+        ],
+        [
+         872,
+         875,
+         ".07"
+        ],
+        [
+         884,
+         888,
+         "-.01"
+        ],
+        [
+         890,
+         893,
+         ".33"
+        ],
+        [
+         950,
+         953,
+         ".08"
+        ],
+        [
+         974,
+         977,
+         ".37"
+        ],
+        [
+         986,
+         990,
+         "-.09"
+        ],
+        [
+         992,
+         995,
+         ".25"
+        ]
+       ]
+      ],
+      [
+       76,
+       [
+        [
+         277,
+         280,
+         ".02"
+        ],
+        [
+         389,
+         392,
+         ".17"
+        ],
+        [
+         413,
+         416,
+         ".03"
+        ],
+        [
+         425,
+         428,
+         ".01"
+        ],
+        [
+         430,
+         433,
+         ".33"
+        ],
+        [
+         754,
+         758,
+         "-.10"
+        ],
+        [
+         780,
+         783,
+         ".22"
+        ],
+        [
+         792,
+         796,
+         "-.26"
+        ],
+        [
+         798,
+         801,
+         ".06"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "doi": "10.1371/journal.pone.0263694",
+     "primary": [
+      91,
+      95
+     ],
+     "matched": [
+      91
+     ],
+     "dropped": [
+      95
+     ],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0263652",
+     "primary": [
+      61
+     ],
+     "matched": [
+      61
+     ],
+     "dropped": [],
+     "wider": [
+      [
+       61,
+       [
+        [
+         518,
+         521,
+         ".05"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "doi": "10.1371/journal.pone.0265025",
+     "primary": [
+      60
+     ],
+     "matched": [],
+     "dropped": [
+      60
+     ],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0259819",
+     "primary": [
+      25
+     ],
+     "matched": [
+      25
+     ],
+     "dropped": [],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0316392",
+     "primary": [
+      40,
+      42
+     ],
+     "matched": [
+      42
+     ],
+     "dropped": [
+      40
+     ],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0297890",
+     "primary": [
+      39
+     ],
+     "matched": [],
+     "dropped": [
+      39
+     ],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0287435",
+     "primary": [
+      41
+     ],
+     "matched": [
+      41
+     ],
+     "dropped": [],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0287300",
+     "primary": [
+      44,
+      45
+     ],
+     "matched": [
+      44,
+      45
+     ],
+     "dropped": [],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0287489",
+     "primary": [
+      54
+     ],
+     "matched": [
+      54
+     ],
+     "dropped": [],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0290030",
+     "primary": [
+      55
+     ],
+     "matched": [
+      55
+     ],
+     "dropped": [],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0287560",
+     "primary": [
+      93,
+      94,
+      95
+     ],
+     "matched": [
+      94,
+      95
+     ],
+     "dropped": [
+      93
+     ],
+     "wider": []
+    },
+    {
+     "doi": "10.1371/journal.pone.0256486",
+     "primary": [
+      32,
+      36
+     ],
+     "matched": [],
+     "dropped": [
+      32,
+      36
+     ],
+     "wider": []
+    }
+   ]
+  }
+ }
+}

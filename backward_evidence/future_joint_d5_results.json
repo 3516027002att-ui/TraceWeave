@@ -1,0 +1,479 @@
+{
+ "exploratory": true,
+ "reps": 5,
+ "seed": 378381,
+ "random": {
+  "eligible": 2342,
+  "worlds": 36150,
+  "cases": 2932332,
+  "masks": 180750,
+  "verified": 46840,
+  "conflict_excluded": 858
+ },
+ "timings": {
+  "delete": {
+   "caps": {},
+   "totals": {
+    "reduced": {
+     "n": 421,
+     "ns": 55730300,
+     "p50": 150200.0,
+     "p95": 222900.0,
+     "p99": 278340.0
+    },
+    "cone": {
+     "n": 421,
+     "ns": 54916500,
+     "p50": 141400.0,
+     "p95": 226000.0,
+     "p99": 290280.0
+    },
+    "union": {
+     "n": 421,
+     "ns": 60012800,
+     "p50": 164200.0,
+     "p95": 239200.0,
+     "p99": 307520.0
+    },
+    "separate": {
+     "n": 421,
+     "ns": 101460000,
+     "p50": 259800.0,
+     "p95": 403900.0,
+     "p99": 459980.0
+    }
+   },
+   "work": {
+    "reduced": {
+     "single_lanes": 1971,
+     "single_steps": 8682,
+     "single_forced": 1091,
+     "given_steps": 6689,
+     "given_lanes": 1110,
+     "all_lanes": 35671,
+     "all_steps": 26666,
+     "closure_lanes": 32590,
+     "closure_steps": 11141,
+     "contexts": 5908,
+     "one_contexts": 4874,
+     "worlds": 1186,
+     "weighted_checks": 1423031,
+     "given_bdd_steps": 154,
+     "given_nodes": 111,
+     "given_ops": 235
+    },
+    "cone": {
+     "single_lanes": 1971,
+     "single_steps": 8682,
+     "single_forced": 1091,
+     "given_steps": 6689,
+     "given_lanes": 1110,
+     "all_lanes": 25007,
+     "all_steps": 23505,
+     "closure_lanes": 21926,
+     "closure_steps": 7980,
+     "contexts": 3316,
+     "one_contexts": 2282,
+     "worlds": 1186,
+     "weighted_checks": 783691,
+     "given_bdd_steps": 154,
+     "given_nodes": 111,
+     "given_ops": 235
+    },
+    "union": {
+     "single_lanes": 1971,
+     "single_steps": 8682,
+     "single_forced": 1091,
+     "given_steps": 6689,
+     "given_lanes": 1110,
+     "all_lanes": 54815,
+     "all_steps": 26954,
+     "closure_lanes": 51734,
+     "closure_steps": 11429,
+     "contexts": 10234,
+     "one_contexts": 8680,
+     "worlds": 1186,
+     "weighted_checks": 2236763,
+     "given_bdd_steps": 154,
+     "given_nodes": 111,
+     "given_ops": 235
+    },
+    "separate": {
+     "single_lanes": 3942,
+     "single_steps": 17364,
+     "single_forced": 1091,
+     "given_steps": 16627,
+     "given_lanes": 3234,
+     "given_nodes": 111,
+     "given_ops": 235,
+     "all_lanes": 52171,
+     "all_steps": 54696,
+     "considered": 8680,
+     "excluded": 1027,
+     "touch_steps": 11311,
+     "touch_lanes": 23843,
+     "free_after_single": 235,
+     "dense_lanes": 13808,
+     "dense_steps": 7586,
+     "contexts": 2066,
+     "residual_worlds": 1186,
+     "joint_steps": 1808,
+     "joint_lanes": 7344,
+     "iterations": 1
+    }
+   },
+   "comparison": {
+    "separate": {
+     "n": 421,
+     "a_ns": 101460000,
+     "b_ns": 60012800,
+     "ratio": 1.6906393302762077,
+     "wins": 0,
+     "p95_a": 403900.0,
+     "p95_b": 239200.0,
+     "ratio_ci": [
+      1.664264,
+      1.71634
+     ]
+    },
+    "reduced": {
+     "n": 421,
+     "a_ns": 55730300,
+     "b_ns": 60012800,
+     "ratio": 0.928640223419004,
+     "wins": 324,
+     "p95_a": 222900.0,
+     "p95_b": 239200.0,
+     "ratio_ci": [
+      0.920602,
+      0.936477
+     ]
+    },
+    "cone": {
+     "n": 421,
+     "a_ns": 54916500,
+     "b_ns": 60012800,
+     "ratio": 0.915079782979631,
+     "wins": 306,
+     "p95_a": 226000.0,
+     "p95_b": 239200.0,
+     "ratio_ci": [
+      0.904821,
+      0.925691
+     ]
+    }
+   },
+   "free_groups": {
+    "0": {
+     "reduced": 7807400,
+     "cone": 7786100,
+     "union": 7788500,
+     "separate": 17565800,
+     "documents": 148
+    },
+    "1": {
+     "reduced": 23760900,
+     "union": 26055000,
+     "separate": 40651900,
+     "cone": 22913100,
+     "documents": 149
+    },
+    "4": {
+     "separate": 3906400,
+     "reduced": 2139800,
+     "union": 2338000,
+     "cone": 2152200,
+     "documents": 10
+    },
+    "2": {
+     "cone": 14820400,
+     "reduced": 14804300,
+     "separate": 26379200,
+     "union": 15942400,
+     "documents": 80
+    },
+    "3": {
+     "cone": 6368400,
+     "separate": 11539500,
+     "reduced": 6358300,
+     "union": 6790900,
+     "documents": 31
+    },
+    "6": {
+     "cone": 611900,
+     "union": 776400,
+     "reduced": 594700,
+     "separate": 938500,
+     "documents": 2
+    },
+    "5": {
+     "reduced": 264900,
+     "cone": 264400,
+     "separate": 478700,
+     "union": 321600,
+     "documents": 1
+    }
+   },
+   "reduced_to_separate": {
+    "n": 421,
+    "a_ns": 55730300,
+    "b_ns": 101460000,
+    "ratio": 0.5492834614626454,
+    "wins": 421,
+    "p95_a": 222900.0,
+    "p95_b": 403900.0,
+    "ratio_ci": [
+     0.541216,
+     0.557429
+    ]
+   }
+  },
+  "all": {
+   "caps": {},
+   "totals": {
+    "cone": {
+     "n": 948,
+     "ns": 268222700,
+     "p50": 231100.0,
+     "p95": 677635.0,
+     "p99": 1300663.0
+    },
+    "separate": {
+     "n": 948,
+     "ns": 459816500,
+     "p50": 426600.0,
+     "p95": 1008825.0,
+     "p99": 1701890.0
+    },
+    "reduced": {
+     "n": 948,
+     "ns": 269753100,
+     "p50": 229550.0,
+     "p95": 650995.0,
+     "p99": 1344680.0
+    },
+    "union": {
+     "n": 948,
+     "ns": 307763000,
+     "p50": 249300.0,
+     "p95": 807665.0,
+     "p99": 1662680.0
+    }
+   },
+   "work": {
+    "cone": {
+     "single_lanes": 17846,
+     "single_steps": 24098,
+     "single_forced": 14325,
+     "given_steps": 21234,
+     "given_lanes": 2838,
+     "closure_lanes": 621970,
+     "closure_steps": 27873,
+     "contexts": 13954,
+     "one_contexts": 7838,
+     "worlds": 22402,
+     "weighted_checks": 28434096,
+     "all_lanes": 642654,
+     "all_steps": 81061,
+     "given_bdd_steps": 7856,
+     "given_nodes": 23286,
+     "given_ops": 80263
+    },
+    "separate": {
+     "single_lanes": 35692,
+     "single_steps": 48196,
+     "considered": 32074,
+     "excluded": 6349,
+     "touch_steps": 34057,
+     "touch_lanes": 137114,
+     "free_after_single": 1356,
+     "single_forced": 14325,
+     "dense_lanes": 530736,
+     "dense_steps": 27091,
+     "contexts": 11053,
+     "residual_worlds": 22402,
+     "given_steps": 53205,
+     "given_lanes": 20690,
+     "given_nodes": 23286,
+     "given_ops": 80263,
+     "all_lanes": 923048,
+     "all_steps": 179215,
+     "joint_steps": 16666,
+     "joint_lanes": 198816,
+     "iterations": 65
+    },
+    "reduced": {
+     "single_lanes": 17846,
+     "single_steps": 24098,
+     "single_forced": 14325,
+     "given_steps": 21234,
+     "given_lanes": 2838,
+     "closure_lanes": 748374,
+     "closure_steps": 34547,
+     "contexts": 21156,
+     "one_contexts": 15040,
+     "worlds": 22402,
+     "weighted_checks": 36271342,
+     "all_lanes": 769058,
+     "all_steps": 87735,
+     "given_bdd_steps": 7856,
+     "given_nodes": 23286,
+     "given_ops": 80263
+    },
+    "union": {
+     "single_lanes": 17846,
+     "single_steps": 24098,
+     "single_forced": 14325,
+     "given_steps": 21234,
+     "given_lanes": 2838,
+     "closure_lanes": 1378250,
+     "closure_steps": 34581,
+     "contexts": 40302,
+     "one_contexts": 32074,
+     "worlds": 22402,
+     "weighted_checks": 63918378,
+     "all_lanes": 1398934,
+     "all_steps": 87769,
+     "given_bdd_steps": 7856,
+     "given_nodes": 23286,
+     "given_ops": 80263
+    }
+   },
+   "comparison": {
+    "separate": {
+     "n": 948,
+     "a_ns": 459816500,
+     "b_ns": 307763000,
+     "ratio": 1.494060364631226,
+     "wins": 25,
+     "p95_a": 1008825.0,
+     "p95_b": 807665.0,
+     "ratio_ci": [
+      1.453419,
+      1.532842
+     ]
+    },
+    "reduced": {
+     "n": 948,
+     "a_ns": 269753100,
+     "b_ns": 307763000,
+     "ratio": 0.8764961999980504,
+     "wins": 833,
+     "p95_a": 650995.0,
+     "p95_b": 807665.0,
+     "ratio_ci": [
+      0.862632,
+      0.889719
+     ]
+    },
+    "cone": {
+     "n": 948,
+     "a_ns": 268222700,
+     "b_ns": 307763000,
+     "ratio": 0.8715235424661184,
+     "wins": 804,
+     "p95_a": 677635.0,
+     "p95_b": 807665.0,
+     "ratio_ci": [
+      0.855897,
+      0.886728
+     ]
+    }
+   },
+   "free_groups": {
+    "2": {
+     "cone": 57418100,
+     "separate": 102376300,
+     "reduced": 57944200,
+     "union": 62514100,
+     "documents": 220
+    },
+    "3": {
+     "union": 49808500,
+     "reduced": 46725500,
+     "cone": 47116000,
+     "separate": 81055700,
+     "documents": 155
+    },
+    "1": {
+     "reduced": 31555600,
+     "separate": 52938300,
+     "cone": 29851100,
+     "union": 34308300,
+     "documents": 141
+    },
+    "0": {
+     "reduced": 17551800,
+     "union": 17534600,
+     "separate": 32754900,
+     "cone": 17662000,
+     "documents": 146
+    },
+    "4": {
+     "cone": 31060400,
+     "reduced": 30689300,
+     "union": 32951900,
+     "separate": 54117300,
+     "documents": 98
+    },
+    "5": {
+     "cone": 29115000,
+     "separate": 50847000,
+     "reduced": 28388700,
+     "union": 31357300,
+     "documents": 82
+    },
+    "6": {
+     "union": 24507000,
+     "reduced": 20000100,
+     "cone": 20313400,
+     "separate": 34636800,
+     "documents": 53
+    },
+    "7": {
+     "union": 17202100,
+     "separate": 20036300,
+     "reduced": 13062800,
+     "cone": 12847500,
+     "documents": 25
+    },
+    "9": {
+     "separate": 10747700,
+     "cone": 9131200,
+     "union": 16488800,
+     "reduced": 9703500,
+     "documents": 8
+    },
+    "8": {
+     "reduced": 14131600,
+     "separate": 20306200,
+     "cone": 13708000,
+     "union": 21090400,
+     "documents": 20
+    }
+   },
+   "reduced_to_separate": {
+    "n": 948,
+    "a_ns": 269753100,
+    "b_ns": 459816500,
+    "ratio": 0.5866538064641004,
+    "wins": 946,
+    "p95_a": 650995.0,
+    "p95_b": 1008825.0,
+    "ratio_ci": [
+     0.576693,
+     0.596364
+    ]
+   }
+  }
+ },
+ "trace": "21529f85b7e91fa2e0f2454edcf59c5ee434aee41def5cb0458d6afc79d7d545",
+ "code": {
+  "future_joint": "1c9226800fd8097cefaefdb71e1d219ce9f0c04b69f8480dc0e116519429b944",
+  "future_joint_test": "c3bfdba908ead68963de7cdf4577562d9bb33e6191c401cbe9f6095ec7ad5c3d",
+  "continuation_bench": "403de5ed019e986f4648dc7c541751768a5abb0bffa6b3bb372e372104b6b60d",
+  "continuation_one": "9a767887531c738044ed2e6fe95bfd50d133a37335572f3eb20db565fb2c8977",
+  "continuation_fast": "9d5ddd8a7606db281681cf0400d51ef4133a5065645c016aa3a502c3bf20eda8"
+ },
+ "seconds": 33.567976400023326
+}

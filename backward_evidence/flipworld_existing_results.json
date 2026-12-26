@@ -1,0 +1,24 @@
+{
+ "index_sha": "15450d558ee01b3f5c8b178c687da246a170fe0dec69e14ac78dc231da0036cd",
+ "script_sha": "76d836b7a7ad5f3eae72bc878d5a77fda84cfb1d831971bd945821acd27dab09",
+ "stats": {
+  "existing_tokens": 1550,
+  "pairs": 2820,
+  "docs": 421,
+  "questions": 9306,
+  "pair_docs": 375,
+  "pair_questions": 8370,
+  "single_tests": 34908,
+  "single_changed": 1389,
+  "questions_any_single": 1102,
+  "pair_tests": 64426,
+  "pair_changed": 4265,
+  "neutral_tests": 59926,
+  "joint": 46,
+  "questions_joint": 45,
+  "questions_joint_no_single": 26,
+  "tokens_affecting_any_question": 584,
+  "tokens_in_joint": 58,
+  "tokens_in_joint_but_never_singly": 23
+ }
+}

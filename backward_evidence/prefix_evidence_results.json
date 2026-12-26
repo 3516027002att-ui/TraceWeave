@@ -1,0 +1,598 @@
+{
+ "plan": "Exploratory. Requests on same article share prefixes. Immediately mask all possible unfinished identifiers causally. Endpoints matched to frozen 243 references. Scoring never receives pointer contents. Only completed earlier articles in history.",
+ "oracle": "All candidate scores recomputed with math.fsum on every requested prefix. Frozen endpoint ranks also checked against natural_ref. Integer variant stores exact binary64 summands on 2^-96 grid (runtime representability check on every summand in audit) and rounds total to nearest binary64 once.",
+ "contract": "live = once per complete native unit during active intervals; both = pointer time and end; end = unique sentence ends only. Units with overlapping offsets are inseparable. No rank requests outside these intervals.",
+ "timing": "CPU. Precomputed causal releases as common input, one warmup per article, random method order. Includes term queue, fresh query stats and top-8 maintenance, excludes phrase masking, tokenizer, history build and validation. full = sparse postings from scratch at each request, inc = new postings plus previous winners only. No speedup extrapolation to GPU or all-pairs semantic extraction.",
+ "selftest_prefixes": 12907,
+ "timeline": {
+  "sources": 198,
+  "raw_tokens": 12670,
+  "article_units": 12664,
+  "prefix_mask_would_leak": 185,
+  "all_live_events": 6733,
+  "live_events": 6260,
+  "candidate_visits_scan": 957085,
+  "no_reference_coalescing_summands": 4971009,
+  "no_reference_coalescing_events": 6733,
+  "prefix_postings": 4608988,
+  "prefix_positions_scanned": 388664,
+  "events_with_new_terms": 3279,
+  "events_with_live_match": 2692,
+  "multi_token_units": 0,
+  "full_query_document_tests": 38905720,
+  "within_article_steps": 6062,
+  "list_moved": 1717,
+  "set_moved": 960,
+  "top_moved": 269,
+  "stream_mask_operations": 25660,
+  "stream_characters": 25171
+ },
+ "hits": {
+  "queries": 243,
+  "appears_at_least_once": 176,
+  "early": 114,
+  "final": 152,
+  "temporary_hit_only": 16,
+  "no_hit_at_any_time": 67,
+  "at_least_one_demotion": 145,
+  "at_least_one_promotion": 154,
+  "falls_out_after_any_hit": 33
+ },
+ "work": {
+  "live_full": {
+   "median_ms": 1087.405,
+   "samples_ms": [
+    1091.1034,
+    1091.3301,
+    1087.0452,
+    1087.2583,
+    1087.405
+   ],
+   "summands": 4608988,
+   "query_terms": 369751,
+   "changed_documents": 744934,
+   "zero_postings": 48,
+   "selection_visits": 744934,
+   "outputs": 6260,
+   "differences": 0
+  },
+  "live_inc": {
+   "median_ms": 71.6537,
+   "samples_ms": [
+    72.1029,
+    72.5316,
+    71.3222,
+    71.6537,
+    71.3492
+   ],
+   "summands": 213286,
+   "query_terms": 12291,
+   "changed_documents": 74471,
+   "zero_postings": 590,
+   "selection_visits": 89132,
+   "no_new_terms": 2771,
+   "outputs": 6260,
+   "differences": 0
+  },
+  "live_full_int": {
+   "median_ms": 1629.043,
+   "samples_ms": [
+    1623.7143,
+    1630.5722,
+    1629.043,
+    1621.0517,
+    1633.5773
+   ],
+   "summands": 4608988,
+   "query_terms": 369751,
+   "changed_documents": 744934,
+   "zero_postings": 48,
+   "selection_visits": 744934,
+   "outputs": 6260,
+   "differences": 0
+  },
+  "live_inc_int": {
+   "median_ms": 99.8254,
+   "samples_ms": [
+    98.0451,
+    102.827,
+    99.8254,
+    100.8003,
+    99.7957
+   ],
+   "summands": 213286,
+   "query_terms": 12291,
+   "changed_documents": 74471,
+   "zero_postings": 590,
+   "selection_visits": 89132,
+   "no_new_terms": 2771,
+   "outputs": 6260,
+   "differences": 0
+  },
+  "both_full": {
+   "median_ms": 106.6719,
+   "samples_ms": [
+    104.3107,
+    110.8008,
+    106.2072,
+    108.1651,
+    106.6719
+   ],
+   "summands": 437525,
+   "query_terms": 23852,
+   "changed_documents": 80822,
+   "zero_postings": 10,
+   "selection_visits": 80822,
+   "outputs": 473,
+   "differences": 0
+  },
+  "both_inc": {
+   "median_ms": 60.322,
+   "samples_ms": [
+    58.9925,
+    61.9845,
+    60.7012,
+    60.322,
+    60.0078
+   ],
+   "summands": 213286,
+   "query_terms": 12291,
+   "changed_documents": 53104,
+   "zero_postings": 3,
+   "selection_visits": 53924,
+   "outputs": 473,
+   "differences": 0,
+   "no_new_terms": 40
+  },
+  "both_inc_int": {
+   "median_ms": 86.137,
+   "samples_ms": [
+    84.9552,
+    86.137,
+    88.0365,
+    88.2271,
+    85.0235
+   ],
+   "summands": 213286,
+   "query_terms": 12291,
+   "changed_documents": 53104,
+   "zero_postings": 3,
+   "selection_visits": 53924,
+   "outputs": 473,
+   "differences": 0,
+   "no_new_terms": 40
+  },
+  "end_full": {
+   "median_ms": 59.6416,
+   "samples_ms": [
+    59.5898,
+    60.8534,
+    61.5227,
+    59.6416,
+    58.9177
+   ],
+   "summands": 243707,
+   "query_terms": 14590,
+   "changed_documents": 42648,
+   "zero_postings": 0,
+   "selection_visits": 42648,
+   "outputs": 230,
+   "differences": 0
+  },
+  "end_inc": {
+   "median_ms": 57.5315,
+   "samples_ms": [
+    57.5315,
+    58.3399,
+    57.2762,
+    60.3183,
+    55.9334
+   ],
+   "summands": 213286,
+   "query_terms": 12291,
+   "changed_documents": 40798,
+   "zero_postings": 1,
+   "selection_visits": 40925,
+   "outputs": 230,
+   "differences": 0
+  },
+  "end_inc_int": {
+   "median_ms": 82.2874,
+   "samples_ms": [
+    81.9398,
+    84.7336,
+    83.4331,
+    81.5853,
+    82.2874
+   ],
+   "summands": 213286,
+   "query_terms": 12291,
+   "changed_documents": 40798,
+   "zero_postings": 1,
+   "selection_visits": 40925,
+   "outputs": 230,
+   "differences": 0
+  }
+ },
+ "example": [
+  {
+   "from": 7,
+   "to": 10,
+   "units": 1,
+   "rank": 16,
+   "score": 0.46709024487069295,
+   "new": 0,
+   "hits": 0,
+   "piece": "(引用结束)",
+   "prefix": "经营者违反  ",
+   "matched": [],
+   "id": [
+    137112
+   ]
+  },
+  {
+   "from": 10,
+   "to": 12,
+   "units": 1,
+   "rank": 16,
+   "score": 0.46709024487069295,
+   "new": 0,
+   "hits": 0,
+   "piece": "规定",
+   "prefix": "经营者违反 规定 ",
+   "matched": [],
+   "id": [
+    97122
+   ]
+  },
+  {
+   "from": 12,
+   "to": 14,
+   "units": 1,
+   "rank": 7,
+   "score": 2.0018065406531327,
+   "new": 2,
+   "hits": 5,
+   "piece": "实施",
+   "prefix": "经营者违反 规定实施 ",
+   "matched": [
+    "实施"
+   ],
+   "id": [
+    97555
+   ]
+  },
+  {
+   "from": 14,
+   "to": 16,
+   "units": 1,
+   "rank": 1,
+   "score": 7.875211174806608,
+   "new": 2,
+   "hits": 2,
+   "piece": "混淆",
+   "prefix": "经营者违反 规定实施混淆 ",
+   "matched": [
+    "施混",
+    "混淆"
+   ],
+   "id": [
+    119650
+   ]
+  },
+  {
+   "from": 16,
+   "to": 18,
+   "units": 1,
+   "rank": 1,
+   "score": 12.477713125791844,
+   "new": 2,
+   "hits": 15,
+   "piece": "行为",
+   "prefix": "经营者违反 规定实施混淆行为 ",
+   "matched": [
+    "淆行",
+    "行为"
+   ],
+   "id": [
+    97157
+   ]
+  },
+  {
+   "from": 18,
+   "to": 20,
+   "units": 1,
+   "rank": 1,
+   "score": 13.345781447701576,
+   "new": 2,
+   "hits": 13,
+   "piece": "或者",
+   "prefix": "经营者违反 规定实施混淆行为或者 ",
+   "matched": [
+    "或者"
+   ],
+   "id": [
+    98815
+   ]
+  },
+  {
+   "from": 20,
+   "to": 22,
+   "units": 1,
+   "rank": 1,
+   "score": 14.68108642012427,
+   "new": 2,
+   "hits": 3,
+   "piece": "帮助",
+   "prefix": "经营者违反 规定实施混淆行为或者帮助 ",
+   "matched": [
+    "帮助"
+   ],
+   "id": [
+    96791
+   ]
+  },
+  {
+   "from": 22,
+   "to": 24,
+   "units": 1,
+   "rank": 1,
+   "score": 18.933509506999524,
+   "new": 2,
+   "hits": 7,
+   "piece": "他人",
+   "prefix": "经营者违反 规定实施混淆行为或者帮助他人 ",
+   "matched": [
+    "助他",
+    "他人"
+   ],
+   "id": [
+    101732
+   ]
+  },
+  {
+   "from": 24,
+   "to": 26,
+   "units": 1,
+   "rank": 1,
+   "score": 20.50745345206098,
+   "new": 1,
+   "hits": 2,
+   "piece": "实施",
+   "prefix": "经营者违反 规定实施混淆行为或者帮助他人实施 ",
+   "matched": [
+    "人实"
+   ],
+   "id": [
+    97555
+   ]
+  },
+  {
+   "from": 26,
+   "to": 28,
+   "units": 1,
+   "rank": 1,
+   "score": 20.50745345206098,
+   "new": 0,
+   "hits": 0,
+   "piece": "混淆",
+   "prefix": "经营者违反 规定实施混淆行为或者帮助他人实施混淆 ",
+   "matched": [],
+   "id": [
+    119650
+   ]
+  },
+  {
+   "from": 28,
+   "to": 31,
+   "units": 1,
+   "rank": 1,
+   "score": 20.50745345206098,
+   "new": 1,
+   "hits": 4,
+   "piece": "行为的",
+   "prefix": "经营者违反 规定实施混淆行为或者帮助他人实施混淆行为的 ",
+   "matched": [],
+   "id": [
+    111517
+   ]
+  },
+  {
+   "from": 31,
+   "to": 32,
+   "units": 1,
+   "rank": 1,
+   "score": 20.50745345206098,
+   "new": 0,
+   "hits": 0,
+   "piece": "，",
+   "prefix": "经营者违反 规定实施混淆行为或者帮助他人实施混淆行为的， ",
+   "matched": [],
+   "id": [
+    3709
+   ]
+  },
+  {
+   "from": 32,
+   "to": 33,
+   "units": 1,
+   "rank": 1,
+   "score": 20.50745345206098,
+   "new": 0,
+   "hits": 0,
+   "piece": "由",
+   "prefix": "经营者违反 规定实施混淆行为或者帮助他人实施混淆行为的，由 ",
+   "matched": [],
+   "id": [
+    96336
+   ]
+  },
+  {
+   "from": 33,
+   "to": 37,
+   "units": 1,
+   "rank": 1,
+   "score": 20.50745345206098,
+   "new": 4,
+   "hits": 22,
+   "piece": "监督检查",
+   "prefix": "经营者违反 规定实施混淆行为或者帮助他人实施混淆行为的，由监督检查 ",
+   "matched": [],
+   "id": [
+    113869
+   ]
+  },
+  {
+   "from": 37,
+   "to": 39,
+   "units": 1,
+   "rank": 1,
+   "score": 20.50745345206098,
+   "new": 2,
+   "hits": 13,
+   "piece": "部门",
+   "prefix": "经营者违反 规定实施混淆行为或者帮助他人实施混淆行为的，由监督检查部门 ",
+   "matched": [],
+   "id": [
+    97037
+   ]
+  },
+  {
+   "from": 39,
+   "to": 41,
+   "units": 1,
+   "rank": 1,
+   "score": 20.50745345206098,
+   "new": 2,
+   "hits": 0,
+   "piece": "责令",
+   "prefix": "经营者违反 规定实施混淆行为或者帮助他人实施混淆行为的，由监督检查部门责令 ",
+   "matched": [],
+   "id": [
+    113156
+   ]
+  },
+  {
+   "from": 41,
+   "to": 43,
+   "units": 1,
+   "rank": 1,
+   "score": 20.50745345206098,
+   "new": 2,
+   "hits": 0,
+   "piece": "停止",
+   "prefix": "经营者违反 规定实施混淆行为或者帮助他人实施混淆行为的，由监督检查部门责令停止 ",
+   "matched": [],
+   "id": [
+    103851
+   ]
+  },
+  {
+   "from": 43,
+   "to": 47,
+   "units": 1,
+   "rank": 2,
+   "score": 20.50745345206098,
+   "new": 3,
+   "hits": 2,
+   "piece": "违法行为",
+   "prefix": "经营者违反 规定实施混淆行为或者帮助他人实施混淆行为的，由监督检查部门责令停止违法行为 ",
+   "matched": [],
+   "id": [
+    104877
+   ]
+  },
+  {
+   "from": 47,
+   "to": 48,
+   "units": 1,
+   "rank": 2,
+   "score": 20.50745345206098,
+   "new": 0,
+   "hits": 0,
+   "piece": "，",
+   "prefix": "经营者违反 规定实施混淆行为或者帮助他人实施混淆行为的，由监督检查部门责令停止违法行为， ",
+   "matched": [],
+   "id": [
+    3709
+   ]
+  },
+  {
+   "from": 48,
+   "to": 50,
+   "units": 1,
+   "rank": 2,
+   "score": 20.50745345206098,
+   "new": 1,
+   "hits": 0,
+   "piece": "没收",
+   "prefix": "经营者违反 规定实施混淆行为或者帮助他人实施混淆行为的，由监督检查部门责令停止违法行为，没收 ",
+   "matched": [],
+   "id": [
+    118515
+   ]
+  },
+  {
+   "from": 50,
+   "to": 52,
+   "units": 1,
+   "rank": 2,
+   "score": 20.50745345206098,
+   "new": 1,
+   "hits": 0,
+   "piece": "违法",
+   "prefix": "经营者违反 规定实施混淆行为或者帮助他人实施混淆行为的，由监督检查部门责令停止违法行为，没收违法 ",
+   "matched": [],
+   "id": [
+    98038
+   ]
+  },
+  {
+   "from": 52,
+   "to": 54,
+   "units": 1,
+   "rank": 1,
+   "score": 22.72350321281232,
+   "new": 2,
+   "hits": 5,
+   "piece": "商品",
+   "prefix": "经营者违反 规定实施混淆行为或者帮助他人实施混淆行为的，由监督检查部门责令停止违法行为，没收违法商品 ",
+   "matched": [
+    "商品"
+   ],
+   "id": [
+    98820
+   ]
+  },
+  {
+   "from": 54,
+   "to": 55,
+   "units": 1,
+   "rank": 1,
+   "score": 22.72350321281232,
+   "new": 0,
+   "hits": 0,
+   "piece": "。",
+   "prefix": "经营者违反 规定实施混淆行为或者帮助他人实施混淆行为的，由监督检查部门责令停止违法行为，没收违法商品。 ",
+   "matched": [],
+   "id": [
+    1710
+   ]
+  }
+ ],
+ "time_s": 29.6115772,
+ "sample_peak_mib": 226.71875,
+ "versions": {
+  "python": "3.12.10",
+  "regex": "2026.2.28",
+  "tokenizers": "0.23.2",
+  "revision": "1ea54127d3bd52f6d753d9257b32a6380b873907"
+ },
+ "hashes": {
+  "natural_ref.py": "e6f1fdb824c20d82986d0b432ca7ee0d41faddbd726e76292b3b08f99da9fe86",
+  "natural_ref_sources.json": "d1894e8489ddc7daa1bccbdfb39f78eba49928301f1323626d2c18ac35d994a7",
+  "natural_ref_rows.json": "f2c1e81f337af66dd44d5e8e98980ac27d4ef66b9bbc26f1f7e78747c00a8002",
+  "evidence_units.py": "5c9fe7d690006acb54ccaed3cea5e3165f74cb33a1dbafa4ba481d57da8391a9",
+  "prefix_evidence.py": "bef43cf6dc8d72bbf71c50a36cb268944f8d2df9fb096aab089d6554a2707317"
+ }
+}

@@ -1,0 +1,86 @@
+﻿reader	method	R8	M8	F12	R_later2	M_later2	R_sum2	M_sum2	F_pairs4	F_diff4	R_fail	M_fail	F_fail
+text	word1	5	6	4	1	2	0	0	0	4	RCs! RPd* RPs!	MCs! MPs!	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+text	word2	5	6	4	1	2	0	0	0	4	RCs! RPd* RPs!	MCs! MPs!	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+text	count	5	7	4	0	2	2	2	0	0	RCd! RCd* RPd*	MCd!	FCb1 FCb2 FCd1 FCd2 FPb1 FPb2 FPd1 FPd2
+text	head	2	2	0	1	1	0	0	0	0	RCb! RCd! RCd* RCs! RPb! RPs!	MCb! MCd! MCd* MCs! MPb! MPs!	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+text	tail	0	0	0	0	0	0	0	0	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+text	direct_word1	7	8	6	2	2	2	2	0	4	RCd!		FCb1 FCb2 FPb1 FPb2 FPs1 FPs2
+text	direct_word2	5	5	6	0	0	2	2	0	4	RCd! RCd* RPd*	MCd! MCd* MPd*	FCb1 FCb2 FPb1 FPb2 FPs1 FPs2
+text	direct_symbol	6	0	0	2	0	0	0	0	0	RCs! RPs!	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+text	direct_rule	8	8	12	2	2	2	2	4	4			
+qwen	count	4	3	4	1	1	1	1	0	2	RCd! RPd! RPd* RPs!	MCd! MPb! MPd! MPd* MPs!	FCb1 FCb2 FCd1 FCd2 FPb1 FPb2 FPs1 FPs2
+qwen	head	2	2	0	1	1	0	0	0	0	RCb! RCd! RCd* RCs! RPb! RPs!	MCb! MCd! MCd* MCs! MPb! MPs!	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+qwen	tail	0	0	0	0	0	0	0	0	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+qwen	mean0	4	5	4	1	2	0	0	0	4	RCs! RPd! RPd* RPs!	MCb! MCs! MPs!	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+qwen	last0	0	0	0	0	0	0	0	0	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+qwen	mean4	5	5	4	1	1	0	0	0	4	RCs! RPd* RPs!	MCs! MPd* MPs!	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+qwen	last4	6	4	3	1	1	1	1	0	3	RCs! RPd*	MCb! MPd! MPd* MPs!	FCb1 FCb2 FCd1 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+qwen	mean8	5	5	4	1	1	0	0	0	4	RCs! RPd* RPs!	MCs! MPd* MPs!	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+qwen	last8	2	1	3	0	0	0	0	0	3	RCd* RCs! RPb! RPd! RPd* RPs!	MCb! MCd* MCs! MPb! MPd! MPd* MPs!	FCb1 FCb2 FCd1 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+qwen	mean12	5	5	4	1	1	0	0	0	4	RCs! RPd* RPs!	MCs! MPd* MPs!	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+qwen	last12	5	3	3	1	1	1	0	0	2	RCs! RPd! RPd*	MCb! MCs! MPb! MPd* MPs!	FCb1 FCb2 FCd1 FCd2 FCs1 FPb1 FPb2 FPs1 FPs2
+qwen	direct_mean0	2	7	6	0	2	2	2	0	4	RCb! RCd! RCd* RPb! RPd! RPd*	MCb!	FCb1 FCb2 FPb1 FPb2 FPs1 FPs2
+qwen	direct_last0	2	2	4	0	0	2	2	0	0	RCb! RCd! RCd* RPb! RPd! RPd*	MCb! MCd! MCd* MPb! MPd! MPd*	FCb1 FCb2 FCd1 FCd2 FPb1 FPb2 FPd1 FPd2
+qwen	direct_mean4	1	1	0	0	0	1	1	0	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+qwen	direct_last4	3	2	2	1	1	1	0	0	0	RCb! RCs! RPb! RPd! RPd*	MCb! MCs! MPb! MPd! MPd* MPs!	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2
+qwen	direct_mean8	1	4	2	0	1	1	1	0	2	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	MCd! MCs! MPb! MPd*	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+qwen	direct_last8	1	0	0	0	0	0	0	0	0	RCb! RCd* RCs! RPb! RPd! RPd* RPs!	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+qwen	direct_mean12	1	2	1	0	0	1	1	0	1	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	MCd! MCd* MCs! MPb! MPd! MPd*	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd2 FPs1 FPs2
+qwen	direct_last12	2	2	1	0	0	1	1	0	0	RCd! RCd* RCs! RPb! RPd! RPd*	MCd! MCd* MCs! MPb! MPd! MPd*	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1
+dec	count	4	3	4	1	1	1	1	0	2	RCd! RPd! RPd* RPs!	MCd! MPb! MPd! MPd* MPs!	FCb1 FCb2 FCd1 FCd2 FPb1 FPb2 FPs1 FPs2
+dec	head	2	2	0	1	1	0	0	0	0	RCb! RCd! RCd* RCs! RPb! RPs!	MCb! MCd! MCd* MCs! MPb! MPs!	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+dec	tail	0	0	0	0	0	0	0	0	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+dec	mean0	4	5	4	1	2	0	0	0	4	RCs! RPd! RPd* RPs!	MCb! MCs! MPs!	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+dec	last0	0	0	0	0	0	0	0	0	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+dec	mean4	5	5	4	1	1	0	0	0	4	RCs! RPd* RPs!	MCs! MPd* MPs!	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+dec	last4	6	4	2	1	1	1	1	0	0	RCs! RPd*	MCb! MPd! MPd* MPs!	FCb1 FCb2 FCd1 FCd2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+dec	mean8	5	5	4	1	1	0	0	0	4	RCs! RPd* RPs!	MCs! MPd* MPs!	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+dec	last8	2	2	4	0	1	0	0	0	4	RCd* RCs! RPb! RPd! RPd* RPs!	MCb! MCs! MPb! MPd! MPd* MPs!	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+dec	mean12	5	5	4	1	1	0	0	0	4	RCs! RPd* RPs!	MCs! MPd* MPs!	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+dec	last12	6	4	4	1	1	1	0	0	4	RCs! RPd*	MCb! MCs! MPd* MPs!	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+dec	direct_mean0	2	7	6	0	2	2	2	0	4	RCb! RCd! RCd* RPb! RPd! RPd*	MCb!	FCb1 FCb2 FPb1 FPb2 FPs1 FPs2
+dec	direct_last0	2	2	4	0	0	2	2	0	0	RCb! RCd! RCd* RPb! RPd! RPd*	MCb! MCd! MCd* MPb! MPd! MPd*	FCb1 FCb2 FCd1 FCd2 FPb1 FPb2 FPd1 FPd2
+dec	direct_mean4	1	1	0	0	0	1	1	0	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+dec	direct_last4	2	4	2	1	2	0	0	0	2	RCb! RCs! RPb! RPd! RPd* RPs!	MCb! MCs! MPb! MPs!	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+dec	direct_mean8	2	4	3	1	1	1	1	0	3	RCb! RCd! RCs! RPb! RPd! RPd*	MCd! MCs! MPb! MPd*	FCb1 FCb2 FCd2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+dec	direct_last8	2	3	1	1	1	0	0	0	1	RCb! RCs! RPb! RPd! RPd* RPs!	MCb! MCs! MPb! MPd* MPs!	FCb1 FCb2 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+dec	direct_mean12	2	3	1	0	1	1	1	0	1	RCb! RCd! RCd* RCs! RPb! RPd*	MCd! MCs! MPb! MPd! MPd*	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd2 FPs1 FPs2
+dec	direct_last12	3	3	2	0	1	0	0	0	2	RCd* RCs! RPd! RPd* RPs!	MCb! MCs! MPb! MPd* MPs!	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+bloom	count	4	4	4	1	1	1	1	0	2	RCd! RPd! RPd* RPs!	MCd! MPd! MPd* MPs!	FCb1 FCb2 FCd1 FCd2 FPb1 FPb2 FPs1 FPs2
+bloom	head	2	2	0	1	1	0	0	0	0	RCb! RCd! RCd* RCs! RPb! RPs!	MCb! MCd! MCd* MCs! MPb! MPs!	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+bloom	tail	0	0	0	0	0	0	0	0	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+bloom	mean0	5	5	4	1	1	0	0	0	4	RCs! RPd* RPs!	MCs! MPd* MPs!	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+bloom	last0	0	0	0	0	0	0	0	0	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+bloom	mean4	5	5	4	1	1	0	0	0	4	RCs! RPd* RPs!	MCs! MPd* MPs!	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+bloom	last4	0	1	4	0	1	0	0	0	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	MCb! MCd! MCd* MCs! MPb! MPd! MPs!	FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2
+bloom	mean8	5	5	4	1	1	0	0	0	4	RCs! RPd* RPs!	MCs! MPd* MPs!	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+bloom	last8	2	2	4	1	1	0	0	0	0	RCb! RCd! RCd* RCs! RPd! RPs!	MCb! MCd! MCd* MCs! MPd! MPs!	FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2
+bloom	mean12	5	5	4	1	1	0	0	0	4	RCs! RPd* RPs!	MCs! MPd* MPs!	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+bloom	last12	3	3	4	0	1	2	1	0	2	RCb! RCd! RCd* RPd! RPd*	MCb! MCd! MCd* MPd! MPs!	FCb1 FCb2 FCd1 FCd2 FPb1 FPb2 FPs1 FPs2
+bloom	direct_mean0	7	7	4	2	2	1	1	0	4	RPs!	MPs!	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+bloom	direct_last0	2	2	4	0	0	2	2	0	0	RCb! RCd! RCd* RPb! RPd! RPd*	MCb! MCd! MCd* MPb! MPd! MPd*	FCb1 FCb2 FCd1 FCd2 FPb1 FPb2 FPd1 FPd2
+bloom	direct_mean4	1	4	4	0	2	1	1	0	4	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	MCb! MCd! MCs! MPb!	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+bloom	direct_last4	2	2	4	0	0	2	2	0	0	RCb! RCd! RCd* RPb! RPd! RPd*	MCb! MCd! MCd* MPb! MPd! MPd*	FCb1 FCb2 FCd1 FCd2 FPb1 FPb2 FPd1 FPd2
+bloom	direct_mean8	1	1	0	0	0	1	1	0	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+bloom	direct_last8	2	2	4	0	0	2	2	0	0	RCb! RCd! RCd* RPb! RPd! RPd*	MCb! MCd! MCd* MPb! MPd! MPd*	FCb1 FCb2 FCd1 FCd2 FPb1 FPb2 FPd1 FPd2
+bloom	direct_mean12	1	1	0	0	0	1	1	0	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+bloom	direct_last12	2	1	4	0	0	2	1	0	0	RCb! RCd! RCd* RPb! RPd! RPd*	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	FCb1 FCb2 FCd1 FCd2 FPb1 FPb2 FPd1 FPd2
+smol	count	4	3	4	1	1	1	1	0	2	RCd! RPd! RPd* RPs!	MCd! MPb! MPd! MPd* MPs!	FCb1 FCb2 FCd1 FCd2 FPb1 FPb2 FPs1 FPs2
+smol	head	2	2	0	1	1	0	0	0	0	RCb! RCd! RCd* RCs! RPb! RPs!	MCb! MCd! MCd* MCs! MPb! MPs!	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+smol	tail	0	0	0	0	0	0	0	0	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+smol	mean0	3	5	6	0	1	0	0	0	4	RCd* RCs! RPd! RPd* RPs!	MCd* MCs! MPs!	FCb1 FCs2 FPb1 FPb2 FPs1 FPs2
+smol	last0	0	0	0	0	0	0	0	0	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	MCb! MCd! MCd* MCs! MPb! MPd! MPd* MPs!	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+smol	mean4	4	4	2	0	0	0	0	0	2	RCd* RCs! RPd* RPs!	MCd* MCs! MPd* MPs!	FCb1 FCb2 FCd1 FCs1 FCs2 FPb1 FPb2 FPd1 FPs1 FPs2
+smol	last4	0	3	4	0	1	0	0	0	2	RCb! RCd! RCd* RCs! RPb! RPd! RPd* RPs!	MCd! MCd* MCs! MPb! MPs!	FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+smol	mean8	4	4	2	0	0	0	0	0	2	RCd* RCs! RPd* RPs!	MCd* MCs! MPd* MPs!	FCb1 FCb2 FCd1 FCs1 FCs2 FPb1 FPb2 FPd1 FPs1 FPs2
+smol	last8	5	5	4	1	1	1	2	0	0	RCs! RPd! RPd*	MCb! MPd! MPd*	FCb1 FCb2 FCd1 FCd2 FPb1 FPb2 FPd1 FPd2
+smol	mean12	4	4	2	0	0	0	0	0	2	RCd* RCs! RPd* RPs!	MCd* MCs! MPd* MPs!	FCb1 FCb2 FCd1 FCs1 FCs2 FPb1 FPb2 FPd1 FPs1 FPs2
+smol	last12	6	6	3	1	1	1	2	0	3	RCs! RPd*	MCb! MPd*	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPd2 FPs1 FPs2
+smol	direct_mean0	4	6	6	1	1	2	2	0	4	RCb! RCd! RCd* RPd!	MCb! MCd*	FCb1 FCb2 FPb1 FPb2 FPs1 FPs2
+smol	direct_last0	2	2	4	0	0	2	2	0	0	RCb! RCd! RCd* RPb! RPd! RPd*	MCb! MCd! MCd* MPb! MPd! MPd*	FCb1 FCb2 FCd1 FCd2 FPb1 FPb2 FPd1 FPd2
+smol	direct_mean4	1	4	2	0	0	1	1	0	2	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	MCd* MCs! MPb! MPd*	FCb1 FCb2 FCd1 FCs1 FCs2 FPb1 FPb2 FPd1 FPs1 FPs2
+smol	direct_last4	2	2	4	0	0	2	2	0	0	RCb! RCd! RCd* RPb! RPd! RPd*	MCb! MCd! MCd* MPb! MPd! MPd*	FCb1 FCb2 FCd1 FCd2 FPb1 FPb2 FPd1 FPd2
+smol	direct_mean8	1	1	1	0	0	1	1	0	1	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	MCb! MCd! MCd* MCs! MPb! MPd! MPd*	FCb1 FCb2 FCd1 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+smol	direct_last8	4	3	4	2	2	0	0	0	4	RCb! RCs! RPb! RPs!	MCb! MCs! MPb! MPd! MPs!	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2
+smol	direct_mean12	1	2	0	0	0	1	1	0	0	RCb! RCd! RCd* RCs! RPb! RPd! RPd*	MCb! MCd! MCd* MCs! MPb! MPd*	FCb1 FCb2 FCd1 FCd2 FCs1 FCs2 FPb1 FPb2 FPd1 FPd2 FPs1 FPs2
+smol	direct_last12	4	4	4	2	2	0	0	0	4	RCb! RCs! RPb! RPs!	MCb! MCs! MPb! MPs!	FCb1 FCb2 FCs1 FCs2 FPb1 FPb2 FPs1 FPs2

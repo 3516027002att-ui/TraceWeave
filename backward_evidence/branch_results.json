@@ -1,0 +1,9222 @@
+{
+ "script_hashes": {
+  "branch_experiment.py": "8c16afb73e52c2609ca61264ee3278dfa51278d1fc9cbd955d41b650435396bd",
+  "branch_logic.py": "7a02c7e20fdabbabcabb3eab73de0a386791ada6a40812f5adad1b3ae3704d5f"
+ },
+ "python": "3.12.10",
+ "plan": [
+  [
+   "mixed",
+   2048,
+   1,
+   96,
+   true
+  ],
+  [
+   "fan_one",
+   256,
+   1,
+   16,
+   true
+  ],
+  [
+   "fan_all",
+   256,
+   1,
+   16,
+   true
+  ],
+  [
+   "mixed",
+   2048,
+   4,
+   96,
+   true
+  ],
+  [
+   "fan_one",
+   256,
+   4,
+   16,
+   true
+  ],
+  [
+   "fan_all",
+   256,
+   4,
+   16,
+   true
+  ],
+  [
+   "mixed",
+   2048,
+   8,
+   96,
+   true
+  ],
+  [
+   "fan_one",
+   256,
+   8,
+   16,
+   true
+  ],
+  [
+   "fan_all",
+   256,
+   8,
+   16,
+   true
+  ],
+  [
+   "mixed",
+   2048,
+   16,
+   96,
+   true
+  ],
+  [
+   "fan_one",
+   256,
+   16,
+   16,
+   true
+  ],
+  [
+   "fan_all",
+   256,
+   16,
+   16,
+   true
+  ],
+  [
+   "hot",
+   2048,
+   8,
+   96,
+   true
+  ],
+  [
+   "cold",
+   2048,
+   8,
+   96,
+   true
+  ],
+  [
+   "churn",
+   64,
+   8,
+   257,
+   true
+  ],
+  [
+   "mixed",
+   32768,
+   16,
+   32,
+   false
+  ],
+  [
+   "mixed",
+   64,
+   16,
+   96,
+   true
+  ]
+ ],
+ "reps": 7,
+ "warmups": 1,
+ "timing": "single CPU process, deterministic round-robin interleaved branch replay, no tokenization or model. milliseconds: total, initialization, steps. Includes counters and returned tuples. Excludes workload construction, comparison and allocation tracing.",
+ "memory": "tracemalloc, fresh run, new Python allocations only. Input events, pre-existing symbols and output history excluded. Source slots count references, not bytes.",
+ "contract": "structured events, exact trivalent value plus ordered selector, active vote (0 if no selector), local inversion and global assumption record IDs",
+ "control": "sibling_ids is number of outputs containing any other branch's record. wrong_chain counts stale or otherwise different evidence, even with correct answers.",
+ "micro": {
+  "prefix": [
+   [
+    0,
+    [
+     1,
+     1
+    ]
+   ],
+   [
+    1,
+    [
+     0,
+     2
+    ]
+   ],
+   [
+    2,
+    [
+     0,
+     3
+    ]
+   ],
+   [
+    3,
+    [
+     0,
+     4
+    ]
+   ],
+   [
+    4,
+    [
+     0,
+     5
+    ]
+   ]
+  ],
+  "children": [
+   {
+    "branch": 0,
+    "field": 2,
+    "replacement": 0,
+    "evidence": [
+     6,
+     1,
+     4,
+     5
+    ],
+    "answer": 1
+   },
+   {
+    "branch": 1,
+    "field": 2,
+    "replacement": 1,
+    "evidence": [
+     7,
+     2,
+     4,
+     5
+    ],
+    "answer": 0
+   },
+   {
+    "branch": 2,
+    "field": 3,
+    "replacement": 1,
+    "evidence": [
+     3,
+     1,
+     8,
+     5
+    ],
+    "answer": 0
+   },
+   {
+    "branch": 3,
+    "field": 4,
+    "replacement": 1,
+    "evidence": [
+     3,
+     1,
+     4,
+     9
+    ],
+    "answer": 0
+   },
+   {
+    "branch": 4,
+    "field": 0,
+    "replacement": null,
+    "evidence": [
+     3,
+     10,
+     4,
+     5
+    ],
+    "answer": null
+   },
+   {
+    "branch": 5,
+    "field": 1,
+    "replacement": null,
+    "evidence": [
+     3,
+     1,
+     4,
+     5
+    ],
+    "answer": 1
+   },
+   {
+    "branch": 6,
+    "field": 0,
+    "replacement": 1,
+    "evidence": [
+     3,
+     12,
+     4,
+     5
+    ],
+    "answer": 1
+   },
+   {
+    "branch": 7,
+    "field": 2,
+    "replacement": null,
+    "evidence": [
+     13,
+     0,
+     4,
+     5
+    ],
+    "answer": null
+   }
+  ],
+  "sequence": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    null
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    4,
+    null
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    3,
+    1
+   ]
+  ],
+  "sequence_gold": [
+   [
+    1,
+    3,
+    6,
+    4,
+    5
+   ],
+   [
+    1,
+    3,
+    6,
+    4,
+    5
+   ],
+   [
+    1,
+    8,
+    7,
+    4,
+    5
+   ],
+   [
+    null,
+    8,
+    9,
+    4,
+    5
+   ],
+   [
+    0,
+    8,
+    10,
+    4,
+    5
+   ],
+   [
+    1,
+    11,
+    6,
+    4,
+    5
+   ],
+   [
+    null,
+    11,
+    6,
+    4,
+    12
+   ],
+   [
+    1,
+    11,
+    6,
+    4,
+    13
+   ],
+   [
+    0,
+    11,
+    6,
+    14,
+    13
+   ]
+  ]
+ },
+ "scope": {
+  "rows": 4864,
+  "data_hash": "127882b356775683b63f2599d70848908bd250c54b8fe1d9228194f54a1d030c",
+  "siblings_per_prefix": 4,
+  "prefix_groups": 1216,
+  "suffix_groups_within_world": 1216,
+  "distinct_suffixes": 1136,
+  "unique_prefixes": 1156,
+  "raw_suffix_only_best_correct": 2432,
+  "grouped_prefix_only_best_correct": 2432,
+  "symbolic_compilation": {
+   "rows": 4864,
+   "value_correct": 4864,
+   "chain_correct": 4864
+  },
+  "examples": [
+   {
+    "text": "云组不同意，山组同意。不听从云组，听从山组。",
+    "answer": 1,
+    "source": "山"
+   },
+   {
+    "text": "云组同意，山组不同意。不听从云组，听从山组。",
+    "answer": 0,
+    "source": "山"
+   }
+  ]
+ },
+ "randomized": {
+  "cases": 16,
+  "edits": 4608,
+  "queries": 20857,
+  "methods": [
+   "replay",
+   "copy_eager",
+   "copy_direct",
+   "copy_memo",
+   "shared_direct",
+   "shared_memo",
+   "proof_memo"
+  ],
+  "joint_errors": 0
+ },
+ "runs": [
+  {
+   "name": "mixed_n2048_k1_r96",
+   "kind": "mixed",
+   "branches": 1,
+   "issues": 2048,
+   "rounds": 96,
+   "prefix_events": 8193,
+   "edits": 96,
+   "queries": 96,
+   "digest": "ef06b077baab47d9f82bea8a7ea56149ab38023c1ce5420d42edb573efed1b5a",
+   "unsafe": {
+    "single_mutable_world": {
+     "queries": 96,
+     "wrong_value": 0,
+     "wrong_chain": 0,
+     "value_ok_stale_chain": 0,
+     "sibling_ids": 0,
+     "joint_errors": 0,
+     "unknown": 20
+    },
+    "query_text_only": {
+     "queries": 96,
+     "wrong_value": 44,
+     "wrong_chain": 67,
+     "value_ok_stale_chain": 23,
+     "sibling_ids": 0,
+     "joint_errors": 67,
+     "unknown": 20
+    }
+   },
+   "methods": {
+    "replay": {
+     "counts": {
+      "event_reads": 791184,
+      "routes": 196608,
+      "locals": 196608,
+      "outputs": 196608,
+      "field_reads": 786048,
+      "node_evaluations": 589824,
+      "source_slots": 8289,
+      "retained_nodes": 0,
+      "peak_extra_slots": 10241
+     },
+     "quality": {
+      "queries": 96,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 20
+     },
+     "ms": [
+      [
+       66.6196,
+       0.002,
+       66.6176
+      ],
+      [
+       64.7139,
+       0.0041,
+       64.7098
+      ],
+      [
+       64.0848,
+       0.0017,
+       64.0831
+      ],
+      [
+       61.9208,
+       0.0018,
+       61.919
+      ],
+      [
+       62.5978,
+       0.0031,
+       62.5947
+      ],
+      [
+       67.0116,
+       0.0025,
+       67.0091
+      ],
+      [
+       73.503,
+       0.0018,
+       73.5012
+      ]
+     ],
+     "median_ms": {
+      "total": 64.7139,
+      "initialization": 0.002,
+      "steps": 64.7098
+     }
+    },
+    "copy_eager": {
+     "counts": {
+      "event_reads": 8289,
+      "field_reads": 6441,
+      "routes": 2103,
+      "locals": 2126,
+      "outputs": 8270,
+      "copied_slots": 0,
+      "ignored_votes": 15,
+      "node_evaluations": 12499,
+      "source_slots": 8193,
+      "retained_nodes": 6144,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 96,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 20
+     },
+     "ms": [
+      [
+       2.2717,
+       1.2035,
+       1.0682
+      ],
+      [
+       2.1421,
+       1.1168,
+       1.0253
+      ],
+      [
+       2.2059,
+       1.1481,
+       1.0578
+      ],
+      [
+       2.2619,
+       1.2042,
+       1.0577
+      ],
+      [
+       2.3138,
+       1.107,
+       1.2068
+      ],
+      [
+       2.1986,
+       1.1851,
+       1.0135
+      ],
+      [
+       2.2236,
+       1.16,
+       1.0636
+      ]
+     ],
+     "median_ms": {
+      "total": 2.2236,
+      "initialization": 1.16,
+      "steps": 1.0578
+     },
+     "heap": {
+      "fork_bytes": 564284,
+      "retained_bytes": 569200,
+      "peak_bytes": 569904
+     }
+    },
+    "copy_direct": {
+     "counts": {
+      "event_reads": 8289,
+      "copied_slots": 0,
+      "routes": 96,
+      "locals": 96,
+      "outputs": 96,
+      "field_reads": 384,
+      "node_evaluations": 288,
+      "source_slots": 8193,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 96,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 20
+     },
+     "ms": [
+      [
+       0.2481,
+       0.1213,
+       0.1268
+      ],
+      [
+       0.2344,
+       0.1155,
+       0.1189
+      ],
+      [
+       0.2604,
+       0.127,
+       0.1334
+      ],
+      [
+       0.2348,
+       0.1175,
+       0.1173
+      ],
+      [
+       0.2337,
+       0.1137,
+       0.12
+      ],
+      [
+       0.2887,
+       0.1418,
+       0.1469
+      ],
+      [
+       0.2431,
+       0.1162,
+       0.1269
+      ]
+     ],
+     "median_ms": {
+      "total": 0.2431,
+      "initialization": 0.1175,
+      "steps": 0.1268
+     },
+     "heap": {
+      "fork_bytes": 67140,
+      "retained_bytes": 72192,
+      "peak_bytes": 72912
+     }
+    },
+    "copy_memo": {
+     "counts": {
+      "event_reads": 8289,
+      "copied_slots": 0,
+      "field_reads": 263,
+      "routes": 47,
+      "locals": 51,
+      "outputs": 52,
+      "ignored_votes": 8,
+      "cache_hits": 44,
+      "node_evaluations": 150,
+      "source_slots": 8193,
+      "retained_nodes": 54,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 96,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 20
+     },
+     "ms": [
+      [
+       0.2427,
+       0.1161,
+       0.1266
+      ],
+      [
+       0.2538,
+       0.1226,
+       0.1312
+      ],
+      [
+       0.2477,
+       0.116,
+       0.1317
+      ],
+      [
+       0.2405,
+       0.1211,
+       0.1194
+      ],
+      [
+       0.2415,
+       0.1126,
+       0.1289
+      ],
+      [
+       0.2643,
+       0.1223,
+       0.142
+      ],
+      [
+       0.246,
+       0.1154,
+       0.1306
+      ]
+     ],
+     "median_ms": {
+      "total": 0.246,
+      "initialization": 0.1161,
+      "steps": 0.1306
+     },
+     "heap": {
+      "fork_bytes": 67436,
+      "retained_bytes": 74096,
+      "peak_bytes": 74352
+     }
+    },
+    "shared_direct": {
+     "counts": {
+      "event_reads": 8289,
+      "routes": 96,
+      "locals": 96,
+      "outputs": 96,
+      "field_reads": 384,
+      "node_evaluations": 288,
+      "source_slots": 8269,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 96,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 20
+     },
+     "ms": [
+      [
+       0.3036,
+       0.1499,
+       0.1537
+      ],
+      [
+       0.4466,
+       0.1446,
+       0.302
+      ],
+      [
+       0.5807,
+       0.4158,
+       0.1649
+      ],
+      [
+       0.3156,
+       0.1477,
+       0.1679
+      ],
+      [
+       0.4491,
+       0.1482,
+       0.3009
+      ],
+      [
+       0.3123,
+       0.1553,
+       0.157
+      ],
+      [
+       0.2845,
+       0.1364,
+       0.1481
+      ]
+     ],
+     "median_ms": {
+      "total": 0.3156,
+      "initialization": 0.1482,
+      "steps": 0.1649
+     },
+     "heap": {
+      "fork_bytes": 67148,
+      "retained_bytes": 69832,
+      "peak_bytes": 131376
+     }
+    },
+    "shared_memo": {
+     "counts": {
+      "event_reads": 8289,
+      "copied_slots": 0,
+      "field_reads": 263,
+      "routes": 47,
+      "locals": 51,
+      "outputs": 52,
+      "ignored_votes": 8,
+      "cache_hits": 44,
+      "node_evaluations": 150,
+      "source_slots": 8269,
+      "retained_nodes": 54,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 96,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 20
+     },
+     "ms": [
+      [
+       0.2912,
+       0.1533,
+       0.1379
+      ],
+      [
+       0.2777,
+       0.1461,
+       0.1316
+      ],
+      [
+       0.3192,
+       0.1645,
+       0.1547
+      ],
+      [
+       0.2704,
+       0.1452,
+       0.1252
+      ],
+      [
+       0.3273,
+       0.1534,
+       0.1739
+      ],
+      [
+       0.2827,
+       0.1527,
+       0.13
+      ],
+      [
+       0.2941,
+       0.1486,
+       0.1455
+      ]
+     ],
+     "median_ms": {
+      "total": 0.2912,
+      "initialization": 0.1527,
+      "steps": 0.1379
+     },
+     "heap": {
+      "fork_bytes": 67476,
+      "retained_bytes": 76280,
+      "peak_bytes": 133148
+     }
+    },
+    "proof_memo": {
+     "counts": {
+      "event_reads": 8289,
+      "copied_slots": 0,
+      "field_reads": 280,
+      "routes": 47,
+      "locals": 51,
+      "outputs": 52,
+      "ignored_votes": 8,
+      "cache_hits": 44,
+      "node_evaluations": 150,
+      "source_slots": 8269,
+      "retained_nodes": 90,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 96,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 20
+     },
+     "ms": [
+      [
+       0.3035,
+       0.1458,
+       0.1577
+      ],
+      [
+       0.4248,
+       0.2565,
+       0.1683
+      ],
+      [
+       0.2974,
+       0.1516,
+       0.1458
+      ],
+      [
+       0.3059,
+       0.1475,
+       0.1584
+      ],
+      [
+       0.4776,
+       0.309,
+       0.1686
+      ],
+      [
+       0.3106,
+       0.1457,
+       0.1649
+      ],
+      [
+       0.2981,
+       0.1478,
+       0.1503
+      ]
+     ],
+     "median_ms": {
+      "total": 0.3059,
+      "initialization": 0.1478,
+      "steps": 0.1584
+     },
+     "heap": {
+      "fork_bytes": 67476,
+      "retained_bytes": 78648,
+      "peak_bytes": 133148
+     }
+    }
+   }
+  },
+  {
+   "name": "fan_one_n256_k1_r16",
+   "kind": "fan_one",
+   "branches": 1,
+   "issues": 256,
+   "rounds": 16,
+   "prefix_events": 1025,
+   "edits": 16,
+   "queries": 16,
+   "digest": "29aef79d2fad37e1ac3f956af3a5ef13c2a0b349c02751b590ed6f1175a8198e",
+   "unsafe": {
+    "single_mutable_world": {
+     "queries": 16,
+     "wrong_value": 0,
+     "wrong_chain": 0,
+     "value_ok_stale_chain": 0,
+     "sibling_ids": 0,
+     "joint_errors": 0,
+     "unknown": 0
+    },
+    "query_text_only": {
+     "queries": 16,
+     "wrong_value": 8,
+     "wrong_chain": 14,
+     "value_ok_stale_chain": 6,
+     "sibling_ids": 0,
+     "joint_errors": 14,
+     "unknown": 0
+    }
+   },
+   "methods": {
+    "replay": {
+     "counts": {
+      "event_reads": 16536,
+      "routes": 4096,
+      "locals": 4096,
+      "outputs": 4096,
+      "field_reads": 16384,
+      "node_evaluations": 12288,
+      "source_slots": 1041,
+      "retained_nodes": 0,
+      "peak_extra_slots": 1281
+     },
+     "quality": {
+      "queries": 16,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       1.2356,
+       0.0012,
+       1.2344
+      ],
+      [
+       1.3644,
+       0.001,
+       1.3634
+      ],
+      [
+       1.3453,
+       0.0009,
+       1.3444
+      ],
+      [
+       1.3568,
+       0.001,
+       1.3558
+      ],
+      [
+       1.3197,
+       0.001,
+       1.3187
+      ],
+      [
+       1.2734,
+       0.0008,
+       1.2726
+      ],
+      [
+       1.2849,
+       0.001,
+       1.2839
+      ]
+     ],
+     "median_ms": {
+      "total": 1.3197,
+      "initialization": 0.001,
+      "steps": 1.3187
+     }
+    },
+    "copy_eager": {
+     "counts": {
+      "event_reads": 1041,
+      "field_reads": 769,
+      "routes": 256,
+      "locals": 256,
+      "outputs": 4352,
+      "copied_slots": 0,
+      "node_evaluations": 4864,
+      "source_slots": 1025,
+      "retained_nodes": 768,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 16,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.9276,
+       0.1442,
+       0.7834
+      ],
+      [
+       0.7777,
+       0.1505,
+       0.6272
+      ],
+      [
+       0.7666,
+       0.1495,
+       0.6171
+      ],
+      [
+       0.7517,
+       0.1424,
+       0.6093
+      ],
+      [
+       0.7759,
+       0.1442,
+       0.6317
+      ],
+      [
+       0.7199,
+       0.1404,
+       0.5795
+      ],
+      [
+       0.7466,
+       0.1507,
+       0.5959
+      ]
+     ],
+     "median_ms": {
+      "total": 0.7666,
+      "initialization": 0.1442,
+      "steps": 0.6171
+     },
+     "heap": {
+      "fork_bytes": 71772,
+      "retained_bytes": 72712,
+      "peak_bytes": 73352
+     }
+    },
+    "copy_direct": {
+     "counts": {
+      "event_reads": 1041,
+      "copied_slots": 0,
+      "routes": 16,
+      "locals": 16,
+      "outputs": 16,
+      "field_reads": 64,
+      "node_evaluations": 48,
+      "source_slots": 1025,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 16,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.0418,
+       0.0206,
+       0.0212
+      ],
+      [
+       0.0452,
+       0.0219,
+       0.0233
+      ],
+      [
+       0.0404,
+       0.0186,
+       0.0218
+      ],
+      [
+       0.0387,
+       0.0173,
+       0.0214
+      ],
+      [
+       0.0408,
+       0.0189,
+       0.0219
+      ],
+      [
+       0.0413,
+       0.0195,
+       0.0218
+      ],
+      [
+       0.0522,
+       0.0295,
+       0.0227
+      ]
+     ],
+     "median_ms": {
+      "total": 0.0413,
+      "initialization": 0.0195,
+      "steps": 0.0218
+     },
+     "heap": {
+      "fork_bytes": 9796,
+      "retained_bytes": 10976,
+      "peak_bytes": 11632
+     }
+    },
+    "copy_memo": {
+     "counts": {
+      "event_reads": 1041,
+      "copied_slots": 0,
+      "field_reads": 22,
+      "routes": 2,
+      "locals": 2,
+      "outputs": 16,
+      "node_evaluations": 20,
+      "source_slots": 1025,
+      "retained_nodes": 6,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 16,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.0345,
+       0.0176,
+       0.0169
+      ],
+      [
+       0.0374,
+       0.0198,
+       0.0176
+      ],
+      [
+       0.0375,
+       0.0194,
+       0.0181
+      ],
+      [
+       0.0345,
+       0.018,
+       0.0165
+      ],
+      [
+       0.0381,
+       0.0191,
+       0.019
+      ],
+      [
+       0.0357,
+       0.0193,
+       0.0164
+      ],
+      [
+       0.0376,
+       0.0188,
+       0.0188
+      ]
+     ],
+     "median_ms": {
+      "total": 0.0374,
+      "initialization": 0.0191,
+      "steps": 0.0176
+     },
+     "heap": {
+      "fork_bytes": 10092,
+      "retained_bytes": 11336,
+      "peak_bytes": 11560
+     }
+    },
+    "shared_direct": {
+     "counts": {
+      "event_reads": 1041,
+      "routes": 16,
+      "locals": 16,
+      "outputs": 16,
+      "field_reads": 64,
+      "node_evaluations": 48,
+      "source_slots": 1026,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 16,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.044,
+       0.0193,
+       0.0247
+      ],
+      [
+       0.0496,
+       0.0239,
+       0.0257
+      ],
+      [
+       0.046,
+       0.0201,
+       0.0259
+      ],
+      [
+       0.0499,
+       0.0227,
+       0.0272
+      ],
+      [
+       0.0469,
+       0.0204,
+       0.0265
+      ],
+      [
+       0.0449,
+       0.02,
+       0.0249
+      ],
+      [
+       0.0465,
+       0.0203,
+       0.0262
+      ]
+     ],
+     "median_ms": {
+      "total": 0.0465,
+      "initialization": 0.0203,
+      "steps": 0.0259
+     },
+     "heap": {
+      "fork_bytes": 9804,
+      "retained_bytes": 10416,
+      "peak_bytes": 16688
+     }
+    },
+    "shared_memo": {
+     "counts": {
+      "event_reads": 1041,
+      "copied_slots": 0,
+      "field_reads": 22,
+      "routes": 2,
+      "locals": 2,
+      "outputs": 16,
+      "node_evaluations": 20,
+      "source_slots": 1026,
+      "retained_nodes": 6,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 16,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.0379,
+       0.0198,
+       0.0181
+      ],
+      [
+       0.0414,
+       0.0212,
+       0.0202
+      ],
+      [
+       0.0436,
+       0.0232,
+       0.0204
+      ],
+      [
+       0.0374,
+       0.0195,
+       0.0179
+      ],
+      [
+       0.04,
+       0.0208,
+       0.0192
+      ],
+      [
+       0.0366,
+       0.0206,
+       0.016
+      ],
+      [
+       0.04,
+       0.0221,
+       0.0179
+      ]
+     ],
+     "median_ms": {
+      "total": 0.04,
+      "initialization": 0.0208,
+      "steps": 0.0181
+     },
+     "heap": {
+      "fork_bytes": 10132,
+      "retained_bytes": 11480,
+      "peak_bytes": 18460
+     }
+    },
+    "proof_memo": {
+     "counts": {
+      "event_reads": 1041,
+      "copied_slots": 0,
+      "field_reads": 24,
+      "routes": 2,
+      "locals": 2,
+      "outputs": 16,
+      "node_evaluations": 20,
+      "source_slots": 1026,
+      "retained_nodes": 10,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 16,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.0387,
+       0.0196,
+       0.0191
+      ],
+      [
+       0.044,
+       0.0218,
+       0.0222
+      ],
+      [
+       0.0415,
+       0.0217,
+       0.0198
+      ],
+      [
+       0.0411,
+       0.0211,
+       0.02
+      ],
+      [
+       0.0437,
+       0.0225,
+       0.0212
+      ],
+      [
+       0.0424,
+       0.0208,
+       0.0216
+      ],
+      [
+       0.0392,
+       0.0206,
+       0.0186
+      ]
+     ],
+     "median_ms": {
+      "total": 0.0415,
+      "initialization": 0.0211,
+      "steps": 0.02
+     },
+     "heap": {
+      "fork_bytes": 10132,
+      "retained_bytes": 11768,
+      "peak_bytes": 18460
+     }
+    }
+   }
+  },
+  {
+   "name": "fan_all_n256_k1_r16",
+   "kind": "fan_all",
+   "branches": 1,
+   "issues": 256,
+   "rounds": 16,
+   "prefix_events": 1025,
+   "edits": 16,
+   "queries": 4096,
+   "digest": "0a6eaa8d404a8ff37e2d030ef990f0a66c262948e83a859edec41e1e25678835",
+   "unsafe": {
+    "single_mutable_world": {
+     "queries": 4096,
+     "wrong_value": 0,
+     "wrong_chain": 0,
+     "value_ok_stale_chain": 0,
+     "sibling_ids": 0,
+     "joint_errors": 0,
+     "unknown": 0
+    },
+    "query_text_only": {
+     "queries": 4096,
+     "wrong_value": 2048,
+     "wrong_chain": 3840,
+     "value_ok_stale_chain": 1792,
+     "sibling_ids": 0,
+     "joint_errors": 3840,
+     "unknown": 0
+    }
+   },
+   "methods": {
+    "replay": {
+     "counts": {
+      "event_reads": 16536,
+      "routes": 4096,
+      "locals": 4096,
+      "outputs": 4096,
+      "field_reads": 16384,
+      "node_evaluations": 12288,
+      "source_slots": 1041,
+      "retained_nodes": 0,
+      "peak_extra_slots": 1281
+     },
+     "quality": {
+      "queries": 4096,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       1.5076,
+       0.0024,
+       1.5052
+      ],
+      [
+       1.4305,
+       0.002,
+       1.4285
+      ],
+      [
+       1.5607,
+       0.0025,
+       1.5582
+      ],
+      [
+       1.5059,
+       0.002,
+       1.5039
+      ],
+      [
+       1.4105,
+       0.0019,
+       1.4086
+      ],
+      [
+       1.4166,
+       0.002,
+       1.4146
+      ],
+      [
+       1.4981,
+       0.0024,
+       1.4957
+      ]
+     ],
+     "median_ms": {
+      "total": 1.4981,
+      "initialization": 0.002,
+      "steps": 1.4957
+     }
+    },
+    "copy_eager": {
+     "counts": {
+      "event_reads": 1041,
+      "field_reads": 769,
+      "routes": 256,
+      "locals": 256,
+      "outputs": 4352,
+      "copied_slots": 0,
+      "node_evaluations": 4864,
+      "source_slots": 1025,
+      "retained_nodes": 768,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 4096,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.9737,
+       0.1555,
+       0.8182
+      ],
+      [
+       0.9884,
+       0.1586,
+       0.8298
+      ],
+      [
+       0.9609,
+       0.1609,
+       0.8
+      ],
+      [
+       0.9599,
+       0.1472,
+       0.8127
+      ],
+      [
+       0.8863,
+       0.1392,
+       0.7471
+      ],
+      [
+       0.9174,
+       0.1429,
+       0.7745
+      ],
+      [
+       0.9594,
+       0.1448,
+       0.8146
+      ]
+     ],
+     "median_ms": {
+      "total": 0.9599,
+      "initialization": 0.1472,
+      "steps": 0.8127
+     },
+     "heap": {
+      "fork_bytes": 71772,
+      "retained_bytes": 71944,
+      "peak_bytes": 74968
+     }
+    },
+    "copy_direct": {
+     "counts": {
+      "event_reads": 1041,
+      "copied_slots": 0,
+      "routes": 4096,
+      "locals": 4096,
+      "outputs": 4096,
+      "field_reads": 16384,
+      "node_evaluations": 12288,
+      "source_slots": 1025,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 4096,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       1.1551,
+       0.0237,
+       1.1314
+      ],
+      [
+       1.407,
+       0.0222,
+       1.3848
+      ],
+      [
+       1.2996,
+       0.019,
+       1.2806
+      ],
+      [
+       1.1464,
+       0.0192,
+       1.1272
+      ],
+      [
+       1.1522,
+       0.019,
+       1.1332
+      ],
+      [
+       1.149,
+       0.0199,
+       1.1291
+      ],
+      [
+       1.1081,
+       0.0186,
+       1.0895
+      ]
+     ],
+     "median_ms": {
+      "total": 1.1522,
+      "initialization": 0.0192,
+      "steps": 1.1314
+     },
+     "heap": {
+      "fork_bytes": 9796,
+      "retained_bytes": 30736,
+      "peak_bytes": 33840
+     }
+    },
+    "copy_memo": {
+     "counts": {
+      "event_reads": 1041,
+      "copied_slots": 0,
+      "field_reads": 784,
+      "routes": 256,
+      "locals": 256,
+      "outputs": 4096,
+      "node_evaluations": 4608,
+      "source_slots": 1025,
+      "retained_nodes": 768,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 4096,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       1.9917,
+       0.0267,
+       1.965
+      ],
+      [
+       1.8161,
+       0.0229,
+       1.7932
+      ],
+      [
+       1.7631,
+       0.0215,
+       1.7416
+      ],
+      [
+       1.7511,
+       0.02,
+       1.7311
+      ],
+      [
+       1.6986,
+       0.0196,
+       1.679
+      ],
+      [
+       1.7475,
+       0.0215,
+       1.726
+      ],
+      [
+       2.1265,
+       0.0191,
+       2.1074
+      ]
+     ],
+     "median_ms": {
+      "total": 1.7631,
+      "initialization": 0.0215,
+      "steps": 1.7416
+     },
+     "heap": {
+      "fork_bytes": 10092,
+      "retained_bytes": 91600,
+      "peak_bytes": 95944
+     }
+    },
+    "shared_direct": {
+     "counts": {
+      "event_reads": 1041,
+      "routes": 4096,
+      "locals": 4096,
+      "outputs": 4096,
+      "field_reads": 12304,
+      "node_evaluations": 12288,
+      "source_slots": 1026,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 4096,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       2.4883,
+       0.0269,
+       2.4614
+      ],
+      [
+       2.319,
+       0.0226,
+       2.2964
+      ],
+      [
+       2.2494,
+       0.022,
+       2.2274
+      ],
+      [
+       2.3301,
+       0.0249,
+       2.3052
+      ],
+      [
+       2.2171,
+       0.0217,
+       2.1954
+      ],
+      [
+       2.3565,
+       0.0249,
+       2.3316
+      ],
+      [
+       2.2847,
+       0.0238,
+       2.2609
+      ]
+     ],
+     "median_ms": {
+      "total": 2.319,
+      "initialization": 0.0238,
+      "steps": 2.2964
+     },
+     "heap": {
+      "fork_bytes": 9804,
+      "retained_bytes": 30944,
+      "peak_bytes": 35288
+     }
+    },
+    "shared_memo": {
+     "counts": {
+      "event_reads": 1041,
+      "copied_slots": 0,
+      "field_reads": 784,
+      "routes": 256,
+      "locals": 256,
+      "outputs": 4096,
+      "node_evaluations": 4608,
+      "source_slots": 1026,
+      "retained_nodes": 768,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 4096,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       1.9022,
+       0.0275,
+       1.8747
+      ],
+      [
+       2.0103,
+       0.0294,
+       1.9809
+      ],
+      [
+       1.8371,
+       0.0233,
+       1.8138
+      ],
+      [
+       1.7965,
+       0.0227,
+       1.7738
+      ],
+      [
+       2.0388,
+       0.0429,
+       1.9959
+      ],
+      [
+       1.7761,
+       0.0317,
+       1.7444
+      ],
+      [
+       1.7791,
+       0.0225,
+       1.7566
+      ]
+     ],
+     "median_ms": {
+      "total": 1.8371,
+      "initialization": 0.0275,
+      "steps": 1.8138
+     },
+     "heap": {
+      "fork_bytes": 10132,
+      "retained_bytes": 91744,
+      "peak_bytes": 96088
+     }
+    },
+    "proof_memo": {
+     "counts": {
+      "event_reads": 1041,
+      "copied_slots": 0,
+      "field_reads": 1040,
+      "routes": 256,
+      "locals": 256,
+      "outputs": 4096,
+      "node_evaluations": 4608,
+      "source_slots": 1026,
+      "retained_nodes": 1280,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 4096,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       2.0123,
+       0.024,
+       1.9883
+      ],
+      [
+       1.8426,
+       0.0227,
+       1.8199
+      ],
+      [
+       1.9672,
+       0.0224,
+       1.9448
+      ],
+      [
+       1.9295,
+       0.0303,
+       1.8992
+      ],
+      [
+       1.8287,
+       0.0213,
+       1.8074
+      ],
+      [
+       1.897,
+       0.0215,
+       1.8755
+      ],
+      [
+       1.9542,
+       0.0231,
+       1.9311
+      ]
+     ],
+     "median_ms": {
+      "total": 1.9295,
+      "initialization": 0.0227,
+      "steps": 1.8992
+     },
+     "heap": {
+      "fork_bytes": 10132,
+      "retained_bytes": 117368,
+      "peak_bytes": 121712
+     }
+    }
+   }
+  },
+  {
+   "name": "mixed_n2048_k4_r96",
+   "kind": "mixed",
+   "branches": 4,
+   "issues": 2048,
+   "rounds": 96,
+   "prefix_events": 8193,
+   "edits": 384,
+   "queries": 384,
+   "digest": "945cd1e8ce0dd40fa1972fb89de2a68ee01a25d434a4c9b192feb5812476d587",
+   "unsafe": {
+    "single_mutable_world": {
+     "queries": 384,
+     "wrong_value": 171,
+     "wrong_chain": 296,
+     "value_ok_stale_chain": 125,
+     "sibling_ids": 296,
+     "joint_errors": 296,
+     "unknown": 80
+    },
+    "query_text_only": {
+     "queries": 384,
+     "wrong_value": 216,
+     "wrong_chain": 334,
+     "value_ok_stale_chain": 118,
+     "sibling_ids": 237,
+     "joint_errors": 334,
+     "unknown": 80
+    }
+   },
+   "methods": {
+    "replay": {
+     "counts": {
+      "event_reads": 3164736,
+      "routes": 786432,
+      "locals": 786432,
+      "outputs": 786432,
+      "field_reads": 3144192,
+      "node_evaluations": 2359296,
+      "source_slots": 8577,
+      "retained_nodes": 0,
+      "peak_extra_slots": 10241
+     },
+     "quality": {
+      "queries": 384,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 80
+     },
+     "ms": [
+      [
+       256.8562,
+       0.0023,
+       256.8539
+      ],
+      [
+       259.1935,
+       0.0024,
+       259.1911
+      ],
+      [
+       259.6549,
+       0.0022,
+       259.6527
+      ],
+      [
+       255.9861,
+       0.0026,
+       255.9835
+      ],
+      [
+       255.4181,
+       0.0035,
+       255.4146
+      ],
+      [
+       265.6702,
+       0.0055,
+       265.6647
+      ],
+      [
+       269.1597,
+       0.0029,
+       269.1568
+      ]
+     ],
+     "median_ms": {
+      "total": 259.1935,
+      "initialization": 0.0026,
+      "steps": 259.1911
+     }
+    },
+    "copy_eager": {
+     "counts": {
+      "event_reads": 8577,
+      "field_reads": 7313,
+      "routes": 2264,
+      "locals": 2356,
+      "outputs": 26932,
+      "copied_slots": 43011,
+      "ignored_votes": 64,
+      "node_evaluations": 31552,
+      "source_slots": 32772,
+      "retained_nodes": 24576,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 384,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 80
+     },
+     "ms": [
+      [
+       6.7919,
+       1.2918,
+       5.5001
+      ],
+      [
+       6.399,
+       1.3038,
+       5.0952
+      ],
+      [
+       7.3674,
+       1.2604,
+       6.107
+      ],
+      [
+       6.8372,
+       1.2319,
+       5.6053
+      ],
+      [
+       6.3837,
+       1.2747,
+       5.109
+      ],
+      [
+       6.723,
+       1.3214,
+       5.4016
+      ],
+      [
+       7.0726,
+       1.4548,
+       5.6178
+      ]
+     ],
+     "median_ms": {
+      "total": 6.7919,
+      "initialization": 1.2918,
+      "steps": 5.5001
+     },
+     "heap": {
+      "fork_bytes": 909316,
+      "retained_bytes": 1439888,
+      "peak_bytes": 1440592
+     }
+    },
+    "copy_direct": {
+     "counts": {
+      "event_reads": 8577,
+      "copied_slots": 24579,
+      "routes": 384,
+      "locals": 384,
+      "outputs": 384,
+      "field_reads": 1536,
+      "node_evaluations": 1152,
+      "source_slots": 32772,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 384,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 80
+     },
+     "ms": [
+      [
+       0.9432,
+       0.1468,
+       0.7964
+      ],
+      [
+       0.68,
+       0.1657,
+       0.5143
+      ],
+      [
+       0.6388,
+       0.1636,
+       0.4752
+      ],
+      [
+       0.6551,
+       0.1516,
+       0.5035
+      ],
+      [
+       0.6804,
+       0.1646,
+       0.5158
+      ],
+      [
+       0.7406,
+       0.2246,
+       0.516
+      ],
+      [
+       0.6617,
+       0.1739,
+       0.4878
+      ]
+     ],
+     "median_ms": {
+      "total": 0.68,
+      "initialization": 0.1646,
+      "steps": 0.5143
+     },
+     "heap": {
+      "fork_bytes": 263996,
+      "retained_bytes": 282968,
+      "peak_bytes": 283688
+     }
+    },
+    "copy_memo": {
+     "counts": {
+      "event_reads": 8577,
+      "copied_slots": 24579,
+      "field_reads": 1052,
+      "routes": 188,
+      "locals": 204,
+      "outputs": 208,
+      "ignored_votes": 32,
+      "cache_hits": 176,
+      "node_evaluations": 600,
+      "source_slots": 32772,
+      "retained_nodes": 222,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 384,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 80
+     },
+     "ms": [
+      [
+       0.6508,
+       0.1642,
+       0.4866
+      ],
+      [
+       0.6472,
+       0.1804,
+       0.4668
+      ],
+      [
+       0.6736,
+       0.1686,
+       0.505
+      ],
+      [
+       0.6234,
+       0.1645,
+       0.4589
+      ],
+      [
+       0.6812,
+       0.1771,
+       0.5041
+      ],
+      [
+       0.6537,
+       0.1615,
+       0.4922
+      ],
+      [
+       0.6852,
+       0.1657,
+       0.5195
+      ]
+     ],
+     "median_ms": {
+      "total": 0.6537,
+      "initialization": 0.1657,
+      "steps": 0.4922
+     },
+     "heap": {
+      "fork_bytes": 264676,
+      "retained_bytes": 290536,
+      "peak_bytes": 290792
+     }
+    },
+    "shared_direct": {
+     "counts": {
+      "event_reads": 8577,
+      "routes": 384,
+      "locals": 384,
+      "outputs": 384,
+      "field_reads": 1536,
+      "node_evaluations": 1152,
+      "source_slots": 8497,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 384,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 80
+     },
+     "ms": [
+      [
+       0.6849,
+       0.1371,
+       0.5478
+      ],
+      [
+       0.7594,
+       0.1414,
+       0.618
+      ],
+      [
+       0.7389,
+       0.1571,
+       0.5818
+      ],
+      [
+       0.7883,
+       0.1599,
+       0.6284
+      ],
+      [
+       0.9515,
+       0.1587,
+       0.7928
+      ],
+      [
+       0.7589,
+       0.193,
+       0.5659
+      ],
+      [
+       0.7642,
+       0.1521,
+       0.6121
+      ]
+     ],
+     "median_ms": {
+      "total": 0.7594,
+      "initialization": 0.1571,
+      "steps": 0.6121
+     },
+     "heap": {
+      "fork_bytes": 67340,
+      "retained_bytes": 76720,
+      "peak_bytes": 131376
+     }
+    },
+    "shared_memo": {
+     "counts": {
+      "event_reads": 8577,
+      "copied_slots": 0,
+      "field_reads": 1052,
+      "routes": 188,
+      "locals": 204,
+      "outputs": 208,
+      "ignored_votes": 32,
+      "cache_hits": 176,
+      "node_evaluations": 600,
+      "source_slots": 8497,
+      "retained_nodes": 222,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 384,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 80
+     },
+     "ms": [
+      [
+       0.6985,
+       0.1815,
+       0.517
+      ],
+      [
+       0.6367,
+       0.1469,
+       0.4898
+      ],
+      [
+       0.696,
+       0.1579,
+       0.5381
+      ],
+      [
+       0.6798,
+       0.1657,
+       0.5141
+      ],
+      [
+       0.6889,
+       0.1546,
+       0.5343
+      ],
+      [
+       0.639,
+       0.1559,
+       0.4831
+      ],
+      [
+       0.6913,
+       0.1615,
+       0.5298
+      ]
+     ],
+     "median_ms": {
+      "total": 0.6889,
+      "initialization": 0.1579,
+      "steps": 0.517
+     },
+     "heap": {
+      "fork_bytes": 67884,
+      "retained_bytes": 102488,
+      "peak_bytes": 133556
+     }
+    },
+    "proof_memo": {
+     "counts": {
+      "event_reads": 8577,
+      "copied_slots": 0,
+      "field_reads": 979,
+      "routes": 141,
+      "locals": 157,
+      "outputs": 195,
+      "ignored_votes": 32,
+      "cache_hits": 176,
+      "root_route_hits": 47,
+      "root_local_hits": 47,
+      "root_output_hits": 13,
+      "node_evaluations": 493,
+      "source_slots": 8497,
+      "retained_nodes": 261,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 384,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 80
+     },
+     "ms": [
+      [
+       0.7321,
+       0.1997,
+       0.5324
+      ],
+      [
+       0.7167,
+       0.161,
+       0.5557
+      ],
+      [
+       0.659,
+       0.1556,
+       0.5034
+      ],
+      [
+       0.6592,
+       0.1596,
+       0.4996
+      ],
+      [
+       0.6516,
+       0.1379,
+       0.5137
+      ],
+      [
+       0.6986,
+       0.1556,
+       0.543
+      ],
+      [
+       0.7095,
+       0.1681,
+       0.5414
+      ]
+     ],
+     "median_ms": {
+      "total": 0.6986,
+      "initialization": 0.1596,
+      "steps": 0.5324
+     },
+     "heap": {
+      "fork_bytes": 67884,
+      "retained_bytes": 99856,
+      "peak_bytes": 133556
+     }
+    }
+   }
+  },
+  {
+   "name": "fan_one_n256_k4_r16",
+   "kind": "fan_one",
+   "branches": 4,
+   "issues": 256,
+   "rounds": 16,
+   "prefix_events": 1025,
+   "edits": 64,
+   "queries": 64,
+   "digest": "518b55a67584e7f8b92a71abae365e7f984e41d511def89db382e4fed832fe69",
+   "unsafe": {
+    "single_mutable_world": {
+     "queries": 64,
+     "wrong_value": 0,
+     "wrong_chain": 0,
+     "value_ok_stale_chain": 0,
+     "sibling_ids": 0,
+     "joint_errors": 0,
+     "unknown": 0
+    },
+    "query_text_only": {
+     "queries": 64,
+     "wrong_value": 32,
+     "wrong_chain": 62,
+     "value_ok_stale_chain": 30,
+     "sibling_ids": 48,
+     "joint_errors": 62,
+     "unknown": 0
+    }
+   },
+   "methods": {
+    "replay": {
+     "counts": {
+      "event_reads": 66144,
+      "routes": 16384,
+      "locals": 16384,
+      "outputs": 16384,
+      "field_reads": 65536,
+      "node_evaluations": 49152,
+      "source_slots": 1089,
+      "retained_nodes": 0,
+      "peak_extra_slots": 1281
+     },
+     "quality": {
+      "queries": 64,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       5.4679,
+       0.0013,
+       5.4666
+      ],
+      [
+       5.3264,
+       0.0015,
+       5.3249
+      ],
+      [
+       5.507,
+       0.0014,
+       5.5056
+      ],
+      [
+       5.2392,
+       0.0015,
+       5.2377
+      ],
+      [
+       5.5431,
+       0.0014,
+       5.5417
+      ],
+      [
+       5.6045,
+       0.0018,
+       5.6027
+      ],
+      [
+       5.3448,
+       0.0018,
+       5.343
+      ]
+     ],
+     "median_ms": {
+      "total": 5.4679,
+      "initialization": 0.0015,
+      "steps": 5.4666
+     }
+    },
+    "copy_eager": {
+     "counts": {
+      "event_reads": 1089,
+      "field_reads": 769,
+      "routes": 256,
+      "locals": 256,
+      "outputs": 16640,
+      "copied_slots": 5379,
+      "node_evaluations": 17152,
+      "source_slots": 4100,
+      "retained_nodes": 3072,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 64,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       2.6911,
+       0.1665,
+       2.5246
+      ],
+      [
+       2.7917,
+       0.1682,
+       2.6235
+      ],
+      [
+       2.5907,
+       0.1808,
+       2.4099
+      ],
+      [
+       2.5173,
+       0.1613,
+       2.356
+      ],
+      [
+       3.033,
+       0.161,
+       2.872
+      ],
+      [
+       2.6009,
+       0.1717,
+       2.4292
+      ],
+      [
+       2.5792,
+       0.1682,
+       2.411
+      ]
+     ],
+     "median_ms": {
+      "total": 2.6009,
+      "initialization": 0.1682,
+      "steps": 2.4292
+     },
+     "heap": {
+      "fork_bytes": 115748,
+      "retained_bytes": 180432,
+      "peak_bytes": 181072
+     }
+    },
+    "copy_direct": {
+     "counts": {
+      "event_reads": 1089,
+      "copied_slots": 3075,
+      "routes": 64,
+      "locals": 64,
+      "outputs": 64,
+      "field_reads": 256,
+      "node_evaluations": 192,
+      "source_slots": 4100,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 64,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.1165,
+       0.0233,
+       0.0932
+      ],
+      [
+       0.1094,
+       0.0254,
+       0.084
+      ],
+      [
+       0.1122,
+       0.0326,
+       0.0796
+      ],
+      [
+       0.1152,
+       0.0219,
+       0.0933
+      ],
+      [
+       0.1053,
+       0.0234,
+       0.0819
+      ],
+      [
+       0.1217,
+       0.0367,
+       0.085
+      ],
+      [
+       0.1032,
+       0.024,
+       0.0792
+      ]
+     ],
+     "median_ms": {
+      "total": 0.1122,
+      "initialization": 0.024,
+      "steps": 0.084
+     },
+     "heap": {
+      "fork_bytes": 34620,
+      "retained_bytes": 38104,
+      "peak_bytes": 38760
+     }
+    },
+    "copy_memo": {
+     "counts": {
+      "event_reads": 1089,
+      "copied_slots": 3075,
+      "field_reads": 88,
+      "routes": 8,
+      "locals": 8,
+      "outputs": 64,
+      "node_evaluations": 80,
+      "source_slots": 4100,
+      "retained_nodes": 24,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 64,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.0894,
+       0.0241,
+       0.0653
+      ],
+      [
+       0.0998,
+       0.0298,
+       0.07
+      ],
+      [
+       0.089,
+       0.0248,
+       0.0642
+      ],
+      [
+       0.0811,
+       0.0211,
+       0.06
+      ],
+      [
+       0.092,
+       0.0279,
+       0.0641
+      ],
+      [
+       0.0949,
+       0.0262,
+       0.0687
+      ],
+      [
+       0.0882,
+       0.0229,
+       0.0653
+      ]
+     ],
+     "median_ms": {
+      "total": 0.0894,
+      "initialization": 0.0248,
+      "steps": 0.0653
+     },
+     "heap": {
+      "fork_bytes": 35300,
+      "retained_bytes": 38704,
+      "peak_bytes": 38928
+     }
+    },
+    "shared_direct": {
+     "counts": {
+      "event_reads": 1089,
+      "routes": 64,
+      "locals": 64,
+      "outputs": 64,
+      "field_reads": 256,
+      "node_evaluations": 192,
+      "source_slots": 1029,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 64,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.1174,
+       0.0214,
+       0.096
+      ],
+      [
+       0.1161,
+       0.0208,
+       0.0953
+      ],
+      [
+       0.1251,
+       0.023,
+       0.1021
+      ],
+      [
+       0.1219,
+       0.0236,
+       0.0983
+      ],
+      [
+       0.1209,
+       0.0229,
+       0.098
+      ],
+      [
+       0.1248,
+       0.0238,
+       0.101
+      ],
+      [
+       0.1315,
+       0.0214,
+       0.1101
+      ]
+     ],
+     "median_ms": {
+      "total": 0.1219,
+      "initialization": 0.0229,
+      "steps": 0.0983
+     },
+     "heap": {
+      "fork_bytes": 9996,
+      "retained_bytes": 11088,
+      "peak_bytes": 16688
+     }
+    },
+    "shared_memo": {
+     "counts": {
+      "event_reads": 1089,
+      "copied_slots": 0,
+      "field_reads": 88,
+      "routes": 8,
+      "locals": 8,
+      "outputs": 64,
+      "node_evaluations": 80,
+      "source_slots": 1029,
+      "retained_nodes": 24,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 64,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.0857,
+       0.021,
+       0.0647
+      ],
+      [
+       0.1134,
+       0.0303,
+       0.0831
+      ],
+      [
+       0.1028,
+       0.0287,
+       0.0741
+      ],
+      [
+       0.0842,
+       0.0237,
+       0.0605
+      ],
+      [
+       0.1185,
+       0.0346,
+       0.0839
+      ],
+      [
+       0.0894,
+       0.0223,
+       0.0671
+      ],
+      [
+       0.1084,
+       0.0365,
+       0.0719
+      ]
+     ],
+     "median_ms": {
+      "total": 0.1028,
+      "initialization": 0.0287,
+      "steps": 0.0719
+     },
+     "heap": {
+      "fork_bytes": 10540,
+      "retained_bytes": 14528,
+      "peak_bytes": 18868
+     }
+    },
+    "proof_memo": {
+     "counts": {
+      "event_reads": 1089,
+      "copied_slots": 0,
+      "field_reads": 78,
+      "routes": 2,
+      "locals": 2,
+      "outputs": 64,
+      "root_route_hits": 6,
+      "root_local_hits": 6,
+      "node_evaluations": 68,
+      "source_slots": 1029,
+      "retained_nodes": 28,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 64,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.1076,
+       0.0313,
+       0.0763
+      ],
+      [
+       0.0999,
+       0.0264,
+       0.0735
+      ],
+      [
+       0.0893,
+       0.0235,
+       0.0658
+      ],
+      [
+       0.0976,
+       0.0257,
+       0.0719
+      ],
+      [
+       0.099,
+       0.0286,
+       0.0704
+      ],
+      [
+       0.0985,
+       0.0228,
+       0.0757
+      ],
+      [
+       0.085,
+       0.0211,
+       0.0639
+      ]
+     ],
+     "median_ms": {
+      "total": 0.0985,
+      "initialization": 0.0257,
+      "steps": 0.0719
+     },
+     "heap": {
+      "fork_bytes": 10540,
+      "retained_bytes": 14000,
+      "peak_bytes": 18868
+     }
+    }
+   }
+  },
+  {
+   "name": "fan_all_n256_k4_r16",
+   "kind": "fan_all",
+   "branches": 4,
+   "issues": 256,
+   "rounds": 16,
+   "prefix_events": 1025,
+   "edits": 64,
+   "queries": 16384,
+   "digest": "1aff9063ad43e9b396100623a462a886db45ca781d06f69f08af6fdaa3b4152e",
+   "unsafe": {
+    "single_mutable_world": {
+     "queries": 16384,
+     "wrong_value": 0,
+     "wrong_chain": 0,
+     "value_ok_stale_chain": 0,
+     "sibling_ids": 0,
+     "joint_errors": 0,
+     "unknown": 0
+    },
+    "query_text_only": {
+     "queries": 16384,
+     "wrong_value": 8192,
+     "wrong_chain": 16128,
+     "value_ok_stale_chain": 7936,
+     "sibling_ids": 12288,
+     "joint_errors": 16128,
+     "unknown": 0
+    }
+   },
+   "methods": {
+    "replay": {
+     "counts": {
+      "event_reads": 66144,
+      "routes": 16384,
+      "locals": 16384,
+      "outputs": 16384,
+      "field_reads": 65536,
+      "node_evaluations": 49152,
+      "source_slots": 1089,
+      "retained_nodes": 0,
+      "peak_extra_slots": 1281
+     },
+     "quality": {
+      "queries": 16384,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       7.5603,
+       0.0071,
+       7.5532
+      ],
+      [
+       5.7943,
+       0.0051,
+       5.7892
+      ],
+      [
+       6.2328,
+       0.0028,
+       6.23
+      ],
+      [
+       5.6341,
+       0.0035,
+       5.6306
+      ],
+      [
+       6.057,
+       0.005,
+       6.052
+      ],
+      [
+       6.6632,
+       0.0048,
+       6.6584
+      ],
+      [
+       5.8069,
+       0.0048,
+       5.8021
+      ]
+     ],
+     "median_ms": {
+      "total": 6.057,
+      "initialization": 0.0048,
+      "steps": 6.052
+     }
+    },
+    "copy_eager": {
+     "counts": {
+      "event_reads": 1089,
+      "field_reads": 769,
+      "routes": 256,
+      "locals": 256,
+      "outputs": 16640,
+      "copied_slots": 5379,
+      "node_evaluations": 17152,
+      "source_slots": 4100,
+      "retained_nodes": 3072,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 16384,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       3.2594,
+       0.1665,
+       3.0929
+      ],
+      [
+       3.4877,
+       0.166,
+       3.3217
+      ],
+      [
+       3.2226,
+       0.1725,
+       3.0501
+      ],
+      [
+       3.1891,
+       0.192,
+       2.9971
+      ],
+      [
+       3.3118,
+       0.163,
+       3.1488
+      ],
+      [
+       3.3016,
+       0.1642,
+       3.1374
+      ],
+      [
+       3.868,
+       0.3044,
+       3.5636
+      ]
+     ],
+     "median_ms": {
+      "total": 3.3016,
+      "initialization": 0.1665,
+      "steps": 3.1374
+     },
+     "heap": {
+      "fork_bytes": 115748,
+      "retained_bytes": 177360,
+      "peak_bytes": 180384
+     }
+    },
+    "copy_direct": {
+     "counts": {
+      "event_reads": 1089,
+      "copied_slots": 3075,
+      "routes": 16384,
+      "locals": 16384,
+      "outputs": 16384,
+      "field_reads": 65536,
+      "node_evaluations": 49152,
+      "source_slots": 4100,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 16384,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       4.5843,
+       0.0367,
+       4.5476
+      ],
+      [
+       4.6849,
+       0.0267,
+       4.6582
+      ],
+      [
+       4.4226,
+       0.0304,
+       4.3922
+      ],
+      [
+       4.5589,
+       0.0334,
+       4.5255
+      ],
+      [
+       4.5965,
+       0.0345,
+       4.562
+      ],
+      [
+       7.7763,
+       0.0415,
+       7.7348
+      ],
+      [
+       4.7055,
+       0.036,
+       4.6695
+      ]
+     ],
+     "median_ms": {
+      "total": 4.5965,
+      "initialization": 0.0345,
+      "steps": 4.562
+     },
+     "heap": {
+      "fork_bytes": 34620,
+      "retained_bytes": 55560,
+      "peak_bytes": 58664
+     }
+    },
+    "copy_memo": {
+     "counts": {
+      "event_reads": 1089,
+      "copied_slots": 3075,
+      "field_reads": 3136,
+      "routes": 1024,
+      "locals": 1024,
+      "outputs": 16384,
+      "node_evaluations": 18432,
+      "source_slots": 4100,
+      "retained_nodes": 3072,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 16384,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       7.8981,
+       0.0376,
+       7.8605
+      ],
+      [
+       7.8679,
+       0.0311,
+       7.8368
+      ],
+      [
+       7.6962,
+       0.026,
+       7.6702
+      ],
+      [
+       7.5248,
+       0.0261,
+       7.4987
+      ],
+      [
+       7.8174,
+       0.0284,
+       7.789
+      ],
+      [
+       7.7891,
+       0.0484,
+       7.7407
+      ],
+      [
+       11.0025,
+       0.0442,
+       10.9583
+      ]
+     ],
+     "median_ms": {
+      "total": 7.8174,
+      "initialization": 0.0311,
+      "steps": 7.789
+     },
+     "heap": {
+      "fork_bytes": 35300,
+      "retained_bytes": 359632,
+      "peak_bytes": 363976
+     }
+    },
+    "shared_direct": {
+     "counts": {
+      "event_reads": 1089,
+      "routes": 16384,
+      "locals": 16384,
+      "outputs": 16384,
+      "field_reads": 49216,
+      "node_evaluations": 49152,
+      "source_slots": 1029,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 16384,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       9.9255,
+       0.0439,
+       9.8816
+      ],
+      [
+       9.9071,
+       0.0305,
+       9.8766
+      ],
+      [
+       9.2733,
+       0.0292,
+       9.2441
+      ],
+      [
+       9.4378,
+       0.0239,
+       9.4139
+      ],
+      [
+       9.4729,
+       0.0391,
+       9.4338
+      ],
+      [
+       9.8137,
+       0.0278,
+       9.7859
+      ],
+      [
+       9.5604,
+       0.0304,
+       9.53
+      ]
+     ],
+     "median_ms": {
+      "total": 9.5604,
+      "initialization": 0.0304,
+      "steps": 9.53
+     },
+     "heap": {
+      "fork_bytes": 9996,
+      "retained_bytes": 31616,
+      "peak_bytes": 35960
+     }
+    },
+    "shared_memo": {
+     "counts": {
+      "event_reads": 1089,
+      "copied_slots": 0,
+      "field_reads": 3136,
+      "routes": 1024,
+      "locals": 1024,
+      "outputs": 16384,
+      "node_evaluations": 18432,
+      "source_slots": 1029,
+      "retained_nodes": 3072,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 16384,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       11.899,
+       0.0294,
+       11.8696
+      ],
+      [
+       7.5812,
+       0.0607,
+       7.5205
+      ],
+      [
+       7.2155,
+       0.0279,
+       7.1876
+      ],
+      [
+       7.1843,
+       0.0279,
+       7.1564
+      ],
+      [
+       7.2612,
+       0.0327,
+       7.2285
+      ],
+      [
+       7.8398,
+       0.0401,
+       7.7997
+      ],
+      [
+       7.6937,
+       0.0431,
+       7.6506
+      ]
+     ],
+     "median_ms": {
+      "total": 7.5812,
+      "initialization": 0.0327,
+      "steps": 7.5205
+     },
+     "heap": {
+      "fork_bytes": 10540,
+      "retained_bytes": 335456,
+      "peak_bytes": 339800
+     }
+    },
+    "proof_memo": {
+     "counts": {
+      "event_reads": 1089,
+      "copied_slots": 0,
+      "field_reads": 1856,
+      "routes": 256,
+      "locals": 256,
+      "outputs": 16384,
+      "root_route_hits": 768,
+      "root_local_hits": 768,
+      "node_evaluations": 16896,
+      "source_slots": 1029,
+      "retained_nodes": 3584,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 16384,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       10.8476,
+       0.0365,
+       10.8111
+      ],
+      [
+       7.3098,
+       0.0276,
+       7.2822
+      ],
+      [
+       10.0569,
+       0.0259,
+       10.031
+      ],
+      [
+       7.6179,
+       0.0245,
+       7.5934
+      ],
+      [
+       10.6462,
+       0.0269,
+       10.6193
+      ],
+      [
+       8.4422,
+       0.03,
+       8.4122
+      ],
+      [
+       11.9466,
+       0.032,
+       11.9146
+      ]
+     ],
+     "median_ms": {
+      "total": 10.0569,
+      "initialization": 0.0276,
+      "steps": 10.031
+     },
+     "heap": {
+      "fork_bytes": 10540,
+      "retained_bytes": 256632,
+      "peak_bytes": 260976
+     }
+    }
+   }
+  },
+  {
+   "name": "mixed_n2048_k8_r96",
+   "kind": "mixed",
+   "branches": 8,
+   "issues": 2048,
+   "rounds": 96,
+   "prefix_events": 8193,
+   "edits": 768,
+   "queries": 768,
+   "digest": "22ad2981854c6f73229780a0fa26e75febbe8f0c8a34bc512983683f3da0ea8c",
+   "unsafe": {
+    "single_mutable_world": {
+     "queries": 768,
+     "wrong_value": 337,
+     "wrong_chain": 626,
+     "value_ok_stale_chain": 289,
+     "sibling_ids": 626,
+     "joint_errors": 626,
+     "unknown": 160
+    },
+    "query_text_only": {
+     "queries": 768,
+     "wrong_value": 432,
+     "wrong_chain": 690,
+     "value_ok_stale_chain": 258,
+     "sibling_ids": 553,
+     "joint_errors": 690,
+     "unknown": 160
+    }
+   },
+   "methods": {
+    "replay": {
+     "counts": {
+      "event_reads": 6329472,
+      "routes": 1572864,
+      "locals": 1572864,
+      "outputs": 1572864,
+      "field_reads": 6288384,
+      "node_evaluations": 4718592,
+      "source_slots": 8961,
+      "retained_nodes": 0,
+      "peak_extra_slots": 10241
+     },
+     "quality": {
+      "queries": 768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 160
+     },
+     "ms": [
+      [
+       506.992,
+       0.0029,
+       506.9891
+      ],
+      [
+       540.2809,
+       0.0026,
+       540.2783
+      ],
+      [
+       617.566,
+       0.0034,
+       617.5626
+      ],
+      [
+       525.441,
+       0.0036,
+       525.4374
+      ],
+      [
+       516.8225,
+       0.0048,
+       516.8177
+      ],
+      [
+       540.7804,
+       0.0059,
+       540.7745
+      ],
+      [
+       502.2692,
+       0.0043,
+       502.2649
+      ]
+     ],
+     "median_ms": {
+      "total": 525.441,
+      "initialization": 0.0036,
+      "steps": 525.4374
+     }
+    },
+    "copy_eager": {
+     "counts": {
+      "event_reads": 8961,
+      "field_reads": 8473,
+      "routes": 2478,
+      "locals": 2662,
+      "outputs": 51814,
+      "copied_slots": 100359,
+      "ignored_votes": 130,
+      "node_evaluations": 56954,
+      "source_slots": 65544,
+      "retained_nodes": 49152,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 160
+     },
+     "ms": [
+      [
+       11.4487,
+       1.3944,
+       10.0543
+      ],
+      [
+       12.5011,
+       1.3842,
+       11.1169
+      ],
+      [
+       12.9655,
+       1.6918,
+       11.2737
+      ],
+      [
+       12.0024,
+       1.7838,
+       10.2186
+      ],
+      [
+       12.5554,
+       1.8933,
+       10.6621
+      ],
+      [
+       11.7087,
+       1.6351,
+       10.0736
+      ],
+      [
+       10.8329,
+       1.3716,
+       9.4613
+      ]
+     ],
+     "median_ms": {
+      "total": 12.0024,
+      "initialization": 1.6351,
+      "steps": 10.2186
+     },
+     "heap": {
+      "fork_bytes": 1369316,
+      "retained_bytes": 2594880,
+      "peak_bytes": 2595584
+     }
+    },
+    "copy_direct": {
+     "counts": {
+      "event_reads": 8961,
+      "copied_slots": 57351,
+      "routes": 768,
+      "locals": 768,
+      "outputs": 768,
+      "field_reads": 3072,
+      "node_evaluations": 2304,
+      "source_slots": 65544,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 160
+     },
+     "ms": [
+      [
+       1.4462,
+       0.2143,
+       1.2319
+      ],
+      [
+       1.4885,
+       0.2206,
+       1.2679
+      ],
+      [
+       1.5216,
+       0.297,
+       1.2246
+      ],
+      [
+       1.4603,
+       0.2085,
+       1.2518
+      ],
+      [
+       1.9245,
+       0.2248,
+       1.6997
+      ],
+      [
+       1.5767,
+       0.3311,
+       1.2456
+      ],
+      [
+       1.5753,
+       0.2119,
+       1.3634
+      ]
+     ],
+     "median_ms": {
+      "total": 1.5216,
+      "initialization": 0.2206,
+      "steps": 1.2518
+     },
+     "heap": {
+      "fork_bytes": 526428,
+      "retained_bytes": 563832,
+      "peak_bytes": 564552
+     }
+    },
+    "copy_memo": {
+     "counts": {
+      "event_reads": 8961,
+      "copied_slots": 57351,
+      "field_reads": 2104,
+      "routes": 376,
+      "locals": 408,
+      "outputs": 416,
+      "ignored_votes": 64,
+      "cache_hits": 352,
+      "node_evaluations": 1200,
+      "source_slots": 65544,
+      "retained_nodes": 446,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 160
+     },
+     "ms": [
+      [
+       1.2196,
+       0.2583,
+       0.9613
+      ],
+      [
+       1.2375,
+       0.2429,
+       0.9946
+      ],
+      [
+       1.3145,
+       0.2374,
+       1.0771
+      ],
+      [
+       1.1534,
+       0.1868,
+       0.9666
+      ],
+      [
+       1.2631,
+       0.2296,
+       1.0335
+      ],
+      [
+       1.1674,
+       0.2159,
+       0.9515
+      ],
+      [
+       1.1041,
+       0.2021,
+       0.902
+      ]
+     ],
+     "median_ms": {
+      "total": 1.2196,
+      "initialization": 0.2296,
+      "steps": 0.9666
+     },
+     "heap": {
+      "fork_bytes": 527684,
+      "retained_bytes": 579272,
+      "peak_bytes": 579528
+     }
+    },
+    "shared_direct": {
+     "counts": {
+      "event_reads": 8961,
+      "routes": 768,
+      "locals": 768,
+      "outputs": 768,
+      "field_reads": 3072,
+      "node_evaluations": 2304,
+      "source_slots": 8801,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 160
+     },
+     "ms": [
+      [
+       1.316,
+       0.1611,
+       1.1549
+      ],
+      [
+       1.3228,
+       0.175,
+       1.1478
+      ],
+      [
+       1.4149,
+       0.1976,
+       1.2173
+      ],
+      [
+       1.4424,
+       0.1595,
+       1.2829
+      ],
+      [
+       1.5439,
+       0.1632,
+       1.3807
+      ],
+      [
+       1.2313,
+       0.1543,
+       1.077
+      ],
+      [
+       1.223,
+       0.1354,
+       1.0876
+      ]
+     ],
+     "median_ms": {
+      "total": 1.3228,
+      "initialization": 0.1611,
+      "steps": 1.1549
+     },
+     "heap": {
+      "fork_bytes": 67628,
+      "retained_bytes": 85808,
+      "peak_bytes": 131376
+     }
+    },
+    "shared_memo": {
+     "counts": {
+      "event_reads": 8961,
+      "copied_slots": 0,
+      "field_reads": 2104,
+      "routes": 376,
+      "locals": 408,
+      "outputs": 416,
+      "ignored_votes": 64,
+      "cache_hits": 352,
+      "node_evaluations": 1200,
+      "source_slots": 8801,
+      "retained_nodes": 446,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 160
+     },
+     "ms": [
+      [
+       1.1577,
+       0.1553,
+       1.0024
+      ],
+      [
+       1.1619,
+       0.1486,
+       1.0133
+      ],
+      [
+       1.2483,
+       0.1725,
+       1.0758
+      ],
+      [
+       1.1066,
+       0.1492,
+       0.9574
+      ],
+      [
+       1.1289,
+       0.1587,
+       0.9702
+      ],
+      [
+       1.063,
+       0.145,
+       0.918
+      ],
+      [
+       1.6397,
+       0.1385,
+       1.5012
+      ]
+     ],
+     "median_ms": {
+      "total": 1.1577,
+      "initialization": 0.1492,
+      "steps": 1.0024
+     },
+     "heap": {
+      "fork_bytes": 68492,
+      "retained_bytes": 137624,
+      "peak_bytes": 137880
+     }
+    },
+    "proof_memo": {
+     "counts": {
+      "event_reads": 8961,
+      "copied_slots": 0,
+      "field_reads": 1907,
+      "routes": 265,
+      "locals": 297,
+      "outputs": 385,
+      "ignored_votes": 64,
+      "cache_hits": 352,
+      "root_route_hits": 111,
+      "root_local_hits": 111,
+      "root_output_hits": 31,
+      "node_evaluations": 947,
+      "source_slots": 8801,
+      "retained_nodes": 485,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 160
+     },
+     "ms": [
+      [
+       1.1742,
+       0.1757,
+       0.9985
+      ],
+      [
+       1.224,
+       0.1879,
+       1.0361
+      ],
+      [
+       1.1425,
+       0.1665,
+       0.976
+      ],
+      [
+       1.188,
+       0.1731,
+       1.0149
+      ],
+      [
+       1.3294,
+       0.1804,
+       1.149
+      ],
+      [
+       1.1354,
+       0.1683,
+       0.9671
+      ],
+      [
+       1.0811,
+       0.1418,
+       0.9393
+      ]
+     ],
+     "median_ms": {
+      "total": 1.1742,
+      "initialization": 0.1731,
+      "steps": 0.9985
+     },
+     "heap": {
+      "fork_bytes": 68492,
+      "retained_bytes": 127792,
+      "peak_bytes": 134164
+     }
+    }
+   }
+  },
+  {
+   "name": "fan_one_n256_k8_r16",
+   "kind": "fan_one",
+   "branches": 8,
+   "issues": 256,
+   "rounds": 16,
+   "prefix_events": 1025,
+   "edits": 128,
+   "queries": 128,
+   "digest": "48d1e16511865d1637fd80331671cc81f655d243e53cf95ba158c1e26749f35a",
+   "unsafe": {
+    "single_mutable_world": {
+     "queries": 128,
+     "wrong_value": 0,
+     "wrong_chain": 0,
+     "value_ok_stale_chain": 0,
+     "sibling_ids": 0,
+     "joint_errors": 0,
+     "unknown": 0
+    },
+    "query_text_only": {
+     "queries": 128,
+     "wrong_value": 64,
+     "wrong_chain": 126,
+     "value_ok_stale_chain": 62,
+     "sibling_ids": 112,
+     "joint_errors": 126,
+     "unknown": 0
+    }
+   },
+   "methods": {
+    "replay": {
+     "counts": {
+      "event_reads": 132288,
+      "routes": 32768,
+      "locals": 32768,
+      "outputs": 32768,
+      "field_reads": 131072,
+      "node_evaluations": 98304,
+      "source_slots": 1153,
+      "retained_nodes": 0,
+      "peak_extra_slots": 1281
+     },
+     "quality": {
+      "queries": 128,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       9.9116,
+       0.0018,
+       9.9098
+      ],
+      [
+       10.234,
+       0.0019,
+       10.2321
+      ],
+      [
+       10.5154,
+       0.0012,
+       10.5142
+      ],
+      [
+       10.8612,
+       0.0013,
+       10.8599
+      ],
+      [
+       10.5759,
+       0.0024,
+       10.5735
+      ],
+      [
+       10.5023,
+       0.0028,
+       10.4995
+      ],
+      [
+       10.7,
+       0.002,
+       10.698
+      ]
+     ],
+     "median_ms": {
+      "total": 10.5154,
+      "initialization": 0.0019,
+      "steps": 10.5142
+     }
+    },
+    "copy_eager": {
+     "counts": {
+      "event_reads": 1153,
+      "field_reads": 769,
+      "routes": 256,
+      "locals": 256,
+      "outputs": 33024,
+      "copied_slots": 12551,
+      "node_evaluations": 33536,
+      "source_slots": 8200,
+      "retained_nodes": 6144,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 128,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       4.7875,
+       0.1632,
+       4.6243
+      ],
+      [
+       5.3213,
+       0.1638,
+       5.1575
+      ],
+      [
+       4.8341,
+       0.1589,
+       4.6752
+      ],
+      [
+       4.9248,
+       0.1709,
+       4.7539
+      ],
+      [
+       5.0078,
+       0.171,
+       4.8368
+      ],
+      [
+       4.9397,
+       0.1647,
+       4.775
+      ],
+      [
+       5.0606,
+       0.1604,
+       4.9002
+      ]
+     ],
+     "median_ms": {
+      "total": 4.9397,
+      "initialization": 0.1638,
+      "steps": 4.775
+     },
+     "heap": {
+      "fork_bytes": 174340,
+      "retained_bytes": 324016,
+      "peak_bytes": 324656
+     }
+    },
+    "copy_direct": {
+     "counts": {
+      "event_reads": 1153,
+      "copied_slots": 7175,
+      "routes": 128,
+      "locals": 128,
+      "outputs": 128,
+      "field_reads": 512,
+      "node_evaluations": 384,
+      "source_slots": 8200,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 128,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.1786,
+       0.0268,
+       0.1518
+      ],
+      [
+       0.1772,
+       0.0289,
+       0.1483
+      ],
+      [
+       0.1715,
+       0.0269,
+       0.1446
+      ],
+      [
+       0.1736,
+       0.0255,
+       0.1481
+      ],
+      [
+       0.2065,
+       0.0387,
+       0.1678
+      ],
+      [
+       0.1977,
+       0.0345,
+       0.1632
+      ],
+      [
+       0.1805,
+       0.0268,
+       0.1537
+      ]
+     ],
+     "median_ms": {
+      "total": 0.1786,
+      "initialization": 0.0269,
+      "steps": 0.1518
+     },
+     "heap": {
+      "fork_bytes": 67676,
+      "retained_bytes": 74264,
+      "peak_bytes": 74920
+     }
+    },
+    "copy_memo": {
+     "counts": {
+      "event_reads": 1153,
+      "copied_slots": 7175,
+      "field_reads": 176,
+      "routes": 16,
+      "locals": 16,
+      "outputs": 128,
+      "node_evaluations": 160,
+      "source_slots": 8200,
+      "retained_nodes": 48,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 128,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.1468,
+       0.031,
+       0.1158
+      ],
+      [
+       0.1986,
+       0.0435,
+       0.1551
+      ],
+      [
+       0.143,
+       0.0269,
+       0.1161
+      ],
+      [
+       0.1444,
+       0.0262,
+       0.1182
+      ],
+      [
+       0.1553,
+       0.0298,
+       0.1255
+      ],
+      [
+       0.148,
+       0.0286,
+       0.1194
+      ],
+      [
+       0.1479,
+       0.0268,
+       0.1211
+      ]
+     ],
+     "median_ms": {
+      "total": 0.1479,
+      "initialization": 0.0286,
+      "steps": 0.1194
+     },
+     "heap": {
+      "fork_bytes": 68932,
+      "retained_bytes": 75216,
+      "peak_bytes": 75440
+     }
+    },
+    "shared_direct": {
+     "counts": {
+      "event_reads": 1153,
+      "routes": 128,
+      "locals": 128,
+      "outputs": 128,
+      "field_reads": 512,
+      "node_evaluations": 384,
+      "source_slots": 1033,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 128,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.1977,
+       0.0194,
+       0.1783
+      ],
+      [
+       0.2161,
+       0.0255,
+       0.1906
+      ],
+      [
+       0.1926,
+       0.0196,
+       0.173
+      ],
+      [
+       0.3383,
+       0.0257,
+       0.3126
+      ],
+      [
+       0.2422,
+       0.023,
+       0.2192
+      ],
+      [
+       0.2003,
+       0.0212,
+       0.1791
+      ],
+      [
+       0.1961,
+       0.0197,
+       0.1764
+      ]
+     ],
+     "median_ms": {
+      "total": 0.2003,
+      "initialization": 0.0212,
+      "steps": 0.1791
+     },
+     "heap": {
+      "fork_bytes": 10284,
+      "retained_bytes": 12048,
+      "peak_bytes": 16688
+     }
+    },
+    "shared_memo": {
+     "counts": {
+      "event_reads": 1153,
+      "copied_slots": 0,
+      "field_reads": 176,
+      "routes": 16,
+      "locals": 16,
+      "outputs": 128,
+      "node_evaluations": 160,
+      "source_slots": 1033,
+      "retained_nodes": 48,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 128,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.1603,
+       0.0203,
+       0.14
+      ],
+      [
+       0.1509,
+       0.024,
+       0.1269
+      ],
+      [
+       0.1619,
+       0.0311,
+       0.1308
+      ],
+      [
+       0.1356,
+       0.0208,
+       0.1148
+      ],
+      [
+       0.1825,
+       0.0314,
+       0.1511
+      ],
+      [
+       0.1402,
+       0.0202,
+       0.12
+      ],
+      [
+       0.1671,
+       0.027,
+       0.1401
+      ]
+     ],
+     "median_ms": {
+      "total": 0.1603,
+      "initialization": 0.024,
+      "steps": 0.1308
+     },
+     "heap": {
+      "fork_bytes": 11148,
+      "retained_bytes": 18656,
+      "peak_bytes": 19476
+     }
+    },
+    "proof_memo": {
+     "counts": {
+      "event_reads": 1153,
+      "copied_slots": 0,
+      "field_reads": 150,
+      "routes": 2,
+      "locals": 2,
+      "outputs": 128,
+      "root_route_hits": 14,
+      "root_local_hits": 14,
+      "node_evaluations": 132,
+      "source_slots": 1033,
+      "retained_nodes": 52,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 128,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.155,
+       0.0285,
+       0.1265
+      ],
+      [
+       0.145,
+       0.0259,
+       0.1191
+      ],
+      [
+       0.1398,
+       0.0213,
+       0.1185
+      ],
+      [
+       0.1744,
+       0.0331,
+       0.1413
+      ],
+      [
+       0.1743,
+       0.0352,
+       0.1391
+      ],
+      [
+       0.1516,
+       0.0245,
+       0.1271
+      ],
+      [
+       0.1341,
+       0.0197,
+       0.1144
+      ]
+     ],
+     "median_ms": {
+      "total": 0.1516,
+      "initialization": 0.0259,
+      "steps": 0.1265
+     },
+     "heap": {
+      "fork_bytes": 11148,
+      "retained_bytes": 17040,
+      "peak_bytes": 19476
+     }
+    }
+   }
+  },
+  {
+   "name": "fan_all_n256_k8_r16",
+   "kind": "fan_all",
+   "branches": 8,
+   "issues": 256,
+   "rounds": 16,
+   "prefix_events": 1025,
+   "edits": 128,
+   "queries": 32768,
+   "digest": "f2b072380bf50c3ae39b64e79dc0f056a7170bd92c6ac24c3e1ada2a07e0827f",
+   "unsafe": {
+    "single_mutable_world": {
+     "queries": 32768,
+     "wrong_value": 0,
+     "wrong_chain": 0,
+     "value_ok_stale_chain": 0,
+     "sibling_ids": 0,
+     "joint_errors": 0,
+     "unknown": 0
+    },
+    "query_text_only": {
+     "queries": 32768,
+     "wrong_value": 16384,
+     "wrong_chain": 32512,
+     "value_ok_stale_chain": 16128,
+     "sibling_ids": 28672,
+     "joint_errors": 32512,
+     "unknown": 0
+    }
+   },
+   "methods": {
+    "replay": {
+     "counts": {
+      "event_reads": 132288,
+      "routes": 32768,
+      "locals": 32768,
+      "outputs": 32768,
+      "field_reads": 131072,
+      "node_evaluations": 98304,
+      "source_slots": 1153,
+      "retained_nodes": 0,
+      "peak_extra_slots": 1281
+     },
+     "quality": {
+      "queries": 32768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       12.4556,
+       0.0072,
+       12.4484
+      ],
+      [
+       12.4373,
+       0.0065,
+       12.4308
+      ],
+      [
+       12.9169,
+       0.0074,
+       12.9095
+      ],
+      [
+       12.1453,
+       0.0063,
+       12.139
+      ],
+      [
+       11.7446,
+       0.0062,
+       11.7384
+      ],
+      [
+       12.6316,
+       0.0048,
+       12.6268
+      ],
+      [
+       12.0639,
+       0.0058,
+       12.0581
+      ]
+     ],
+     "median_ms": {
+      "total": 12.4373,
+      "initialization": 0.0063,
+      "steps": 12.4308
+     }
+    },
+    "copy_eager": {
+     "counts": {
+      "event_reads": 1153,
+      "field_reads": 769,
+      "routes": 256,
+      "locals": 256,
+      "outputs": 33024,
+      "copied_slots": 12551,
+      "node_evaluations": 33536,
+      "source_slots": 8200,
+      "retained_nodes": 6144,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 32768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       6.5351,
+       0.191,
+       6.3441
+      ],
+      [
+       6.6589,
+       0.2163,
+       6.4426
+      ],
+      [
+       6.6766,
+       0.1836,
+       6.493
+      ],
+      [
+       6.3141,
+       0.1731,
+       6.141
+      ],
+      [
+       6.2321,
+       0.1995,
+       6.0326
+      ],
+      [
+       6.6713,
+       0.1752,
+       6.4961
+      ],
+      [
+       6.8903,
+       0.1898,
+       6.7005
+      ]
+     ],
+     "median_ms": {
+      "total": 6.6589,
+      "initialization": 0.1898,
+      "steps": 6.4426
+     },
+     "heap": {
+      "fork_bytes": 174340,
+      "retained_bytes": 317872,
+      "peak_bytes": 320896
+     }
+    },
+    "copy_direct": {
+     "counts": {
+      "event_reads": 1153,
+      "copied_slots": 7175,
+      "routes": 32768,
+      "locals": 32768,
+      "outputs": 32768,
+      "field_reads": 131072,
+      "node_evaluations": 98304,
+      "source_slots": 8200,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 32768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       9.83,
+       0.0418,
+       9.7882
+      ],
+      [
+       9.6238,
+       0.0372,
+       9.5866
+      ],
+      [
+       10.1702,
+       0.0541,
+       10.1161
+      ],
+      [
+       9.3001,
+       0.0397,
+       9.2604
+      ],
+      [
+       9.5647,
+       0.038,
+       9.5267
+      ],
+      [
+       9.3504,
+       0.0376,
+       9.3128
+      ],
+      [
+       9.5865,
+       0.0458,
+       9.5407
+      ]
+     ],
+     "median_ms": {
+      "total": 9.5865,
+      "initialization": 0.0397,
+      "steps": 9.5407
+     },
+     "heap": {
+      "fork_bytes": 67676,
+      "retained_bytes": 88616,
+      "peak_bytes": 91720
+     }
+    },
+    "copy_memo": {
+     "counts": {
+      "event_reads": 1153,
+      "copied_slots": 7175,
+      "field_reads": 6272,
+      "routes": 2048,
+      "locals": 2048,
+      "outputs": 32768,
+      "node_evaluations": 36864,
+      "source_slots": 8200,
+      "retained_nodes": 6144,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 32768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       18.7666,
+       0.0434,
+       18.7232
+      ],
+      [
+       15.3832,
+       0.04,
+       15.3432
+      ],
+      [
+       17.7786,
+       0.0454,
+       17.7332
+      ],
+      [
+       15.2676,
+       0.0387,
+       15.2289
+      ],
+      [
+       15.6448,
+       0.046,
+       15.5988
+      ],
+      [
+       15.0086,
+       0.0472,
+       14.9614
+      ],
+      [
+       15.5872,
+       0.0444,
+       15.5428
+      ]
+     ],
+     "median_ms": {
+      "total": 15.5872,
+      "initialization": 0.0444,
+      "steps": 15.5428
+     },
+     "heap": {
+      "fork_bytes": 68932,
+      "retained_bytes": 716944,
+      "peak_bytes": 721288
+     }
+    },
+    "shared_direct": {
+     "counts": {
+      "event_reads": 1153,
+      "routes": 32768,
+      "locals": 32768,
+      "outputs": 32768,
+      "field_reads": 98432,
+      "node_evaluations": 98304,
+      "source_slots": 1033,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 32768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       19.0995,
+       0.037,
+       19.0625
+      ],
+      [
+       19.2613,
+       0.0347,
+       19.2266
+      ],
+      [
+       20.2304,
+       0.0538,
+       20.1766
+      ],
+      [
+       19.1953,
+       0.0286,
+       19.1667
+      ],
+      [
+       19.577,
+       0.0433,
+       19.5337
+      ],
+      [
+       19.1295,
+       0.0297,
+       19.0998
+      ],
+      [
+       19.7462,
+       0.0355,
+       19.7107
+      ]
+     ],
+     "median_ms": {
+      "total": 19.2613,
+      "initialization": 0.0355,
+      "steps": 19.2266
+     },
+     "heap": {
+      "fork_bytes": 10284,
+      "retained_bytes": 32544,
+      "peak_bytes": 36888
+     }
+    },
+    "shared_memo": {
+     "counts": {
+      "event_reads": 1153,
+      "copied_slots": 0,
+      "field_reads": 6272,
+      "routes": 2048,
+      "locals": 2048,
+      "outputs": 32768,
+      "node_evaluations": 36864,
+      "source_slots": 1033,
+      "retained_nodes": 6144,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 32768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       16.6385,
+       0.0365,
+       16.602
+      ],
+      [
+       15.6571,
+       0.0391,
+       15.618
+      ],
+      [
+       15.4886,
+       0.0332,
+       15.4554
+      ],
+      [
+       14.8782,
+       0.0314,
+       14.8468
+      ],
+      [
+       17.3663,
+       0.0304,
+       17.3359
+      ],
+      [
+       18.069,
+       0.0342,
+       18.0348
+      ],
+      [
+       15.6296,
+       0.0335,
+       15.5961
+      ]
+     ],
+     "median_ms": {
+      "total": 15.6571,
+      "initialization": 0.0335,
+      "steps": 15.618
+     },
+     "heap": {
+      "fork_bytes": 11148,
+      "retained_bytes": 660384,
+      "peak_bytes": 664728
+     }
+    },
+    "proof_memo": {
+     "counts": {
+      "event_reads": 1153,
+      "copied_slots": 0,
+      "field_reads": 2944,
+      "routes": 256,
+      "locals": 256,
+      "outputs": 32768,
+      "root_route_hits": 1792,
+      "root_local_hits": 1792,
+      "node_evaluations": 33280,
+      "source_slots": 1033,
+      "retained_nodes": 6656,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 32768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       15.2717,
+       0.036,
+       15.2357
+      ],
+      [
+       19.7672,
+       0.0392,
+       19.728
+      ],
+      [
+       14.7059,
+       0.0341,
+       14.6718
+      ],
+      [
+       17.9007,
+       0.0325,
+       17.8682
+      ],
+      [
+       15.0072,
+       0.055,
+       14.9522
+      ],
+      [
+       14.7912,
+       0.0333,
+       14.7579
+      ],
+      [
+       19.5212,
+       0.0369,
+       19.4843
+      ]
+     ],
+     "median_ms": {
+      "total": 15.2717,
+      "initialization": 0.036,
+      "steps": 15.2357
+     },
+     "heap": {
+      "fork_bytes": 11148,
+      "retained_bytes": 442296,
+      "peak_bytes": 446640
+     }
+    }
+   }
+  },
+  {
+   "name": "mixed_n2048_k16_r96",
+   "kind": "mixed",
+   "branches": 16,
+   "issues": 2048,
+   "rounds": 96,
+   "prefix_events": 8193,
+   "edits": 1536,
+   "queries": 1536,
+   "digest": "48f950b87cbd54ac2582fba2e8f4faa7fd55317b8ddba58e51a1cc902c59e741",
+   "unsafe": {
+    "single_mutable_world": {
+     "queries": 1536,
+     "wrong_value": 684,
+     "wrong_chain": 1302,
+     "value_ok_stale_chain": 618,
+     "sibling_ids": 1302,
+     "joint_errors": 1302,
+     "unknown": 321
+    },
+    "query_text_only": {
+     "queries": 1536,
+     "wrong_value": 864,
+     "wrong_chain": 1402,
+     "value_ok_stale_chain": 538,
+     "sibling_ids": 1185,
+     "joint_errors": 1402,
+     "unknown": 321
+    }
+   },
+   "methods": {
+    "replay": {
+     "counts": {
+      "event_reads": 12658944,
+      "routes": 3145728,
+      "locals": 3145728,
+      "outputs": 3145728,
+      "field_reads": 12576768,
+      "node_evaluations": 9437184,
+      "source_slots": 9729,
+      "retained_nodes": 0,
+      "peak_extra_slots": 10241
+     },
+     "quality": {
+      "queries": 1536,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 321
+     },
+     "ms": [
+      [
+       1012.8385,
+       0.0053,
+       1012.8332
+      ],
+      [
+       1003.7595,
+       0.0033,
+       1003.7562
+      ],
+      [
+       1025.3528,
+       0.004,
+       1025.3488
+      ],
+      [
+       1023.7237,
+       0.0137,
+       1023.71
+      ],
+      [
+       1021.3337,
+       0.0035,
+       1021.3302
+      ],
+      [
+       1039.6162,
+       0.0061,
+       1039.6101
+      ],
+      [
+       1070.267,
+       0.0052,
+       1070.2618
+      ]
+     ],
+     "median_ms": {
+      "total": 1023.7237,
+      "initialization": 0.0052,
+      "steps": 1023.71
+     }
+    },
+    "copy_eager": {
+     "counts": {
+      "event_reads": 9729,
+      "field_reads": 10809,
+      "routes": 2910,
+      "locals": 3278,
+      "outputs": 101582,
+      "copied_slots": 215055,
+      "ignored_votes": 258,
+      "node_evaluations": 107770,
+      "source_slots": 131088,
+      "retained_nodes": 98304,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 1536,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 321
+     },
+     "ms": [
+      [
+       22.0212,
+       1.8332,
+       20.188
+      ],
+      [
+       23.0353,
+       1.7985,
+       21.2368
+      ],
+      [
+       24.4183,
+       2.0714,
+       22.3469
+      ],
+      [
+       23.3894,
+       2.0665,
+       21.3229
+      ],
+      [
+       23.1739,
+       2.1909,
+       20.983
+      ],
+      [
+       23.4806,
+       1.9135,
+       21.5671
+      ],
+      [
+       27.1482,
+       2.1416,
+       25.0066
+      ]
+     ],
+     "median_ms": {
+      "total": 23.3894,
+      "initialization": 2.0665,
+      "steps": 21.3229
+     },
+     "heap": {
+      "fork_bytes": 2289316,
+      "retained_bytes": 4905304,
+      "peak_bytes": 4906008
+     }
+    },
+    "copy_direct": {
+     "counts": {
+      "event_reads": 9729,
+      "copied_slots": 122895,
+      "routes": 1536,
+      "locals": 1536,
+      "outputs": 1536,
+      "field_reads": 6144,
+      "node_evaluations": 4608,
+      "source_slots": 131088,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 1536,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 321
+     },
+     "ms": [
+      [
+       3.1616,
+       0.4616,
+       2.7
+      ],
+      [
+       3.1821,
+       0.4672,
+       2.7149
+      ],
+      [
+       2.7798,
+       0.4387,
+       2.3411
+      ],
+      [
+       2.9492,
+       0.4824,
+       2.4668
+      ],
+      [
+       2.9981,
+       0.4814,
+       2.5167
+      ],
+      [
+       2.7964,
+       0.4721,
+       2.3243
+      ],
+      [
+       3.4467,
+       0.4401,
+       3.0066
+      ]
+     ],
+     "median_ms": {
+      "total": 2.9981,
+      "initialization": 0.4672,
+      "steps": 2.5167
+     },
+     "heap": {
+      "fork_bytes": 1051292,
+      "retained_bytes": 1125560,
+      "peak_bytes": 1126280
+     }
+    },
+    "copy_memo": {
+     "counts": {
+      "event_reads": 9729,
+      "copied_slots": 122895,
+      "field_reads": 4208,
+      "routes": 752,
+      "locals": 816,
+      "outputs": 832,
+      "ignored_votes": 128,
+      "cache_hits": 704,
+      "node_evaluations": 2400,
+      "source_slots": 131088,
+      "retained_nodes": 891,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 1536,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 321
+     },
+     "ms": [
+      [
+       2.4315,
+       0.5153,
+       1.9162
+      ],
+      [
+       2.5441,
+       0.4588,
+       2.0853
+      ],
+      [
+       2.3893,
+       0.459,
+       1.9303
+      ],
+      [
+       2.547,
+       0.4658,
+       2.0812
+      ],
+      [
+       2.7784,
+       0.7405,
+       2.0379
+      ],
+      [
+       2.7237,
+       0.652,
+       2.0717
+      ],
+      [
+       2.62,
+       0.4974,
+       2.1226
+      ]
+     ],
+     "median_ms": {
+      "total": 2.547,
+      "initialization": 0.4974,
+      "steps": 2.0717
+     },
+     "heap": {
+      "fork_bytes": 1053700,
+      "retained_bytes": 1156208,
+      "peak_bytes": 1156464
+     }
+    },
+    "shared_direct": {
+     "counts": {
+      "event_reads": 9729,
+      "routes": 1536,
+      "locals": 1536,
+      "outputs": 1536,
+      "field_reads": 6144,
+      "node_evaluations": 4608,
+      "source_slots": 9408,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 1536,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 321
+     },
+     "ms": [
+      [
+       2.5486,
+       0.1725,
+       2.3761
+      ],
+      [
+       2.3351,
+       0.171,
+       2.1641
+      ],
+      [
+       2.3674,
+       0.1518,
+       2.2156
+      ],
+      [
+       2.5167,
+       0.1789,
+       2.3378
+      ],
+      [
+       2.4344,
+       0.169,
+       2.2654
+      ],
+      [
+       2.3728,
+       0.1681,
+       2.2047
+      ],
+      [
+       2.6173,
+       0.165,
+       2.4523
+      ]
+     ],
+     "median_ms": {
+      "total": 2.4344,
+      "initialization": 0.169,
+      "steps": 2.2654
+     },
+     "heap": {
+      "fork_bytes": 68204,
+      "retained_bytes": 103984,
+      "peak_bytes": 131376
+     }
+    },
+    "shared_memo": {
+     "counts": {
+      "event_reads": 9729,
+      "copied_slots": 0,
+      "field_reads": 4208,
+      "routes": 752,
+      "locals": 816,
+      "outputs": 832,
+      "ignored_votes": 128,
+      "cache_hits": 704,
+      "node_evaluations": 2400,
+      "source_slots": 9408,
+      "retained_nodes": 891,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 1536,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 321
+     },
+     "ms": [
+      [
+       2.2008,
+       0.1794,
+       2.0214
+      ],
+      [
+       2.0513,
+       0.1946,
+       1.8567
+      ],
+      [
+       2.039,
+       0.1551,
+       1.8839
+      ],
+      [
+       1.9871,
+       0.1565,
+       1.8306
+      ],
+      [
+       2.1068,
+       0.1809,
+       1.9259
+      ],
+      [
+       2.1363,
+       0.1469,
+       1.9894
+      ],
+      [
+       2.2562,
+       0.1852,
+       2.071
+      ]
+     ],
+     "median_ms": {
+      "total": 2.1068,
+      "initialization": 0.1794,
+      "steps": 1.9259
+     },
+     "heap": {
+      "fork_bytes": 69708,
+      "retained_bytes": 207360,
+      "peak_bytes": 207616
+     }
+    },
+    "proof_memo": {
+     "counts": {
+      "event_reads": 9729,
+      "copied_slots": 0,
+      "field_reads": 3766,
+      "routes": 514,
+      "locals": 579,
+      "outputs": 765,
+      "ignored_votes": 128,
+      "cache_hits": 704,
+      "root_route_hits": 238,
+      "root_local_hits": 237,
+      "root_output_hits": 67,
+      "node_evaluations": 1858,
+      "source_slots": 9408,
+      "retained_nodes": 930,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 1536,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 321
+     },
+     "ms": [
+      [
+       2.2712,
+       0.1833,
+       2.0879
+      ],
+      [
+       2.051,
+       0.1492,
+       1.9018
+      ],
+      [
+       2.2253,
+       0.1683,
+       2.057
+      ],
+      [
+       2.2129,
+       0.1463,
+       2.0666
+      ],
+      [
+       2.3934,
+       0.1794,
+       2.214
+      ],
+      [
+       2.0538,
+       0.1483,
+       1.9055
+      ],
+      [
+       2.0754,
+       0.1548,
+       1.9206
+      ]
+     ],
+     "median_ms": {
+      "total": 2.2129,
+      "initialization": 0.1548,
+      "steps": 2.057
+     },
+     "heap": {
+      "fork_bytes": 69708,
+      "retained_bytes": 183408,
+      "peak_bytes": 183664
+     }
+    }
+   }
+  },
+  {
+   "name": "fan_one_n256_k16_r16",
+   "kind": "fan_one",
+   "branches": 16,
+   "issues": 256,
+   "rounds": 16,
+   "prefix_events": 1025,
+   "edits": 256,
+   "queries": 256,
+   "digest": "edec7d7a409e20ce81019efd48eddfc18e9dc51179627eff7d1f5d92a9859f39",
+   "unsafe": {
+    "single_mutable_world": {
+     "queries": 256,
+     "wrong_value": 0,
+     "wrong_chain": 0,
+     "value_ok_stale_chain": 0,
+     "sibling_ids": 0,
+     "joint_errors": 0,
+     "unknown": 0
+    },
+    "query_text_only": {
+     "queries": 256,
+     "wrong_value": 128,
+     "wrong_chain": 254,
+     "value_ok_stale_chain": 126,
+     "sibling_ids": 240,
+     "joint_errors": 254,
+     "unknown": 0
+    }
+   },
+   "methods": {
+    "replay": {
+     "counts": {
+      "event_reads": 264576,
+      "routes": 65536,
+      "locals": 65536,
+      "outputs": 65536,
+      "field_reads": 262144,
+      "node_evaluations": 196608,
+      "source_slots": 1281,
+      "retained_nodes": 0,
+      "peak_extra_slots": 1281
+     },
+     "quality": {
+      "queries": 256,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       20.1996,
+       0.0017,
+       20.1979
+      ],
+      [
+       20.0084,
+       0.0019,
+       20.0065
+      ],
+      [
+       20.95,
+       0.0014,
+       20.9486
+      ],
+      [
+       19.9732,
+       0.003,
+       19.9702
+      ],
+      [
+       20.725,
+       0.0024,
+       20.7226
+      ],
+      [
+       21.3693,
+       0.0046,
+       21.3647
+      ],
+      [
+       20.3128,
+       0.0028,
+       20.31
+      ]
+     ],
+     "median_ms": {
+      "total": 20.3128,
+      "initialization": 0.0024,
+      "steps": 20.31
+     }
+    },
+    "copy_eager": {
+     "counts": {
+      "event_reads": 1281,
+      "field_reads": 769,
+      "routes": 256,
+      "locals": 256,
+      "outputs": 65792,
+      "copied_slots": 26895,
+      "node_evaluations": 66304,
+      "source_slots": 16400,
+      "retained_nodes": 12288,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 256,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       9.6158,
+       0.2062,
+       9.4096
+      ],
+      [
+       9.7947,
+       0.1854,
+       9.6093
+      ],
+      [
+       9.9607,
+       0.1911,
+       9.7696
+      ],
+      [
+       9.5513,
+       0.1827,
+       9.3686
+      ],
+      [
+       10.2348,
+       0.2102,
+       10.0246
+      ],
+      [
+       9.6957,
+       0.1824,
+       9.5133
+      ],
+      [
+       9.5642,
+       0.1898,
+       9.3744
+      ]
+     ],
+     "median_ms": {
+      "total": 9.6957,
+      "initialization": 0.1898,
+      "steps": 9.5133
+     },
+     "heap": {
+      "fork_bytes": 291524,
+      "retained_bytes": 611184,
+      "peak_bytes": 611824
+     }
+    },
+    "copy_direct": {
+     "counts": {
+      "event_reads": 1281,
+      "copied_slots": 15375,
+      "routes": 256,
+      "locals": 256,
+      "outputs": 256,
+      "field_reads": 1024,
+      "node_evaluations": 768,
+      "source_slots": 16400,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 256,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.3319,
+       0.0357,
+       0.2962
+      ],
+      [
+       0.3384,
+       0.0419,
+       0.2965
+      ],
+      [
+       0.3479,
+       0.0372,
+       0.3107
+      ],
+      [
+       0.4764,
+       0.1257,
+       0.3507
+      ],
+      [
+       0.4235,
+       0.0607,
+       0.3628
+      ],
+      [
+       0.3962,
+       0.0456,
+       0.3506
+      ],
+      [
+       0.3453,
+       0.0369,
+       0.3084
+      ]
+     ],
+     "median_ms": {
+      "total": 0.3479,
+      "initialization": 0.0419,
+      "steps": 0.3107
+     },
+     "heap": {
+      "fork_bytes": 133788,
+      "retained_bytes": 146520,
+      "peak_bytes": 147176
+     }
+    },
+    "copy_memo": {
+     "counts": {
+      "event_reads": 1281,
+      "copied_slots": 15375,
+      "field_reads": 352,
+      "routes": 32,
+      "locals": 32,
+      "outputs": 256,
+      "node_evaluations": 320,
+      "source_slots": 16400,
+      "retained_nodes": 96,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 256,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.2735,
+       0.0406,
+       0.2329
+      ],
+      [
+       0.2856,
+       0.0515,
+       0.2341
+      ],
+      [
+       0.2925,
+       0.0475,
+       0.245
+      ],
+      [
+       0.3857,
+       0.0366,
+       0.3491
+      ],
+      [
+       0.3233,
+       0.0423,
+       0.281
+      ],
+      [
+       0.2813,
+       0.0409,
+       0.2404
+      ],
+      [
+       0.292,
+       0.0388,
+       0.2532
+      ]
+     ],
+     "median_ms": {
+      "total": 0.292,
+      "initialization": 0.0409,
+      "steps": 0.245
+     },
+     "heap": {
+      "fork_bytes": 136196,
+      "retained_bytes": 148272,
+      "peak_bytes": 148496
+     }
+    },
+    "shared_direct": {
+     "counts": {
+      "event_reads": 1281,
+      "routes": 256,
+      "locals": 256,
+      "outputs": 256,
+      "field_reads": 1024,
+      "node_evaluations": 768,
+      "source_slots": 1041,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 256,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.371,
+       0.022,
+       0.349
+      ],
+      [
+       0.3664,
+       0.0223,
+       0.3441
+      ],
+      [
+       0.3723,
+       0.021,
+       0.3513
+      ],
+      [
+       0.6168,
+       0.0312,
+       0.5856
+      ],
+      [
+       0.4182,
+       0.0231,
+       0.3951
+      ],
+      [
+       0.3688,
+       0.0223,
+       0.3465
+      ],
+      [
+       0.4287,
+       0.0218,
+       0.4069
+      ]
+     ],
+     "median_ms": {
+      "total": 0.3723,
+      "initialization": 0.0223,
+      "steps": 0.3513
+     },
+     "heap": {
+      "fork_bytes": 10860,
+      "retained_bytes": 13904,
+      "peak_bytes": 16688
+     }
+    },
+    "shared_memo": {
+     "counts": {
+      "event_reads": 1281,
+      "copied_slots": 0,
+      "field_reads": 352,
+      "routes": 32,
+      "locals": 32,
+      "outputs": 256,
+      "node_evaluations": 320,
+      "source_slots": 1041,
+      "retained_nodes": 96,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 256,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.248,
+       0.021,
+       0.227
+      ],
+      [
+       0.2552,
+       0.0222,
+       0.233
+      ],
+      [
+       0.2888,
+       0.0307,
+       0.2581
+      ],
+      [
+       0.2662,
+       0.0238,
+       0.2424
+      ],
+      [
+       0.2893,
+       0.0337,
+       0.2556
+      ],
+      [
+       0.2691,
+       0.0256,
+       0.2435
+      ],
+      [
+       0.352,
+       0.0441,
+       0.3079
+      ]
+     ],
+     "median_ms": {
+      "total": 0.2691,
+      "initialization": 0.0256,
+      "steps": 0.2435
+     },
+     "heap": {
+      "fork_bytes": 12364,
+      "retained_bytes": 26944,
+      "peak_bytes": 27168
+     }
+    },
+    "proof_memo": {
+     "counts": {
+      "event_reads": 1281,
+      "copied_slots": 0,
+      "field_reads": 294,
+      "routes": 2,
+      "locals": 2,
+      "outputs": 256,
+      "root_route_hits": 30,
+      "root_local_hits": 30,
+      "node_evaluations": 260,
+      "source_slots": 1041,
+      "retained_nodes": 100,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 256,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.2814,
+       0.0347,
+       0.2467
+      ],
+      [
+       0.2886,
+       0.0291,
+       0.2595
+      ],
+      [
+       0.2456,
+       0.0215,
+       0.2241
+      ],
+      [
+       0.2738,
+       0.0294,
+       0.2444
+      ],
+      [
+       0.2949,
+       0.0379,
+       0.257
+      ],
+      [
+       0.2762,
+       0.0265,
+       0.2497
+      ],
+      [
+       0.2601,
+       0.0237,
+       0.2364
+      ]
+     ],
+     "median_ms": {
+      "total": 0.2762,
+      "initialization": 0.0291,
+      "steps": 0.2467
+     },
+     "heap": {
+      "fork_bytes": 12364,
+      "retained_bytes": 23152,
+      "peak_bytes": 23376
+     }
+    }
+   }
+  },
+  {
+   "name": "fan_all_n256_k16_r16",
+   "kind": "fan_all",
+   "branches": 16,
+   "issues": 256,
+   "rounds": 16,
+   "prefix_events": 1025,
+   "edits": 256,
+   "queries": 65536,
+   "digest": "bf46c9132d02691034737472e8246ed5e906b14b7e24b8f7e7b40d8974898ba2",
+   "unsafe": {
+    "single_mutable_world": {
+     "queries": 65536,
+     "wrong_value": 0,
+     "wrong_chain": 0,
+     "value_ok_stale_chain": 0,
+     "sibling_ids": 0,
+     "joint_errors": 0,
+     "unknown": 0
+    },
+    "query_text_only": {
+     "queries": 65536,
+     "wrong_value": 32768,
+     "wrong_chain": 65280,
+     "value_ok_stale_chain": 32512,
+     "sibling_ids": 61440,
+     "joint_errors": 65280,
+     "unknown": 0
+    }
+   },
+   "methods": {
+    "replay": {
+     "counts": {
+      "event_reads": 264576,
+      "routes": 65536,
+      "locals": 65536,
+      "outputs": 65536,
+      "field_reads": 262144,
+      "node_evaluations": 196608,
+      "source_slots": 1281,
+      "retained_nodes": 0,
+      "peak_extra_slots": 1281
+     },
+     "quality": {
+      "queries": 65536,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       25.2146,
+       0.0098,
+       25.2048
+      ],
+      [
+       24.2597,
+       0.0084,
+       24.2513
+      ],
+      [
+       24.5266,
+       0.01,
+       24.5166
+      ],
+      [
+       26.3154,
+       0.0087,
+       26.3067
+      ],
+      [
+       24.5286,
+       0.0079,
+       24.5207
+      ],
+      [
+       25.25,
+       0.0094,
+       25.2406
+      ],
+      [
+       24.9622,
+       0.0075,
+       24.9547
+      ]
+     ],
+     "median_ms": {
+      "total": 24.9622,
+      "initialization": 0.0087,
+      "steps": 24.9547
+     }
+    },
+    "copy_eager": {
+     "counts": {
+      "event_reads": 1281,
+      "field_reads": 769,
+      "routes": 256,
+      "locals": 256,
+      "outputs": 65792,
+      "copied_slots": 26895,
+      "node_evaluations": 66304,
+      "source_slots": 16400,
+      "retained_nodes": 12288,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 65536,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       14.0548,
+       0.2775,
+       13.7773
+      ],
+      [
+       13.4513,
+       0.2154,
+       13.2359
+      ],
+      [
+       13.2196,
+       0.2256,
+       12.994
+      ],
+      [
+       13.4906,
+       0.1995,
+       13.2911
+      ],
+      [
+       13.1062,
+       0.2222,
+       12.884
+      ],
+      [
+       13.6311,
+       0.1927,
+       13.4384
+      ],
+      [
+       14.4527,
+       0.2284,
+       14.2243
+      ]
+     ],
+     "median_ms": {
+      "total": 13.4906,
+      "initialization": 0.2222,
+      "steps": 13.2911
+     },
+     "heap": {
+      "fork_bytes": 291524,
+      "retained_bytes": 598896,
+      "peak_bytes": 601920
+     }
+    },
+    "copy_direct": {
+     "counts": {
+      "event_reads": 1281,
+      "copied_slots": 15375,
+      "routes": 65536,
+      "locals": 65536,
+      "outputs": 65536,
+      "field_reads": 262144,
+      "node_evaluations": 196608,
+      "source_slots": 16400,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 65536,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       19.9649,
+       0.0696,
+       19.8953
+      ],
+      [
+       18.8307,
+       0.0581,
+       18.7726
+      ],
+      [
+       19.606,
+       0.0616,
+       19.5444
+      ],
+      [
+       19.172,
+       0.0507,
+       19.1213
+      ],
+      [
+       19.7146,
+       0.0747,
+       19.6399
+      ],
+      [
+       19.1079,
+       0.0471,
+       19.0608
+      ],
+      [
+       19.304,
+       0.0584,
+       19.2456
+      ]
+     ],
+     "median_ms": {
+      "total": 19.304,
+      "initialization": 0.0584,
+      "steps": 19.2456
+     },
+     "heap": {
+      "fork_bytes": 133788,
+      "retained_bytes": 154728,
+      "peak_bytes": 157832
+     }
+    },
+    "copy_memo": {
+     "counts": {
+      "event_reads": 1281,
+      "copied_slots": 15375,
+      "field_reads": 12544,
+      "routes": 4096,
+      "locals": 4096,
+      "outputs": 65536,
+      "node_evaluations": 73728,
+      "source_slots": 16400,
+      "retained_nodes": 12288,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 65536,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       36.0428,
+       0.0574,
+       35.9854
+      ],
+      [
+       33.1559,
+       0.0587,
+       33.0972
+      ],
+      [
+       36.9125,
+       0.0563,
+       36.8562
+      ],
+      [
+       31.9485,
+       0.0876,
+       31.8609
+      ],
+      [
+       34.7724,
+       0.0596,
+       34.7128
+      ],
+      [
+       35.4899,
+       0.0666,
+       35.4233
+      ],
+      [
+       34.3915,
+       0.0543,
+       34.3372
+      ]
+     ],
+     "median_ms": {
+      "total": 34.7724,
+      "initialization": 0.0587,
+      "steps": 34.7128
+     },
+     "heap": {
+      "fork_bytes": 136196,
+      "retained_bytes": 1431568,
+      "peak_bytes": 1435912
+     }
+    },
+    "shared_direct": {
+     "counts": {
+      "event_reads": 1281,
+      "routes": 65536,
+      "locals": 65536,
+      "outputs": 65536,
+      "field_reads": 196864,
+      "node_evaluations": 196608,
+      "source_slots": 1041,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 65536,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       38.5744,
+       0.0428,
+       38.5316
+      ],
+      [
+       39.8143,
+       0.0415,
+       39.7728
+      ],
+      [
+       39.8257,
+       0.0516,
+       39.7741
+      ],
+      [
+       39.1667,
+       0.0395,
+       39.1272
+      ],
+      [
+       39.4703,
+       0.033,
+       39.4373
+      ],
+      [
+       37.8087,
+       0.0351,
+       37.7736
+      ],
+      [
+       39.179,
+       0.0373,
+       39.1417
+      ]
+     ],
+     "median_ms": {
+      "total": 39.179,
+      "initialization": 0.0395,
+      "steps": 39.1417
+     },
+     "heap": {
+      "fork_bytes": 10860,
+      "retained_bytes": 34400,
+      "peak_bytes": 38744
+     }
+    },
+    "shared_memo": {
+     "counts": {
+      "event_reads": 1281,
+      "copied_slots": 0,
+      "field_reads": 12544,
+      "routes": 4096,
+      "locals": 4096,
+      "outputs": 65536,
+      "node_evaluations": 73728,
+      "source_slots": 1041,
+      "retained_nodes": 12288,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 65536,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       34.8698,
+       0.041,
+       34.8288
+      ],
+      [
+       35.0964,
+       0.0449,
+       35.0515
+      ],
+      [
+       34.5771,
+       0.0431,
+       34.534
+      ],
+      [
+       35.0011,
+       0.0584,
+       34.9427
+      ],
+      [
+       34.1909,
+       0.0351,
+       34.1558
+      ],
+      [
+       35.1635,
+       0.0468,
+       35.1167
+      ],
+      [
+       32.4542,
+       0.0424,
+       32.4118
+      ]
+     ],
+     "median_ms": {
+      "total": 34.8698,
+      "initialization": 0.0431,
+      "steps": 34.8288
+     },
+     "heap": {
+      "fork_bytes": 12364,
+      "retained_bytes": 1310240,
+      "peak_bytes": 1314584
+     }
+    },
+    "proof_memo": {
+     "counts": {
+      "event_reads": 1281,
+      "copied_slots": 0,
+      "field_reads": 5120,
+      "routes": 256,
+      "locals": 256,
+      "outputs": 65536,
+      "root_route_hits": 3840,
+      "root_local_hits": 3840,
+      "node_evaluations": 66048,
+      "source_slots": 1041,
+      "retained_nodes": 12800,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 65536,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       30.227,
+       0.0369,
+       30.1901
+      ],
+      [
+       32.5348,
+       0.0365,
+       32.4983
+      ],
+      [
+       29.97,
+       0.0374,
+       29.9326
+      ],
+      [
+       32.9917,
+       0.0367,
+       32.955
+      ],
+      [
+       30.2458,
+       0.0403,
+       30.2055
+      ],
+      [
+       30.4053,
+       0.038,
+       30.3673
+      ],
+      [
+       33.5651,
+       0.0521,
+       33.513
+      ]
+     ],
+     "median_ms": {
+      "total": 30.4053,
+      "initialization": 0.0374,
+      "steps": 30.3673
+     },
+     "heap": {
+      "fork_bytes": 12364,
+      "retained_bytes": 813624,
+      "peak_bytes": 817968
+     }
+    }
+   }
+  },
+  {
+   "name": "hot_n2048_k8_r96",
+   "kind": "hot",
+   "branches": 8,
+   "issues": 2048,
+   "rounds": 96,
+   "prefix_events": 8193,
+   "edits": 768,
+   "queries": 768,
+   "digest": "b082db7607d8d39588c4caeb7c31b6e1b80ca5b3661121146bae872c681f0853",
+   "unsafe": {
+    "single_mutable_world": {
+     "queries": 768,
+     "wrong_value": 0,
+     "wrong_chain": 0,
+     "value_ok_stale_chain": 0,
+     "sibling_ids": 0,
+     "joint_errors": 0,
+     "unknown": 0
+    },
+    "query_text_only": {
+     "queries": 768,
+     "wrong_value": 0,
+     "wrong_chain": 0,
+     "value_ok_stale_chain": 0,
+     "sibling_ids": 0,
+     "joint_errors": 0,
+     "unknown": 0
+    }
+   },
+   "methods": {
+    "replay": {
+     "counts": {
+      "event_reads": 6329472,
+      "routes": 1572864,
+      "locals": 1572864,
+      "outputs": 1572864,
+      "field_reads": 6287888,
+      "node_evaluations": 4718592,
+      "source_slots": 8961,
+      "retained_nodes": 0,
+      "peak_extra_slots": 10241
+     },
+     "quality": {
+      "queries": 768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       518.0715,
+       0.0025,
+       518.069
+      ],
+      [
+       522.127,
+       0.0032,
+       522.1238
+      ],
+      [
+       517.4761,
+       0.0026,
+       517.4735
+      ],
+      [
+       513.9501,
+       0.0041,
+       513.946
+      ],
+      [
+       516.4189,
+       0.0043,
+       516.4146
+      ],
+      [
+       513.4422,
+       0.0031,
+       513.4391
+      ],
+      [
+       524.8201,
+       0.0027,
+       524.8174
+      ]
+     ],
+     "median_ms": {
+      "total": 517.4761,
+      "initialization": 0.0031,
+      "steps": 517.4735
+     }
+    },
+    "copy_eager": {
+     "counts": {
+      "event_reads": 8961,
+      "field_reads": 8385,
+      "routes": 2431,
+      "locals": 2631,
+      "outputs": 2631,
+      "copied_slots": 100359,
+      "ignored_votes": 185,
+      "node_evaluations": 7693,
+      "source_slots": 65544,
+      "retained_nodes": 49152,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       3.2513,
+       1.5094,
+       1.7419
+      ],
+      [
+       3.1116,
+       1.407,
+       1.7046
+      ],
+      [
+       3.3092,
+       1.4746,
+       1.8346
+      ],
+      [
+       3.5974,
+       1.362,
+       2.2354
+      ],
+      [
+       3.2644,
+       1.4677,
+       1.7967
+      ],
+      [
+       3.4397,
+       1.5989,
+       1.8408
+      ],
+      [
+       3.2975,
+       1.4118,
+       1.8857
+      ]
+     ],
+     "median_ms": {
+      "total": 3.2975,
+      "initialization": 1.4677,
+      "steps": 1.8346
+     },
+     "heap": {
+      "fork_bytes": 1369316,
+      "retained_bytes": 1517600,
+      "peak_bytes": 1518272
+     }
+    },
+    "copy_direct": {
+     "counts": {
+      "event_reads": 8961,
+      "copied_slots": 57351,
+      "routes": 768,
+      "locals": 768,
+      "outputs": 768,
+      "field_reads": 3072,
+      "node_evaluations": 2304,
+      "source_slots": 65544,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       1.3894,
+       0.2235,
+       1.1659
+      ],
+      [
+       1.2631,
+       0.1865,
+       1.0766
+      ],
+      [
+       1.3977,
+       0.2627,
+       1.135
+      ],
+      [
+       1.6243,
+       0.1817,
+       1.4426
+      ],
+      [
+       1.3001,
+       0.1792,
+       1.1209
+      ],
+      [
+       1.4752,
+       0.2791,
+       1.1961
+      ],
+      [
+       1.2788,
+       0.1862,
+       1.0926
+      ]
+     ],
+     "median_ms": {
+      "total": 1.3894,
+      "initialization": 0.1865,
+      "steps": 1.135
+     },
+     "heap": {
+      "fork_bytes": 526428,
+      "retained_bytes": 563832,
+      "peak_bytes": 564488
+     }
+    },
+    "copy_memo": {
+     "counts": {
+      "event_reads": 8961,
+      "copied_slots": 57351,
+      "field_reads": 792,
+      "routes": 8,
+      "locals": 8,
+      "outputs": 8,
+      "cache_hits": 760,
+      "node_evaluations": 24,
+      "source_slots": 65544,
+      "retained_nodes": 24,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       1.0194,
+       0.2595,
+       0.7599
+      ],
+      [
+       0.7169,
+       0.2057,
+       0.5112
+      ],
+      [
+       0.7783,
+       0.2392,
+       0.5391
+      ],
+      [
+       0.6568,
+       0.1855,
+       0.4713
+      ],
+      [
+       0.6471,
+       0.1793,
+       0.4678
+      ],
+      [
+       0.7007,
+       0.1909,
+       0.5098
+      ],
+      [
+       0.6715,
+       0.1962,
+       0.4753
+      ]
+     ],
+     "median_ms": {
+      "total": 0.7007,
+      "initialization": 0.1962,
+      "steps": 0.5098
+     },
+     "heap": {
+      "fork_bytes": 527684,
+      "retained_bytes": 531712,
+      "peak_bytes": 531936
+     }
+    },
+    "shared_direct": {
+     "counts": {
+      "event_reads": 8961,
+      "routes": 768,
+      "locals": 768,
+      "outputs": 768,
+      "field_reads": 3072,
+      "node_evaluations": 2304,
+      "source_slots": 8955,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       1.3692,
+       0.1651,
+       1.2041
+      ],
+      [
+       1.3808,
+       0.1593,
+       1.2215
+      ],
+      [
+       1.2928,
+       0.1695,
+       1.1233
+      ],
+      [
+       1.217,
+       0.1339,
+       1.0831
+      ],
+      [
+       1.4133,
+       0.1446,
+       1.2687
+      ],
+      [
+       1.3312,
+       0.1421,
+       1.1891
+      ],
+      [
+       1.2711,
+       0.1396,
+       1.1315
+      ]
+     ],
+     "median_ms": {
+      "total": 1.3312,
+      "initialization": 0.1446,
+      "steps": 1.1891
+     },
+     "heap": {
+      "fork_bytes": 67628,
+      "retained_bytes": 105200,
+      "peak_bytes": 131376
+     }
+    },
+    "shared_memo": {
+     "counts": {
+      "event_reads": 8961,
+      "copied_slots": 0,
+      "field_reads": 792,
+      "routes": 8,
+      "locals": 8,
+      "outputs": 8,
+      "cache_hits": 760,
+      "node_evaluations": 24,
+      "source_slots": 8955,
+      "retained_nodes": 24,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.645,
+       0.1402,
+       0.5048
+      ],
+      [
+       0.6864,
+       0.1419,
+       0.5445
+      ],
+      [
+       0.6798,
+       0.1485,
+       0.5313
+      ],
+      [
+       0.7596,
+       0.15,
+       0.6096
+      ],
+      [
+       0.72,
+       0.1495,
+       0.5705
+      ],
+      [
+       0.6483,
+       0.1388,
+       0.5095
+      ],
+      [
+       0.7004,
+       0.1616,
+       0.5388
+      ]
+     ],
+     "median_ms": {
+      "total": 0.6864,
+      "initialization": 0.1485,
+      "steps": 0.5388
+     },
+     "heap": {
+      "fork_bytes": 68492,
+      "retained_bytes": 109456,
+      "peak_bytes": 134164
+     }
+    },
+    "proof_memo": {
+     "counts": {
+      "event_reads": 8961,
+      "copied_slots": 0,
+      "field_reads": 779,
+      "routes": 1,
+      "locals": 1,
+      "outputs": 1,
+      "root_route_hits": 7,
+      "root_local_hits": 7,
+      "root_output_hits": 7,
+      "cache_hits": 760,
+      "node_evaluations": 3,
+      "source_slots": 8955,
+      "retained_nodes": 27,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       0.6892,
+       0.1465,
+       0.5427
+      ],
+      [
+       0.6971,
+       0.1566,
+       0.5405
+      ],
+      [
+       0.7198,
+       0.1534,
+       0.5664
+      ],
+      [
+       0.6787,
+       0.1526,
+       0.5261
+      ],
+      [
+       0.6739,
+       0.1433,
+       0.5306
+      ],
+      [
+       0.7161,
+       0.1529,
+       0.5632
+      ],
+      [
+       0.692,
+       0.1467,
+       0.5453
+      ]
+     ],
+     "median_ms": {
+      "total": 0.692,
+      "initialization": 0.1526,
+      "steps": 0.5427
+     },
+     "heap": {
+      "fork_bytes": 68492,
+      "retained_bytes": 108168,
+      "peak_bytes": 134164
+     }
+    }
+   }
+  },
+  {
+   "name": "cold_n2048_k8_r96",
+   "kind": "cold",
+   "branches": 8,
+   "issues": 2048,
+   "rounds": 96,
+   "prefix_events": 8193,
+   "edits": 768,
+   "queries": 768,
+   "digest": "70986cbd415b517ffe7867bdb185e6eb90b908bdaec9e75c8e05c8264881e889",
+   "unsafe": {
+    "single_mutable_world": {
+     "queries": 768,
+     "wrong_value": 35,
+     "wrong_chain": 49,
+     "value_ok_stale_chain": 14,
+     "sibling_ids": 49,
+     "joint_errors": 49,
+     "unknown": 2
+    },
+    "query_text_only": {
+     "queries": 768,
+     "wrong_value": 6,
+     "wrong_chain": 9,
+     "value_ok_stale_chain": 3,
+     "sibling_ids": 0,
+     "joint_errors": 9,
+     "unknown": 2
+    }
+   },
+   "methods": {
+    "replay": {
+     "counts": {
+      "event_reads": 6329472,
+      "routes": 1572864,
+      "locals": 1572864,
+      "outputs": 1572864,
+      "field_reads": 6288194,
+      "node_evaluations": 4718592,
+      "source_slots": 8961,
+      "retained_nodes": 0,
+      "peak_extra_slots": 10241
+     },
+     "quality": {
+      "queries": 768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 2
+     },
+     "ms": [
+      [
+       520.3496,
+       0.0037,
+       520.3459
+      ],
+      [
+       509.8415,
+       0.0043,
+       509.8372
+      ],
+      [
+       518.2006,
+       0.0029,
+       518.1977
+      ],
+      [
+       514.7432,
+       0.0046,
+       514.7386
+      ],
+      [
+       511.3967,
+       0.0032,
+       511.3935
+      ],
+      [
+       556.6368,
+       0.0058,
+       556.631
+      ],
+      [
+       547.0519,
+       0.0044,
+       547.0475
+      ]
+     ],
+     "median_ms": {
+      "total": 518.2006,
+      "initialization": 0.0043,
+      "steps": 518.1977
+     }
+    },
+    "copy_eager": {
+     "counts": {
+      "event_reads": 8961,
+      "field_reads": 8338,
+      "routes": 2414,
+      "locals": 2609,
+      "outputs": 2609,
+      "copied_slots": 100359,
+      "ignored_votes": 207,
+      "node_evaluations": 7632,
+      "source_slots": 65544,
+      "retained_nodes": 49152,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 2
+     },
+     "ms": [
+      [
+       3.3317,
+       1.5015,
+       1.8302
+      ],
+      [
+       4.1227,
+       1.8347,
+       2.288
+      ],
+      [
+       3.3774,
+       1.4606,
+       1.9168
+      ],
+      [
+       3.2575,
+       1.4534,
+       1.8041
+      ],
+      [
+       3.8782,
+       1.7171,
+       2.1611
+      ],
+      [
+       3.0327,
+       1.3015,
+       1.7312
+      ],
+      [
+       4.5755,
+       2.6502,
+       1.9253
+      ]
+     ],
+     "median_ms": {
+      "total": 3.3774,
+      "initialization": 1.5015,
+      "steps": 1.9168
+     },
+     "heap": {
+      "fork_bytes": 1369316,
+      "retained_bytes": 1514208,
+      "peak_bytes": 1514848
+     }
+    },
+    "copy_direct": {
+     "counts": {
+      "event_reads": 8961,
+      "copied_slots": 57351,
+      "routes": 768,
+      "locals": 768,
+      "outputs": 768,
+      "field_reads": 3071,
+      "node_evaluations": 2304,
+      "source_slots": 65544,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 2
+     },
+     "ms": [
+      [
+       1.5377,
+       0.1957,
+       1.342
+      ],
+      [
+       1.4642,
+       0.2283,
+       1.2359
+      ],
+      [
+       1.5717,
+       0.2547,
+       1.317
+      ],
+      [
+       1.5837,
+       0.2072,
+       1.3765
+      ],
+      [
+       1.3489,
+       0.1956,
+       1.1533
+      ],
+      [
+       2.6945,
+       0.334,
+       2.3605
+      ],
+      [
+       3.0767,
+       0.3831,
+       2.6936
+      ]
+     ],
+     "median_ms": {
+      "total": 1.5717,
+      "initialization": 0.2283,
+      "steps": 1.342
+     },
+     "heap": {
+      "fork_bytes": 526428,
+      "retained_bytes": 563832,
+      "peak_bytes": 564552
+     }
+    },
+    "copy_memo": {
+     "counts": {
+      "event_reads": 8961,
+      "copied_slots": 57351,
+      "field_reads": 3082,
+      "routes": 768,
+      "locals": 768,
+      "outputs": 768,
+      "ignored_votes": 4,
+      "node_evaluations": 2304,
+      "source_slots": 65544,
+      "retained_nodes": 2269,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 2
+     },
+     "ms": [
+      [
+       2.0495,
+       0.3131,
+       1.7364
+      ],
+      [
+       2.4166,
+       0.2283,
+       2.1883
+      ],
+      [
+       1.5647,
+       0.2099,
+       1.3548
+      ],
+      [
+       1.5798,
+       0.225,
+       1.3548
+      ],
+      [
+       1.5408,
+       0.1966,
+       1.3442
+      ],
+      [
+       1.5275,
+       0.2233,
+       1.3042
+      ],
+      [
+       3.0572,
+       0.3518,
+       2.7054
+      ]
+     ],
+     "median_ms": {
+      "total": 1.5798,
+      "initialization": 0.225,
+      "steps": 1.3548
+     },
+     "heap": {
+      "fork_bytes": 527684,
+      "retained_bytes": 777096,
+      "peak_bytes": 777320
+     }
+    },
+    "shared_direct": {
+     "counts": {
+      "event_reads": 8961,
+      "routes": 768,
+      "locals": 768,
+      "outputs": 768,
+      "field_reads": 3071,
+      "node_evaluations": 2304,
+      "source_slots": 8955,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 2
+     },
+     "ms": [
+      [
+       1.4063,
+       0.151,
+       1.2553
+      ],
+      [
+       1.5401,
+       0.1527,
+       1.3874
+      ],
+      [
+       1.4677,
+       0.1481,
+       1.3196
+      ],
+      [
+       1.4003,
+       0.1624,
+       1.2379
+      ],
+      [
+       1.3508,
+       0.1415,
+       1.2093
+      ],
+      [
+       1.4108,
+       0.1694,
+       1.2414
+      ],
+      [
+       2.6078,
+       0.2693,
+       2.3385
+      ]
+     ],
+     "median_ms": {
+      "total": 1.4108,
+      "initialization": 0.1527,
+      "steps": 1.2553
+     },
+     "heap": {
+      "fork_bytes": 67628,
+      "retained_bytes": 105200,
+      "peak_bytes": 131376
+     }
+    },
+    "shared_memo": {
+     "counts": {
+      "event_reads": 8961,
+      "copied_slots": 0,
+      "field_reads": 3082,
+      "routes": 768,
+      "locals": 768,
+      "outputs": 768,
+      "ignored_votes": 4,
+      "node_evaluations": 2304,
+      "source_slots": 8955,
+      "retained_nodes": 2269,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 2
+     },
+     "ms": [
+      [
+       1.5919,
+       0.1687,
+       1.4232
+      ],
+      [
+       1.4711,
+       0.1462,
+       1.3249
+      ],
+      [
+       1.7027,
+       0.1895,
+       1.5132
+      ],
+      [
+       1.5854,
+       0.1552,
+       1.4302
+      ],
+      [
+       1.4704,
+       0.1489,
+       1.3215
+      ],
+      [
+       1.4465,
+       0.1598,
+       1.2867
+      ],
+      [
+       1.5982,
+       0.1687,
+       1.4295
+      ]
+     ],
+     "median_ms": {
+      "total": 1.5854,
+      "initialization": 0.1598,
+      "steps": 1.4232
+     },
+     "heap": {
+      "fork_bytes": 68492,
+      "retained_bytes": 354840,
+      "peak_bytes": 355064
+     }
+    },
+    "proof_memo": {
+     "counts": {
+      "event_reads": 8961,
+      "copied_slots": 0,
+      "field_reads": 1854,
+      "routes": 103,
+      "locals": 105,
+      "outputs": 105,
+      "root_route_hits": 665,
+      "root_local_hits": 663,
+      "root_output_hits": 663,
+      "ignored_votes": 4,
+      "node_evaluations": 313,
+      "source_slots": 8955,
+      "retained_nodes": 2557,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 768,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 2
+     },
+     "ms": [
+      [
+       1.2676,
+       0.1801,
+       1.0875
+      ],
+      [
+       1.4713,
+       0.1433,
+       1.328
+      ],
+      [
+       1.3283,
+       0.1856,
+       1.1427
+      ],
+      [
+       1.3649,
+       0.1786,
+       1.1863
+      ],
+      [
+       1.2423,
+       0.1648,
+       1.0775
+      ],
+      [
+       2.3753,
+       0.2563,
+       2.119
+      ],
+      [
+       2.6057,
+       0.3556,
+       2.2501
+      ]
+     ],
+     "median_ms": {
+      "total": 1.3649,
+      "initialization": 0.1801,
+      "steps": 1.1863
+     },
+     "heap": {
+      "fork_bytes": 68492,
+      "retained_bytes": 224824,
+      "peak_bytes": 225048
+     }
+    }
+   }
+  },
+  {
+   "name": "churn_n64_k8_r257",
+   "kind": "churn",
+   "branches": 8,
+   "issues": 64,
+   "rounds": 257,
+   "prefix_events": 257,
+   "edits": 2056,
+   "queries": 2056,
+   "digest": "f60082b3250d54a926454d3402347445b8529379db9f1994393ff35ace48c7e9",
+   "unsafe": {
+    "single_mutable_world": {
+     "queries": 2056,
+     "wrong_value": 388,
+     "wrong_chain": 1127,
+     "value_ok_stale_chain": 739,
+     "sibling_ids": 1127,
+     "joint_errors": 1127,
+     "unknown": 0
+    },
+    "query_text_only": {
+     "queries": 2056,
+     "wrong_value": 776,
+     "wrong_chain": 1736,
+     "value_ok_stale_chain": 960,
+     "sibling_ids": 903,
+     "joint_errors": 1736,
+     "unknown": 0
+    }
+   },
+   "methods": {
+    "replay": {
+     "counts": {
+      "event_reads": 793616,
+      "routes": 131584,
+      "locals": 131584,
+      "outputs": 131584,
+      "field_reads": 526336,
+      "node_evaluations": 394752,
+      "source_slots": 2313,
+      "retained_nodes": 0,
+      "peak_extra_slots": 321
+     },
+     "quality": {
+      "queries": 2056,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       49.0775,
+       0.0042,
+       49.0733
+      ],
+      [
+       49.8159,
+       0.0031,
+       49.8128
+      ],
+      [
+       52.0912,
+       0.0047,
+       52.0865
+      ],
+      [
+       49.0703,
+       0.0033,
+       49.067
+      ],
+      [
+       48.0453,
+       0.003,
+       48.0423
+      ],
+      [
+       48.2203,
+       0.0033,
+       48.217
+      ],
+      [
+       48.4158,
+       0.0034,
+       48.4124
+      ]
+     ],
+     "median_ms": {
+      "total": 49.0703,
+      "initialization": 0.0033,
+      "steps": 49.067
+     }
+    },
+    "copy_eager": {
+     "counts": {
+      "event_reads": 2313,
+      "field_reads": 6337,
+      "routes": 1088,
+      "locals": 1600,
+      "outputs": 2112,
+      "copied_slots": 3143,
+      "ignored_votes": 512,
+      "node_evaluations": 4800,
+      "source_slots": 2056,
+      "retained_nodes": 1536,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 2056,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       3.0258,
+       0.0768,
+       2.949
+      ],
+      [
+       3.0578,
+       0.0562,
+       3.0016
+      ],
+      [
+       2.9664,
+       0.0584,
+       2.908
+      ],
+      [
+       2.9982,
+       0.067,
+       2.9312
+      ],
+      [
+       4.73,
+       0.0546,
+       4.6754
+      ],
+      [
+       2.9559,
+       0.0623,
+       2.8936
+      ],
+      [
+       2.9903,
+       0.0533,
+       2.937
+      ]
+     ],
+     "median_ms": {
+      "total": 2.9982,
+      "initialization": 0.0584,
+      "steps": 2.937
+     },
+     "heap": {
+      "fork_bytes": 46532,
+      "retained_bytes": 239528,
+      "peak_bytes": 240216
+     }
+    },
+    "copy_direct": {
+     "counts": {
+      "event_reads": 2313,
+      "copied_slots": 1799,
+      "routes": 2056,
+      "locals": 2056,
+      "outputs": 2056,
+      "field_reads": 8224,
+      "node_evaluations": 6168,
+      "source_slots": 2056,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 2056,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       2.6957,
+       0.0158,
+       2.6799
+      ],
+      [
+       3.2351,
+       0.0132,
+       3.2219
+      ],
+      [
+       2.9926,
+       0.021,
+       2.9716
+      ],
+      [
+       2.655,
+       0.0179,
+       2.6371
+      ],
+      [
+       2.6559,
+       0.0125,
+       2.6434
+      ],
+      [
+       2.845,
+       0.0183,
+       2.8267
+      ],
+      [
+       2.753,
+       0.014,
+       2.739
+      ]
+     ],
+     "median_ms": {
+      "total": 2.753,
+      "initialization": 0.0158,
+      "steps": 2.739
+     },
+     "heap": {
+      "fork_bytes": 18524,
+      "retained_bytes": 114920,
+      "peak_bytes": 115624
+     }
+    },
+    "copy_memo": {
+     "counts": {
+      "event_reads": 2313,
+      "copied_slots": 1799,
+      "field_reads": 6920,
+      "routes": 1280,
+      "locals": 1792,
+      "outputs": 1800,
+      "ignored_votes": 256,
+      "cache_hits": 256,
+      "node_evaluations": 4872,
+      "source_slots": 2056,
+      "retained_nodes": 1536,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 2056,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       3.163,
+       0.0171,
+       3.1459
+      ],
+      [
+       3.2004,
+       0.0197,
+       3.1807
+      ],
+      [
+       3.3693,
+       0.0155,
+       3.3538
+      ],
+      [
+       3.3033,
+       0.0198,
+       3.2835
+      ],
+      [
+       3.2001,
+       0.0128,
+       3.1873
+      ],
+      [
+       3.2629,
+       0.0221,
+       3.2408
+      ],
+      [
+       3.2129,
+       0.014,
+       3.1989
+      ]
+     ],
+     "median_ms": {
+      "total": 3.2129,
+      "initialization": 0.0171,
+      "steps": 3.1989
+     },
+     "heap": {
+      "fork_bytes": 19780,
+      "retained_bytes": 200784,
+      "peak_bytes": 201008
+     }
+    },
+    "shared_direct": {
+     "counts": {
+      "event_reads": 2313,
+      "routes": 2056,
+      "locals": 2056,
+      "outputs": 2056,
+      "field_reads": 8224,
+      "node_evaluations": 6168,
+      "source_slots": 2313,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 2056,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       3.0873,
+       0.0222,
+       3.0651
+      ],
+      [
+       3.12,
+       0.0151,
+       3.1049
+      ],
+      [
+       3.4259,
+       0.0225,
+       3.4034
+      ],
+      [
+       3.0152,
+       0.0148,
+       3.0004
+      ],
+      [
+       3.0739,
+       0.0133,
+       3.0606
+      ],
+      [
+       3.3388,
+       0.0377,
+       3.3011
+      ],
+      [
+       3.2623,
+       0.013,
+       3.2493
+      ]
+     ],
+     "median_ms": {
+      "total": 3.12,
+      "initialization": 0.0151,
+      "steps": 3.1049
+     },
+     "heap": {
+      "fork_bytes": 4140,
+      "retained_bytes": 78640,
+      "peak_bytes": 83376
+     }
+    },
+    "shared_memo": {
+     "counts": {
+      "event_reads": 2313,
+      "copied_slots": 0,
+      "field_reads": 6920,
+      "routes": 1280,
+      "locals": 1792,
+      "outputs": 1800,
+      "ignored_votes": 256,
+      "cache_hits": 256,
+      "node_evaluations": 4872,
+      "source_slots": 2313,
+      "retained_nodes": 1536,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 2056,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       3.2294,
+       0.0135,
+       3.2159
+      ],
+      [
+       3.3134,
+       0.0199,
+       3.2935
+      ],
+      [
+       3.2502,
+       0.0195,
+       3.2307
+      ],
+      [
+       3.341,
+       0.0183,
+       3.3227
+      ],
+      [
+       3.4341,
+       0.0188,
+       3.4153
+      ],
+      [
+       3.2181,
+       0.0138,
+       3.2043
+      ],
+      [
+       3.2217,
+       0.0125,
+       3.2092
+      ]
+     ],
+     "median_ms": {
+      "total": 3.2502,
+      "initialization": 0.0183,
+      "steps": 3.2307
+     },
+     "heap": {
+      "fork_bytes": 5004,
+      "retained_bytes": 259872,
+      "peak_bytes": 260096
+     }
+    },
+    "proof_memo": {
+     "counts": {
+      "event_reads": 2313,
+      "copied_slots": 0,
+      "field_reads": 7016,
+      "routes": 1056,
+      "locals": 1568,
+      "outputs": 1576,
+      "ignored_votes": 256,
+      "cache_hits": 256,
+      "root_route_hits": 224,
+      "root_local_hits": 224,
+      "root_output_hits": 224,
+      "node_evaluations": 4200,
+      "source_slots": 2313,
+      "retained_nodes": 1632,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 2056,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 0
+     },
+     "ms": [
+      [
+       3.2324,
+       0.0194,
+       3.213
+      ],
+      [
+       3.2828,
+       0.0187,
+       3.2641
+      ],
+      [
+       3.1373,
+       0.0159,
+       3.1214
+      ],
+      [
+       3.5574,
+       0.0198,
+       3.5376
+      ],
+      [
+       3.2246,
+       0.0201,
+       3.2045
+      ],
+      [
+       3.1819,
+       0.0187,
+       3.1632
+      ],
+      [
+       3.1336,
+       0.0129,
+       3.1207
+      ]
+     ],
+     "median_ms": {
+      "total": 3.2246,
+      "initialization": 0.0187,
+      "steps": 3.2045
+     },
+     "heap": {
+      "fork_bytes": 5004,
+      "retained_bytes": 270128,
+      "peak_bytes": 270352
+     }
+    }
+   }
+  },
+  {
+   "name": "mixed_n32768_k16_r32",
+   "kind": "mixed",
+   "branches": 16,
+   "issues": 32768,
+   "rounds": 32,
+   "prefix_events": 131073,
+   "edits": 512,
+   "queries": 512,
+   "digest": "073d2e0c3b3eb31012c167a6ebb754845b335bcca36428051e1065cff404bda2",
+   "unsafe": {
+    "single_mutable_world": {
+     "queries": 512,
+     "wrong_value": 233,
+     "wrong_chain": 323,
+     "value_ok_stale_chain": 90,
+     "sibling_ids": 323,
+     "joint_errors": 323,
+     "unknown": 40
+    },
+    "query_text_only": {
+     "queries": 512,
+     "wrong_value": 264,
+     "wrong_chain": 396,
+     "value_ok_stale_chain": 132,
+     "sibling_ids": 330,
+     "joint_errors": 396,
+     "unknown": 40
+    }
+   },
+   "methods": {
+    "copy_eager": {
+     "counts": {
+      "event_reads": 131585,
+      "field_reads": 99877,
+      "routes": 33065,
+      "locals": 33177,
+      "outputs": 557465,
+      "copied_slots": 3440655,
+      "ignored_votes": 87,
+      "node_evaluations": 623707,
+      "source_slots": 2097168,
+      "retained_nodes": 1572864,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 512,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 40
+     },
+     "ms": [
+      [
+       200.38,
+       44.5051,
+       155.8749
+      ],
+      [
+       192.5482,
+       41.9188,
+       150.6294
+      ],
+      [
+       198.8985,
+       40.3055,
+       158.593
+      ],
+      [
+       200.4197,
+       41.0862,
+       159.3335
+      ],
+      [
+       193.2826,
+       42.8025,
+       150.4801
+      ],
+      [
+       200.4303,
+       42.7542,
+       157.6761
+      ],
+      [
+       196.0192,
+       39.9896,
+       156.0296
+      ]
+     ],
+     "median_ms": {
+      "total": 198.8985,
+      "initialization": 41.9188,
+      "steps": 156.0296
+     },
+     "heap": {
+      "fork_bytes": 36489988,
+      "retained_bytes": 75864536,
+      "peak_bytes": 75865240
+     }
+    },
+    "copy_direct": {
+     "counts": {
+      "event_reads": 131585,
+      "copied_slots": 1966095,
+      "routes": 512,
+      "locals": 512,
+      "outputs": 512,
+      "field_reads": 2048,
+      "node_evaluations": 1536,
+      "source_slots": 2097168,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 512,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 40
+     },
+     "ms": [
+      [
+       10.2388,
+       9.503,
+       0.7358
+      ],
+      [
+       9.9389,
+       9.2982,
+       0.6407
+      ],
+      [
+       11.4646,
+       10.754,
+       0.7106
+      ],
+      [
+       9.9919,
+       9.2991,
+       0.6928
+      ],
+      [
+       11.8572,
+       11.1717,
+       0.6855
+      ],
+      [
+       10.1971,
+       9.5163,
+       0.6808
+      ],
+      [
+       11.1253,
+       10.4255,
+       0.6998
+      ]
+     ],
+     "median_ms": {
+      "total": 10.2388,
+      "initialization": 9.5163,
+      "steps": 0.6928
+     },
+     "heap": {
+      "fork_bytes": 16779932,
+      "retained_bytes": 16805048,
+      "peak_bytes": 16805768
+     }
+    },
+    "copy_memo": {
+     "counts": {
+      "event_reads": 131585,
+      "copied_slots": 1966095,
+      "field_reads": 1488,
+      "routes": 272,
+      "locals": 304,
+      "outputs": 304,
+      "ignored_votes": 48,
+      "cache_hits": 208,
+      "node_evaluations": 880,
+      "source_slots": 2097168,
+      "retained_nodes": 352,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 512,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 40
+     },
+     "ms": [
+      [
+       10.2353,
+       9.5514,
+       0.6839
+      ],
+      [
+       11.4559,
+       10.7554,
+       0.7005
+      ],
+      [
+       10.0983,
+       9.385,
+       0.7133
+      ],
+      [
+       11.7639,
+       11.017,
+       0.7469
+      ],
+      [
+       10.9079,
+       10.2043,
+       0.7036
+      ],
+      [
+       10.3932,
+       9.6825,
+       0.7107
+      ],
+      [
+       11.5098,
+       10.7334,
+       0.7764
+      ]
+     ],
+     "median_ms": {
+      "total": 10.9079,
+      "initialization": 10.2043,
+      "steps": 0.7107
+     },
+     "heap": {
+      "fork_bytes": 16782340,
+      "retained_bytes": 16825344,
+      "peak_bytes": 16825600
+     }
+    },
+    "shared_direct": {
+     "counts": {
+      "event_reads": 131585,
+      "routes": 512,
+      "locals": 512,
+      "outputs": 512,
+      "field_reads": 2048,
+      "node_evaluations": 1536,
+      "source_slots": 131521,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 512,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 40
+     },
+     "ms": [
+      [
+       5.039,
+       4.2156,
+       0.8234
+      ],
+      [
+       4.182,
+       3.3798,
+       0.8022
+      ],
+      [
+       4.1718,
+       3.4231,
+       0.7487
+      ],
+      [
+       3.8595,
+       3.0994,
+       0.7601
+      ],
+      [
+       4.7276,
+       3.9245,
+       0.8031
+      ],
+      [
+       4.2946,
+       3.4788,
+       0.8158
+      ],
+      [
+       4.0592,
+       3.2964,
+       0.7628
+      ]
+     ],
+     "median_ms": {
+      "total": 4.182,
+      "initialization": 3.4231,
+      "steps": 0.8022
+     },
+     "heap": {
+      "fork_bytes": 1051244,
+      "retained_bytes": 1069488,
+      "peak_bytes": 2097456
+     }
+    },
+    "shared_memo": {
+     "counts": {
+      "event_reads": 131585,
+      "copied_slots": 0,
+      "field_reads": 1488,
+      "routes": 272,
+      "locals": 304,
+      "outputs": 304,
+      "ignored_votes": 48,
+      "cache_hits": 208,
+      "node_evaluations": 880,
+      "source_slots": 131521,
+      "retained_nodes": 352,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 512,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 40
+     },
+     "ms": [
+      [
+       7.0221,
+       5.9113,
+       1.1108
+      ],
+      [
+       4.0202,
+       3.1593,
+       0.8609
+      ],
+      [
+       3.6581,
+       2.9833,
+       0.6748
+      ],
+      [
+       4.2185,
+       3.5146,
+       0.7039
+      ],
+      [
+       4.7822,
+       4.1045,
+       0.6777
+      ],
+      [
+       4.4369,
+       3.7493,
+       0.6876
+      ],
+      [
+       4.3433,
+       3.3595,
+       0.9838
+      ]
+     ],
+     "median_ms": {
+      "total": 4.3433,
+      "initialization": 3.5146,
+      "steps": 0.7039
+     },
+     "heap": {
+      "fork_bytes": 1052748,
+      "retained_bytes": 1113360,
+      "peak_bytes": 2101460
+     }
+    },
+    "proof_memo": {
+     "counts": {
+      "event_reads": 131585,
+      "copied_slots": 0,
+      "field_reads": 1338,
+      "routes": 190,
+      "locals": 222,
+      "outputs": 237,
+      "ignored_votes": 48,
+      "cache_hits": 208,
+      "root_route_hits": 82,
+      "root_local_hits": 82,
+      "root_output_hits": 67,
+      "node_evaluations": 649,
+      "source_slots": 131521,
+      "retained_nodes": 369,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 512,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 40
+     },
+     "ms": [
+      [
+       3.9636,
+       3.2636,
+       0.7
+      ],
+      [
+       3.7675,
+       3.0735,
+       0.694
+      ],
+      [
+       3.9636,
+       3.2371,
+       0.7265
+      ],
+      [
+       3.763,
+       3.0663,
+       0.6967
+      ],
+      [
+       3.7524,
+       3.101,
+       0.6514
+      ],
+      [
+       3.836,
+       3.1097,
+       0.7263
+      ],
+      [
+       4.0247,
+       3.3164,
+       0.7083
+      ]
+     ],
+     "median_ms": {
+      "total": 3.836,
+      "initialization": 3.1097,
+      "steps": 0.7
+     },
+     "heap": {
+      "fork_bytes": 1052748,
+      "retained_bytes": 1102800,
+      "peak_bytes": 2101460
+     }
+    }
+   }
+  },
+  {
+   "name": "mixed_n64_k16_r96",
+   "kind": "mixed",
+   "branches": 16,
+   "issues": 64,
+   "rounds": 96,
+   "prefix_events": 257,
+   "edits": 1536,
+   "queries": 1536,
+   "digest": "0c3d99600be65fad7d2bf5d479ffbf012925a246ab87d50ed14c8279700f2fa2",
+   "unsafe": {
+    "single_mutable_world": {
+     "queries": 1536,
+     "wrong_value": 864,
+     "wrong_chain": 1442,
+     "value_ok_stale_chain": 578,
+     "sibling_ids": 1442,
+     "joint_errors": 1442,
+     "unknown": 348
+    },
+    "query_text_only": {
+     "queries": 1536,
+     "wrong_value": 937,
+     "wrong_chain": 1418,
+     "value_ok_stale_chain": 481,
+     "sibling_ids": 1035,
+     "joint_errors": 1418,
+     "unknown": 348
+    }
+   },
+   "methods": {
+    "replay": {
+     "counts": {
+      "event_reads": 469248,
+      "routes": 98304,
+      "locals": 98304,
+      "outputs": 98304,
+      "field_reads": 387673,
+      "node_evaluations": 294912,
+      "source_slots": 1793,
+      "retained_nodes": 0,
+      "peak_extra_slots": 321
+     },
+     "quality": {
+      "queries": 1536,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 348
+     },
+     "ms": [
+      [
+       32.7195,
+       0.003,
+       32.7165
+      ],
+      [
+       33.8361,
+       0.0044,
+       33.8317
+      ],
+      [
+       33.0856,
+       0.0024,
+       33.0832
+      ],
+      [
+       32.7716,
+       0.003,
+       32.7686
+      ],
+      [
+       33.6591,
+       0.0037,
+       33.6554
+      ],
+      [
+       33.7273,
+       0.003,
+       33.7243
+      ],
+      [
+       32.9492,
+       0.0036,
+       32.9456
+      ]
+     ],
+     "median_ms": {
+      "total": 33.0856,
+      "initialization": 0.003,
+      "steps": 33.0832
+     }
+    },
+    "copy_eager": {
+     "counts": {
+      "event_reads": 1793,
+      "field_reads": 4845,
+      "routes": 923,
+      "locals": 1291,
+      "outputs": 4363,
+      "copied_slots": 6735,
+      "ignored_votes": 261,
+      "node_evaluations": 6577,
+      "source_slots": 4112,
+      "retained_nodes": 3072,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 1536,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 348
+     },
+     "ms": [
+      [
+       3.2008,
+       0.0587,
+       3.1421
+      ],
+      [
+       2.7053,
+       0.0693,
+       2.636
+      ],
+      [
+       3.1906,
+       0.062,
+       3.1286
+      ],
+      [
+       2.943,
+       0.0581,
+       2.8849
+      ],
+      [
+       2.7255,
+       0.0541,
+       2.6714
+      ],
+      [
+       2.711,
+       0.0554,
+       2.6556
+      ],
+      [
+       3.0051,
+       0.0649,
+       2.9402
+      ]
+     ],
+     "median_ms": {
+      "total": 2.943,
+      "initialization": 0.0587,
+      "steps": 2.8849
+     },
+     "heap": {
+      "fork_bytes": 77700,
+      "retained_bytes": 292576,
+      "peak_bytes": 293216
+     }
+    },
+    "copy_direct": {
+     "counts": {
+      "event_reads": 1793,
+      "copied_slots": 3855,
+      "routes": 1536,
+      "locals": 1536,
+      "outputs": 1536,
+      "field_reads": 6115,
+      "node_evaluations": 4608,
+      "source_slots": 4112,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 1536,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 348
+     },
+     "ms": [
+      [
+       1.8623,
+       0.015,
+       1.8473
+      ],
+      [
+       2.0956,
+       0.0192,
+       2.0764
+      ],
+      [
+       1.9293,
+       0.015,
+       1.9143
+      ],
+      [
+       1.9529,
+       0.0128,
+       1.9401
+      ],
+      [
+       2.0006,
+       0.0169,
+       1.9837
+      ],
+      [
+       2.3865,
+       0.0277,
+       2.3588
+      ],
+      [
+       1.8751,
+       0.0135,
+       1.8616
+      ]
+     ],
+     "median_ms": {
+      "total": 1.9529,
+      "initialization": 0.015,
+      "steps": 1.9401
+     },
+     "heap": {
+      "fork_bytes": 35484,
+      "retained_bytes": 109752,
+      "peak_bytes": 110408
+     }
+    },
+    "copy_memo": {
+     "counts": {
+      "event_reads": 1793,
+      "copied_slots": 3855,
+      "field_reads": 4070,
+      "routes": 698,
+      "locals": 781,
+      "outputs": 844,
+      "ignored_votes": 140,
+      "cache_hits": 692,
+      "node_evaluations": 2323,
+      "source_slots": 4112,
+      "retained_nodes": 610,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 1536,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 348
+     },
+     "ms": [
+      [
+       1.8574,
+       0.0213,
+       1.8361
+      ],
+      [
+       2.3026,
+       0.0163,
+       2.2863
+      ],
+      [
+       1.9084,
+       0.0191,
+       1.8893
+      ],
+      [
+       1.8903,
+       0.016,
+       1.8743
+      ],
+      [
+       1.9203,
+       0.0204,
+       1.8999
+      ],
+      [
+       1.8729,
+       0.0206,
+       1.8523
+      ],
+      [
+       1.8577,
+       0.015,
+       1.8427
+      ]
+     ],
+     "median_ms": {
+      "total": 1.8903,
+      "initialization": 0.0191,
+      "steps": 1.8743
+     },
+     "heap": {
+      "fork_bytes": 37892,
+      "retained_bytes": 116560,
+      "peak_bytes": 116784
+     }
+    },
+    "shared_direct": {
+     "counts": {
+      "event_reads": 1793,
+      "routes": 1536,
+      "locals": 1536,
+      "outputs": 1536,
+      "field_reads": 6115,
+      "node_evaluations": 4608,
+      "source_slots": 1340,
+      "retained_nodes": 0,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 1536,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 348
+     },
+     "ms": [
+      [
+       2.2579,
+       0.0139,
+       2.244
+      ],
+      [
+       2.3966,
+       0.0178,
+       2.3788
+      ],
+      [
+       2.3356,
+       0.0127,
+       2.3229
+      ],
+      [
+       2.3319,
+       0.0152,
+       2.3167
+      ],
+      [
+       2.4312,
+       0.0118,
+       2.4194
+      ],
+      [
+       2.2509,
+       0.0135,
+       2.2374
+      ],
+      [
+       2.1867,
+       0.011,
+       2.1757
+      ]
+     ],
+     "median_ms": {
+      "total": 2.3319,
+      "initialization": 0.0135,
+      "steps": 2.3167
+     },
+     "heap": {
+      "fork_bytes": 4716,
+      "retained_bytes": 40496,
+      "peak_bytes": 41712
+     }
+    },
+    "shared_memo": {
+     "counts": {
+      "event_reads": 1793,
+      "copied_slots": 0,
+      "field_reads": 4070,
+      "routes": 698,
+      "locals": 781,
+      "outputs": 844,
+      "ignored_votes": 140,
+      "cache_hits": 692,
+      "node_evaluations": 2323,
+      "source_slots": 1340,
+      "retained_nodes": 610,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 1536,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 348
+     },
+     "ms": [
+      [
+       1.8738,
+       0.0125,
+       1.8613
+      ],
+      [
+       1.9503,
+       0.016,
+       1.9343
+      ],
+      [
+       1.9776,
+       0.0197,
+       1.9579
+      ],
+      [
+       2.0154,
+       0.0126,
+       2.0028
+      ],
+      [
+       1.9315,
+       0.019,
+       1.9125
+      ],
+      [
+       1.791,
+       0.0117,
+       1.7793
+      ],
+      [
+       2.0094,
+       0.0168,
+       1.9926
+      ]
+     ],
+     "median_ms": {
+      "total": 1.9503,
+      "initialization": 0.016,
+      "steps": 1.9343
+     },
+     "heap": {
+      "fork_bytes": 6220,
+      "retained_bytes": 120032,
+      "peak_bytes": 120256
+     }
+    },
+    "proof_memo": {
+     "counts": {
+      "event_reads": 1793,
+      "copied_slots": 0,
+      "field_reads": 3834,
+      "routes": 555,
+      "locals": 653,
+      "outputs": 782,
+      "ignored_votes": 140,
+      "cache_hits": 692,
+      "root_route_hits": 143,
+      "root_local_hits": 128,
+      "root_output_hits": 62,
+      "node_evaluations": 1990,
+      "source_slots": 1340,
+      "retained_nodes": 639,
+      "peak_extra_slots": 0
+     },
+     "quality": {
+      "queries": 1536,
+      "wrong_value": 0,
+      "wrong_chain": 0,
+      "value_ok_stale_chain": 0,
+      "sibling_ids": 0,
+      "joint_errors": 0,
+      "unknown": 348
+     },
+     "ms": [
+      [
+       1.9315,
+       0.0201,
+       1.9114
+      ],
+      [
+       1.9296,
+       0.0262,
+       1.9034
+      ],
+      [
+       2.017,
+       0.0135,
+       2.0035
+      ],
+      [
+       1.9244,
+       0.0221,
+       1.9023
+      ],
+      [
+       1.8368,
+       0.0136,
+       1.8232
+      ],
+      [
+       1.8054,
+       0.0179,
+       1.7875
+      ],
+      [
+       1.8392,
+       0.0136,
+       1.8256
+      ]
+     ],
+     "median_ms": {
+      "total": 1.9244,
+      "initialization": 0.0179,
+      "steps": 1.9023
+     },
+     "heap": {
+      "fork_bytes": 6220,
+      "retained_bytes": 112992,
+      "peak_bytes": 113216
+     }
+    }
+   }
+  }
+ ],
+ "peak_process_working_set_mib": 196.359375,
+ "elapsed_s": 39.14050490001682
+}

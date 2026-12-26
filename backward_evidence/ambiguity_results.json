@@ -1,0 +1,743 @@
+{
+ "description": "Post-test diagnostic. Interval exits are relative to the fixed trained boundary predictor. Counterfactual completions vary unresolved boundaries independently. Inclusion of the gold parse is not guaranteed. No detailed boundary oracle at inference. Separate operation units for tight and coarse strategies.",
+ "files": {
+  "ambiguity_logic.py": "acb8b39dd3e31b5c696ae6351a66fd387c10ee5b019347b19d629f8ff053f099",
+  "ambiguity_check.py": "4c2ce163f643a757fcfe94ed900091ba01883b7d3dfcc4a7d29b693fdaa34627",
+  "natrewrite_logic.py": "19e833d1294830cee5bd636cd8e8e433100209553914837cc94057e473db56f6",
+  "natrewrite_model.json": "73169a9f15af83a00cfb7c2bffc080237ffd62fce050f7894561354989afed62",
+  "natrewrite_eval.py": "e202db8b589d0b2f408a575f6a81891ee48ed2a70779038942eeaf42ced3d775"
+ },
+ "dev": {
+  "source": {
+   "path": "proofwriter-dataset-V2020.12.3/OWA/NatLang/meta-dev.jsonl",
+   "bytes": 3930469,
+   "zip_offset": 211161721,
+   "compressed_size": 297248,
+   "crc32": "0xc39580f8",
+   "sha256": "6783af449c35eb9bf43afc245041117a796b8cecdf88d77c5f10e7027b0fa962"
+  },
+  "totals": {
+   "docs": 240,
+   "q": 4004,
+   "distinct": 3345,
+   "boundaries": 2246,
+   "coarse": 486,
+   "tight": 16,
+   "worlds": 1433,
+   "boundary_missed": 16,
+   "coarse_excludes_gold": 0,
+   "tight_excludes_gold": 10,
+   "model_errors": 46,
+   "model_proofs": 1966,
+   "proof_replay_errors": 22,
+   "all_world_outputs": 40100
+  },
+  "by": {
+   "1_answer": {
+    "docs": 240,
+    "qs": 240,
+    "all_boundaries": 2246,
+    "coarse": 486,
+    "tight": 16,
+    "optimum": 102,
+    "stable": 164,
+    "solved_initial": 139,
+    "initial_queries": 139,
+    "initial_optimistic_changes": 13,
+    "adaptive": 152,
+    "adaptive_rounds": 392,
+    "equals_lower": 197,
+    "batch": 162,
+    "batch_rounds": 349,
+    "tight_adaptive": 6,
+    "tight_adaptive_rounds": 246,
+    "individual": 152,
+    "union_individual": 152
+   },
+   "1_proof": {
+    "docs": 240,
+    "qs": 240,
+    "all_boundaries": 2246,
+    "coarse": 486,
+    "tight": 16,
+    "optimum": 149,
+    "stable": 139,
+    "solved_initial": 139,
+    "initial_queries": 139,
+    "initial_optimistic_changes": 64,
+    "adaptive": 154,
+    "adaptive_rounds": 394,
+    "equals_lower": 235,
+    "batch": 163,
+    "batch_rounds": 350,
+    "tight_adaptive": 6,
+    "tight_adaptive_rounds": 246,
+    "individual": 154,
+    "union_individual": 154
+   },
+   "4_answer": {
+    "docs": 240,
+    "qs": 960,
+    "all_boundaries": 2246,
+    "coarse": 486,
+    "tight": 16,
+    "optimum": 216,
+    "stable": 103,
+    "solved_initial": 57,
+    "initial_queries": 625,
+    "initial_optimistic_changes": 38,
+    "adaptive": 315,
+    "adaptive_rounds": 555,
+    "equals_lower": 158,
+    "batch": 333,
+    "batch_rounds": 432,
+    "tight_adaptive": 11,
+    "tight_adaptive_rounds": 251,
+    "individual": 496,
+    "union_individual": 317
+   },
+   "4_proof": {
+    "docs": 240,
+    "qs": 960,
+    "all_boundaries": 2246,
+    "coarse": 486,
+    "tight": 16,
+    "optimum": 310,
+    "stable": 58,
+    "solved_initial": 57,
+    "initial_queries": 624,
+    "initial_optimistic_changes": 130,
+    "adaptive": 317,
+    "adaptive_rounds": 557,
+    "equals_lower": 235,
+    "batch": 334,
+    "batch_rounds": 433,
+    "tight_adaptive": 11,
+    "tight_adaptive_rounds": 251,
+    "individual": 501,
+    "union_individual": 319
+   },
+   "8_answer": {
+    "docs": 240,
+    "qs": 1920,
+    "all_boundaries": 2246,
+    "coarse": 486,
+    "tight": 16,
+    "optimum": 287,
+    "stable": 72,
+    "solved_initial": 32,
+    "initial_queries": 1294,
+    "initial_optimistic_changes": 73,
+    "adaptive": 392,
+    "adaptive_rounds": 632,
+    "equals_lower": 150,
+    "batch": 408,
+    "batch_rounds": 452,
+    "tight_adaptive": 13,
+    "tight_adaptive_rounds": 253,
+    "individual": 922,
+    "union_individual": 395
+   },
+   "8_proof": {
+    "docs": 240,
+    "qs": 1920,
+    "all_boundaries": 2246,
+    "coarse": 486,
+    "tight": 16,
+    "optimum": 390,
+    "stable": 32,
+    "solved_initial": 32,
+    "initial_queries": 1292,
+    "initial_optimistic_changes": 162,
+    "adaptive": 397,
+    "adaptive_rounds": 637,
+    "equals_lower": 234,
+    "batch": 409,
+    "batch_rounds": 453,
+    "tight_adaptive": 14,
+    "tight_adaptive_rounds": 254,
+    "individual": 933,
+    "union_individual": 399
+   },
+   "all_answer": {
+    "docs": 240,
+    "qs": 3345,
+    "all_boundaries": 2246,
+    "coarse": 486,
+    "tight": 16,
+    "optimum": 331,
+    "stable": 55,
+    "solved_initial": 20,
+    "initial_queries": 2365,
+    "initial_optimistic_changes": 106,
+    "adaptive": 429,
+    "adaptive_rounds": 669,
+    "equals_lower": 155,
+    "batch": 445,
+    "batch_rounds": 464,
+    "tight_adaptive": 15,
+    "tight_adaptive_rounds": 255,
+    "individual": 1401,
+    "union_individual": 432
+   },
+   "all_proof": {
+    "docs": 240,
+    "qs": 3345,
+    "all_boundaries": 2246,
+    "coarse": 486,
+    "tight": 16,
+    "optimum": 428,
+    "stable": 20,
+    "solved_initial": 20,
+    "initial_queries": 2362,
+    "initial_optimistic_changes": 192,
+    "adaptive": 434,
+    "adaptive_rounds": 674,
+    "equals_lower": 235,
+    "batch": 446,
+    "batch_rounds": 465,
+    "tight_adaptive": 16,
+    "tight_adaptive_rounds": 256,
+    "individual": 1413,
+    "union_individual": 436
+   }
+  },
+  "illustrations": {
+   "conservative": {
+    "id": "AttNonegNatLang-OWA-146",
+    "level": "answer",
+    "K": 4,
+    "queries": [
+     "Bob is not round.",
+     "Bob is not red.",
+     "Dave is rough.",
+     "Gary is cold."
+    ],
+    "pending": [
+     2
+    ],
+    "plan": {
+     "3": [
+      2
+     ]
+    }
+   }
+  }
+ },
+ "test": {
+  "source": {
+   "path": "proofwriter-dataset-V2020.12.3/OWA/NatLang/meta-test.jsonl",
+   "bytes": 7455083,
+   "zip_offset": 211459084,
+   "compressed_size": 583862,
+   "crc32": "0x91dca453",
+   "sha256": "2be19f980e9ccde1ff26e7a0787b61f0c85264a400cad501866df575accade2b"
+  },
+  "totals": {
+   "docs": 482,
+   "q": 8008,
+   "distinct": 6670,
+   "boundaries": 4615,
+   "coarse": 1059,
+   "tight": 48,
+   "worlds": 3717,
+   "boundary_missed": 5,
+   "coarse_excludes_gold": 0,
+   "tight_excludes_gold": 3,
+   "model_errors": 24,
+   "model_proofs": 3980,
+   "proof_replay_errors": 0,
+   "all_world_outputs": 103916
+  },
+  "by": {
+   "1_answer": {
+    "docs": 482,
+    "qs": 482,
+    "all_boundaries": 4615,
+    "coarse": 1059,
+    "tight": 48,
+    "optimum": 203,
+    "stable": 348,
+    "solved_initial": 307,
+    "initial_queries": 307,
+    "initial_optimistic_changes": 28,
+    "adaptive": 283,
+    "adaptive_rounds": 765,
+    "equals_lower": 410,
+    "batch": 297,
+    "batch_rounds": 671,
+    "tight_adaptive": 6,
+    "tight_adaptive_rounds": 488,
+    "individual": 283,
+    "union_individual": 283
+   },
+   "1_proof": {
+    "docs": 482,
+    "qs": 482,
+    "all_boundaries": 4615,
+    "coarse": 1059,
+    "tight": 48,
+    "optimum": 271,
+    "stable": 306,
+    "solved_initial": 306,
+    "initial_queries": 306,
+    "initial_optimistic_changes": 108,
+    "adaptive": 287,
+    "adaptive_rounds": 769,
+    "equals_lower": 467,
+    "batch": 300,
+    "batch_rounds": 673,
+    "tight_adaptive": 9,
+    "tight_adaptive_rounds": 491,
+    "individual": 287,
+    "union_individual": 287
+   },
+   "4_answer": {
+    "docs": 482,
+    "qs": 1928,
+    "all_boundaries": 4615,
+    "coarse": 1059,
+    "tight": 48,
+    "optimum": 551,
+    "stable": 165,
+    "solved_initial": 94,
+    "initial_queries": 1199,
+    "initial_optimistic_changes": 116,
+    "adaptive": 719,
+    "adaptive_rounds": 1201,
+    "equals_lower": 334,
+    "batch": 757,
+    "batch_rounds": 895,
+    "tight_adaptive": 32,
+    "tight_adaptive_rounds": 514,
+    "individual": 1157,
+    "union_individual": 729
+   },
+   "4_proof": {
+    "docs": 482,
+    "qs": 1928,
+    "all_boundaries": 4615,
+    "coarse": 1059,
+    "tight": 48,
+    "optimum": 707,
+    "stable": 94,
+    "solved_initial": 94,
+    "initial_queries": 1196,
+    "initial_optimistic_changes": 280,
+    "adaptive": 726,
+    "adaptive_rounds": 1208,
+    "equals_lower": 465,
+    "batch": 758,
+    "batch_rounds": 895,
+    "tight_adaptive": 33,
+    "tight_adaptive_rounds": 515,
+    "individual": 1169,
+    "union_individual": 735
+   },
+   "8_answer": {
+    "docs": 482,
+    "qs": 3856,
+    "all_boundaries": 4615,
+    "coarse": 1059,
+    "tight": 48,
+    "optimum": 690,
+    "stable": 115,
+    "solved_initial": 52,
+    "initial_queries": 2541,
+    "initial_optimistic_changes": 180,
+    "adaptive": 875,
+    "adaptive_rounds": 1357,
+    "equals_lower": 322,
+    "batch": 912,
+    "batch_rounds": 934,
+    "tight_adaptive": 37,
+    "tight_adaptive_rounds": 519,
+    "individual": 2089,
+    "union_individual": 891
+   },
+   "8_proof": {
+    "docs": 482,
+    "qs": 3856,
+    "all_boundaries": 4615,
+    "coarse": 1059,
+    "tight": 48,
+    "optimum": 868,
+    "stable": 52,
+    "solved_initial": 52,
+    "initial_queries": 2534,
+    "initial_optimistic_changes": 336,
+    "adaptive": 885,
+    "adaptive_rounds": 1367,
+    "equals_lower": 466,
+    "batch": 913,
+    "batch_rounds": 935,
+    "tight_adaptive": 38,
+    "tight_adaptive_rounds": 520,
+    "individual": 2110,
+    "union_individual": 896
+   },
+   "all_answer": {
+    "docs": 482,
+    "qs": 6670,
+    "all_boundaries": 4615,
+    "coarse": 1059,
+    "tight": 48,
+    "optimum": 786,
+    "stable": 92,
+    "solved_initial": 41,
+    "initial_queries": 4548,
+    "initial_optimistic_changes": 244,
+    "adaptive": 957,
+    "adaptive_rounds": 1439,
+    "equals_lower": 336,
+    "batch": 982,
+    "batch_rounds": 939,
+    "tight_adaptive": 40,
+    "tight_adaptive_rounds": 522,
+    "individual": 3308,
+    "union_individual": 967
+   },
+   "all_proof": {
+    "docs": 482,
+    "qs": 6670,
+    "all_boundaries": 4615,
+    "coarse": 1059,
+    "tight": 48,
+    "optimum": 957,
+    "stable": 41,
+    "solved_initial": 41,
+    "initial_queries": 4541,
+    "initial_optimistic_changes": 382,
+    "adaptive": 965,
+    "adaptive_rounds": 1447,
+    "equals_lower": 474,
+    "batch": 982,
+    "batch_rounds": 939,
+    "tight_adaptive": 41,
+    "tight_adaptive_rounds": 523,
+    "individual": 3334,
+    "union_individual": 971
+   }
+  },
+  "illustrations": {
+   "conservative": {
+    "id": "AttNonegNatLang-OWA-291",
+    "level": "answer",
+    "K": 4,
+    "queries": [
+     "Dave is not big.",
+     "Dave is not young.",
+     "Charlie is red.",
+     "Fred is big."
+    ],
+    "pending": [
+     1,
+     3
+    ],
+    "plan": {
+     "3": [
+      1
+     ]
+    }
+   }
+  }
+ },
+ "timings_ms": {
+  "1_answer": {
+   "adaptive": {
+    "median": 101.3784,
+    "samples": [
+     96.0294,
+     101.3784,
+     129.2517,
+     114.7981,
+     106.8139,
+     92.5969,
+     80.4923
+    ]
+   },
+   "tight_exact": {
+    "median": 79.7771,
+    "samples": [
+     79.6766,
+     81.5288,
+     77.8192,
+     86.497,
+     79.7771,
+     97.024,
+     73.4245
+    ]
+   },
+   "eager": {
+    "median": 93.1498,
+    "samples": [
+     93.1498,
+     105.7992,
+     81.7987,
+     86.8744,
+     102.0863,
+     87.6829,
+     99.0639
+    ]
+   },
+   "exact": {
+    "median": 71.5054,
+    "samples": [
+     96.1351,
+     71.5054,
+     94.822,
+     82.796,
+     71.0785,
+     69.7597,
+     69.8586
+    ]
+   },
+   "tight_adaptive": {
+    "median": 83.4354,
+    "samples": [
+     70.0982,
+     94.6335,
+     111.0355,
+     81.8274,
+     76.5972,
+     83.4354,
+     110.0502
+    ]
+   },
+   "batch": {
+    "median": 104.9048,
+    "samples": [
+     109.7618,
+     86.5383,
+     109.1257,
+     95.1764,
+     104.9048,
+     96.1414,
+     105.9666
+    ]
+   }
+  },
+  "1_proof": {
+   "tight_adaptive": {
+    "median": 75.9543,
+    "samples": [
+     74.9906,
+     75.684,
+     75.9543,
+     74.9103,
+     85.4986,
+     95.2282,
+     95.487
+    ]
+   },
+   "eager": {
+    "median": 102.125,
+    "samples": [
+     106.2981,
+     102.125,
+     111.1173,
+     99.0118,
+     84.6978,
+     89.5171,
+     104.8718
+    ]
+   },
+   "tight_exact": {
+    "median": 88.1782,
+    "samples": [
+     88.1782,
+     90.8332,
+     90.4153,
+     68.2863,
+     92.6845,
+     79.5035,
+     86.1803
+    ]
+   },
+   "batch": {
+    "median": 95.2522,
+    "samples": [
+     99.1489,
+     123.2985,
+     76.0788,
+     84.82,
+     108.0024,
+     84.4393,
+     95.2522
+    ]
+   },
+   "adaptive": {
+    "median": 89.8769,
+    "samples": [
+     109.6643,
+     102.6867,
+     102.6168,
+     89.8769,
+     79.2076,
+     80.1755,
+     88.3296
+    ]
+   },
+   "exact": {
+    "median": 74.6443,
+    "samples": [
+     74.6443,
+     78.6382,
+     63.0493,
+     74.5129,
+     73.9916,
+     81.7308,
+     80.6287
+    ]
+   }
+  },
+  "all_answer": {
+   "eager": {
+    "median": 123.2991,
+    "samples": [
+     132.6785,
+     132.5374,
+     123.2991,
+     95.8727,
+     120.2953,
+     119.2904,
+     130.3613
+    ]
+   },
+   "tight_adaptive": {
+    "median": 106.7588,
+    "samples": [
+     102.2909,
+     142.6996,
+     103.2656,
+     106.7588,
+     122.525,
+     103.77,
+     137.6204
+    ]
+   },
+   "adaptive": {
+    "median": 223.8577,
+    "samples": [
+     236.5084,
+     219.766,
+     212.3102,
+     205.5402,
+     223.8577,
+     267.8704,
+     294.3896
+    ]
+   },
+   "batch": {
+    "median": 155.5368,
+    "samples": [
+     145.8298,
+     155.5368,
+     136.2878,
+     147.8861,
+     176.4114,
+     191.5042,
+     229.7015
+    ]
+   },
+   "tight_exact": {
+    "median": 120.696,
+    "samples": [
+     110.2811,
+     126.6495,
+     94.4835,
+     105.0318,
+     120.696,
+     153.2027,
+     148.1121
+    ]
+   },
+   "exact": {
+    "median": 100.0077,
+    "samples": [
+     83.7086,
+     93.2229,
+     113.1499,
+     100.0077,
+     142.3762,
+     82.9922,
+     134.4549
+    ]
+   }
+  },
+  "all_proof": {
+   "adaptive": {
+    "median": 201.1305,
+    "samples": [
+     249.1433,
+     164.5281,
+     220.2806,
+     227.9551,
+     153.9878,
+     180.067,
+     201.1305
+    ]
+   },
+   "tight_exact": {
+    "median": 126.2476,
+    "samples": [
+     168.7356,
+     99.4698,
+     126.2476,
+     152.6398,
+     137.2483,
+     102.9983,
+     101.7736
+    ]
+   },
+   "eager": {
+    "median": 125.7824,
+    "samples": [
+     143.3969,
+     163.915,
+     169.0455,
+     115.5191,
+     120.3501,
+     113.2868,
+     125.7824
+    ]
+   },
+   "exact": {
+    "median": 111.8393,
+    "samples": [
+     111.8393,
+     115.3267,
+     115.4603,
+     148.0657,
+     83.4204,
+     89.2838,
+     99.5041
+    ]
+   },
+   "tight_adaptive": {
+    "median": 121.8924,
+    "samples": [
+     131.1507,
+     128.3876,
+     109.7851,
+     129.1725,
+     121.8924,
+     103.6117,
+     104.7505
+    ]
+   },
+   "batch": {
+    "median": 152.0812,
+    "samples": [
+     177.8229,
+     196.1957,
+     139.0499,
+     152.1083,
+     152.0812,
+     146.2939,
+     142.7891
+    ]
+   }
+  }
+ }
+}

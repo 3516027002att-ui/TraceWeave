@@ -1,0 +1,3085 @@
+{
+ "results": {
+  "qwen": {
+   "record": "9c423cce96f8db309efd11843e548b74f0f59e456b045ea03cccb1f4189af402",
+   "reports": {
+    "primary": {
+     "articles": 13,
+     "groups": 18,
+     "mentions": 82,
+     "cap": 58,
+     "macro": {
+      "positive": 0.0,
+      "negative": 0.0,
+      "near": 0.46153846153846156,
+      "sentence": 0.46153846153846156,
+      "list": 0.5384615384615384,
+      "syntax": 0.5384615384615384,
+      "later": 0.641025641025641,
+      "pure12": 0.10256410256410256,
+      "pureend": 0.02564102564102564,
+      "local12": 0.5384615384615384,
+      "localend": 0.5384615384615384,
+      "joint12": 0.5641025641025641,
+      "jointend": 0.5641025641025641
+     },
+     "individual": {
+      "positive": 0.6803418803418804,
+      "negative": 0.31965811965811963,
+      "near": 0.8301282051282052,
+      "sentence": 0.842948717948718,
+      "list": 0.8685897435897436,
+      "syntax": 0.8685897435897436,
+      "later": 0.9166666666666666,
+      "pure12": 0.6,
+      "pureend": 0.5658119658119658,
+      "local12": 0.8685897435897436,
+      "localend": 0.8685897435897436,
+      "joint12": 0.8782051282051282,
+      "jointend": 0.8782051282051282
+     },
+     "full": {
+      "positive": 0,
+      "negative": 0,
+      "near": 9,
+      "sentence": 9,
+      "list": 10,
+      "syntax": 10,
+      "later": 12,
+      "pure12": 2,
+      "pureend": 1,
+      "local12": 10,
+      "localend": 10,
+      "joint12": 11,
+      "jointend": 11
+     },
+     "hits": {
+      "positive": 57,
+      "negative": 25,
+      "near": 69,
+      "sentence": 70,
+      "list": 73,
+      "syntax": 73,
+      "later": 75,
+      "pure12": 47,
+      "pureend": 46,
+      "local12": 73,
+      "localend": 73,
+      "joint12": 74,
+      "jointend": 74
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 0,
+      "sentence": 0,
+      "list": 0,
+      "syntax": 0,
+      "later": 0,
+      "pure12": 0,
+      "pureend": 0,
+      "local12": 0,
+      "localend": 0,
+      "joint12": 0,
+      "jointend": 0
+     },
+     "best": "later",
+     "joint12": {
+      "gap": -0.07692307692307687,
+      "plus": 0,
+      "minus": 1,
+      "ci": [
+       -0.23076923076923078,
+       0.0
+      ]
+     },
+     "jointend": {
+      "gap": -0.07692307692307687,
+      "plus": 0,
+      "minus": 1,
+      "ci": [
+       -0.23076923076923078,
+       0.0
+      ]
+     },
+     "pure12": {
+      "gap": -0.5384615384615384,
+      "plus": 0,
+      "minus": 10,
+      "ci": [
+       -0.7692307692307693,
+       -0.23076923076923078
+      ]
+     }
+    },
+    "unique": {
+     "articles": 10,
+     "groups": 13,
+     "mentions": 66,
+     "cap": 47,
+     "macro": {
+      "positive": 0.0,
+      "negative": 0.0,
+      "near": 0.65,
+      "sentence": 0.65,
+      "list": 0.75,
+      "syntax": 0.75,
+      "later": 0.75,
+      "pure12": 0.05,
+      "pureend": 0.05,
+      "local12": 0.75,
+      "localend": 0.75,
+      "joint12": 0.75,
+      "jointend": 0.75
+     },
+     "individual": {
+      "positive": 0.6986111111111111,
+      "negative": 0.3013888888888889,
+      "near": 0.9133333333333333,
+      "sentence": 0.9133333333333333,
+      "list": 0.9466666666666667,
+      "syntax": 0.9466666666666667,
+      "later": 0.9466666666666667,
+      "pure12": 0.5558333333333333,
+      "pureend": 0.5413888888888889,
+      "local12": 0.9466666666666667,
+      "localend": 0.9466666666666667,
+      "joint12": 0.9466666666666667,
+      "jointend": 0.9466666666666667
+     },
+     "full": {
+      "positive": 0,
+      "negative": 0,
+      "near": 9,
+      "sentence": 9,
+      "list": 10,
+      "syntax": 10,
+      "later": 10,
+      "pure12": 1,
+      "pureend": 1,
+      "local12": 10,
+      "localend": 10,
+      "joint12": 10,
+      "jointend": 10
+     },
+     "hits": {
+      "positive": 47,
+      "negative": 19,
+      "near": 59,
+      "sentence": 59,
+      "list": 62,
+      "syntax": 62,
+      "later": 62,
+      "pure12": 36,
+      "pureend": 35,
+      "local12": 62,
+      "localend": 62,
+      "joint12": 62,
+      "jointend": 62
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 0,
+      "sentence": 0,
+      "list": 0,
+      "syntax": 0,
+      "later": 0,
+      "pure12": 0,
+      "pureend": 0,
+      "local12": 0,
+      "localend": 0,
+      "joint12": 0,
+      "jointend": 0
+     },
+     "best": "list",
+     "joint12": {
+      "gap": 0.0,
+      "plus": 0,
+      "minus": 0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "jointend": {
+      "gap": 0.0,
+      "plus": 0,
+      "minus": 0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "pure12": {
+      "gap": -0.7,
+      "plus": 0,
+      "minus": 9,
+      "ci": [
+       -1.0,
+       -0.4
+      ]
+     }
+    },
+    "any": {
+     "articles": 44,
+     "groups": 97,
+     "mentions": 287,
+     "cap": 263,
+     "macro": {
+      "positive": 0.6368506493506494,
+      "negative": 0.08814935064935066,
+      "near": 0.648430735930736,
+      "sentence": 0.648430735930736,
+      "list": 0.6711580086580087,
+      "syntax": 0.6711580086580087,
+      "later": 0.6984307359307359,
+      "pure12": 0.5400974025974026,
+      "pureend": 0.5067640692640693,
+      "local12": 0.6666125541125542,
+      "localend": 0.6666125541125542,
+      "joint12": 0.6711580086580086,
+      "jointend": 0.6711580086580086
+     },
+     "individual": {
+      "positive": 0.8274965564738292,
+      "negative": 0.1725034435261708,
+      "near": 0.7531254530955488,
+      "sentence": 0.7569133318834276,
+      "list": 0.7644890894591851,
+      "syntax": 0.7644890894591851,
+      "later": 0.777746665216761,
+      "pure12": 0.6860047846889952,
+      "pureend": 0.6739998670919723,
+      "local12": 0.7632929172103813,
+      "localend": 0.7632929172103813,
+      "joint12": 0.7651868566043207,
+      "jointend": 0.7651868566043207
+     },
+     "full": {
+      "positive": 68,
+      "negative": 11,
+      "near": 63,
+      "sentence": 63,
+      "list": 64,
+      "syntax": 64,
+      "later": 66,
+      "pure12": 55,
+      "pureend": 53,
+      "local12": 63,
+      "localend": 63,
+      "joint12": 64,
+      "jointend": 64
+     },
+     "hits": {
+      "positive": 245,
+      "negative": 42,
+      "near": 216,
+      "sentence": 217,
+      "list": 220,
+      "syntax": 220,
+      "later": 222,
+      "pure12": 189,
+      "pureend": 190,
+      "local12": 219,
+      "localend": 219,
+      "joint12": 220,
+      "jointend": 220
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 46,
+      "sentence": 46,
+      "list": 46,
+      "syntax": 46,
+      "later": 46,
+      "pure12": 46,
+      "pureend": 46,
+      "local12": 46,
+      "localend": 46,
+      "joint12": 46,
+      "jointend": 46
+     },
+     "best": "later",
+     "joint12": {
+      "gap": -0.027272727272727337,
+      "plus": 0,
+      "minus": 2,
+      "ci": [
+       -0.07727272727272728,
+       0.0
+      ]
+     },
+     "jointend": {
+      "gap": -0.027272727272727337,
+      "plus": 0,
+      "minus": 2,
+      "ci": [
+       -0.07727272727272728,
+       0.0
+      ]
+     },
+     "pure12": {
+      "gap": -0.15833333333333333,
+      "plus": 1,
+      "minus": 12,
+      "ci": [
+       -0.27045454545454545,
+       -0.05909090909090909
+      ]
+     }
+    },
+    "all": {
+     "articles": 44,
+     "groups": 97,
+     "mentions": 320,
+     "cap": 290,
+     "macro": {
+      "positive": 0.6368506493506494,
+      "negative": 0.08814935064935066,
+      "near": 0.648430735930736,
+      "sentence": 0.648430735930736,
+      "list": 0.6711580086580087,
+      "syntax": 0.6711580086580087,
+      "later": 0.6984307359307359,
+      "pure12": 0.5173701298701299,
+      "pureend": 0.5067640692640693,
+      "local12": 0.6666125541125542,
+      "localend": 0.6666125541125542,
+      "joint12": 0.6711580086580086,
+      "jointend": 0.6711580086580086
+     },
+     "individual": {
+      "positive": 0.8214359504132231,
+      "negative": 0.17856404958677685,
+      "near": 0.7504739379440336,
+      "sentence": 0.7550193924894881,
+      "list": 0.7625951500652458,
+      "syntax": 0.7641103015803973,
+      "later": 0.7724436349137306,
+      "pure12": 0.6765350877192983,
+      "pureend": 0.6704013822434876,
+      "local12": 0.7629141293315934,
+      "localend": 0.7629141293315934,
+      "joint12": 0.7576110990285632,
+      "jointend": 0.7576110990285632
+     },
+     "full": {
+      "positive": 68,
+      "negative": 11,
+      "near": 63,
+      "sentence": 63,
+      "list": 64,
+      "syntax": 64,
+      "later": 66,
+      "pure12": 54,
+      "pureend": 53,
+      "local12": 63,
+      "localend": 63,
+      "joint12": 64,
+      "jointend": 64
+     },
+     "hits": {
+      "positive": 271,
+      "negative": 49,
+      "near": 243,
+      "sentence": 245,
+      "list": 248,
+      "syntax": 249,
+      "later": 251,
+      "pure12": 217,
+      "pureend": 218,
+      "local12": 248,
+      "localend": 248,
+      "joint12": 247,
+      "jointend": 247
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 47,
+      "sentence": 47,
+      "list": 47,
+      "syntax": 46,
+      "later": 46,
+      "pure12": 46,
+      "pureend": 46,
+      "local12": 46,
+      "localend": 46,
+      "joint12": 46,
+      "jointend": 46
+     },
+     "best": "later",
+     "joint12": {
+      "gap": -0.027272727272727337,
+      "plus": 0,
+      "minus": 2,
+      "ci": [
+       -0.07727272727272728,
+       0.0
+      ]
+     },
+     "jointend": {
+      "gap": -0.027272727272727337,
+      "plus": 0,
+      "minus": 2,
+      "ci": [
+       -0.07727272727272728,
+       0.0
+      ]
+     },
+     "pure12": {
+      "gap": -0.18106060606060603,
+      "plus": 1,
+      "minus": 13,
+      "ci": [
+       -0.3,
+       -0.07575757575757576
+      ]
+     }
+    },
+    "all_mixed": {
+     "articles": 13,
+     "groups": 18,
+     "mentions": 96,
+     "cap": 66,
+     "macro": {
+      "positive": 0.0,
+      "negative": 0.0,
+      "near": 0.46153846153846156,
+      "sentence": 0.46153846153846156,
+      "list": 0.5384615384615384,
+      "syntax": 0.5384615384615384,
+      "later": 0.641025641025641,
+      "pure12": 0.02564102564102564,
+      "pureend": 0.02564102564102564,
+      "local12": 0.5384615384615384,
+      "localend": 0.5384615384615384,
+      "joint12": 0.5641025641025641,
+      "jointend": 0.5641025641025641
+     },
+     "individual": {
+      "positive": 0.6553418803418803,
+      "negative": 0.34465811965811965,
+      "near": 0.8153846153846154,
+      "sentence": 0.8307692307692308,
+      "list": 0.8564102564102564,
+      "syntax": 0.8641025641025641,
+      "later": 0.8948717948717949,
+      "pure12": 0.566025641025641,
+      "pureend": 0.5510683760683761,
+      "local12": 0.8641025641025641,
+      "localend": 0.8641025641025641,
+      "joint12": 0.8487179487179487,
+      "jointend": 0.8487179487179487
+     },
+     "full": {
+      "positive": 0,
+      "negative": 0,
+      "near": 9,
+      "sentence": 9,
+      "list": 10,
+      "syntax": 10,
+      "later": 12,
+      "pure12": 1,
+      "pureend": 1,
+      "local12": 10,
+      "localend": 10,
+      "joint12": 11,
+      "jointend": 11
+     },
+     "hits": {
+      "positive": 64,
+      "negative": 32,
+      "near": 77,
+      "sentence": 79,
+      "list": 82,
+      "syntax": 83,
+      "later": 85,
+      "pure12": 56,
+      "pureend": 55,
+      "local12": 83,
+      "localend": 83,
+      "joint12": 82,
+      "jointend": 82
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 1,
+      "sentence": 1,
+      "list": 1,
+      "syntax": 0,
+      "later": 0,
+      "pure12": 0,
+      "pureend": 0,
+      "local12": 0,
+      "localend": 0,
+      "joint12": 0,
+      "jointend": 0
+     },
+     "best": "later",
+     "joint12": {
+      "gap": -0.07692307692307687,
+      "plus": 0,
+      "minus": 1,
+      "ci": [
+       -0.23076923076923078,
+       0.0
+      ]
+     },
+     "jointend": {
+      "gap": -0.07692307692307687,
+      "plus": 0,
+      "minus": 1,
+      "ci": [
+       -0.23076923076923078,
+       0.0
+      ]
+     },
+     "pure12": {
+      "gap": -0.6153846153846153,
+      "plus": 0,
+      "minus": 11,
+      "ci": [
+       -0.8461538461538461,
+       -0.38461538461538464
+      ]
+     }
+    },
+    "many": {
+     "articles": 4,
+     "groups": 4,
+     "mentions": 31,
+     "cap": 21,
+     "macro": {
+      "positive": 0.0,
+      "negative": 0.0,
+      "near": 0.5,
+      "sentence": 0.5,
+      "list": 0.75,
+      "syntax": 0.75,
+      "later": 0.75,
+      "pure12": 0.0,
+      "pureend": 0.0,
+      "local12": 0.75,
+      "localend": 0.75,
+      "joint12": 0.75,
+      "jointend": 0.75
+     },
+     "individual": {
+      "positive": 0.6527777777777778,
+      "negative": 0.3472222222222222,
+      "near": 0.875,
+      "sentence": 0.875,
+      "list": 0.9583333333333334,
+      "syntax": 0.9583333333333334,
+      "later": 0.9583333333333334,
+      "pure12": 0.5833333333333334,
+      "pureend": 0.4930555555555555,
+      "local12": 0.9583333333333334,
+      "localend": 0.9583333333333334,
+      "joint12": 0.9583333333333334,
+      "jointend": 0.9583333333333334
+     },
+     "full": {
+      "positive": 0,
+      "negative": 0,
+      "near": 2,
+      "sentence": 2,
+      "list": 3,
+      "syntax": 3,
+      "later": 3,
+      "pure12": 0,
+      "pureend": 0,
+      "local12": 3,
+      "localend": 3,
+      "joint12": 3,
+      "jointend": 3
+     },
+     "hits": {
+      "positive": 21,
+      "negative": 10,
+      "near": 26,
+      "sentence": 26,
+      "list": 29,
+      "syntax": 29,
+      "later": 29,
+      "pure12": 18,
+      "pureend": 15,
+      "local12": 29,
+      "localend": 29,
+      "joint12": 29,
+      "jointend": 29
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 0,
+      "sentence": 0,
+      "list": 0,
+      "syntax": 0,
+      "later": 0,
+      "pure12": 0,
+      "pureend": 0,
+      "local12": 0,
+      "localend": 0,
+      "joint12": 0,
+      "jointend": 0
+     },
+     "best": "list",
+     "joint12": {
+      "gap": 0.0,
+      "plus": 0,
+      "minus": 0
+     },
+     "jointend": {
+      "gap": 0.0,
+      "plus": 0,
+      "minus": 0
+     },
+     "pure12": {
+      "gap": -0.75,
+      "plus": 0,
+      "minus": 3
+     }
+    },
+    "sentence": {
+     "articles": 6,
+     "groups": 11,
+     "mentions": 41,
+     "cap": 29,
+     "macro": {
+      "positive": 0.0,
+      "negative": 0.0,
+      "near": 0.0,
+      "sentence": 0.0,
+      "list": 0.16666666666666666,
+      "syntax": 0.16666666666666666,
+      "later": 0.5,
+      "pure12": 0.08333333333333333,
+      "pureend": 0.0,
+      "local12": 0.16666666666666666,
+      "localend": 0.16666666666666666,
+      "joint12": 0.3333333333333333,
+      "jointend": 0.3333333333333333
+     },
+     "individual": {
+      "positive": 0.6296296296296297,
+      "negative": 0.37037037037037035,
+      "near": 0.6388888888888888,
+      "sentence": 0.6388888888888888,
+      "list": 0.6944444444444444,
+      "syntax": 0.6944444444444444,
+      "later": 0.8611111111111112,
+      "pure12": 0.5972222222222222,
+      "pureend": 0.537037037037037,
+      "local12": 0.6944444444444444,
+      "localend": 0.6944444444444444,
+      "joint12": 0.7777777777777778,
+      "jointend": 0.7777777777777778
+     },
+     "full": {
+      "positive": 0,
+      "negative": 0,
+      "near": 0,
+      "sentence": 0,
+      "list": 1,
+      "syntax": 1,
+      "later": 4,
+      "pure12": 1,
+      "pureend": 0,
+      "local12": 1,
+      "localend": 1,
+      "joint12": 2,
+      "jointend": 2
+     },
+     "hits": {
+      "positive": 27,
+      "negative": 14,
+      "near": 28,
+      "sentence": 28,
+      "list": 31,
+      "syntax": 31,
+      "later": 34,
+      "pure12": 24,
+      "pureend": 22,
+      "local12": 31,
+      "localend": 31,
+      "joint12": 32,
+      "jointend": 32
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 0,
+      "sentence": 0,
+      "list": 0,
+      "syntax": 0,
+      "later": 0,
+      "pure12": 0,
+      "pureend": 0,
+      "local12": 0,
+      "localend": 0,
+      "joint12": 0,
+      "jointend": 0
+     },
+     "best": "later",
+     "joint12": {
+      "gap": -0.16666666666666669,
+      "plus": 0,
+      "minus": 2,
+      "ci": [
+       -0.5,
+       0.0
+      ]
+     },
+     "jointend": {
+      "gap": -0.16666666666666669,
+      "plus": 0,
+      "minus": 2,
+      "ci": [
+       -0.5,
+       0.0
+      ]
+     },
+     "pure12": {
+      "gap": -0.4166666666666667,
+      "plus": 0,
+      "minus": 3,
+      "ci": [
+       -0.75,
+       -0.08333333333333333
+      ]
+     }
+    }
+   },
+   "counts": {
+    "raw_mentions": 381,
+    "cue_words": 207,
+    "available_cues": 206,
+    "proposed_pairs": 970,
+    "visible_pairs": 970,
+    "full_spans": 103,
+    "spans": 588,
+    "no_table": 48,
+    "late_identifier": 444,
+    "no_decision": 69,
+    "uncovered_raw": 13
+   },
+   "passed": false
+  },
+  "dec": {
+   "record": "40920b84987d3ed112a5d6f4dbe9e9acf30c56230a4ff2c61a71c88a651cbc32",
+   "reports": {
+    "primary": {
+     "articles": 13,
+     "groups": 18,
+     "mentions": 82,
+     "cap": 58,
+     "macro": {
+      "positive": 0.0,
+      "negative": 0.0,
+      "near": 0.46153846153846156,
+      "sentence": 0.46153846153846156,
+      "list": 0.5384615384615384,
+      "syntax": 0.5384615384615384,
+      "later": 0.641025641025641,
+      "pure12": 0.07692307692307693,
+      "pureend": 0.05128205128205128,
+      "local12": 0.5384615384615384,
+      "localend": 0.5384615384615384,
+      "joint12": 0.5641025641025641,
+      "jointend": 0.5641025641025641
+     },
+     "individual": {
+      "positive": 0.6803418803418804,
+      "negative": 0.31965811965811963,
+      "near": 0.8301282051282052,
+      "sentence": 0.842948717948718,
+      "list": 0.8685897435897436,
+      "syntax": 0.8685897435897436,
+      "later": 0.9166666666666666,
+      "pure12": 0.5844017094017094,
+      "pureend": 0.5786324786324786,
+      "local12": 0.8685897435897436,
+      "localend": 0.8685897435897436,
+      "joint12": 0.8782051282051282,
+      "jointend": 0.8782051282051282
+     },
+     "full": {
+      "positive": 0,
+      "negative": 0,
+      "near": 9,
+      "sentence": 9,
+      "list": 10,
+      "syntax": 10,
+      "later": 12,
+      "pure12": 1,
+      "pureend": 2,
+      "local12": 10,
+      "localend": 10,
+      "joint12": 11,
+      "jointend": 11
+     },
+     "hits": {
+      "positive": 57,
+      "negative": 25,
+      "near": 69,
+      "sentence": 70,
+      "list": 73,
+      "syntax": 73,
+      "later": 75,
+      "pure12": 47,
+      "pureend": 47,
+      "local12": 73,
+      "localend": 73,
+      "joint12": 74,
+      "jointend": 74
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 0,
+      "sentence": 0,
+      "list": 0,
+      "syntax": 0,
+      "later": 0,
+      "pure12": 0,
+      "pureend": 0,
+      "local12": 0,
+      "localend": 0,
+      "joint12": 0,
+      "jointend": 0
+     },
+     "best": "later",
+     "joint12": {
+      "gap": -0.07692307692307687,
+      "plus": 0,
+      "minus": 1,
+      "ci": [
+       -0.23076923076923078,
+       0.0
+      ]
+     },
+     "jointend": {
+      "gap": -0.07692307692307687,
+      "plus": 0,
+      "minus": 1,
+      "ci": [
+       -0.23076923076923078,
+       0.0
+      ]
+     },
+     "pure12": {
+      "gap": -0.5641025641025641,
+      "plus": 1,
+      "minus": 12,
+      "ci": [
+       -0.8717948717948717,
+       -0.20512820512820512
+      ]
+     }
+    },
+    "unique": {
+     "articles": 10,
+     "groups": 13,
+     "mentions": 66,
+     "cap": 47,
+     "macro": {
+      "positive": 0.0,
+      "negative": 0.0,
+      "near": 0.65,
+      "sentence": 0.65,
+      "list": 0.75,
+      "syntax": 0.75,
+      "later": 0.75,
+      "pure12": 0.0,
+      "pureend": 0.1,
+      "local12": 0.75,
+      "localend": 0.75,
+      "joint12": 0.75,
+      "jointend": 0.75
+     },
+     "individual": {
+      "positive": 0.6986111111111111,
+      "negative": 0.3013888888888889,
+      "near": 0.9133333333333333,
+      "sentence": 0.9133333333333333,
+      "list": 0.9466666666666667,
+      "syntax": 0.9466666666666667,
+      "later": 0.9466666666666667,
+      "pure12": 0.5447222222222222,
+      "pureend": 0.5622222222222222,
+      "local12": 0.9466666666666667,
+      "localend": 0.9466666666666667,
+      "joint12": 0.9466666666666667,
+      "jointend": 0.9466666666666667
+     },
+     "full": {
+      "positive": 0,
+      "negative": 0,
+      "near": 9,
+      "sentence": 9,
+      "list": 10,
+      "syntax": 10,
+      "later": 10,
+      "pure12": 0,
+      "pureend": 2,
+      "local12": 10,
+      "localend": 10,
+      "joint12": 10,
+      "jointend": 10
+     },
+     "hits": {
+      "positive": 47,
+      "negative": 19,
+      "near": 59,
+      "sentence": 59,
+      "list": 62,
+      "syntax": 62,
+      "later": 62,
+      "pure12": 35,
+      "pureend": 36,
+      "local12": 62,
+      "localend": 62,
+      "joint12": 62,
+      "jointend": 62
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 0,
+      "sentence": 0,
+      "list": 0,
+      "syntax": 0,
+      "later": 0,
+      "pure12": 0,
+      "pureend": 0,
+      "local12": 0,
+      "localend": 0,
+      "joint12": 0,
+      "jointend": 0
+     },
+     "best": "list",
+     "joint12": {
+      "gap": 0.0,
+      "plus": 0,
+      "minus": 0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "jointend": {
+      "gap": 0.0,
+      "plus": 0,
+      "minus": 0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "pure12": {
+      "gap": -0.75,
+      "plus": 0,
+      "minus": 10,
+      "ci": [
+       -1.0,
+       -0.5
+      ]
+     }
+    },
+    "any": {
+     "articles": 44,
+     "groups": 97,
+     "mentions": 287,
+     "cap": 263,
+     "macro": {
+      "positive": 0.6368506493506494,
+      "negative": 0.08814935064935066,
+      "near": 0.648430735930736,
+      "sentence": 0.648430735930736,
+      "list": 0.6711580086580087,
+      "syntax": 0.6711580086580087,
+      "later": 0.6984307359307359,
+      "pure12": 0.532521645021645,
+      "pureend": 0.5113095238095238,
+      "local12": 0.6666125541125542,
+      "localend": 0.6666125541125542,
+      "joint12": 0.6711580086580086,
+      "jointend": 0.6711580086580086
+     },
+     "individual": {
+      "positive": 0.8274965564738292,
+      "negative": 0.1725034435261708,
+      "near": 0.7531254530955488,
+      "sentence": 0.7569133318834276,
+      "list": 0.7644890894591851,
+      "syntax": 0.7644890894591851,
+      "later": 0.777746665216761,
+      "pure12": 0.680113032236238,
+      "pureend": 0.6768407761828814,
+      "local12": 0.7632929172103813,
+      "localend": 0.7632929172103813,
+      "joint12": 0.7651868566043207,
+      "jointend": 0.7651868566043207
+     },
+     "full": {
+      "positive": 68,
+      "negative": 11,
+      "near": 63,
+      "sentence": 63,
+      "list": 64,
+      "syntax": 64,
+      "later": 66,
+      "pure12": 54,
+      "pureend": 54,
+      "local12": 63,
+      "localend": 63,
+      "joint12": 64,
+      "jointend": 64
+     },
+     "hits": {
+      "positive": 245,
+      "negative": 42,
+      "near": 216,
+      "sentence": 217,
+      "list": 220,
+      "syntax": 220,
+      "later": 222,
+      "pure12": 190,
+      "pureend": 191,
+      "local12": 219,
+      "localend": 219,
+      "joint12": 220,
+      "jointend": 220
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 46,
+      "sentence": 46,
+      "list": 46,
+      "syntax": 46,
+      "later": 46,
+      "pure12": 46,
+      "pureend": 46,
+      "local12": 46,
+      "localend": 46,
+      "joint12": 46,
+      "jointend": 46
+     },
+     "best": "later",
+     "joint12": {
+      "gap": -0.027272727272727337,
+      "plus": 0,
+      "minus": 2,
+      "ci": [
+       -0.07727272727272728,
+       0.0
+      ]
+     },
+     "jointend": {
+      "gap": -0.027272727272727337,
+      "plus": 0,
+      "minus": 2,
+      "ci": [
+       -0.07727272727272728,
+       0.0
+      ]
+     },
+     "pure12": {
+      "gap": -0.1659090909090909,
+      "plus": 2,
+      "minus": 14,
+      "ci": [
+       -0.2939393939393939,
+       -0.04621212121212121
+      ]
+     }
+    },
+    "all": {
+     "articles": 44,
+     "groups": 97,
+     "mentions": 320,
+     "cap": 290,
+     "macro": {
+      "positive": 0.6368506493506494,
+      "negative": 0.08814935064935066,
+      "near": 0.648430735930736,
+      "sentence": 0.648430735930736,
+      "list": 0.6711580086580087,
+      "syntax": 0.6711580086580087,
+      "later": 0.6984307359307359,
+      "pure12": 0.532521645021645,
+      "pureend": 0.5113095238095238,
+      "local12": 0.6666125541125542,
+      "localend": 0.6666125541125542,
+      "joint12": 0.6711580086580086,
+      "jointend": 0.6711580086580086
+     },
+     "individual": {
+      "positive": 0.8214359504132231,
+      "negative": 0.17856404958677685,
+      "near": 0.7504739379440336,
+      "sentence": 0.7550193924894881,
+      "list": 0.7625951500652458,
+      "syntax": 0.7641103015803973,
+      "later": 0.7724436349137306,
+      "pure12": 0.6753781837513895,
+      "pureend": 0.6728635034556087,
+      "local12": 0.7629141293315934,
+      "localend": 0.7629141293315934,
+      "joint12": 0.7576110990285632,
+      "jointend": 0.7576110990285632
+     },
+     "full": {
+      "positive": 68,
+      "negative": 11,
+      "near": 63,
+      "sentence": 63,
+      "list": 64,
+      "syntax": 64,
+      "later": 66,
+      "pure12": 54,
+      "pureend": 54,
+      "local12": 63,
+      "localend": 63,
+      "joint12": 64,
+      "jointend": 64
+     },
+     "hits": {
+      "positive": 271,
+      "negative": 49,
+      "near": 243,
+      "sentence": 245,
+      "list": 248,
+      "syntax": 249,
+      "later": 251,
+      "pure12": 218,
+      "pureend": 219,
+      "local12": 248,
+      "localend": 248,
+      "joint12": 247,
+      "jointend": 247
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 47,
+      "sentence": 47,
+      "list": 47,
+      "syntax": 46,
+      "later": 46,
+      "pure12": 46,
+      "pureend": 46,
+      "local12": 46,
+      "localend": 46,
+      "joint12": 46,
+      "jointend": 46
+     },
+     "best": "later",
+     "joint12": {
+      "gap": -0.027272727272727337,
+      "plus": 0,
+      "minus": 2,
+      "ci": [
+       -0.07727272727272728,
+       0.0
+      ]
+     },
+     "jointend": {
+      "gap": -0.027272727272727337,
+      "plus": 0,
+      "minus": 2,
+      "ci": [
+       -0.07727272727272728,
+       0.0
+      ]
+     },
+     "pure12": {
+      "gap": -0.1659090909090909,
+      "plus": 2,
+      "minus": 14,
+      "ci": [
+       -0.2939393939393939,
+       -0.04621212121212121
+      ]
+     }
+    },
+    "all_mixed": {
+     "articles": 13,
+     "groups": 18,
+     "mentions": 96,
+     "cap": 66,
+     "macro": {
+      "positive": 0.0,
+      "negative": 0.0,
+      "near": 0.46153846153846156,
+      "sentence": 0.46153846153846156,
+      "list": 0.5384615384615384,
+      "syntax": 0.5384615384615384,
+      "later": 0.641025641025641,
+      "pure12": 0.07692307692307693,
+      "pureend": 0.05128205128205128,
+      "local12": 0.5384615384615384,
+      "localend": 0.5384615384615384,
+      "joint12": 0.5641025641025641,
+      "jointend": 0.5641025641025641
+     },
+     "individual": {
+      "positive": 0.6553418803418803,
+      "negative": 0.34465811965811965,
+      "near": 0.8153846153846154,
+      "sentence": 0.8307692307692308,
+      "list": 0.8564102564102564,
+      "syntax": 0.8641025641025641,
+      "later": 0.8948717948717949,
+      "pure12": 0.5664529914529914,
+      "pureend": 0.561965811965812,
+      "local12": 0.8641025641025641,
+      "localend": 0.8641025641025641,
+      "joint12": 0.8487179487179487,
+      "jointend": 0.8487179487179487
+     },
+     "full": {
+      "positive": 0,
+      "negative": 0,
+      "near": 9,
+      "sentence": 9,
+      "list": 10,
+      "syntax": 10,
+      "later": 12,
+      "pure12": 1,
+      "pureend": 2,
+      "local12": 10,
+      "localend": 10,
+      "joint12": 11,
+      "jointend": 11
+     },
+     "hits": {
+      "positive": 64,
+      "negative": 32,
+      "near": 77,
+      "sentence": 79,
+      "list": 82,
+      "syntax": 83,
+      "later": 85,
+      "pure12": 56,
+      "pureend": 56,
+      "local12": 83,
+      "localend": 83,
+      "joint12": 82,
+      "jointend": 82
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 1,
+      "sentence": 1,
+      "list": 1,
+      "syntax": 0,
+      "later": 0,
+      "pure12": 0,
+      "pureend": 0,
+      "local12": 0,
+      "localend": 0,
+      "joint12": 0,
+      "jointend": 0
+     },
+     "best": "later",
+     "joint12": {
+      "gap": -0.07692307692307687,
+      "plus": 0,
+      "minus": 1,
+      "ci": [
+       -0.23076923076923078,
+       0.0
+      ]
+     },
+     "jointend": {
+      "gap": -0.07692307692307687,
+      "plus": 0,
+      "minus": 1,
+      "ci": [
+       -0.23076923076923078,
+       0.0
+      ]
+     },
+     "pure12": {
+      "gap": -0.5641025641025641,
+      "plus": 1,
+      "minus": 12,
+      "ci": [
+       -0.8717948717948717,
+       -0.20512820512820512
+      ]
+     }
+    },
+    "many": {
+     "articles": 4,
+     "groups": 4,
+     "mentions": 31,
+     "cap": 21,
+     "macro": {
+      "positive": 0.0,
+      "negative": 0.0,
+      "near": 0.5,
+      "sentence": 0.5,
+      "list": 0.75,
+      "syntax": 0.75,
+      "later": 0.75,
+      "pure12": 0.0,
+      "pureend": 0.0,
+      "local12": 0.75,
+      "localend": 0.75,
+      "joint12": 0.75,
+      "jointend": 0.75
+     },
+     "individual": {
+      "positive": 0.6527777777777778,
+      "negative": 0.3472222222222222,
+      "near": 0.875,
+      "sentence": 0.875,
+      "list": 0.9583333333333334,
+      "syntax": 0.9583333333333334,
+      "later": 0.9583333333333334,
+      "pure12": 0.5555555555555556,
+      "pureend": 0.5347222222222222,
+      "local12": 0.9583333333333334,
+      "localend": 0.9583333333333334,
+      "joint12": 0.9583333333333334,
+      "jointend": 0.9583333333333334
+     },
+     "full": {
+      "positive": 0,
+      "negative": 0,
+      "near": 2,
+      "sentence": 2,
+      "list": 3,
+      "syntax": 3,
+      "later": 3,
+      "pure12": 0,
+      "pureend": 0,
+      "local12": 3,
+      "localend": 3,
+      "joint12": 3,
+      "jointend": 3
+     },
+     "hits": {
+      "positive": 21,
+      "negative": 10,
+      "near": 26,
+      "sentence": 26,
+      "list": 29,
+      "syntax": 29,
+      "later": 29,
+      "pure12": 17,
+      "pureend": 16,
+      "local12": 29,
+      "localend": 29,
+      "joint12": 29,
+      "jointend": 29
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 0,
+      "sentence": 0,
+      "list": 0,
+      "syntax": 0,
+      "later": 0,
+      "pure12": 0,
+      "pureend": 0,
+      "local12": 0,
+      "localend": 0,
+      "joint12": 0,
+      "jointend": 0
+     },
+     "best": "list",
+     "joint12": {
+      "gap": 0.0,
+      "plus": 0,
+      "minus": 0
+     },
+     "jointend": {
+      "gap": 0.0,
+      "plus": 0,
+      "minus": 0
+     },
+     "pure12": {
+      "gap": -0.75,
+      "plus": 0,
+      "minus": 3
+     }
+    },
+    "sentence": {
+     "articles": 6,
+     "groups": 11,
+     "mentions": 41,
+     "cap": 29,
+     "macro": {
+      "positive": 0.0,
+      "negative": 0.0,
+      "near": 0.0,
+      "sentence": 0.0,
+      "list": 0.16666666666666666,
+      "syntax": 0.16666666666666666,
+      "later": 0.5,
+      "pure12": 0.0,
+      "pureend": 0.0,
+      "local12": 0.16666666666666666,
+      "localend": 0.16666666666666666,
+      "joint12": 0.3333333333333333,
+      "jointend": 0.3333333333333333
+     },
+     "individual": {
+      "positive": 0.6296296296296297,
+      "negative": 0.37037037037037035,
+      "near": 0.6388888888888888,
+      "sentence": 0.6388888888888888,
+      "list": 0.6944444444444444,
+      "syntax": 0.6944444444444444,
+      "later": 0.8611111111111112,
+      "pure12": 0.537037037037037,
+      "pureend": 0.537037037037037,
+      "local12": 0.6944444444444444,
+      "localend": 0.6944444444444444,
+      "joint12": 0.7777777777777778,
+      "jointend": 0.7777777777777778
+     },
+     "full": {
+      "positive": 0,
+      "negative": 0,
+      "near": 0,
+      "sentence": 0,
+      "list": 1,
+      "syntax": 1,
+      "later": 4,
+      "pure12": 0,
+      "pureend": 0,
+      "local12": 1,
+      "localend": 1,
+      "joint12": 2,
+      "jointend": 2
+     },
+     "hits": {
+      "positive": 27,
+      "negative": 14,
+      "near": 28,
+      "sentence": 28,
+      "list": 31,
+      "syntax": 31,
+      "later": 34,
+      "pure12": 22,
+      "pureend": 22,
+      "local12": 31,
+      "localend": 31,
+      "joint12": 32,
+      "jointend": 32
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 0,
+      "sentence": 0,
+      "list": 0,
+      "syntax": 0,
+      "later": 0,
+      "pure12": 0,
+      "pureend": 0,
+      "local12": 0,
+      "localend": 0,
+      "joint12": 0,
+      "jointend": 0
+     },
+     "best": "later",
+     "joint12": {
+      "gap": -0.16666666666666669,
+      "plus": 0,
+      "minus": 2,
+      "ci": [
+       -0.5,
+       0.0
+      ]
+     },
+     "jointend": {
+      "gap": -0.16666666666666669,
+      "plus": 0,
+      "minus": 2,
+      "ci": [
+       -0.5,
+       0.0
+      ]
+     },
+     "pure12": {
+      "gap": -0.5,
+      "plus": 0,
+      "minus": 4,
+      "ci": [
+       -0.8333333333333334,
+       -0.16666666666666666
+      ]
+     }
+    }
+   },
+   "counts": {
+    "raw_mentions": 381,
+    "cue_words": 207,
+    "available_cues": 206,
+    "proposed_pairs": 970,
+    "visible_pairs": 970,
+    "full_spans": 103,
+    "spans": 588,
+    "no_table": 48,
+    "late_identifier": 444,
+    "no_decision": 69,
+    "uncovered_raw": 13
+   },
+   "passed": false
+  },
+  "bloom": {
+   "record": "02af58833743f1d0406ecc62452b3389ade8bfdd9c8e6805ae13667ef6b87a6c",
+   "reports": {
+    "primary": {
+     "articles": 13,
+     "groups": 18,
+     "mentions": 82,
+     "cap": 58,
+     "macro": {
+      "positive": 0.0,
+      "negative": 0.0,
+      "near": 0.46153846153846156,
+      "sentence": 0.46153846153846156,
+      "list": 0.5384615384615384,
+      "syntax": 0.5384615384615384,
+      "later": 0.641025641025641,
+      "pure12": 0.48717948717948717,
+      "pureend": 0.5384615384615384,
+      "local12": 0.5641025641025641,
+      "localend": 0.5384615384615384,
+      "joint12": 0.6666666666666667,
+      "jointend": 0.5641025641025641
+     },
+     "individual": {
+      "positive": 0.6803418803418804,
+      "negative": 0.31965811965811963,
+      "near": 0.8301282051282052,
+      "sentence": 0.842948717948718,
+      "list": 0.8685897435897436,
+      "syntax": 0.8685897435897436,
+      "later": 0.9166666666666666,
+      "pure12": 0.8696581196581197,
+      "pureend": 0.8685897435897436,
+      "local12": 0.8782051282051282,
+      "localend": 0.8685897435897436,
+      "joint12": 0.9262820512820513,
+      "jointend": 0.8782051282051282
+     },
+     "full": {
+      "positive": 0,
+      "negative": 0,
+      "near": 9,
+      "sentence": 9,
+      "list": 10,
+      "syntax": 10,
+      "later": 12,
+      "pure12": 10,
+      "pureend": 10,
+      "local12": 11,
+      "localend": 10,
+      "joint12": 13,
+      "jointend": 11
+     },
+     "hits": {
+      "positive": 57,
+      "negative": 25,
+      "near": 69,
+      "sentence": 70,
+      "list": 73,
+      "syntax": 73,
+      "later": 75,
+      "pure12": 73,
+      "pureend": 73,
+      "local12": 74,
+      "localend": 73,
+      "joint12": 76,
+      "jointend": 74
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 0,
+      "sentence": 0,
+      "list": 0,
+      "syntax": 0,
+      "later": 0,
+      "pure12": 0,
+      "pureend": 0,
+      "local12": 0,
+      "localend": 0,
+      "joint12": 0,
+      "jointend": 0
+     },
+     "best": "later",
+     "joint12": {
+      "gap": 0.025641025641025772,
+      "plus": 1,
+      "minus": 0,
+      "ci": [
+       0.0,
+       0.07692307692307693
+      ]
+     },
+     "jointend": {
+      "gap": -0.07692307692307687,
+      "plus": 0,
+      "minus": 1,
+      "ci": [
+       -0.23076923076923078,
+       0.0
+      ]
+     },
+     "pure12": {
+      "gap": -0.1538461538461538,
+      "plus": 1,
+      "minus": 3,
+      "ci": [
+       -0.38461538461538464,
+       0.02564102564102564
+      ]
+     }
+    },
+    "unique": {
+     "articles": 10,
+     "groups": 13,
+     "mentions": 66,
+     "cap": 47,
+     "macro": {
+      "positive": 0.0,
+      "negative": 0.0,
+      "near": 0.65,
+      "sentence": 0.65,
+      "list": 0.75,
+      "syntax": 0.75,
+      "later": 0.75,
+      "pure12": 0.7,
+      "pureend": 0.75,
+      "local12": 0.8,
+      "localend": 0.75,
+      "joint12": 0.8,
+      "jointend": 0.75
+     },
+     "individual": {
+      "positive": 0.6986111111111111,
+      "negative": 0.3013888888888889,
+      "near": 0.9133333333333333,
+      "sentence": 0.9133333333333333,
+      "list": 0.9466666666666667,
+      "syntax": 0.9466666666666667,
+      "later": 0.9466666666666667,
+      "pure12": 0.9555555555555556,
+      "pureend": 0.9466666666666667,
+      "local12": 0.9666666666666667,
+      "localend": 0.9466666666666667,
+      "joint12": 0.9666666666666667,
+      "jointend": 0.9466666666666667
+     },
+     "full": {
+      "positive": 0,
+      "negative": 0,
+      "near": 9,
+      "sentence": 9,
+      "list": 10,
+      "syntax": 10,
+      "later": 10,
+      "pure12": 10,
+      "pureend": 10,
+      "local12": 11,
+      "localend": 10,
+      "joint12": 11,
+      "jointend": 10
+     },
+     "hits": {
+      "positive": 47,
+      "negative": 19,
+      "near": 59,
+      "sentence": 59,
+      "list": 62,
+      "syntax": 62,
+      "later": 62,
+      "pure12": 62,
+      "pureend": 62,
+      "local12": 63,
+      "localend": 62,
+      "joint12": 63,
+      "jointend": 62
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 0,
+      "sentence": 0,
+      "list": 0,
+      "syntax": 0,
+      "later": 0,
+      "pure12": 0,
+      "pureend": 0,
+      "local12": 0,
+      "localend": 0,
+      "joint12": 0,
+      "jointend": 0
+     },
+     "best": "list",
+     "joint12": {
+      "gap": 0.050000000000000044,
+      "plus": 1,
+      "minus": 0,
+      "ci": [
+       0.0,
+       0.15
+      ]
+     },
+     "jointend": {
+      "gap": 0.0,
+      "plus": 0,
+      "minus": 0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "pure12": {
+      "gap": -0.050000000000000044,
+      "plus": 1,
+      "minus": 1,
+      "ci": [
+       -0.3,
+       0.15
+      ]
+     }
+    },
+    "any": {
+     "articles": 44,
+     "groups": 97,
+     "mentions": 287,
+     "cap": 263,
+     "macro": {
+      "positive": 0.6368506493506494,
+      "negative": 0.08814935064935066,
+      "near": 0.648430735930736,
+      "sentence": 0.648430735930736,
+      "list": 0.6711580086580087,
+      "syntax": 0.6711580086580087,
+      "later": 0.6984307359307359,
+      "pure12": 0.663582251082251,
+      "pureend": 0.6666125541125542,
+      "local12": 0.6787337662337662,
+      "localend": 0.6666125541125542,
+      "joint12": 0.7060064935064935,
+      "jointend": 0.6711580086580086
+     },
+     "individual": {
+      "positive": 0.8274965564738292,
+      "negative": 0.1725034435261708,
+      "near": 0.7531254530955488,
+      "sentence": 0.7569133318834276,
+      "list": 0.7644890894591851,
+      "syntax": 0.7644890894591851,
+      "later": 0.777746665216761,
+      "pure12": 0.7689369774298004,
+      "pureend": 0.7632929172103813,
+      "local12": 0.7673299985500942,
+      "localend": 0.7632929172103813,
+      "joint12": 0.78058757430767,
+      "jointend": 0.7651868566043207
+     },
+     "full": {
+      "positive": 68,
+      "negative": 11,
+      "near": 63,
+      "sentence": 63,
+      "list": 64,
+      "syntax": 64,
+      "later": 66,
+      "pure12": 65,
+      "pureend": 63,
+      "local12": 65,
+      "localend": 63,
+      "joint12": 67,
+      "jointend": 64
+     },
+     "hits": {
+      "positive": 245,
+      "negative": 42,
+      "near": 216,
+      "sentence": 217,
+      "list": 220,
+      "syntax": 220,
+      "later": 222,
+      "pure12": 222,
+      "pureend": 219,
+      "local12": 221,
+      "localend": 219,
+      "joint12": 223,
+      "jointend": 220
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 46,
+      "sentence": 46,
+      "list": 46,
+      "syntax": 46,
+      "later": 46,
+      "pure12": 46,
+      "pureend": 46,
+      "local12": 46,
+      "localend": 46,
+      "joint12": 46,
+      "jointend": 46
+     },
+     "best": "later",
+     "joint12": {
+      "gap": 0.007575757575757569,
+      "plus": 1,
+      "minus": 0,
+      "ci": [
+       0.0,
+       0.022727272727272728
+      ]
+     },
+     "jointend": {
+      "gap": -0.027272727272727337,
+      "plus": 0,
+      "minus": 2,
+      "ci": [
+       -0.07727272727272728,
+       0.0
+      ]
+     },
+     "pure12": {
+      "gap": -0.034848484848484906,
+      "plus": 2,
+      "minus": 3,
+      "ci": [
+       -0.11060606060606061,
+       0.022727272727272728
+      ]
+     }
+    },
+    "all": {
+     "articles": 44,
+     "groups": 97,
+     "mentions": 320,
+     "cap": 290,
+     "macro": {
+      "positive": 0.6368506493506494,
+      "negative": 0.08814935064935066,
+      "near": 0.648430735930736,
+      "sentence": 0.648430735930736,
+      "list": 0.6711580086580087,
+      "syntax": 0.6711580086580087,
+      "later": 0.6984307359307359,
+      "pure12": 0.663582251082251,
+      "pureend": 0.6666125541125542,
+      "local12": 0.6787337662337662,
+      "localend": 0.6666125541125542,
+      "joint12": 0.7060064935064935,
+      "jointend": 0.6711580086580086
+     },
+     "individual": {
+      "positive": 0.8214359504132231,
+      "negative": 0.17856404958677685,
+      "near": 0.7504739379440336,
+      "sentence": 0.7550193924894881,
+      "list": 0.7625951500652458,
+      "syntax": 0.7641103015803973,
+      "later": 0.7724436349137306,
+      "pure12": 0.7676112198540428,
+      "pureend": 0.7606414020588662,
+      "local12": 0.7660042409743366,
+      "localend": 0.7629141293315934,
+      "joint12": 0.77433757430767,
+      "jointend": 0.7576110990285632
+     },
+     "full": {
+      "positive": 68,
+      "negative": 11,
+      "near": 63,
+      "sentence": 63,
+      "list": 64,
+      "syntax": 64,
+      "later": 66,
+      "pure12": 65,
+      "pureend": 63,
+      "local12": 65,
+      "localend": 63,
+      "joint12": 67,
+      "jointend": 64
+     },
+     "hits": {
+      "positive": 271,
+      "negative": 49,
+      "near": 243,
+      "sentence": 245,
+      "list": 248,
+      "syntax": 249,
+      "later": 251,
+      "pure12": 251,
+      "pureend": 247,
+      "local12": 250,
+      "localend": 248,
+      "joint12": 252,
+      "jointend": 247
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 47,
+      "sentence": 47,
+      "list": 47,
+      "syntax": 46,
+      "later": 46,
+      "pure12": 46,
+      "pureend": 46,
+      "local12": 46,
+      "localend": 46,
+      "joint12": 46,
+      "jointend": 46
+     },
+     "best": "later",
+     "joint12": {
+      "gap": 0.007575757575757569,
+      "plus": 1,
+      "minus": 0,
+      "ci": [
+       0.0,
+       0.022727272727272728
+      ]
+     },
+     "jointend": {
+      "gap": -0.027272727272727337,
+      "plus": 0,
+      "minus": 2,
+      "ci": [
+       -0.07727272727272728,
+       0.0
+      ]
+     },
+     "pure12": {
+      "gap": -0.034848484848484906,
+      "plus": 2,
+      "minus": 3,
+      "ci": [
+       -0.11060606060606061,
+       0.022727272727272728
+      ]
+     }
+    },
+    "all_mixed": {
+     "articles": 13,
+     "groups": 18,
+     "mentions": 96,
+     "cap": 66,
+     "macro": {
+      "positive": 0.0,
+      "negative": 0.0,
+      "near": 0.46153846153846156,
+      "sentence": 0.46153846153846156,
+      "list": 0.5384615384615384,
+      "syntax": 0.5384615384615384,
+      "later": 0.641025641025641,
+      "pure12": 0.48717948717948717,
+      "pureend": 0.5384615384615384,
+      "local12": 0.5641025641025641,
+      "localend": 0.5384615384615384,
+      "joint12": 0.6666666666666667,
+      "jointend": 0.5641025641025641
+     },
+     "individual": {
+      "positive": 0.6553418803418803,
+      "negative": 0.34465811965811965,
+      "near": 0.8153846153846154,
+      "sentence": 0.8307692307692308,
+      "list": 0.8564102564102564,
+      "syntax": 0.8641025641025641,
+      "later": 0.8948717948717949,
+      "pure12": 0.861965811965812,
+      "pureend": 0.8564102564102564,
+      "local12": 0.8705128205128205,
+      "localend": 0.8641025641025641,
+      "joint12": 0.9012820512820513,
+      "jointend": 0.8487179487179487
+     },
+     "full": {
+      "positive": 0,
+      "negative": 0,
+      "near": 9,
+      "sentence": 9,
+      "list": 10,
+      "syntax": 10,
+      "later": 12,
+      "pure12": 10,
+      "pureend": 10,
+      "local12": 11,
+      "localend": 10,
+      "joint12": 13,
+      "jointend": 11
+     },
+     "hits": {
+      "positive": 64,
+      "negative": 32,
+      "near": 77,
+      "sentence": 79,
+      "list": 82,
+      "syntax": 83,
+      "later": 85,
+      "pure12": 83,
+      "pureend": 82,
+      "local12": 84,
+      "localend": 83,
+      "joint12": 86,
+      "jointend": 82
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 1,
+      "sentence": 1,
+      "list": 1,
+      "syntax": 0,
+      "later": 0,
+      "pure12": 0,
+      "pureend": 0,
+      "local12": 0,
+      "localend": 0,
+      "joint12": 0,
+      "jointend": 0
+     },
+     "best": "later",
+     "joint12": {
+      "gap": 0.025641025641025772,
+      "plus": 1,
+      "minus": 0,
+      "ci": [
+       0.0,
+       0.07692307692307693
+      ]
+     },
+     "jointend": {
+      "gap": -0.07692307692307687,
+      "plus": 0,
+      "minus": 1,
+      "ci": [
+       -0.23076923076923078,
+       0.0
+      ]
+     },
+     "pure12": {
+      "gap": -0.1538461538461538,
+      "plus": 1,
+      "minus": 3,
+      "ci": [
+       -0.38461538461538464,
+       0.02564102564102564
+      ]
+     }
+    },
+    "many": {
+     "articles": 4,
+     "groups": 4,
+     "mentions": 31,
+     "cap": 21,
+     "macro": {
+      "positive": 0.0,
+      "negative": 0.0,
+      "near": 0.5,
+      "sentence": 0.5,
+      "list": 0.75,
+      "syntax": 0.75,
+      "later": 0.75,
+      "pure12": 0.5,
+      "pureend": 0.75,
+      "local12": 0.75,
+      "localend": 0.75,
+      "joint12": 0.75,
+      "jointend": 0.75
+     },
+     "individual": {
+      "positive": 0.6527777777777778,
+      "negative": 0.3472222222222222,
+      "near": 0.875,
+      "sentence": 0.875,
+      "list": 0.9583333333333334,
+      "syntax": 0.9583333333333334,
+      "later": 0.9583333333333334,
+      "pure12": 0.9305555555555556,
+      "pureend": 0.9583333333333334,
+      "local12": 0.9583333333333334,
+      "localend": 0.9583333333333334,
+      "joint12": 0.9583333333333334,
+      "jointend": 0.9583333333333334
+     },
+     "full": {
+      "positive": 0,
+      "negative": 0,
+      "near": 2,
+      "sentence": 2,
+      "list": 3,
+      "syntax": 3,
+      "later": 3,
+      "pure12": 2,
+      "pureend": 3,
+      "local12": 3,
+      "localend": 3,
+      "joint12": 3,
+      "jointend": 3
+     },
+     "hits": {
+      "positive": 21,
+      "negative": 10,
+      "near": 26,
+      "sentence": 26,
+      "list": 29,
+      "syntax": 29,
+      "later": 29,
+      "pure12": 28,
+      "pureend": 29,
+      "local12": 29,
+      "localend": 29,
+      "joint12": 29,
+      "jointend": 29
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 0,
+      "sentence": 0,
+      "list": 0,
+      "syntax": 0,
+      "later": 0,
+      "pure12": 0,
+      "pureend": 0,
+      "local12": 0,
+      "localend": 0,
+      "joint12": 0,
+      "jointend": 0
+     },
+     "best": "list",
+     "joint12": {
+      "gap": 0.0,
+      "plus": 0,
+      "minus": 0
+     },
+     "jointend": {
+      "gap": 0.0,
+      "plus": 0,
+      "minus": 0
+     },
+     "pure12": {
+      "gap": -0.25,
+      "plus": 0,
+      "minus": 1
+     }
+    },
+    "sentence": {
+     "articles": 6,
+     "groups": 11,
+     "mentions": 41,
+     "cap": 29,
+     "macro": {
+      "positive": 0.0,
+      "negative": 0.0,
+      "near": 0.0,
+      "sentence": 0.0,
+      "list": 0.16666666666666666,
+      "syntax": 0.16666666666666666,
+      "later": 0.5,
+      "pure12": 0.041666666666666664,
+      "pureend": 0.16666666666666666,
+      "local12": 0.20833333333333334,
+      "localend": 0.16666666666666666,
+      "joint12": 0.5416666666666666,
+      "jointend": 0.3333333333333333
+     },
+     "individual": {
+      "positive": 0.6296296296296297,
+      "negative": 0.37037037037037035,
+      "near": 0.6388888888888888,
+      "sentence": 0.6388888888888888,
+      "list": 0.6944444444444444,
+      "syntax": 0.6944444444444444,
+      "later": 0.8611111111111112,
+      "pure12": 0.6967592592592593,
+      "pureend": 0.6944444444444444,
+      "local12": 0.7152777777777778,
+      "localend": 0.6944444444444444,
+      "joint12": 0.8819444444444444,
+      "jointend": 0.7777777777777778
+     },
+     "full": {
+      "positive": 0,
+      "negative": 0,
+      "near": 0,
+      "sentence": 0,
+      "list": 1,
+      "syntax": 1,
+      "later": 4,
+      "pure12": 1,
+      "pureend": 1,
+      "local12": 2,
+      "localend": 1,
+      "joint12": 5,
+      "jointend": 2
+     },
+     "hits": {
+      "positive": 27,
+      "negative": 14,
+      "near": 28,
+      "sentence": 28,
+      "list": 31,
+      "syntax": 31,
+      "later": 34,
+      "pure12": 31,
+      "pureend": 31,
+      "local12": 32,
+      "localend": 31,
+      "joint12": 35,
+      "jointend": 32
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 0,
+      "sentence": 0,
+      "list": 0,
+      "syntax": 0,
+      "later": 0,
+      "pure12": 0,
+      "pureend": 0,
+      "local12": 0,
+      "localend": 0,
+      "joint12": 0,
+      "jointend": 0
+     },
+     "best": "later",
+     "joint12": {
+      "gap": 0.04166666666666663,
+      "plus": 1,
+      "minus": 0,
+      "ci": [
+       0.0,
+       0.125
+      ]
+     },
+     "jointend": {
+      "gap": -0.16666666666666669,
+      "plus": 0,
+      "minus": 2,
+      "ci": [
+       -0.5,
+       0.0
+      ]
+     },
+     "pure12": {
+      "gap": -0.4583333333333333,
+      "plus": 1,
+      "minus": 4,
+      "ci": [
+       -0.8333333333333334,
+       -0.041666666666666664
+      ]
+     }
+    }
+   },
+   "counts": {
+    "raw_mentions": 381,
+    "cue_words": 207,
+    "available_cues": 206,
+    "proposed_pairs": 970,
+    "visible_pairs": 970,
+    "spans": 588,
+    "no_table": 48,
+    "late_identifier": 444,
+    "full_spans": 85,
+    "no_decision": 69,
+    "uncovered_raw": 13
+   },
+   "passed": false
+  },
+  "smol": {
+   "record": "8fed4c9d92194ac31fa8f3ae072a5649e2162584e1f5e848ceb4ed8ab0c71ca6",
+   "reports": {
+    "primary": {
+     "articles": 13,
+     "groups": 18,
+     "mentions": 82,
+     "cap": 58,
+     "macro": {
+      "positive": 0.0,
+      "negative": 0.0,
+      "near": 0.46153846153846156,
+      "sentence": 0.46153846153846156,
+      "list": 0.5384615384615384,
+      "syntax": 0.5384615384615384,
+      "later": 0.641025641025641,
+      "pure12": 0.49999999999999994,
+      "pureend": 0.5641025641025641,
+      "local12": 0.5384615384615384,
+      "localend": 0.5641025641025641,
+      "joint12": 0.5641025641025641,
+      "jointend": 0.6666666666666667
+     },
+     "individual": {
+      "positive": 0.6803418803418804,
+      "negative": 0.31965811965811963,
+      "near": 0.8301282051282052,
+      "sentence": 0.842948717948718,
+      "list": 0.8685897435897436,
+      "syntax": 0.8685897435897436,
+      "later": 0.9166666666666666,
+      "pure12": 0.8467948717948718,
+      "pureend": 0.858974358974359,
+      "local12": 0.8685897435897436,
+      "localend": 0.8782051282051282,
+      "joint12": 0.8782051282051282,
+      "jointend": 0.9262820512820513
+     },
+     "full": {
+      "positive": 0,
+      "negative": 0,
+      "near": 9,
+      "sentence": 9,
+      "list": 10,
+      "syntax": 10,
+      "later": 12,
+      "pure12": 9,
+      "pureend": 11,
+      "local12": 10,
+      "localend": 11,
+      "joint12": 11,
+      "jointend": 13
+     },
+     "hits": {
+      "positive": 57,
+      "negative": 25,
+      "near": 69,
+      "sentence": 70,
+      "list": 73,
+      "syntax": 73,
+      "later": 75,
+      "pure12": 71,
+      "pureend": 71,
+      "local12": 73,
+      "localend": 74,
+      "joint12": 74,
+      "jointend": 76
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 0,
+      "sentence": 0,
+      "list": 0,
+      "syntax": 0,
+      "later": 0,
+      "pure12": 0,
+      "pureend": 0,
+      "local12": 0,
+      "localend": 0,
+      "joint12": 0,
+      "jointend": 0
+     },
+     "best": "later",
+     "joint12": {
+      "gap": -0.07692307692307687,
+      "plus": 0,
+      "minus": 1,
+      "ci": [
+       -0.23076923076923078,
+       0.0
+      ]
+     },
+     "jointend": {
+      "gap": 0.025641025641025772,
+      "plus": 1,
+      "minus": 0,
+      "ci": [
+       0.0,
+       0.07692307692307693
+      ]
+     },
+     "pure12": {
+      "gap": -0.14102564102564102,
+      "plus": 0,
+      "minus": 3,
+      "ci": [
+       -0.32051282051282054,
+       0.0
+      ]
+     }
+    },
+    "unique": {
+     "articles": 10,
+     "groups": 13,
+     "mentions": 66,
+     "cap": 47,
+     "macro": {
+      "positive": 0.0,
+      "negative": 0.0,
+      "near": 0.65,
+      "sentence": 0.65,
+      "list": 0.75,
+      "syntax": 0.75,
+      "later": 0.75,
+      "pure12": 0.7,
+      "pureend": 0.8,
+      "local12": 0.75,
+      "localend": 0.8,
+      "joint12": 0.75,
+      "jointend": 0.8
+     },
+     "individual": {
+      "positive": 0.6986111111111111,
+      "negative": 0.3013888888888889,
+      "near": 0.9133333333333333,
+      "sentence": 0.9133333333333333,
+      "list": 0.9466666666666667,
+      "syntax": 0.9466666666666667,
+      "later": 0.9466666666666667,
+      "pure12": 0.9183333333333333,
+      "pureend": 0.9416666666666667,
+      "local12": 0.9466666666666667,
+      "localend": 0.9666666666666667,
+      "joint12": 0.9466666666666667,
+      "jointend": 0.9666666666666667
+     },
+     "full": {
+      "positive": 0,
+      "negative": 0,
+      "near": 9,
+      "sentence": 9,
+      "list": 10,
+      "syntax": 10,
+      "later": 10,
+      "pure12": 9,
+      "pureend": 11,
+      "local12": 10,
+      "localend": 11,
+      "joint12": 10,
+      "jointend": 11
+     },
+     "hits": {
+      "positive": 47,
+      "negative": 19,
+      "near": 59,
+      "sentence": 59,
+      "list": 62,
+      "syntax": 62,
+      "later": 62,
+      "pure12": 60,
+      "pureend": 60,
+      "local12": 62,
+      "localend": 63,
+      "joint12": 62,
+      "jointend": 63
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 0,
+      "sentence": 0,
+      "list": 0,
+      "syntax": 0,
+      "later": 0,
+      "pure12": 0,
+      "pureend": 0,
+      "local12": 0,
+      "localend": 0,
+      "joint12": 0,
+      "jointend": 0
+     },
+     "best": "list",
+     "joint12": {
+      "gap": 0.0,
+      "plus": 0,
+      "minus": 0,
+      "ci": [
+       0.0,
+       0.0
+      ]
+     },
+     "jointend": {
+      "gap": 0.050000000000000044,
+      "plus": 1,
+      "minus": 0,
+      "ci": [
+       0.0,
+       0.15
+      ]
+     },
+     "pure12": {
+      "gap": -0.050000000000000044,
+      "plus": 0,
+      "minus": 1,
+      "ci": [
+       -0.15,
+       0.0
+      ]
+     }
+    },
+    "any": {
+     "articles": 44,
+     "groups": 97,
+     "mentions": 287,
+     "cap": 263,
+     "macro": {
+      "positive": 0.6368506493506494,
+      "negative": 0.08814935064935066,
+      "near": 0.648430735930736,
+      "sentence": 0.648430735930736,
+      "list": 0.6711580086580087,
+      "syntax": 0.6711580086580087,
+      "later": 0.6984307359307359,
+      "pure12": 0.673051948051948,
+      "pureend": 0.6741883116883116,
+      "local12": 0.6711580086580087,
+      "localend": 0.6741883116883116,
+      "joint12": 0.6757034632034632,
+      "jointend": 0.701461038961039
+     },
+     "individual": {
+      "positive": 0.8274965564738292,
+      "negative": 0.1725034435261708,
+      "near": 0.7531254530955488,
+      "sentence": 0.7569133318834276,
+      "list": 0.7644890894591851,
+      "syntax": 0.7644890894591851,
+      "later": 0.777746665216761,
+      "pure12": 0.7646612657677251,
+      "pureend": 0.7604520081194722,
+      "local12": 0.7644890894591851,
+      "localend": 0.7661338263012905,
+      "joint12": 0.7663830288531246,
+      "jointend": 0.7793914020588661
+     },
+     "full": {
+      "positive": 68,
+      "negative": 11,
+      "near": 63,
+      "sentence": 63,
+      "list": 64,
+      "syntax": 64,
+      "later": 66,
+      "pure12": 64,
+      "pureend": 64,
+      "local12": 64,
+      "localend": 64,
+      "joint12": 65,
+      "jointend": 66
+     },
+     "hits": {
+      "positive": 245,
+      "negative": 42,
+      "near": 216,
+      "sentence": 217,
+      "list": 220,
+      "syntax": 220,
+      "later": 222,
+      "pure12": 220,
+      "pureend": 217,
+      "local12": 220,
+      "localend": 220,
+      "joint12": 221,
+      "jointend": 222
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 46,
+      "sentence": 46,
+      "list": 46,
+      "syntax": 46,
+      "later": 46,
+      "pure12": 46,
+      "pureend": 46,
+      "local12": 46,
+      "localend": 46,
+      "joint12": 46,
+      "jointend": 46
+     },
+     "best": "later",
+     "joint12": {
+      "gap": -0.022727272727272707,
+      "plus": 0,
+      "minus": 1,
+      "ci": [
+       -0.06818181818181818,
+       0.0
+      ]
+     },
+     "jointend": {
+      "gap": 0.00303030303030305,
+      "plus": 1,
+      "minus": 1,
+      "ci": [
+       -0.013636363636363641,
+       0.022727272727272728
+      ]
+     },
+     "pure12": {
+      "gap": -0.02537878787878789,
+      "plus": 1,
+      "minus": 3,
+      "ci": [
+       -0.0821969696969697,
+       0.013636363636363634
+      ]
+     }
+    },
+    "all": {
+     "articles": 44,
+     "groups": 97,
+     "mentions": 320,
+     "cap": 290,
+     "macro": {
+      "positive": 0.6368506493506494,
+      "negative": 0.08814935064935066,
+      "near": 0.648430735930736,
+      "sentence": 0.648430735930736,
+      "list": 0.6711580086580087,
+      "syntax": 0.6711580086580087,
+      "later": 0.6984307359307359,
+      "pure12": 0.673051948051948,
+      "pureend": 0.6741883116883116,
+      "local12": 0.6711580086580087,
+      "localend": 0.6741883116883116,
+      "joint12": 0.6757034632034632,
+      "jointend": 0.701461038961039
+     },
+     "individual": {
+      "positive": 0.8214359504132231,
+      "negative": 0.17856404958677685,
+      "near": 0.7504739379440336,
+      "sentence": 0.7550193924894881,
+      "list": 0.7625951500652458,
+      "syntax": 0.7641103015803973,
+      "later": 0.7724436349137306,
+      "pure12": 0.7574642960707554,
+      "pureend": 0.7568535232709874,
+      "local12": 0.7641103015803973,
+      "localend": 0.7648080687255329,
+      "joint12": 0.758807271277367,
+      "jointend": 0.7731414020588662
+     },
+     "full": {
+      "positive": 68,
+      "negative": 11,
+      "near": 63,
+      "sentence": 63,
+      "list": 64,
+      "syntax": 64,
+      "later": 66,
+      "pure12": 64,
+      "pureend": 64,
+      "local12": 64,
+      "localend": 64,
+      "joint12": 65,
+      "jointend": 66
+     },
+     "hits": {
+      "positive": 271,
+      "negative": 49,
+      "near": 243,
+      "sentence": 245,
+      "list": 248,
+      "syntax": 249,
+      "later": 251,
+      "pure12": 247,
+      "pureend": 245,
+      "local12": 249,
+      "localend": 249,
+      "joint12": 248,
+      "jointend": 251
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 47,
+      "sentence": 47,
+      "list": 47,
+      "syntax": 46,
+      "later": 46,
+      "pure12": 46,
+      "pureend": 46,
+      "local12": 46,
+      "localend": 46,
+      "joint12": 46,
+      "jointend": 46
+     },
+     "best": "later",
+     "joint12": {
+      "gap": -0.022727272727272707,
+      "plus": 0,
+      "minus": 1,
+      "ci": [
+       -0.06818181818181818,
+       0.0
+      ]
+     },
+     "jointend": {
+      "gap": 0.00303030303030305,
+      "plus": 1,
+      "minus": 1,
+      "ci": [
+       -0.013636363636363641,
+       0.022727272727272728
+      ]
+     },
+     "pure12": {
+      "gap": -0.02537878787878789,
+      "plus": 1,
+      "minus": 3,
+      "ci": [
+       -0.0821969696969697,
+       0.013636363636363634
+      ]
+     }
+    },
+    "all_mixed": {
+     "articles": 13,
+     "groups": 18,
+     "mentions": 96,
+     "cap": 66,
+     "macro": {
+      "positive": 0.0,
+      "negative": 0.0,
+      "near": 0.46153846153846156,
+      "sentence": 0.46153846153846156,
+      "list": 0.5384615384615384,
+      "syntax": 0.5384615384615384,
+      "later": 0.641025641025641,
+      "pure12": 0.49999999999999994,
+      "pureend": 0.5641025641025641,
+      "local12": 0.5384615384615384,
+      "localend": 0.5641025641025641,
+      "joint12": 0.5641025641025641,
+      "jointend": 0.6666666666666667
+     },
+     "individual": {
+      "positive": 0.6553418803418803,
+      "negative": 0.34465811965811965,
+      "near": 0.8153846153846154,
+      "sentence": 0.8307692307692308,
+      "list": 0.8564102564102564,
+      "syntax": 0.8641025641025641,
+      "later": 0.8948717948717949,
+      "pure12": 0.8192307692307692,
+      "pureend": 0.8435897435897436,
+      "local12": 0.8641025641025641,
+      "localend": 0.8705128205128205,
+      "joint12": 0.8487179487179487,
+      "jointend": 0.9012820512820513
+     },
+     "full": {
+      "positive": 0,
+      "negative": 0,
+      "near": 9,
+      "sentence": 9,
+      "list": 10,
+      "syntax": 10,
+      "later": 12,
+      "pure12": 9,
+      "pureend": 11,
+      "local12": 10,
+      "localend": 11,
+      "joint12": 11,
+      "jointend": 13
+     },
+     "hits": {
+      "positive": 64,
+      "negative": 32,
+      "near": 77,
+      "sentence": 79,
+      "list": 82,
+      "syntax": 83,
+      "later": 85,
+      "pure12": 79,
+      "pureend": 80,
+      "local12": 83,
+      "localend": 84,
+      "joint12": 82,
+      "jointend": 86
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 1,
+      "sentence": 1,
+      "list": 1,
+      "syntax": 0,
+      "later": 0,
+      "pure12": 0,
+      "pureend": 0,
+      "local12": 0,
+      "localend": 0,
+      "joint12": 0,
+      "jointend": 0
+     },
+     "best": "later",
+     "joint12": {
+      "gap": -0.07692307692307687,
+      "plus": 0,
+      "minus": 1,
+      "ci": [
+       -0.23076923076923078,
+       0.0
+      ]
+     },
+     "jointend": {
+      "gap": 0.025641025641025772,
+      "plus": 1,
+      "minus": 0,
+      "ci": [
+       0.0,
+       0.07692307692307693
+      ]
+     },
+     "pure12": {
+      "gap": -0.14102564102564102,
+      "plus": 0,
+      "minus": 3,
+      "ci": [
+       -0.32051282051282054,
+       0.0
+      ]
+     }
+    },
+    "many": {
+     "articles": 4,
+     "groups": 4,
+     "mentions": 31,
+     "cap": 21,
+     "macro": {
+      "positive": 0.0,
+      "negative": 0.0,
+      "near": 0.5,
+      "sentence": 0.5,
+      "list": 0.75,
+      "syntax": 0.75,
+      "later": 0.75,
+      "pure12": 0.75,
+      "pureend": 0.75,
+      "local12": 0.75,
+      "localend": 0.75,
+      "joint12": 0.75,
+      "jointend": 0.75
+     },
+     "individual": {
+      "positive": 0.6527777777777778,
+      "negative": 0.3472222222222222,
+      "near": 0.875,
+      "sentence": 0.875,
+      "list": 0.9583333333333334,
+      "syntax": 0.9583333333333334,
+      "later": 0.9583333333333334,
+      "pure12": 0.9375,
+      "pureend": 0.8958333333333334,
+      "local12": 0.9583333333333334,
+      "localend": 0.9583333333333334,
+      "joint12": 0.9583333333333334,
+      "jointend": 0.9583333333333334
+     },
+     "full": {
+      "positive": 0,
+      "negative": 0,
+      "near": 2,
+      "sentence": 2,
+      "list": 3,
+      "syntax": 3,
+      "later": 3,
+      "pure12": 3,
+      "pureend": 3,
+      "local12": 3,
+      "localend": 3,
+      "joint12": 3,
+      "jointend": 3
+     },
+     "hits": {
+      "positive": 21,
+      "negative": 10,
+      "near": 26,
+      "sentence": 26,
+      "list": 29,
+      "syntax": 29,
+      "later": 29,
+      "pure12": 28,
+      "pureend": 26,
+      "local12": 29,
+      "localend": 29,
+      "joint12": 29,
+      "jointend": 29
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 0,
+      "sentence": 0,
+      "list": 0,
+      "syntax": 0,
+      "later": 0,
+      "pure12": 0,
+      "pureend": 0,
+      "local12": 0,
+      "localend": 0,
+      "joint12": 0,
+      "jointend": 0
+     },
+     "best": "list",
+     "joint12": {
+      "gap": 0.0,
+      "plus": 0,
+      "minus": 0
+     },
+     "jointend": {
+      "gap": 0.0,
+      "plus": 0,
+      "minus": 0
+     },
+     "pure12": {
+      "gap": 0.0,
+      "plus": 0,
+      "minus": 0
+     }
+    },
+    "sentence": {
+     "articles": 6,
+     "groups": 11,
+     "mentions": 41,
+     "cap": 29,
+     "macro": {
+      "positive": 0.0,
+      "negative": 0.0,
+      "near": 0.0,
+      "sentence": 0.0,
+      "list": 0.16666666666666666,
+      "syntax": 0.16666666666666666,
+      "later": 0.5,
+      "pure12": 0.16666666666666666,
+      "pureend": 0.20833333333333334,
+      "local12": 0.16666666666666666,
+      "localend": 0.20833333333333334,
+      "joint12": 0.3333333333333333,
+      "jointend": 0.5416666666666666
+     },
+     "individual": {
+      "positive": 0.6296296296296297,
+      "negative": 0.37037037037037035,
+      "near": 0.6388888888888888,
+      "sentence": 0.6388888888888888,
+      "list": 0.6944444444444444,
+      "syntax": 0.6944444444444444,
+      "later": 0.8611111111111112,
+      "pure12": 0.6805555555555556,
+      "pureend": 0.6736111111111112,
+      "local12": 0.6944444444444444,
+      "localend": 0.7152777777777778,
+      "joint12": 0.7777777777777778,
+      "jointend": 0.8819444444444444
+     },
+     "full": {
+      "positive": 0,
+      "negative": 0,
+      "near": 0,
+      "sentence": 0,
+      "list": 1,
+      "syntax": 1,
+      "later": 4,
+      "pure12": 1,
+      "pureend": 2,
+      "local12": 1,
+      "localend": 2,
+      "joint12": 2,
+      "jointend": 5
+     },
+     "hits": {
+      "positive": 27,
+      "negative": 14,
+      "near": 28,
+      "sentence": 28,
+      "list": 31,
+      "syntax": 31,
+      "later": 34,
+      "pure12": 30,
+      "pureend": 29,
+      "local12": 31,
+      "localend": 32,
+      "joint12": 32,
+      "jointend": 35
+     },
+     "abstentions": {
+      "positive": 0,
+      "negative": 0,
+      "near": 0,
+      "sentence": 0,
+      "list": 0,
+      "syntax": 0,
+      "later": 0,
+      "pure12": 0,
+      "pureend": 0,
+      "local12": 0,
+      "localend": 0,
+      "joint12": 0,
+      "jointend": 0
+     },
+     "best": "later",
+     "joint12": {
+      "gap": -0.16666666666666669,
+      "plus": 0,
+      "minus": 2,
+      "ci": [
+       -0.5,
+       0.0
+      ]
+     },
+     "jointend": {
+      "gap": 0.04166666666666663,
+      "plus": 1,
+      "minus": 0,
+      "ci": [
+       0.0,
+       0.125
+      ]
+     },
+     "pure12": {
+      "gap": -0.33333333333333337,
+      "plus": 0,
+      "minus": 3,
+      "ci": [
+       -0.6666666666666666,
+       0.0
+      ]
+     }
+    }
+   },
+   "counts": {
+    "raw_mentions": 381,
+    "cue_words": 207,
+    "available_cues": 206,
+    "proposed_pairs": 970,
+    "visible_pairs": 970,
+    "full_spans": 103,
+    "spans": 588,
+    "no_table": 48,
+    "late_identifier": 444,
+    "no_decision": 69,
+    "uncovered_raw": 13
+   },
+   "passed": false
+  }
+ },
+ "passes": false
+}

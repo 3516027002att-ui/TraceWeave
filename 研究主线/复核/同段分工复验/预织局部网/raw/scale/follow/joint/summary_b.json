@@ -1,0 +1,373 @@
+{
+ "lock": "f3375af0e5b8a5408fbbdaa7bafdb0a2875f648d7a912acc078af0764e29c717",
+ "graph": "929d559ff4b5c5b70b578344dac99b6d9ccc4b8589750ad6e9c18289bb0c8fe4",
+ "receipts": {
+  "qwen": "493f13b04fc91f2d4f7fb507029ba558ef20c2db4a36725f17b4d311a1719fc2",
+  "dec": "5e6a8a6793b947845c982a90292a354ab7f62e42cf06a4fbccb1299d29567edc",
+  "bloom": "21ad8ef26624cdd027c8ad063b24746a859adf4f6f06a8499a6ca83682faa851",
+  "smol": "a0c9ef22e1218bc1d8705948406412c629aa97a344cb6ef5144d5ba947683c1c"
+ },
+ "results": {
+  "qwen": {
+   "score": "54a40b7bd49b41c655b67ddd34513584824fc9f89ed9feee7199acc13681a47d",
+   "meets": false,
+   "primary": {
+    "articles": 10,
+    "groups": 12,
+    "items": 106,
+    "macro": {
+     "near": 0.1,
+     "syntax": 0.2,
+     "ordered": 0.3,
+     "parallel": 0.4,
+     "linked": 0.4,
+     "pure12": 0.3,
+     "link12": 0.4,
+     "linkend": 0.4
+    },
+    "individual": {
+     "near": 0.4410924369747899,
+     "syntax": 0.5163492063492063,
+     "ordered": 0.5385714285714286,
+     "parallel": 0.6171428571428571,
+     "linked": 0.6171428571428571,
+     "pure12": 0.5651755774773678,
+     "link12": 0.6504761904761904,
+     "linkend": 0.6504761904761904
+    },
+    "full": {
+     "near": 1,
+     "syntax": 2,
+     "ordered": 3,
+     "parallel": 4,
+     "linked": 4,
+     "pure12": 3,
+     "link12": 4,
+     "linkend": 4
+    },
+    "hits": {
+     "near": 54,
+     "syntax": 62,
+     "ordered": 64,
+     "parallel": 69,
+     "linked": 69,
+     "pure12": 45,
+     "link12": 70,
+     "linkend": 70
+    },
+    "best": "parallel",
+    "link12": {
+     "gap": 0.0,
+     "plus": 0,
+     "minus": 0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "counts": {
+    "no_table": 78,
+    "repeat_table": 48,
+    "repeat_paragraph": 11,
+    "no_decision": 34,
+    "conflict": 0,
+    "few_mentioned": 6,
+    "not_visible": 2,
+    "eligible": 106,
+    "blind_rows": 285,
+    "items": 285,
+    "paragraphs": 35,
+    "paragraphs_no_codes": 2,
+    "items_no_codes": 15,
+    "extra_rows": 0,
+    "missing_row": 0,
+    "primary_missing_row": 0,
+    "eligible_nonprimary": 0,
+    "primary_items": 106,
+    "primary_groups": 12,
+    "linkable": 114,
+    "missing_id": 5,
+    "other_paragraph": 4,
+    "absent_window": 1,
+    "no_codes_linkable": 3,
+    "items_with_outside_id": 0,
+    "unlisted_items": 18,
+    "unlisted_groups": 4,
+    "selected": 32,
+    "skipped": 217
+   }
+  },
+  "dec": {
+   "score": "80f68eb7e828afcf095b2e162dbb8519b4d7645215fe75c2f6c7eb0152b6eb0a",
+   "meets": false,
+   "primary": {
+    "articles": 10,
+    "groups": 12,
+    "items": 106,
+    "macro": {
+     "near": 0.1,
+     "syntax": 0.2,
+     "ordered": 0.3,
+     "parallel": 0.4,
+     "linked": 0.4,
+     "pure12": 0.3,
+     "link12": 0.4,
+     "linkend": 0.4
+    },
+    "individual": {
+     "near": 0.4410924369747899,
+     "syntax": 0.5163492063492063,
+     "ordered": 0.5385714285714286,
+     "parallel": 0.6171428571428571,
+     "linked": 0.6171428571428571,
+     "pure12": 0.5540644663662566,
+     "link12": 0.6504761904761904,
+     "linkend": 0.6504761904761904
+    },
+    "full": {
+     "near": 1,
+     "syntax": 2,
+     "ordered": 3,
+     "parallel": 4,
+     "linked": 4,
+     "pure12": 3,
+     "link12": 4,
+     "linkend": 4
+    },
+    "hits": {
+     "near": 54,
+     "syntax": 62,
+     "ordered": 64,
+     "parallel": 69,
+     "linked": 69,
+     "pure12": 44,
+     "link12": 70,
+     "linkend": 70
+    },
+    "best": "parallel",
+    "link12": {
+     "gap": 0.0,
+     "plus": 0,
+     "minus": 0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "counts": {
+    "no_table": 78,
+    "repeat_table": 48,
+    "repeat_paragraph": 11,
+    "no_decision": 34,
+    "conflict": 0,
+    "few_mentioned": 6,
+    "not_visible": 2,
+    "eligible": 106,
+    "blind_rows": 285,
+    "items": 285,
+    "paragraphs": 35,
+    "paragraphs_no_codes": 2,
+    "items_no_codes": 15,
+    "extra_rows": 0,
+    "missing_row": 0,
+    "primary_missing_row": 0,
+    "eligible_nonprimary": 0,
+    "primary_items": 106,
+    "primary_groups": 12,
+    "linkable": 114,
+    "missing_id": 5,
+    "other_paragraph": 4,
+    "absent_window": 1,
+    "no_codes_linkable": 3,
+    "items_with_outside_id": 0,
+    "unlisted_items": 18,
+    "unlisted_groups": 4,
+    "selected": 32,
+    "skipped": 217
+   }
+  },
+  "bloom": {
+   "score": "d4c8e2a7b0d3975b2b22602b0f759c502fb777167f45b5c8cf1c6a60f4eb2e70",
+   "meets": false,
+   "primary": {
+    "articles": 10,
+    "groups": 12,
+    "items": 106,
+    "macro": {
+     "near": 0.1,
+     "syntax": 0.2,
+     "ordered": 0.3,
+     "parallel": 0.4,
+     "linked": 0.4,
+     "pure12": 0.2,
+     "link12": 0.4,
+     "linkend": 0.4
+    },
+    "individual": {
+     "near": 0.4410924369747899,
+     "syntax": 0.5163492063492063,
+     "ordered": 0.5385714285714286,
+     "parallel": 0.6171428571428571,
+     "linked": 0.6171428571428571,
+     "pure12": 0.4980193236714976,
+     "link12": 0.6504761904761904,
+     "linkend": 0.6504761904761904
+    },
+    "full": {
+     "near": 1,
+     "syntax": 2,
+     "ordered": 3,
+     "parallel": 4,
+     "linked": 4,
+     "pure12": 2,
+     "link12": 4,
+     "linkend": 4
+    },
+    "hits": {
+     "near": 54,
+     "syntax": 62,
+     "ordered": 64,
+     "parallel": 69,
+     "linked": 69,
+     "pure12": 55,
+     "link12": 70,
+     "linkend": 70
+    },
+    "best": "parallel",
+    "link12": {
+     "gap": 0.0,
+     "plus": 0,
+     "minus": 0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "counts": {
+    "no_table": 78,
+    "repeat_table": 48,
+    "repeat_paragraph": 11,
+    "no_decision": 34,
+    "conflict": 0,
+    "few_mentioned": 6,
+    "not_visible": 2,
+    "eligible": 106,
+    "blind_rows": 285,
+    "items": 285,
+    "paragraphs": 35,
+    "paragraphs_no_codes": 2,
+    "items_no_codes": 15,
+    "extra_rows": 0,
+    "missing_row": 0,
+    "primary_missing_row": 0,
+    "eligible_nonprimary": 0,
+    "primary_items": 106,
+    "primary_groups": 12,
+    "linkable": 114,
+    "missing_id": 5,
+    "other_paragraph": 4,
+    "absent_window": 1,
+    "no_codes_linkable": 3,
+    "items_with_outside_id": 0,
+    "unlisted_items": 18,
+    "unlisted_groups": 4,
+    "selected": 32,
+    "skipped": 217
+   }
+  },
+  "smol": {
+   "score": "b92c3cab51e377b35e623cf67f2d59e235163fa336624407fd669a0e775f0210",
+   "meets": false,
+   "primary": {
+    "articles": 10,
+    "groups": 12,
+    "items": 106,
+    "macro": {
+     "near": 0.1,
+     "syntax": 0.2,
+     "ordered": 0.3,
+     "parallel": 0.4,
+     "linked": 0.4,
+     "pure12": 0.2,
+     "link12": 0.4,
+     "linkend": 0.4
+    },
+    "individual": {
+     "near": 0.4410924369747899,
+     "syntax": 0.5163492063492063,
+     "ordered": 0.5385714285714286,
+     "parallel": 0.6171428571428571,
+     "linked": 0.6171428571428571,
+     "pure12": 0.5501173222912353,
+     "link12": 0.6504761904761904,
+     "linkend": 0.6504761904761904
+    },
+    "full": {
+     "near": 1,
+     "syntax": 2,
+     "ordered": 3,
+     "parallel": 4,
+     "linked": 4,
+     "pure12": 2,
+     "link12": 4,
+     "linkend": 4
+    },
+    "hits": {
+     "near": 54,
+     "syntax": 62,
+     "ordered": 64,
+     "parallel": 69,
+     "linked": 69,
+     "pure12": 53,
+     "link12": 70,
+     "linkend": 70
+    },
+    "best": "parallel",
+    "link12": {
+     "gap": 0.0,
+     "plus": 0,
+     "minus": 0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "counts": {
+    "no_table": 78,
+    "repeat_table": 48,
+    "repeat_paragraph": 11,
+    "no_decision": 34,
+    "conflict": 0,
+    "few_mentioned": 6,
+    "not_visible": 2,
+    "eligible": 106,
+    "blind_rows": 285,
+    "items": 285,
+    "paragraphs": 35,
+    "paragraphs_no_codes": 2,
+    "items_no_codes": 15,
+    "extra_rows": 0,
+    "missing_row": 0,
+    "primary_missing_row": 0,
+    "eligible_nonprimary": 0,
+    "primary_items": 106,
+    "primary_groups": 12,
+    "linkable": 114,
+    "missing_id": 5,
+    "other_paragraph": 4,
+    "absent_window": 1,
+    "no_codes_linkable": 3,
+    "items_with_outside_id": 0,
+    "unlisted_items": 18,
+    "unlisted_groups": 4,
+    "selected": 32,
+    "skipped": 217
+   }
+  }
+ },
+ "passes": false
+}

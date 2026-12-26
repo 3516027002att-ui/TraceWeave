@@ -1,0 +1,3779 @@
+{
+ "seed": 719993,
+ "python": "3.12.10",
+ "sha256": {
+  "ambiguity_logic.py": "acb8b39dd3e31b5c696ae6351a66fd387c10ee5b019347b19d629f8ff053f099",
+  "ambiguity_check.py": "4c2ce163f643a757fcfe94ed900091ba01883b7d3dfcc4a7d29b693fdaa34627",
+  "natrewrite_logic.py": "19e833d1294830cee5bd636cd8e8e433100209553914837cc94057e473db56f6",
+  "natrewrite_model.json": "73169a9f15af83a00cfb7c2bffc080237ffd62fce050f7894561354989afed62",
+  "natrewrite_eval.py": "e202db8b589d0b2f408a575f6a81891ee48ed2a70779038942eeaf42ced3d775",
+  "ambiguity_results.json": "5620196dcac4c73d4c61a25e902317474e0b4cd6d93b843a4632a01781157c33",
+  "ambcert_logic.py": "02eec998bd9c881030ac5e91d3849b0714e08ae622529aa0e9d29046be684db6",
+  "ambcert_check.py": "4df7e7089ebe4e26baa709626e82bb210a4ef15102f6666690136a6c149bae2c",
+  "proofext_fetch.py": "ada12f54e4da81f538b04473da98d2ff3bf6c73a291e22565f47cf70dec88d92",
+  "resource_run.py": "7f386e3252c28e2784030f5722a69c93036a47b73ba904a2f84ceaf217b88904"
+ },
+ "contract": "Post-test diagnostics. All targets use ordered proof trees. Hidden boundary values independent. No gold scoring or model inference. One unit per refinement. Timings include fresh text/query parsing.",
+ "synthetic": {
+  "named": {
+   "same_cost_earlier_span": {
+    "parts": [
+     "Bob.",
+     "red.",
+     "Bob red."
+    ],
+    "hard": [
+     0
+    ],
+    "actual": {
+     "0": false,
+     "1": false
+    },
+    "targets": [
+     [
+      "bob",
+      "red"
+     ]
+    ],
+    "truth": [
+     [
+      1,
+      [
+       [
+        2,
+        3
+       ]
+      ]
+     ]
+    ],
+    "lower": [],
+    "minimum": [
+     0
+    ],
+    "blocks": [
+     [
+      0
+     ]
+    ],
+    "stats": {
+     "counts": {
+      "instances": 1,
+      "queries": 1,
+      "hidden": 1,
+      "worlds": 2,
+      "base": 0,
+      "exhaustive": 1,
+      "singleton": 1,
+      "base_exact": 0,
+      "singleton_exact": 1,
+      "needs_more_than_singletons": 0,
+      "stable": 0,
+      "any_missing": 0,
+      "extra_blocks": 1
+     },
+     "offline": {
+      "reference_forests": 1,
+      "reference_units": 1,
+      "initial_units": 2,
+      "separations": 1,
+      "forests": 1,
+      "forest_units": 2,
+      "blocks_added": 1,
+      "nonunit_added": 0,
+      "hit_nodes": 1
+     },
+     "relax": {
+      "initial_units": 2,
+      "rounds": 2,
+      "forests": 2,
+      "forest_units": 3,
+      "refined": 1,
+      "tight": 1,
+      "overhead": 0
+     },
+     "compat": {
+      "initial_units": 2,
+      "rounds": 2,
+      "forests": 2,
+      "forest_units": 3,
+      "refined": 1,
+      "tight": 1,
+      "overhead": 0
+     },
+     "defer": {
+      "initial_units": 2,
+      "rounds": 2,
+      "forests": 2,
+      "forest_units": 3,
+      "refined": 1,
+      "tight": 1,
+      "overhead": 0
+     }
+    }
+   },
+   "two_flips": {
+    "parts": [
+     "Bob.",
+     "plain.",
+     "red.",
+     "Bob red."
+    ],
+    "hard": [
+     0,
+     1
+    ],
+    "actual": {
+     "0": false,
+     "1": false,
+     "2": false
+    },
+    "targets": [
+     [
+      "bob",
+      "red"
+     ]
+    ],
+    "truth": [
+     [
+      1,
+      [
+       [
+        3,
+        4
+       ]
+      ]
+     ]
+    ],
+    "lower": [],
+    "minimum": [
+     0
+    ],
+    "blocks": [
+     [
+      0,
+      1
+     ]
+    ],
+    "stats": {
+     "counts": {
+      "instances": 1,
+      "queries": 1,
+      "hidden": 2,
+      "worlds": 4,
+      "base": 0,
+      "exhaustive": 1,
+      "singleton": 0,
+      "base_exact": 0,
+      "singleton_exact": 0,
+      "needs_more_than_singletons": 1,
+      "stable": 0,
+      "any_missing": 0,
+      "extra_blocks": 1
+     },
+     "offline": {
+      "reference_forests": 1,
+      "reference_units": 1,
+      "initial_units": 2,
+      "separations": 2,
+      "forests": 2,
+      "forest_units": 3,
+      "blocks_added": 1,
+      "nonunit_added": 1,
+      "hit_nodes": 1
+     },
+     "relax": {
+      "initial_units": 2,
+      "rounds": 2,
+      "forests": 2,
+      "forest_units": 3,
+      "refined": 1,
+      "tight": 1,
+      "overhead": 0
+     },
+     "compat": {
+      "initial_units": 2,
+      "rounds": 2,
+      "forests": 2,
+      "forest_units": 3,
+      "refined": 1,
+      "tight": 1,
+      "overhead": 0
+     },
+     "defer": {
+      "initial_units": 2,
+      "rounds": 2,
+      "forests": 2,
+      "forest_units": 3,
+      "refined": 1,
+      "tight": 1,
+      "overhead": 0
+     }
+    }
+   },
+   "forced_span": {
+    "parts": [
+     "plain.",
+     "Bob.",
+     "red.",
+     "plain."
+    ],
+    "hard": [
+     0,
+     1,
+     2
+    ],
+    "actual": {
+     "0": false,
+     "1": true,
+     "2": false
+    },
+    "targets": [
+     [
+      "bob",
+      "red"
+     ]
+    ],
+    "truth": [
+     [
+      1,
+      [
+       [
+        1,
+        3
+       ]
+      ]
+     ]
+    ],
+    "lower": [
+     0,
+     1,
+     2
+    ],
+    "minimum": [
+     0,
+     1,
+     2
+    ],
+    "blocks": [],
+    "stats": {
+     "counts": {
+      "instances": 1,
+      "queries": 1,
+      "hidden": 3,
+      "worlds": 8,
+      "base": 3,
+      "exhaustive": 3,
+      "singleton": 3,
+      "base_exact": 1,
+      "singleton_exact": 1,
+      "needs_more_than_singletons": 0,
+      "stable": 0,
+      "any_missing": 0,
+      "extra_blocks": 0
+     },
+     "offline": {
+      "reference_forests": 1,
+      "reference_units": 1,
+      "base_covers_all": 1
+     },
+     "relax": {
+      "initial_units": 4,
+      "rounds": 4,
+      "forests": 4,
+      "forest_units": 9,
+      "refined": 3,
+      "tight": 1,
+      "overhead": 0
+     },
+     "compat": {
+      "initial_units": 4,
+      "rounds": 4,
+      "forests": 4,
+      "forest_units": 9,
+      "refined": 3,
+      "tight": 1,
+      "overhead": 0
+     },
+     "defer": {
+      "initial_units": 4,
+      "rounds": 4,
+      "forests": 4,
+      "forest_units": 9,
+      "refined": 3,
+      "tight": 1,
+      "overhead": 0
+     }
+    }
+   },
+   "overlap": {
+    "parts": [
+     "Bob red.",
+     "Gary.",
+     "red cold.",
+     "green red."
+    ],
+    "hard": [
+     0,
+     1,
+     2
+    ],
+    "actual": {
+     "0": false,
+     "1": false,
+     "2": false
+    },
+    "targets": [
+     [
+      "bob",
+      "green"
+     ]
+    ],
+    "truth": [
+     null
+    ],
+    "lower": [],
+    "minimum": [],
+    "blocks": [],
+    "stats": {
+     "counts": {
+      "instances": 1,
+      "queries": 1,
+      "hidden": 3,
+      "worlds": 8,
+      "base": 0,
+      "exhaustive": 0,
+      "singleton": 0,
+      "base_exact": 1,
+      "singleton_exact": 1,
+      "needs_more_than_singletons": 0,
+      "stable": 1,
+      "any_missing": 1,
+      "extra_blocks": 0
+     },
+     "offline": {
+      "reference_forests": 1,
+      "reference_units": 3,
+      "initial_units": 6,
+      "separations": 1,
+      "forests": 3,
+      "forest_units": 13,
+      "conflict_splits": 1
+     },
+     "relax": {
+      "initial_units": 6,
+      "rounds": 4,
+      "forests": 4,
+      "forest_units": 19,
+      "refined": 3,
+      "tight": 0,
+      "overhead": 3
+     },
+     "compat": {
+      "initial_units": 6,
+      "rounds": 1,
+      "forests": 3,
+      "forest_units": 13,
+      "conflict_splits": 1,
+      "tight": 1,
+      "overhead": 0
+     },
+     "defer": {
+      "initial_units": 6,
+      "rounds": 1,
+      "forests": 3,
+      "forest_units": 13,
+      "delayed_searches": 1,
+      "conflict_splits": 1,
+      "tight": 1,
+      "overhead": 0
+     }
+    }
+   },
+   "triangle": {
+    "parts": [
+     "Bob.",
+     "red.",
+     "Bob.",
+     "blue.",
+     "Bob.",
+     "cold.",
+     "red blue green.",
+     "blue cold green.",
+     "red cold green."
+    ],
+    "hard": [
+     0,
+     2,
+     4
+    ],
+    "actual": {
+     "0": false,
+     "1": false,
+     "2": false,
+     "3": false,
+     "4": false,
+     "5": false,
+     "6": false,
+     "7": false
+    },
+    "targets": [
+     [
+      "bob",
+      "green"
+     ]
+    ],
+    "truth": [
+     null
+    ],
+    "lower": [],
+    "minimum": [
+     0,
+     2
+    ],
+    "blocks": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "stats": {
+     "counts": {
+      "instances": 1,
+      "queries": 1,
+      "hidden": 3,
+      "worlds": 8,
+      "base": 0,
+      "exhaustive": 2,
+      "singleton": 0,
+      "base_exact": 0,
+      "singleton_exact": 0,
+      "needs_more_than_singletons": 1,
+      "stable": 0,
+      "any_missing": 1,
+      "extra_blocks": 3
+     },
+     "offline": {
+      "reference_forests": 1,
+      "reference_units": 3,
+      "initial_units": 6,
+      "separations": 4,
+      "forests": 4,
+      "forest_units": 20,
+      "blocks_added": 3,
+      "nonunit_added": 3,
+      "hit_nodes": 5
+     },
+     "relax": {
+      "initial_units": 6,
+      "rounds": 3,
+      "forests": 3,
+      "forest_units": 15,
+      "refined": 2,
+      "tight": 1,
+      "overhead": 0
+     },
+     "compat": {
+      "initial_units": 6,
+      "rounds": 3,
+      "forests": 3,
+      "forest_units": 15,
+      "refined": 2,
+      "tight": 1,
+      "overhead": 0
+     },
+     "defer": {
+      "initial_units": 6,
+      "rounds": 3,
+      "forests": 3,
+      "forest_units": 15,
+      "refined": 2,
+      "tight": 1,
+      "overhead": 0
+     }
+    }
+   }
+  },
+  "graph_cases": [
+   {
+    "vertices": 3,
+    "edges": [
+     [
+      0,
+      2
+     ]
+    ],
+    "minimum": 1
+   },
+   {
+    "vertices": 4,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "minimum": 2
+   },
+   {
+    "vertices": 5,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "minimum": 4
+   },
+   {
+    "vertices": 6,
+    "edges": [
+     [
+      0,
+      5
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "minimum": 2
+   },
+   {
+    "vertices": 3,
+    "edges": [
+     [
+      1,
+      2
+     ]
+    ],
+    "minimum": 1
+   },
+   {
+    "vertices": 4,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "minimum": 2
+   },
+   {
+    "vertices": 5,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "minimum": 3
+   },
+   {
+    "vertices": 6,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "minimum": 4
+   },
+   {
+    "vertices": 3,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ]
+    ],
+    "minimum": 1
+   },
+   {
+    "vertices": 4,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ]
+    ],
+    "minimum": 1
+   },
+   {
+    "vertices": 5,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "minimum": 2
+   },
+   {
+    "vertices": 6,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "minimum": 3
+   },
+   {
+    "vertices": 3,
+    "edges": [
+     [
+      0,
+      2
+     ]
+    ],
+    "minimum": 1
+   },
+   {
+    "vertices": 4,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "minimum": 2
+   },
+   {
+    "vertices": 5,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "minimum": 3
+   },
+   {
+    "vertices": 6,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "minimum": 2
+   },
+   {
+    "vertices": 3,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "minimum": 2
+   },
+   {
+    "vertices": 4,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "minimum": 3
+   },
+   {
+    "vertices": 5,
+    "edges": [
+     [
+      1,
+      3
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "minimum": 1
+   },
+   {
+    "vertices": 6,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "minimum": 4
+   },
+   {
+    "vertices": 3,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "minimum": 2
+   },
+   {
+    "vertices": 4,
+    "edges": [
+     [
+      0,
+      3
+     ]
+    ],
+    "minimum": 1
+   },
+   {
+    "vertices": 5,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "minimum": 2
+   },
+   {
+    "vertices": 6,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "minimum": 4
+   },
+   {
+    "vertices": 3,
+    "edges": [
+     [
+      1,
+      2
+     ]
+    ],
+    "minimum": 1
+   },
+   {
+    "vertices": 4,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "minimum": 1
+   },
+   {
+    "vertices": 5,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "minimum": 2
+   },
+   {
+    "vertices": 6,
+    "edges": [
+     [
+      1,
+      4
+     ]
+    ],
+    "minimum": 1
+   },
+   {
+    "vertices": 3,
+    "edges": [
+     [
+      1,
+      2
+     ]
+    ],
+    "minimum": 1
+   },
+   {
+    "vertices": 4,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "minimum": 2
+   },
+   {
+    "vertices": 5,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "minimum": 2
+   },
+   {
+    "vertices": 6,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      5
+     ]
+    ],
+    "minimum": 3
+   },
+   {
+    "vertices": 3,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "minimum": 2
+   },
+   {
+    "vertices": 4,
+    "edges": [
+     [
+      0,
+      3
+     ]
+    ],
+    "minimum": 1
+   },
+   {
+    "vertices": 5,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "minimum": 2
+   },
+   {
+    "vertices": 6,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      0,
+      4
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "minimum": 4
+   },
+   {
+    "vertices": 3,
+    "edges": [
+     [
+      0,
+      2
+     ]
+    ],
+    "minimum": 1
+   },
+   {
+    "vertices": 4,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ]
+    ],
+    "minimum": 2
+   },
+   {
+    "vertices": 5,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    "minimum": 3
+   },
+   {
+    "vertices": 6,
+    "edges": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      4,
+      5
+     ]
+    ],
+    "minimum": 3
+   },
+   {
+    "vertices": 3,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "minimum": 1
+   },
+   {
+    "vertices": 4,
+    "edges": [
+     [
+      0,
+      2
+     ],
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "minimum": 2
+   },
+   {
+    "vertices": 5,
+    "edges": [
+     [
+      0,
+      3
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "minimum": 1
+   },
+   {
+    "vertices": 6,
+    "edges": [
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      5
+     ]
+    ],
+    "minimum": 2
+   },
+   {
+    "vertices": 3,
+    "edges": [
+     [
+      0,
+      1
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "minimum": 2
+   }
+  ],
+  "graph_all_worlds": {
+   "counts": {
+    "instances": 1328,
+    "queries": 1328,
+    "hidden": 6976,
+    "worlds": 59904,
+    "base": 1610,
+    "exhaustive": 3471,
+    "singleton": 3220,
+    "base_exact": 332,
+    "singleton_exact": 1143,
+    "needs_more_than_singletons": 185,
+    "stable": 0,
+    "any_missing": 523,
+    "extra_blocks": 1985
+   },
+   "offline": {
+    "reference_forests": 1328,
+    "reference_units": 10896,
+    "initial_units": 14384,
+    "separations": 3592,
+    "forests": 3592,
+    "forest_units": 37574,
+    "blocks_added": 2299,
+    "nonunit_added": 744,
+    "hit_nodes": 3126
+   },
+   "relax": {
+    "initial_units": 14384,
+    "rounds": 5298,
+    "forests": 5298,
+    "forest_units": 55285,
+    "refined": 3970,
+    "tight": 911,
+    "overhead": 499
+   },
+   "compat": {
+    "initial_units": 14384,
+    "rounds": 5298,
+    "forests": 5298,
+    "forest_units": 55285,
+    "refined": 3970,
+    "tight": 911,
+    "overhead": 499
+   },
+   "defer": {
+    "initial_units": 14384,
+    "rounds": 5298,
+    "forests": 5298,
+    "forest_units": 55285,
+    "refined": 3970,
+    "tight": 911,
+    "overhead": 499
+   }
+  },
+  "random_hypergraphs": 1000
+ },
+ "scaling": {
+  "irrelevant": [
+   {
+    "bits": 2,
+    "possible": 4,
+    "minimum": 0,
+    "algorithm": {
+     "reference_forests": 1,
+     "reference_units": 3,
+     "initial_units": 5,
+     "separations": 1,
+     "forests": 3,
+     "forest_units": 12,
+     "conflict_splits": 1
+    },
+    "median_ms": 0.0501,
+    "samples_ms": [
+     0.0829,
+     0.055,
+     0.0501,
+     0.0488,
+     0.049
+    ],
+    "oracle_once_ms": 0.0653
+   },
+   {
+    "bits": 4,
+    "possible": 16,
+    "minimum": 0,
+    "algorithm": {
+     "reference_forests": 1,
+     "reference_units": 3,
+     "initial_units": 7,
+     "separations": 1,
+     "forests": 3,
+     "forest_units": 18,
+     "conflict_splits": 1
+    },
+    "median_ms": 0.0601,
+    "samples_ms": [
+     0.0663,
+     0.0601,
+     0.0587,
+     0.0599,
+     0.0609
+    ],
+    "oracle_once_ms": 0.3157
+   },
+   {
+    "bits": 8,
+    "possible": 256,
+    "minimum": 0,
+    "algorithm": {
+     "reference_forests": 1,
+     "reference_units": 3,
+     "initial_units": 11,
+     "separations": 1,
+     "forests": 3,
+     "forest_units": 30,
+     "conflict_splits": 1
+    },
+    "median_ms": 0.1073,
+    "samples_ms": [
+     0.2287,
+     0.1742,
+     0.1073,
+     0.0844,
+     0.0831
+    ],
+    "oracle_once_ms": 8.5554
+   },
+   {
+    "bits": 12,
+    "possible": 4096,
+    "minimum": 0,
+    "algorithm": {
+     "reference_forests": 1,
+     "reference_units": 3,
+     "initial_units": 15,
+     "separations": 1,
+     "forests": 3,
+     "forest_units": 42,
+     "conflict_splits": 1
+    },
+    "median_ms": 0.1791,
+    "samples_ms": [
+     0.1762,
+     0.1722,
+     0.2144,
+     0.1791,
+     0.1819
+    ],
+    "oracle_once_ms": 149.9463
+   },
+   {
+    "bits": 20,
+    "possible": 1048576,
+    "minimum": 0,
+    "algorithm": {
+     "reference_forests": 1,
+     "reference_units": 3,
+     "initial_units": 23,
+     "separations": 1,
+     "forests": 3,
+     "forest_units": 66,
+     "conflict_splits": 1
+    },
+    "median_ms": 0.2443,
+    "samples_ms": [
+     0.2521,
+     0.2542,
+     0.2415,
+     0.2411,
+     0.2443
+    ]
+   },
+   {
+    "bits": 40,
+    "possible": 1099511627776,
+    "minimum": 0,
+    "algorithm": {
+     "reference_forests": 1,
+     "reference_units": 3,
+     "initial_units": 43,
+     "separations": 1,
+     "forests": 3,
+     "forest_units": 126,
+     "conflict_splits": 1
+    },
+    "median_ms": 0.43,
+    "samples_ms": [
+     0.4017,
+     0.4035,
+     0.43,
+     0.4674,
+     0.5648
+    ]
+   },
+   {
+    "bits": 80,
+    "possible": 1208925819614629174706176,
+    "minimum": 0,
+    "algorithm": {
+     "reference_forests": 1,
+     "reference_units": 3,
+     "initial_units": 83,
+     "separations": 1,
+     "forests": 3,
+     "forest_units": 246,
+     "conflict_splits": 1
+    },
+    "median_ms": 0.8978,
+    "samples_ms": [
+     0.8978,
+     1.0003,
+     0.9113,
+     0.5008,
+     0.4835
+    ]
+   }
+  ],
+  "earlier": [
+   {
+    "bits": 2,
+    "possible": 4,
+    "minimum": 2,
+    "algorithm": {
+     "reference_forests": 1,
+     "reference_units": 1,
+     "initial_units": 3,
+     "separations": 2,
+     "forests": 2,
+     "forest_units": 5,
+     "blocks_added": 2,
+     "nonunit_added": 0,
+     "hit_nodes": 2
+    },
+    "median_ms": 0.0398,
+    "samples_ms": [
+     0.0427,
+     0.0398,
+     0.0401,
+     0.0374,
+     0.0374
+    ],
+    "oracle_once_ms": 1.84
+   },
+   {
+    "bits": 4,
+    "possible": 16,
+    "minimum": 4,
+    "algorithm": {
+     "reference_forests": 1,
+     "reference_units": 1,
+     "initial_units": 5,
+     "separations": 4,
+     "forests": 4,
+     "forest_units": 14,
+     "blocks_added": 4,
+     "nonunit_added": 0,
+     "hit_nodes": 4
+    },
+    "median_ms": 0.1298,
+    "samples_ms": [
+     0.1431,
+     0.1356,
+     0.1295,
+     0.1288,
+     0.1298
+    ],
+    "oracle_once_ms": 0.348
+   },
+   {
+    "bits": 8,
+    "possible": 256,
+    "minimum": 8,
+    "algorithm": {
+     "reference_forests": 1,
+     "reference_units": 1,
+     "initial_units": 9,
+     "separations": 8,
+     "forests": 8,
+     "forest_units": 44,
+     "blocks_added": 8,
+     "nonunit_added": 0,
+     "hit_nodes": 8
+    },
+    "median_ms": 0.1664,
+    "samples_ms": [
+     0.1664,
+     0.1533,
+     0.1495,
+     0.2234,
+     0.2196
+    ],
+    "oracle_once_ms": 6.973
+   },
+   {
+    "bits": 12,
+    "possible": 4096,
+    "minimum": 12,
+    "algorithm": {
+     "reference_forests": 1,
+     "reference_units": 1,
+     "initial_units": 13,
+     "separations": 12,
+     "forests": 12,
+     "forest_units": 90,
+     "blocks_added": 12,
+     "nonunit_added": 0,
+     "hit_nodes": 12
+    },
+    "median_ms": 0.4552,
+    "samples_ms": [
+     0.4616,
+     0.4552,
+     0.5122,
+     0.3321,
+     0.2486
+    ],
+    "oracle_once_ms": 138.7883
+   },
+   {
+    "bits": 20,
+    "possible": 1048576,
+    "minimum": 20,
+    "algorithm": {
+     "reference_forests": 1,
+     "reference_units": 1,
+     "initial_units": 21,
+     "separations": 20,
+     "forests": 20,
+     "forest_units": 230,
+     "blocks_added": 20,
+     "nonunit_added": 0,
+     "hit_nodes": 20
+    },
+    "median_ms": 0.9963,
+    "samples_ms": [
+     0.8885,
+     0.6429,
+     1.1424,
+     0.9963,
+     1.1588
+    ]
+   },
+   {
+    "bits": 40,
+    "possible": 1099511627776,
+    "minimum": 40,
+    "algorithm": {
+     "reference_forests": 1,
+     "reference_units": 1,
+     "initial_units": 41,
+     "separations": 40,
+     "forests": 40,
+     "forest_units": 860,
+     "blocks_added": 40,
+     "nonunit_added": 0,
+     "hit_nodes": 40
+    },
+    "median_ms": 2.5418,
+    "samples_ms": [
+     2.2742,
+     2.289,
+     2.5418,
+     4.5865,
+     4.2427
+    ]
+   },
+   {
+    "bits": 80,
+    "possible": 1208925819614629174706176,
+    "minimum": 80,
+    "algorithm": {
+     "reference_forests": 1,
+     "reference_units": 1,
+     "initial_units": 81,
+     "separations": 80,
+     "forests": 80,
+     "forest_units": 3320,
+     "blocks_added": 80,
+     "nonunit_added": 0,
+     "hit_nodes": 80
+    },
+    "median_ms": 18.431,
+    "samples_ms": [
+     27.116,
+     17.8889,
+     19.2069,
+     18.431,
+     16.5647
+    ]
+   }
+  ],
+  "conflicts": [
+   {
+    "bits": 1,
+    "possible": 2,
+    "minimum": 0,
+    "algorithm": {
+     "reference_forests": 1,
+     "reference_units": 3,
+     "initial_units": 4,
+     "separations": 1,
+     "forests": 3,
+     "forest_units": 9,
+     "conflict_splits": 1
+    },
+    "median_ms": 0.0353,
+    "samples_ms": [
+     0.0418,
+     0.0383,
+     0.0353,
+     0.0346,
+     0.0348
+    ],
+    "oracle_once_ms": 1.3021
+   },
+   {
+    "bits": 2,
+    "possible": 4,
+    "minimum": 0,
+    "algorithm": {
+     "reference_forests": 1,
+     "reference_units": 5,
+     "initial_units": 7,
+     "separations": 1,
+     "forests": 7,
+     "forest_units": 34,
+     "conflict_splits": 3
+    },
+    "median_ms": 0.0876,
+    "samples_ms": [
+     0.0876,
+     0.0879,
+     0.0871,
+     0.0879,
+     0.0867
+    ],
+    "oracle_once_ms": 0.0559
+   },
+   {
+    "bits": 3,
+    "possible": 8,
+    "minimum": 0,
+    "algorithm": {
+     "reference_forests": 1,
+     "reference_units": 7,
+     "initial_units": 10,
+     "separations": 1,
+     "forests": 15,
+     "forest_units": 99,
+     "conflict_splits": 7
+    },
+    "median_ms": 0.1889,
+    "samples_ms": [
+     0.1873,
+     0.1987,
+     0.1947,
+     0.1871,
+     0.1889
+    ],
+    "oracle_once_ms": 0.12
+   },
+   {
+    "bits": 4,
+    "possible": 16,
+    "minimum": 0,
+    "algorithm": {
+     "reference_forests": 1,
+     "reference_units": 9,
+     "initial_units": 13,
+     "separations": 1,
+     "forests": 31,
+     "forest_units": 256,
+     "conflict_splits": 15
+    },
+    "median_ms": 0.4775,
+    "samples_ms": [
+     0.6333,
+     0.4775,
+     0.6497,
+     0.4726,
+     0.4261
+    ],
+    "oracle_once_ms": 0.2998
+   },
+   {
+    "bits": 5,
+    "possible": 32,
+    "minimum": 0,
+    "algorithm": {
+     "reference_forests": 1,
+     "reference_units": 11,
+     "initial_units": 16,
+     "separations": 1,
+     "forests": 63,
+     "forest_units": 621,
+     "conflict_splits": 31
+    },
+    "median_ms": 1.6912,
+    "samples_ms": [
+     1.0151,
+     0.9616,
+     1.6912,
+     1.7731,
+     1.7382
+    ],
+    "oracle_once_ms": 1.274
+   },
+   {
+    "bits": 6,
+    "possible": 64,
+    "minimum": 0,
+    "algorithm": {
+     "reference_forests": 1,
+     "reference_units": 13,
+     "initial_units": 19,
+     "separations": 1,
+     "forests": 127,
+     "forest_units": 1450,
+     "conflict_splits": 63
+    },
+    "median_ms": 2.4019,
+    "samples_ms": [
+     2.4019,
+     2.3028,
+     3.2018,
+     3.3004,
+     2.1975
+    ],
+    "oracle_once_ms": 1.5903
+   },
+   {
+    "bits": 7,
+    "possible": 128,
+    "minimum": 0,
+    "algorithm": {
+     "reference_forests": 1,
+     "reference_units": 15,
+     "initial_units": 22,
+     "separations": 1,
+     "forests": 255,
+     "forest_units": 3303,
+     "conflict_splits": 127
+    },
+    "median_ms": 7.3489,
+    "samples_ms": [
+     7.0796,
+     7.0999,
+     8.3335,
+     7.7835,
+     7.3489
+    ],
+    "oracle_once_ms": 6.9429
+   },
+   {
+    "bits": 8,
+    "possible": 256,
+    "minimum": 0,
+    "algorithm": {
+     "reference_forests": 1,
+     "reference_units": 17,
+     "initial_units": 25,
+     "separations": 1,
+     "forests": 511,
+     "forest_units": 7396,
+     "conflict_splits": 255
+    },
+    "median_ms": 16.7303,
+    "samples_ms": [
+     16.798,
+     16.7303,
+     15.9918,
+     13.1022,
+     17.8655
+    ],
+    "oracle_once_ms": 14.2398
+   }
+  ]
+ },
+ "dev": {
+  "source": {
+   "path": "proofwriter-dataset-V2020.12.3/OWA/NatLang/meta-dev.jsonl",
+   "bytes": 3930469,
+   "zip_offset": 211161721,
+   "compressed_size": 297248,
+   "crc32": "0xc39580f8",
+   "sha256": "6783af449c35eb9bf43afc245041117a796b8cecdf88d77c5f10e7027b0fa962"
+  },
+  "hidden_histogram": {
+   "1": 75,
+   "5": 7,
+   "2": 73,
+   "3": 52,
+   "4": 17,
+   "0": 15,
+   "6": 1
+  },
+  "by": {
+   "1": {
+    "counts": {
+     "instances": 240,
+     "queries": 240,
+     "hidden": 486,
+     "worlds": 1433,
+     "base": 136,
+     "exhaustive": 149,
+     "singleton": 148,
+     "base_exact": 227,
+     "singleton_exact": 239,
+     "needs_more_than_singletons": 1,
+     "stable": 139,
+     "any_missing": 112,
+     "extra_blocks": 13
+    },
+    "offline": {
+     "reference_forests": 240,
+     "reference_units": 2358,
+     "initial_units": 2342,
+     "separations": 192,
+     "forests": 196,
+     "forest_units": 2428,
+     "base_covers_all": 44,
+     "blocks_added": 13,
+     "nonunit_added": 1,
+     "hit_nodes": 13,
+     "conflict_splits": 2
+    },
+    "relax": {
+     "initial_units": 3018,
+     "rounds": 394,
+     "forests": 394,
+     "forest_units": 4721,
+     "tight": 235,
+     "overhead": 5,
+     "refined": 154
+    },
+    "compat": {
+     "initial_units": 3018,
+     "rounds": 394,
+     "forests": 484,
+     "forest_units": 5716,
+     "tight": 235,
+     "overhead": 5,
+     "refined": 154,
+     "conflict_splits": 45
+    },
+    "defer": {
+     "initial_units": 3018,
+     "rounds": 394,
+     "forests": 484,
+     "forest_units": 5716,
+     "tight": 235,
+     "overhead": 5,
+     "refined": 154,
+     "delayed_searches": 42,
+     "conflict_splits": 45
+    }
+   },
+   "4": {
+    "counts": {
+     "instances": 240,
+     "queries": 960,
+     "hidden": 486,
+     "worlds": 1433,
+     "base": 286,
+     "exhaustive": 310,
+     "singleton": 307,
+     "base_exact": 218,
+     "singleton_exact": 237,
+     "needs_more_than_singletons": 3,
+     "stable": 58,
+     "any_missing": 233,
+     "extra_blocks": 24
+    },
+    "offline": {
+     "reference_forests": 240,
+     "reference_units": 2358,
+     "base_covers_all": 95,
+     "initial_units": 1720,
+     "separations": 143,
+     "forests": 156,
+     "forest_units": 1843,
+     "blocks_added": 31,
+     "nonunit_added": 7,
+     "hit_nodes": 26,
+     "conflict_splits": 8
+    },
+    "relax": {
+     "initial_units": 3018,
+     "rounds": 557,
+     "forests": 557,
+     "forest_units": 6505,
+     "refined": 317,
+     "tight": 235,
+     "overhead": 7
+    },
+    "compat": {
+     "initial_units": 3018,
+     "rounds": 555,
+     "forests": 759,
+     "forest_units": 8708,
+     "conflict_splits": 102,
+     "refined": 315,
+     "tight": 236,
+     "overhead": 5
+    },
+    "defer": {
+     "initial_units": 3018,
+     "rounds": 555,
+     "forests": 661,
+     "forest_units": 7616,
+     "delayed_searches": 43,
+     "conflict_splits": 53,
+     "refined": 315,
+     "tight": 236,
+     "overhead": 5
+    }
+   },
+   "8": {
+    "counts": {
+     "instances": 240,
+     "queries": 1920,
+     "hidden": 486,
+     "worlds": 1433,
+     "base": 364,
+     "exhaustive": 390,
+     "singleton": 388,
+     "base_exact": 215,
+     "singleton_exact": 238,
+     "needs_more_than_singletons": 2,
+     "stable": 32,
+     "any_missing": 240,
+     "extra_blocks": 26
+    },
+    "offline": {
+     "reference_forests": 240,
+     "reference_units": 2358,
+     "base_covers_all": 132,
+     "initial_units": 1229,
+     "separations": 100,
+     "forests": 106,
+     "forest_units": 1223,
+     "blocks_added": 33,
+     "nonunit_added": 4,
+     "hit_nodes": 27,
+     "conflict_splits": 3
+    },
+    "relax": {
+     "initial_units": 3018,
+     "rounds": 637,
+     "forests": 637,
+     "forest_units": 7376,
+     "refined": 397,
+     "tight": 234,
+     "overhead": 7
+    },
+    "compat": {
+     "initial_units": 3018,
+     "rounds": 636,
+     "forests": 938,
+     "forest_units": 10647,
+     "conflict_splits": 151,
+     "refined": 396,
+     "tight": 235,
+     "overhead": 6
+    },
+    "defer": {
+     "initial_units": 3018,
+     "rounds": 637,
+     "forests": 689,
+     "forest_units": 7916,
+     "refined": 397,
+     "tight": 234,
+     "overhead": 7,
+     "delayed_searches": 24,
+     "conflict_splits": 26
+    }
+   },
+   "all": {
+    "counts": {
+     "instances": 240,
+     "queries": 3345,
+     "hidden": 486,
+     "worlds": 1433,
+     "base": 407,
+     "exhaustive": 428,
+     "singleton": 428,
+     "base_exact": 219,
+     "singleton_exact": 240,
+     "needs_more_than_singletons": 0,
+     "stable": 20,
+     "any_missing": 240,
+     "extra_blocks": 21
+    },
+    "offline": {
+     "reference_forests": 240,
+     "reference_units": 2358,
+     "base_covers_all": 165,
+     "initial_units": 810,
+     "separations": 67,
+     "forests": 69,
+     "forest_units": 806,
+     "conflict_splits": 1,
+     "blocks_added": 34,
+     "nonunit_added": 3,
+     "hit_nodes": 22
+    },
+    "relax": {
+     "initial_units": 3018,
+     "rounds": 674,
+     "forests": 674,
+     "forest_units": 7746,
+     "refined": 434,
+     "tight": 235,
+     "overhead": 6
+    },
+    "compat": {
+     "initial_units": 3018,
+     "rounds": 674,
+     "forests": 1054,
+     "forest_units": 11886,
+     "conflict_splits": 190,
+     "refined": 434,
+     "tight": 235,
+     "overhead": 6
+    },
+    "defer": {
+     "initial_units": 3018,
+     "rounds": 674,
+     "forests": 700,
+     "forest_units": 8023,
+     "refined": 434,
+     "tight": 235,
+     "overhead": 6,
+     "delayed_searches": 12,
+     "conflict_splits": 13
+    }
+   }
+  },
+  "all_worlds": {
+   "counts": {
+    "instances": 1433,
+    "queries": 20050,
+    "hidden": 4574,
+    "worlds": 20427,
+    "base": 2485,
+    "exhaustive": 3461,
+    "singleton": 3398,
+    "base_exact": 743,
+    "singleton_exact": 1372,
+    "needs_more_than_singletons": 61,
+    "stable": 27,
+    "any_missing": 1433,
+    "extra_blocks": 985
+   },
+   "offline": {
+    "reference_forests": 1433,
+    "reference_units": 12866,
+    "base_covers_all": 430,
+    "initial_units": 15205,
+    "separations": 1515,
+    "forests": 1599,
+    "forest_units": 19368,
+    "blocks_added": 2117,
+    "nonunit_added": 558,
+    "hit_nodes": 850,
+    "conflict_splits": 44
+   },
+   "relax": {
+    "initial_units": 21006,
+    "rounds": 5005,
+    "forests": 5005,
+    "forest_units": 62610,
+    "refined": 3572,
+    "tight": 1331,
+    "overhead": 111
+   },
+   "compat": {
+    "initial_units": 21006,
+    "rounds": 5005,
+    "forests": 8973,
+    "forest_units": 110908,
+    "conflict_splits": 1984,
+    "refined": 3572,
+    "tight": 1331,
+    "overhead": 111
+   },
+   "defer": {
+    "initial_units": 21006,
+    "rounds": 5005,
+    "forests": 5153,
+    "forest_units": 64198,
+    "refined": 3572,
+    "tight": 1331,
+    "overhead": 111,
+    "delayed_searches": 70,
+    "conflict_splits": 74
+   }
+  },
+  "examples": {
+   "beyond_proof": {
+    "id": "AttNonegNatLang-OWA-142",
+    "k": "all",
+    "origin": 0,
+    "targets": [
+     [
+      "charlie",
+      "red"
+     ],
+     [
+      "dave",
+      "rough"
+     ],
+     [
+      "charlie",
+      "young"
+     ],
+     [
+      "eric",
+      "green"
+     ],
+     [
+      "harry",
+      "nice"
+     ],
+     [
+      "harry",
+      "round"
+     ],
+     [
+      "eric",
+      "kind"
+     ],
+     [
+      "eric",
+      "cold"
+     ],
+     [
+      "harry",
+      "kind"
+     ],
+     [
+      "charlie",
+      "kind"
+     ],
+     [
+      "eric",
+      "big"
+     ],
+     [
+      "eric",
+      "round"
+     ],
+     [
+      "charlie",
+      "round"
+     ]
+    ],
+    "actual": {
+     "3": false
+    },
+    "base": [],
+    "cert": [
+     3
+    ],
+    "blocks": [
+     [
+      3
+     ]
+    ],
+    "exact": 1,
+    "singleton": 1,
+    "counts": {
+     "reference_forests": 1,
+     "reference_units": 11,
+     "initial_units": 12,
+     "separations": 1,
+     "forests": 3,
+     "forest_units": 33,
+     "conflict_splits": 1,
+     "blocks_added": 1,
+     "nonunit_added": 0,
+     "hit_nodes": 1
+    }
+   },
+   "incompatible": {
+    "id": "AttNonegNatLang-OWA-142",
+    "k": "all",
+    "origin": 0,
+    "targets": [
+     [
+      "charlie",
+      "red"
+     ],
+     [
+      "dave",
+      "rough"
+     ],
+     [
+      "charlie",
+      "young"
+     ],
+     [
+      "eric",
+      "green"
+     ],
+     [
+      "harry",
+      "nice"
+     ],
+     [
+      "harry",
+      "round"
+     ],
+     [
+      "eric",
+      "kind"
+     ],
+     [
+      "eric",
+      "cold"
+     ],
+     [
+      "harry",
+      "kind"
+     ],
+     [
+      "charlie",
+      "kind"
+     ],
+     [
+      "eric",
+      "big"
+     ],
+     [
+      "eric",
+      "round"
+     ],
+     [
+      "charlie",
+      "round"
+     ]
+    ],
+    "actual": {
+     "3": false
+    },
+    "base": [],
+    "cert": [
+     3
+    ],
+    "blocks": [
+     [
+      3
+     ]
+    ],
+    "exact": 1,
+    "singleton": 1,
+    "counts": {
+     "reference_forests": 1,
+     "reference_units": 11,
+     "initial_units": 12,
+     "separations": 1,
+     "forests": 3,
+     "forest_units": 33,
+     "conflict_splits": 1,
+     "blocks_added": 1,
+     "nonunit_added": 0,
+     "hit_nodes": 1
+    }
+   },
+   "joint_flips": {
+    "id": "AttNonegNatLang-OWA-32",
+    "k": 8,
+    "origin": 0,
+    "targets": [
+     [
+      "fred",
+      "red"
+     ],
+     [
+      "eric",
+      "red"
+     ],
+     [
+      "fred",
+      "kind"
+     ],
+     [
+      "fred",
+      "big"
+     ],
+     [
+      "charlie",
+      "red"
+     ],
+     [
+      "eric",
+      "round"
+     ],
+     [
+      "eric",
+      "nice"
+     ],
+     [
+      "harry",
+      "nice"
+     ]
+    ],
+    "actual": {
+     "3": false,
+     "4": false,
+     "7": false
+    },
+    "base": [
+     7
+    ],
+    "cert": [
+     3,
+     7
+    ],
+    "blocks": [
+     [
+      3,
+      4
+     ]
+    ],
+    "exact": 2,
+    "singleton": 1,
+    "counts": {
+     "reference_forests": 1,
+     "reference_units": 11,
+     "initial_units": 15,
+     "separations": 2,
+     "forests": 2,
+     "forest_units": 26,
+     "blocks_added": 1,
+     "nonunit_added": 1,
+     "hit_nodes": 1
+    }
+   }
+  },
+  "validation_seconds": 2.979
+ },
+ "test": {
+  "source": {
+   "path": "proofwriter-dataset-V2020.12.3/OWA/NatLang/meta-test.jsonl",
+   "bytes": 7455083,
+   "zip_offset": 211459084,
+   "compressed_size": 583862,
+   "crc32": "0x91dca453",
+   "sha256": "2be19f980e9ccde1ff26e7a0787b61f0c85264a400cad501866df575accade2b"
+  },
+  "hidden_histogram": {
+   "2": 138,
+   "6": 10,
+   "3": 85,
+   "1": 138,
+   "5": 18,
+   "0": 33,
+   "4": 60
+  },
+  "by": {
+   "1": {
+    "counts": {
+     "instances": 482,
+     "queries": 482,
+     "hidden": 1059,
+     "worlds": 3717,
+     "base": 234,
+     "exhaustive": 271,
+     "singleton": 262,
+     "base_exact": 448,
+     "singleton_exact": 473,
+     "needs_more_than_singletons": 9,
+     "stable": 306,
+     "any_missing": 255,
+     "extra_blocks": 37
+    },
+    "offline": {
+     "reference_forests": 482,
+     "reference_units": 4757,
+     "initial_units": 5246,
+     "separations": 427,
+     "forests": 442,
+     "forest_units": 5566,
+     "blocks_added": 38,
+     "nonunit_added": 10,
+     "hit_nodes": 40,
+     "base_covers_all": 54,
+     "conflict_splits": 9
+    },
+    "relax": {
+     "initial_units": 6209,
+     "rounds": 769,
+     "forests": 769,
+     "forest_units": 9544,
+     "tight": 467,
+     "overhead": 16,
+     "refined": 287
+    },
+    "compat": {
+     "initial_units": 6209,
+     "rounds": 768,
+     "forests": 912,
+     "forest_units": 11229,
+     "tight": 468,
+     "overhead": 15,
+     "refined": 286,
+     "conflict_splits": 72
+    },
+    "defer": {
+     "initial_units": 6209,
+     "rounds": 768,
+     "forests": 912,
+     "forest_units": 11229,
+     "tight": 468,
+     "overhead": 15,
+     "refined": 286,
+     "delayed_searches": 66,
+     "conflict_splits": 72
+    }
+   },
+   "4": {
+    "counts": {
+     "instances": 482,
+     "queries": 1928,
+     "hidden": 1059,
+     "worlds": 3717,
+     "base": 642,
+     "exhaustive": 707,
+     "singleton": 700,
+     "base_exact": 420,
+     "singleton_exact": 475,
+     "needs_more_than_singletons": 7,
+     "stable": 94,
+     "any_missing": 470,
+     "extra_blocks": 65
+    },
+    "offline": {
+     "reference_forests": 482,
+     "reference_units": 4757,
+     "initial_units": 3655,
+     "separations": 304,
+     "forests": 318,
+     "forest_units": 3814,
+     "base_covers_all": 184,
+     "blocks_added": 77,
+     "nonunit_added": 14,
+     "hit_nodes": 66,
+     "conflict_splits": 8
+    },
+    "relax": {
+     "initial_units": 6209,
+     "rounds": 1208,
+     "forests": 1208,
+     "forest_units": 14449,
+     "refined": 726,
+     "tight": 465,
+     "overhead": 19
+    },
+    "compat": {
+     "initial_units": 6209,
+     "rounds": 1206,
+     "forests": 1630,
+     "forest_units": 19426,
+     "conflict_splits": 212,
+     "refined": 724,
+     "tight": 467,
+     "overhead": 17
+    },
+    "defer": {
+     "initial_units": 6209,
+     "rounds": 1206,
+     "forests": 1402,
+     "forest_units": 16692,
+     "delayed_searches": 85,
+     "conflict_splits": 98,
+     "refined": 724,
+     "tight": 467,
+     "overhead": 17
+    }
+   },
+   "8": {
+    "counts": {
+     "instances": 482,
+     "queries": 3856,
+     "hidden": 1059,
+     "worlds": 3717,
+     "base": 787,
+     "exhaustive": 868,
+     "singleton": 863,
+     "base_exact": 404,
+     "singleton_exact": 477,
+     "needs_more_than_singletons": 5,
+     "stable": 52,
+     "any_missing": 482,
+     "extra_blocks": 81
+    },
+    "offline": {
+     "reference_forests": 482,
+     "reference_units": 4757,
+     "initial_units": 2848,
+     "separations": 233,
+     "forests": 247,
+     "forest_units": 2879,
+     "blocks_added": 107,
+     "nonunit_added": 14,
+     "hit_nodes": 81,
+     "base_covers_all": 244,
+     "conflict_splits": 8
+    },
+    "relax": {
+     "initial_units": 6209,
+     "rounds": 1367,
+     "forests": 1367,
+     "forest_units": 16133,
+     "refined": 885,
+     "tight": 466,
+     "overhead": 17
+    },
+    "compat": {
+     "initial_units": 6209,
+     "rounds": 1365,
+     "forests": 1943,
+     "forest_units": 22852,
+     "conflict_splits": 289,
+     "refined": 883,
+     "tight": 468,
+     "overhead": 15
+    },
+    "defer": {
+     "initial_units": 6209,
+     "rounds": 1365,
+     "forests": 1477,
+     "forest_units": 17325,
+     "refined": 883,
+     "delayed_searches": 49,
+     "conflict_splits": 56,
+     "tight": 468,
+     "overhead": 15
+    }
+   },
+   "all": {
+    "counts": {
+     "instances": 482,
+     "queries": 6670,
+     "hidden": 1059,
+     "worlds": 3717,
+     "base": 890,
+     "exhaustive": 957,
+     "singleton": 956,
+     "base_exact": 420,
+     "singleton_exact": 481,
+     "needs_more_than_singletons": 1,
+     "stable": 41,
+     "any_missing": 482,
+     "extra_blocks": 67
+    },
+    "offline": {
+     "reference_forests": 482,
+     "reference_units": 4757,
+     "initial_units": 1910,
+     "separations": 152,
+     "forests": 158,
+     "forest_units": 1802,
+     "blocks_added": 117,
+     "nonunit_added": 13,
+     "hit_nodes": 64,
+     "base_covers_all": 311,
+     "conflict_splits": 3
+    },
+    "relax": {
+     "initial_units": 6209,
+     "rounds": 1447,
+     "forests": 1447,
+     "forest_units": 16960,
+     "refined": 965,
+     "tight": 474,
+     "overhead": 8
+    },
+    "compat": {
+     "initial_units": 6209,
+     "rounds": 1446,
+     "forests": 2186,
+     "forest_units": 25568,
+     "conflict_splits": 370,
+     "refined": 964,
+     "tight": 475,
+     "overhead": 7
+    },
+    "defer": {
+     "initial_units": 6209,
+     "rounds": 1446,
+     "forests": 1492,
+     "forest_units": 17461,
+     "refined": 964,
+     "delayed_searches": 21,
+     "conflict_splits": 23,
+     "tight": 475,
+     "overhead": 7
+    }
+   }
+  },
+  "all_worlds": {
+   "counts": {
+    "instances": 3717,
+    "queries": 51958,
+    "hidden": 13980,
+    "worlds": 82985,
+    "base": 7392,
+    "exhaustive": 10774,
+    "singleton": 10574,
+    "base_exact": 1620,
+    "singleton_exact": 3523,
+    "needs_more_than_singletons": 194,
+    "stable": 53,
+    "any_missing": 3717,
+    "extra_blocks": 3416
+   },
+   "offline": {
+    "reference_forests": 3717,
+    "reference_units": 33636,
+    "initial_units": 44841,
+    "separations": 4706,
+    "forests": 5045,
+    "forest_units": 62002,
+    "blocks_added": 7800,
+    "nonunit_added": 2035,
+    "hit_nodes": 2960,
+    "base_covers_all": 941,
+    "conflict_splits": 192
+   },
+   "relax": {
+    "initial_units": 58394,
+    "rounds": 14867,
+    "forests": 14867,
+    "forest_units": 194311,
+    "refined": 11150,
+    "tight": 3361,
+    "overhead": 376
+   },
+   "compat": {
+    "initial_units": 58394,
+    "rounds": 14839,
+    "forests": 24047,
+    "forest_units": 316619,
+    "conflict_splits": 4604,
+    "refined": 11122,
+    "tight": 3389,
+    "overhead": 348
+   },
+   "defer": {
+    "initial_units": 58394,
+    "rounds": 14835,
+    "forests": 15331,
+    "forest_units": 199460,
+    "refined": 11118,
+    "delayed_searches": 216,
+    "conflict_splits": 248,
+    "tight": 3393,
+    "overhead": 344
+   }
+  },
+  "examples": {
+   "beyond_proof": {
+    "id": "AttNonegNatLang-OWA-291",
+    "k": 8,
+    "origin": 0,
+    "targets": [
+     [
+      "dave",
+      "big"
+     ],
+     [
+      "dave",
+      "young"
+     ],
+     [
+      "charlie",
+      "red"
+     ],
+     [
+      "fred",
+      "big"
+     ],
+     [
+      "harry",
+      "young"
+     ],
+     [
+      "charlie",
+      "rough"
+     ],
+     [
+      "charlie",
+      "kind"
+     ],
+     [
+      "dave",
+      "cold"
+     ]
+    ],
+    "actual": {
+     "1": true,
+     "3": false
+    },
+    "base": [
+     1
+    ],
+    "cert": [
+     1,
+     3
+    ],
+    "blocks": [
+     [
+      3
+     ]
+    ],
+    "exact": 2,
+    "singleton": 2,
+    "counts": {
+     "reference_forests": 1,
+     "reference_units": 10,
+     "initial_units": 13,
+     "separations": 1,
+     "forests": 1,
+     "forest_units": 11,
+     "blocks_added": 1,
+     "nonunit_added": 0,
+     "hit_nodes": 1
+    }
+   },
+   "joint_flips": {
+    "id": "AttNonegNatLang-OWA-212",
+    "k": 1,
+    "origin": 0,
+    "targets": [
+     [
+      "bob",
+      "big"
+     ]
+    ],
+    "actual": {
+     "0": true,
+     "1": false
+    },
+    "base": [],
+    "cert": [
+     0
+    ],
+    "blocks": [
+     [
+      0,
+      1
+     ]
+    ],
+    "exact": 1,
+    "singleton": 0,
+    "counts": {
+     "reference_forests": 1,
+     "reference_units": 10,
+     "initial_units": 13,
+     "separations": 2,
+     "forests": 2,
+     "forest_units": 23,
+     "blocks_added": 1,
+     "nonunit_added": 1,
+     "hit_nodes": 1
+    }
+   },
+   "incompatible": {
+    "id": "AttNonegNatLang-OWA-27",
+    "k": 1,
+    "origin": 0,
+    "targets": [
+     [
+      "harry",
+      "red"
+     ]
+    ],
+    "actual": {
+     "1": true,
+     "2": true,
+     "3": false,
+     "5": false
+    },
+    "base": [],
+    "cert": [
+     1,
+     5
+    ],
+    "blocks": [
+     [
+      5
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "exact": 2,
+    "singleton": 1,
+    "counts": {
+     "reference_forests": 1,
+     "reference_units": 10,
+     "initial_units": 17,
+     "separations": 3,
+     "forests": 5,
+     "forest_units": 65,
+     "blocks_added": 2,
+     "nonunit_added": 1,
+     "hit_nodes": 3,
+     "conflict_splits": 1
+    }
+   }
+  },
+  "validation_seconds": 7.603
+ },
+ "train": {
+  "source": {
+   "path": "proofwriter-dataset-V2020.12.3/OWA/NatLang/meta-train.jsonl",
+   "bytes": 26528789,
+   "zip_offset": 209038724,
+   "compressed_size": 2122880,
+   "crc32": "0x42b2fb30",
+   "sha256": "eb9bef061af62346fbb441a49d84406a6ee86cb31dafc7aa0d7f2bf66d41ff5b"
+  },
+  "hidden_histogram": {
+   "2": 496,
+   "3": 362,
+   "4": 221,
+   "1": 387,
+   "5": 92,
+   "0": 79,
+   "7": 9,
+   "6": 33,
+   "8": 2
+  },
+  "by": {
+   "1": {
+    "counts": {
+     "instances": 1681,
+     "queries": 1681,
+     "hidden": 4086,
+     "worlds": 15989,
+     "base": 933,
+     "exhaustive": 1057,
+     "singleton": 1035,
+     "base_exact": 1561,
+     "singleton_exact": 1659,
+     "needs_more_than_singletons": 22,
+     "stable": 1002,
+     "any_missing": 813,
+     "extra_blocks": 124
+    },
+    "offline": {
+     "reference_forests": 1681,
+     "reference_units": 16621,
+     "initial_units": 19031,
+     "separations": 1544,
+     "forests": 1564,
+     "forest_units": 19809,
+     "base_covers_all": 172,
+     "blocks_added": 132,
+     "nonunit_added": 31,
+     "hit_nodes": 135,
+     "conflict_splits": 11
+    },
+    "relax": {
+     "initial_units": 21851,
+     "rounds": 2787,
+     "forests": 2787,
+     "forest_units": 34907,
+     "tight": 1641,
+     "overhead": 49,
+     "refined": 1106
+    },
+    "compat": {
+     "initial_units": 21851,
+     "rounds": 2786,
+     "forests": 3212,
+     "forest_units": 40080,
+     "tight": 1642,
+     "overhead": 48,
+     "refined": 1105,
+     "conflict_splits": 213
+    },
+    "defer": {
+     "initial_units": 21851,
+     "rounds": 2786,
+     "forests": 3212,
+     "forest_units": 40080,
+     "tight": 1642,
+     "overhead": 48,
+     "refined": 1105,
+     "delayed_searches": 198,
+     "conflict_splits": 213
+    }
+   },
+   "4": {
+    "counts": {
+     "instances": 1681,
+     "queries": 6724,
+     "hidden": 4086,
+     "worlds": 15989,
+     "base": 2441,
+     "exhaustive": 2652,
+     "singleton": 2631,
+     "base_exact": 1483,
+     "singleton_exact": 1660,
+     "needs_more_than_singletons": 21,
+     "stable": 318,
+     "any_missing": 1636,
+     "extra_blocks": 211
+    },
+    "offline": {
+     "reference_forests": 1681,
+     "reference_units": 16621,
+     "initial_units": 13886,
+     "separations": 1156,
+     "forests": 1178,
+     "forest_units": 13873,
+     "blocks_added": 258,
+     "nonunit_added": 35,
+     "hit_nodes": 216,
+     "base_covers_all": 579,
+     "conflict_splits": 12
+    },
+    "relax": {
+     "initial_units": 21851,
+     "rounds": 4390,
+     "forests": 4390,
+     "forest_units": 52939,
+     "refined": 2709,
+     "tight": 1633,
+     "overhead": 57
+    },
+    "compat": {
+     "initial_units": 21851,
+     "rounds": 4387,
+     "forests": 5881,
+     "forest_units": 70819,
+     "refined": 2706,
+     "tight": 1635,
+     "overhead": 54,
+     "conflict_splits": 747
+    },
+    "defer": {
+     "initial_units": 21851,
+     "rounds": 4391,
+     "forests": 5111,
+     "forest_units": 61366,
+     "refined": 2710,
+     "tight": 1631,
+     "overhead": 58,
+     "delayed_searches": 313,
+     "conflict_splits": 360
+    }
+   },
+   "8": {
+    "counts": {
+     "instances": 1681,
+     "queries": 13448,
+     "hidden": 4086,
+     "worlds": 15989,
+     "base": 3097,
+     "exhaustive": 3330,
+     "singleton": 3317,
+     "base_exact": 1460,
+     "singleton_exact": 1668,
+     "needs_more_than_singletons": 13,
+     "stable": 156,
+     "any_missing": 1681,
+     "extra_blocks": 233
+    },
+    "offline": {
+     "reference_forests": 1681,
+     "reference_units": 16621,
+     "initial_units": 10377,
+     "separations": 826,
+     "forests": 859,
+     "forest_units": 9718,
+     "base_covers_all": 849,
+     "blocks_added": 317,
+     "nonunit_added": 25,
+     "hit_nodes": 232,
+     "conflict_splits": 18
+    },
+    "relax": {
+     "initial_units": 21851,
+     "rounds": 5061,
+     "forests": 5061,
+     "forest_units": 60021,
+     "refined": 3380,
+     "tight": 1635,
+     "overhead": 50
+    },
+    "compat": {
+     "initial_units": 21851,
+     "rounds": 5059,
+     "forests": 7285,
+     "forest_units": 86527,
+     "refined": 3378,
+     "tight": 1637,
+     "overhead": 48,
+     "conflict_splits": 1113
+    },
+    "defer": {
+     "initial_units": 21851,
+     "rounds": 5061,
+     "forests": 5567,
+     "forest_units": 65914,
+     "refined": 3380,
+     "tight": 1635,
+     "overhead": 50,
+     "delayed_searches": 214,
+     "conflict_splits": 253
+    }
+   },
+   "all": {
+    "counts": {
+     "instances": 1681,
+     "queries": 23258,
+     "hidden": 4086,
+     "worlds": 15989,
+     "base": 3467,
+     "exhaustive": 3697,
+     "singleton": 3689,
+     "base_exact": 1456,
+     "singleton_exact": 1673,
+     "needs_more_than_singletons": 8,
+     "stable": 109,
+     "any_missing": 1681,
+     "extra_blocks": 230
+    },
+    "offline": {
+     "reference_forests": 1681,
+     "reference_units": 16621,
+     "initial_units": 7390,
+     "separations": 574,
+     "forests": 597,
+     "forest_units": 6645,
+     "base_covers_all": 1071,
+     "blocks_added": 358,
+     "nonunit_added": 15,
+     "hit_nodes": 229,
+     "conflict_splits": 13
+    },
+    "relax": {
+     "initial_units": 21851,
+     "rounds": 5407,
+     "forests": 5407,
+     "forest_units": 63582,
+     "refined": 3726,
+     "tight": 1653,
+     "overhead": 29
+    },
+    "compat": {
+     "initial_units": 21851,
+     "rounds": 5405,
+     "forests": 8343,
+     "forest_units": 97983,
+     "refined": 3724,
+     "tight": 1655,
+     "overhead": 27,
+     "conflict_splits": 1469
+    },
+    "defer": {
+     "initial_units": 21851,
+     "rounds": 5405,
+     "forests": 5599,
+     "forest_units": 65828,
+     "refined": 3724,
+     "tight": 1655,
+     "overhead": 27,
+     "delayed_searches": 84,
+     "conflict_splits": 97
+    }
+   }
+  },
+  "all_worlds": {
+   "counts": {
+    "instances": 15989,
+    "queries": 222527,
+    "hidden": 67126,
+    "worlds": 597211,
+    "base": 32480,
+    "exhaustive": 48325,
+    "singleton": 47056,
+    "base_exact": 5991,
+    "singleton_exact": 14786,
+    "needs_more_than_singletons": 1203,
+    "stable": 145,
+    "any_missing": 15989,
+    "extra_blocks": 16051
+   },
+   "offline": {
+    "reference_forests": 15989,
+    "reference_units": 139625,
+    "initial_units": 213011,
+    "separations": 22353,
+    "forests": 23822,
+    "forest_units": 300355,
+    "base_covers_all": 3296,
+    "blocks_added": 35943,
+    "nonunit_added": 10976,
+    "hit_nodes": 14093,
+    "conflict_splits": 871
+   },
+   "relax": {
+    "initial_units": 260244,
+    "rounds": 66887,
+    "forests": 66887,
+    "forest_units": 894368,
+    "refined": 50898,
+    "tight": 13819,
+    "overhead": 2573
+   },
+   "compat": {
+    "initial_units": 260244,
+    "rounds": 66837,
+    "forests": 117157,
+    "forest_units": 1588162,
+    "refined": 50848,
+    "tight": 13857,
+    "overhead": 2523,
+    "conflict_splits": 25160
+   },
+   "defer": {
+    "initial_units": 260244,
+    "rounds": 66803,
+    "forests": 69679,
+    "forest_units": 924931,
+    "refined": 50814,
+    "tight": 13875,
+    "overhead": 2489,
+    "delayed_searches": 1178,
+    "conflict_splits": 1438
+   }
+  },
+  "examples": {
+   "beyond_proof": {
+    "id": "AttNonegNatLang-OWA-751",
+    "k": 4,
+    "origin": 0,
+    "targets": [
+     [
+      "dave",
+      "red"
+     ],
+     [
+      "fred",
+      "round"
+     ],
+     [
+      "gary",
+      "rough"
+     ],
+     [
+      "dave",
+      "big"
+     ]
+    ],
+    "actual": {
+     "0": false,
+     "3": false
+    },
+    "base": [],
+    "cert": [
+     3
+    ],
+    "blocks": [
+     [
+      3
+     ]
+    ],
+    "exact": 1,
+    "singleton": 1,
+    "counts": {
+     "reference_forests": 1,
+     "reference_units": 10,
+     "initial_units": 11,
+     "separations": 2,
+     "forests": 2,
+     "forest_units": 21,
+     "blocks_added": 1,
+     "nonunit_added": 0,
+     "hit_nodes": 1
+    }
+   },
+   "joint_flips": {
+    "id": "AttNonegNatLang-OWA-1160",
+    "k": 1,
+    "origin": 0,
+    "targets": [
+     [
+      "dave",
+      "kind"
+     ]
+    ],
+    "actual": {
+     "0": true,
+     "1": false,
+     "2": true,
+     "3": false
+    },
+    "base": [],
+    "cert": [
+     0
+    ],
+    "blocks": [
+     [
+      0,
+      1,
+      2
+     ]
+    ],
+    "exact": 1,
+    "singleton": 0,
+    "counts": {
+     "reference_forests": 1,
+     "reference_units": 8,
+     "initial_units": 15,
+     "separations": 2,
+     "forests": 2,
+     "forest_units": 26,
+     "blocks_added": 1,
+     "nonunit_added": 1,
+     "hit_nodes": 1
+    }
+   },
+   "incompatible": {
+    "id": "AttNonegNatLang-OWA-1476",
+    "k": 1,
+    "origin": 0,
+    "targets": [
+     [
+      "eric",
+      "blue"
+     ]
+    ],
+    "actual": {
+     "0": false,
+     "3": true,
+     "4": false,
+     "5": false,
+     "8": false
+    },
+    "base": [],
+    "cert": [
+     5
+    ],
+    "blocks": [
+     [
+      5
+     ]
+    ],
+    "exact": 1,
+    "singleton": 1,
+    "counts": {
+     "reference_forests": 1,
+     "reference_units": 10,
+     "initial_units": 16,
+     "separations": 3,
+     "forests": 7,
+     "forest_units": 90,
+     "conflict_splits": 2,
+     "blocks_added": 2,
+     "nonunit_added": 1,
+     "hit_nodes": 2
+    }
+   }
+  },
+  "validation_seconds": 34.978
+ },
+ "timings": {
+  "1": {
+   "compat": {
+    "median_ms": 120.1693,
+    "samples_ms": [
+     120.7938,
+     111.0111,
+     115.2194,
+     120.1693,
+     127.3727
+    ],
+    "count": 286
+   },
+   "parent": {
+    "median_ms": 115.2255,
+    "samples_ms": [
+     110.1323,
+     127.0058,
+     115.2255,
+     106.2464,
+     116.2637
+    ],
+    "count": 287
+   },
+   "certificate": {
+    "median_ms": 133.948,
+    "samples_ms": [
+     122.9768,
+     128.4377,
+     144.9026,
+     133.948,
+     146.1644
+    ],
+    "count": 271
+   },
+   "complete": {
+    "median_ms": 90.8639,
+    "samples_ms": [
+     90.8639,
+     102.7626,
+     89.2209,
+     89.3494,
+     96.9694
+    ],
+    "count": 1059
+   },
+   "exhaustive": {
+    "median_ms": 208.9098,
+    "samples_ms": [
+     188.6343,
+     178.911,
+     211.5656,
+     220.8322,
+     208.9098
+    ],
+    "count": 271
+   },
+   "relax": {
+    "median_ms": 112.1788,
+    "samples_ms": [
+     106.2427,
+     99.9601,
+     112.1788,
+     112.8265,
+     119.5968
+    ],
+    "count": 287
+   },
+   "defer": {
+    "median_ms": 115.2765,
+    "samples_ms": [
+     120.2335,
+     109.0134,
+     101.3483,
+     115.2765,
+     120.2229
+    ],
+    "count": 286
+   }
+  },
+  "all": {
+   "relax": {
+    "median_ms": 228.2863,
+    "samples_ms": [
+     230.8598,
+     228.2863,
+     237.7387,
+     223.5688,
+     218.5664
+    ],
+    "count": 965
+   },
+   "complete": {
+    "median_ms": 125.0542,
+    "samples_ms": [
+     121.9885,
+     126.9961,
+     124.0404,
+     125.0542,
+     129.577
+    ],
+    "count": 1059
+   },
+   "exhaustive": {
+    "median_ms": 312.3597,
+    "samples_ms": [
+     302.0103,
+     312.3597,
+     300.6304,
+     316.7205,
+     318.636
+    ],
+    "count": 957
+   },
+   "parent": {
+    "median_ms": 243.972,
+    "samples_ms": [
+     239.8095,
+     243.972,
+     244.3666,
+     236.4616,
+     259.8497
+    ],
+    "count": 965
+   },
+   "defer": {
+    "median_ms": 229.9707,
+    "samples_ms": [
+     229.095,
+     231.5547,
+     229.9707,
+     221.9302,
+     231.7951
+    ],
+    "count": 964
+   },
+   "certificate": {
+    "median_ms": 160.6179,
+    "samples_ms": [
+     150.4067,
+     160.6179,
+     163.3213,
+     144.3263,
+     162.0523
+    ],
+    "count": 957
+   },
+   "compat": {
+    "median_ms": 242.2006,
+    "samples_ms": [
+     237.0505,
+     270.313,
+     242.2006,
+     238.3229,
+     263.9131
+    ],
+    "count": 964
+   }
+  }
+ }
+}

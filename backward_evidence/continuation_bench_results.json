@@ -1,0 +1,346 @@
+{
+ "exploratory": true,
+ "reps": 9,
+ "seed": 378381,
+ "methods": [
+  "bit",
+  "local",
+  "symbolic"
+ ],
+ "trace": "c3f62865e60c4cc375031c4560391d3ecbcc57549d19576942c13edbc784fc71",
+ "original": "d5c9d2ebe0c1195e80d7a49a3bd04ff987b9be1aeca67be768d7dd9c40ba8cb1",
+ "splits": {
+  "delete": {
+   "caps": {},
+   "totals": {
+    "local": {
+     "n": 421,
+     "ns": 41929200,
+     "p50": 103500.0,
+     "p95": 203600.0,
+     "p99": 247780.0
+    },
+    "bit": {
+     "n": 421,
+     "ns": 37214700,
+     "p50": 95500.0,
+     "p95": 161100.0,
+     "p99": 189900.0
+    },
+    "symbolic": {
+     "n": 421,
+     "ns": 63088600,
+     "p50": 138400.0,
+     "p95": 266300.0,
+     "p99": 315740.0
+    }
+   },
+   "work": {
+    "local": {
+     "single_lanes": 1971,
+     "single_steps": 8682,
+     "single_forced": 1091,
+     "all_lanes": 5690,
+     "all_steps": 18219,
+     "touch_lanes": 3137,
+     "touch_steps": 7527,
+     "contexts": 1793,
+     "variants": 2694,
+     "reused": 210,
+     "old_lanes": 582,
+     "old_steps": 2010,
+     "tests": 216
+    },
+    "bit": {
+     "single_lanes": 1971,
+     "single_steps": 8682,
+     "single_forced": 1091,
+     "all_lanes": 15779,
+     "all_steps": 16268,
+     "dense_lanes": 13808,
+     "dense_steps": 7586,
+     "contexts": 2066,
+     "residual_worlds": 1186
+    },
+    "symbolic": {
+     "single_steps": 8682,
+     "single_lanes": 1971,
+     "single_forced": 1091,
+     "original_conflict": 0,
+     "needed": 483,
+     "bodies": 482,
+     "forced": 3380,
+     "symbolic_contexts": 16,
+     "cover_states": 3,
+     "local_checks": 2694,
+     "inputs": 1793,
+     "excluded": 669,
+     "input_steps": 7205,
+     "reused_modes": 206,
+     "all_lanes": 4539,
+     "all_steps": 23102,
+     "core_steps": 4401,
+     "core_lanes": 498,
+     "unproved": 227,
+     "loss_steps": 2406,
+     "loss_lanes": 277,
+     "nodes": 150,
+     "bdd_steps": 408
+    }
+   },
+   "comparison": {
+    "local": {
+     "n": 421,
+     "a_ns": 41929200,
+     "b_ns": 37214700,
+     "ratio": 1.1266838104297496,
+     "wins": 86,
+     "p95_a": 203600.0,
+     "p95_b": 161100.0,
+     "ratio_ci": [
+      1.106049,
+      1.14708
+     ]
+    },
+    "symbolic": {
+     "n": 421,
+     "a_ns": 63088600,
+     "b_ns": 37214700,
+     "ratio": 1.6952602063163211,
+     "wins": 0,
+     "p95_a": 266300.0,
+     "p95_b": 161100.0,
+     "ratio_ci": [
+      1.636429,
+      1.76333
+     ]
+    }
+   },
+   "free_groups": {
+    "0": {
+     "local": 5069200,
+     "bit": 5058100,
+     "symbolic": 12743100,
+     "documents": 148
+    },
+    "1": {
+     "symbolic": 24448200,
+     "bit": 15115000,
+     "local": 17289100,
+     "documents": 149
+    },
+    "4": {
+     "bit": 1575800,
+     "symbolic": 2098600,
+     "local": 1692200,
+     "documents": 10
+    },
+    "2": {
+     "local": 12142600,
+     "bit": 10277900,
+     "symbolic": 16091700,
+     "documents": 80
+    },
+    "3": {
+     "symbolic": 7030100,
+     "bit": 4547700,
+     "local": 5059800,
+     "documents": 31
+    },
+    "6": {
+     "symbolic": 463600,
+     "bit": 452700,
+     "local": 480800,
+     "documents": 2
+    },
+    "5": {
+     "bit": 187500,
+     "local": 195500,
+     "symbolic": 213300,
+     "documents": 1
+    }
+   }
+  },
+  "all": {
+   "caps": {},
+   "totals": {
+    "local": {
+     "n": 948,
+     "ns": 183949200,
+     "p50": 186100.0,
+     "p95": 373890.0,
+     "p99": 460533.0
+    },
+    "symbolic": {
+     "n": 948,
+     "ns": 273178800,
+     "p50": 252350.0,
+     "p95": 539750.0,
+     "p99": 1065003.0
+    },
+    "bit": {
+     "n": 948,
+     "ns": 156950000,
+     "p50": 153000.0,
+     "p95": 304680.0,
+     "p99": 617374.0
+    }
+   },
+   "work": {
+    "local": {
+     "single_lanes": 17846,
+     "single_steps": 24098,
+     "single_forced": 14325,
+     "touch_lanes": 17309,
+     "touch_steps": 26424,
+     "contexts": 10251,
+     "variants": 14944,
+     "reused": 626,
+     "all_lanes": 56929,
+     "all_steps": 72865,
+     "old_lanes": 21774,
+     "old_steps": 22343,
+     "tests": 2143
+    },
+    "symbolic": {
+     "single_steps": 24098,
+     "single_lanes": 17846,
+     "single_forced": 14325,
+     "original_conflict": 0,
+     "needed": 3661,
+     "bodies": 3215,
+     "forced": 41941,
+     "symbolic_contexts": 83,
+     "cover_states": 203,
+     "local_checks": 14944,
+     "inputs": 10251,
+     "excluded": 4005,
+     "input_steps": 26022,
+     "reused_modes": 319,
+     "all_lanes": 32741,
+     "all_steps": 95893,
+     "core_steps": 35692,
+     "core_lanes": 3306,
+     "unproved": 609,
+     "loss_steps": 7791,
+     "loss_lanes": 1338,
+     "nodes": 2855,
+     "bdd_steps": 2290
+    },
+    "bit": {
+     "single_lanes": 17846,
+     "single_steps": 24098,
+     "single_forced": 14325,
+     "dense_lanes": 530736,
+     "dense_steps": 27091,
+     "contexts": 11053,
+     "residual_worlds": 22402,
+     "all_lanes": 548582,
+     "all_steps": 51189
+    }
+   },
+   "comparison": {
+    "local": {
+     "n": 948,
+     "a_ns": 183949200,
+     "b_ns": 156950000,
+     "ratio": 1.1720242115323352,
+     "wins": 111,
+     "p95_a": 373890.0,
+     "p95_b": 304680.0,
+     "ratio_ci": [
+      1.1398,
+      1.201324
+     ]
+    },
+    "symbolic": {
+     "n": 948,
+     "a_ns": 273178800,
+     "b_ns": 156950000,
+     "ratio": 1.7405466709143038,
+     "wins": 20,
+     "p95_a": 539750.0,
+     "p95_b": 304680.0,
+     "ratio_ci": [
+      1.675066,
+      1.806079
+     ]
+    }
+   },
+   "free_groups": {
+    "2": {
+     "local": 41581600,
+     "symbolic": 60736400,
+     "bit": 33217100,
+     "documents": 220
+    },
+    "3": {
+     "local": 32848600,
+     "bit": 26041100,
+     "symbolic": 47391700,
+     "documents": 155
+    },
+    "1": {
+     "bit": 17049000,
+     "local": 21611300,
+     "symbolic": 30105300,
+     "documents": 141
+    },
+    "0": {
+     "local": 8080600,
+     "bit": 8064800,
+     "symbolic": 18845700,
+     "documents": 146
+    },
+    "4": {
+     "symbolic": 34997200,
+     "local": 23088900,
+     "bit": 18094400,
+     "documents": 98
+    },
+    "5": {
+     "bit": 17327700,
+     "symbolic": 32457600,
+     "local": 22418400,
+     "documents": 82
+    },
+    "6": {
+     "local": 15228800,
+     "bit": 12227500,
+     "symbolic": 22661500,
+     "documents": 53
+    },
+    "7": {
+     "symbolic": 12773100,
+     "bit": 8629100,
+     "local": 9002200,
+     "documents": 25
+    },
+    "9": {
+     "symbolic": 3732500,
+     "bit": 7060700,
+     "local": 2831300,
+     "documents": 8
+    },
+    "8": {
+     "bit": 9238600,
+     "local": 7257500,
+     "symbolic": 9477800,
+     "documents": 20
+    }
+   }
+  }
+ },
+ "timed": "only precompiled program to optima on atoms, compatible, any. symbolic also returns witnesses.",
+ "code": {
+  "continuation_logic": "5845c7e1f7983fc7409e347c001844e402fe4ed54280fb89dcae71564fb6bf7e",
+  "continuation_fast": "9d5ddd8a7606db281681cf0400d51ef4133a5065645c016aa3a502c3bf20eda8",
+  "continuation_bench": "403de5ed019e986f4648dc7c541751768a5abb0bffa6b3bb372e372104b6b60d"
+ },
+ "seconds": 11.933696900028735,
+ "mem": {
+  "rss": 36765696,
+  "peak": 52973568,
+  "available": 1331650560
+ }
+}

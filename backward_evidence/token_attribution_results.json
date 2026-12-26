@@ -1,0 +1,939 @@
+{
+ "status": "Exploratory. Candidate sets frozen by earlier prefix-only BM25, not target conditioned.",
+ "mask": "Whitespace gap on original normalized offsets after reference mask. Do not retokenize after occlusion. Fixed IDF, document length, corpus avg. Also evaluate changing only local length.",
+ "union": "For each candidate take the two and three largest individual losses when available, and all positives when at least four. Never sum losses to infer joint effect.",
+ "timing": "Single CPU process. Indexed and linear interleaved per candidate, one warmup each. Both return sparse positive losses on top eight only. No model. Excludes retrieval and construction; timings of construction are separate. Brute time includes controls and is not used for a speedup headline.",
+ "citation_control": "The first reference of Anti-Unfair Competition Law art 23. Chosen post hoc. Scores measure literal retrieval sensitivity only.",
+ "tokenizer": {
+  "checkpoint": "Mapika/decider-0.8b",
+  "revision": "1ea54127d3bd52f6d753d9257b32a6380b873907",
+  "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+  "version": "0.23.2"
+ },
+ "hashes": {
+  "evidence_units.py": "5c9fe7d690006acb54ccaed3cea5e3165f74cb33a1dbafa4ba481d57da8391a9",
+  "token_attribution.py": "7989f46469943e710b7d482859a64bab060b55888ea9e45c7d3947f88eeb971b",
+  "natural_ref_sources.json": "d1894e8489ddc7daa1bccbdfb39f78eba49928301f1323626d2c18ac35d994a7",
+  "natural_ref_rows.json": "f2c1e81f337af66dd44d5e8e98980ac27d4ef66b9bbc26f1f7e78747c00a8002",
+  "natural_ref.py": "e6f1fdb824c20d82986d0b432ca7ee0d41faddbd726e76292b3b08f99da9fe86"
+ },
+ "python": "3.12.10",
+ "toy_checks": {
+  "subsets": 37320,
+  "partitions": 2728
+ },
+ "counts": {
+  "corpus_units": 264673,
+  "corpus_ids": 264816,
+  "corpus_articles": 4595,
+  "char_with_lf": 516279,
+  "raw_overlaps": 143,
+  "articles_with_overlap": 95,
+  "occurrences": 411219,
+  "term_article_pairs": 300003,
+  "queries": 243,
+  "retained_gold": 152,
+  "all_history_units": 2887413,
+  "all_history_ids": 2888888,
+  "all_history_pos": 4316865,
+  "initial_term_postings": 254894,
+  "unions": 5721,
+  "union_nonadditive": 4109,
+  "pairs": 1937,
+  "sum_overstates": 580,
+  "sum_understates": 208,
+  "articles": 1944,
+  "native_units": 175734,
+  "raw_ids": 175795,
+  "mask_chars": 48015712,
+  "fixed_term_tests": 10610501,
+  "linear_incident_windows": 514750,
+  "query_term_dict_lookups": 100344,
+  "unique_matching_terms": 40093,
+  "matched_occurrences": 83387,
+  "touched_term_unit_pairs": 104400,
+  "positive": 49320,
+  "evicts": 3900,
+  "no_pos": 0,
+  "evictable": 829,
+  "shorter_increases": 98622,
+  "gain_on_nonmatch": 85286,
+  "gain_on_match": 13336,
+  "gold_units": 18518,
+  "gold_positive": 4911,
+  "gold_evictions": 91,
+  "gold_evictable": 25,
+  "gold_zero": 0
+ },
+ "illustrative_payload_bytes_u32": {
+  "occurrences": 1644876,
+  "char_with_lf": 2065116,
+  "corpus_ids": 1059264,
+  "term_article_pairs": 1200012,
+  "corpus_units": 2117384
+ },
+ "times_ms": {
+  "base_index_incl_sentences": 232.18,
+  "tokenize_and_align": 692.8268,
+  "mask_and_positions": 155.5509,
+  "brute_two_norms_plus_groups": 12232.7216
+ },
+ "attribution": {
+  "indexed": {
+   "median_ms": 33.4744,
+   "samples_ms": [
+    36.6503,
+    34.7363,
+    33.4744,
+    32.906,
+    33.4863,
+    32.7195,
+    32.7428
+   ]
+  },
+  "linear": {
+   "median_ms": 127.7367,
+   "samples_ms": [
+    132.8743,
+    129.2227,
+    128.3828,
+    127.7367,
+    126.5989,
+    127.4866,
+    127.3335
+   ]
+  }
+ },
+ "max_abs_error": {
+  "single": 4.973799150320701e-14,
+  "linear": 7.105427357601002e-15,
+  "union": 2.842170943040401e-14
+ },
+ "example": {
+  "url": "https://www.spp.gov.cn/spp/fl/202506/t20250627_699862.shtml",
+  "title": "中华人民共和国反不正当竞争法",
+  "source": "第二十三条",
+  "query": "经营者违反 规定实施混淆行为或者帮助他人实施混淆行为的，由监督检查部门责令停止违法行为，没收违法商品。",
+  "candidate": "第七条",
+  "body": "经营者不得实施下列混淆行为，引人误认为是他人商品或者与他人存在特定联系：\n（一）擅自使用与他人有一定影响的商品名称、包装、装潢等相同或者近似的标识；\n（二）擅自使用他人有一定影响的名称（包括简称、字号等）、姓名（包括笔名、艺名、网名、译名等）；\n（三）擅自使用他人有一定影响的域名主体部分、网站名称、网页、新媒体账号名称、应用程序名称或者图标等；\n（四）其他足以引人误认为是他人商品或者与他人存在特定联系的混淆行为。\n擅自将他人注册商标、未注册的驰名商标作为企业名称中的字号使用，或者将他人商品名称、企业名称（包括简称、字号等）、注册商标、未注册的驰名商标等设置为搜索关键词，引人误认为是他人商品或者与他人存在特定联系的，属于前款规定的混淆行为。\n经营者不得帮助他人实施混淆行为。",
+  "score": 22.72350321281232,
+  "evicts": 0,
+  "length": 340,
+  "tokens": 184,
+  "units": 184,
+  "matched_freq": {
+   "施混": 1,
+   "淆行": 4,
+   "混淆": 4,
+   "人实": 1,
+   "助他": 1,
+   "帮助": 1,
+   "他人": 12,
+   "商品": 5,
+   "实施": 2,
+   "或者": 6,
+   "行为": 4,
+   "经营": 2,
+   "营者": 2
+  },
+  "contributions": [
+   {
+    "text": "实施",
+    "span": [
+     333,
+     335
+    ],
+    "native_ids": [
+     97555
+    ],
+    "token_interval": [
+     180,
+     181
+    ],
+    "loss": 4.030161401276701,
+    "touched": [
+     "施混",
+     "人实",
+     "实施"
+    ],
+    "resized_loss": 3.9583001437241307
+   },
+   {
+    "text": "他人",
+    "span": [
+     331,
+     333
+    ],
+    "native_ids": [
+     101732
+    ],
+    "token_interval": [
+     179,
+     180
+    ],
+    "loss": 3.183696561105966,
+    "touched": [
+     "人实",
+     "助他",
+     "他人"
+    ],
+    "resized_loss": 3.108116528950802
+   },
+   {
+    "text": "帮助",
+    "span": [
+     329,
+     331
+    ],
+    "native_ids": [
+     96791
+    ],
+    "token_interval": [
+     178,
+     179
+    ],
+    "loss": 2.9092489174841494,
+    "touched": [
+     "助他",
+     "帮助"
+    ],
+    "resized_loss": 2.8322824897028767
+   },
+   {
+    "text": "混淆",
+    "span": [
+     335,
+     337
+    ],
+    "native_ids": [
+     119650
+    ],
+    "token_interval": [
+     181,
+     182
+    ],
+    "loss": 2.7472692242476215,
+    "touched": [
+     "施混",
+     "淆行",
+     "混淆"
+    ],
+    "resized_loss": 2.661622454413802
+   },
+   {
+    "text": "混淆",
+    "span": [
+     9,
+     11
+    ],
+    "native_ids": [
+     119650
+    ],
+    "token_interval": [
+     4,
+     5
+    ],
+    "loss": 0.8110282193241249,
+    "touched": [
+     "淆行",
+     "混淆"
+    ],
+    "resized_loss": 0.7121101900494331
+   },
+   {
+    "text": "混淆",
+    "span": [
+     203,
+     205
+    ],
+    "native_ids": [
+     119650
+    ],
+    "token_interval": [
+     116,
+     117
+    ],
+    "loss": 0.8110282193241249,
+    "touched": [
+     "淆行",
+     "混淆"
+    ],
+    "resized_loss": 0.7121101900494331
+   },
+   {
+    "text": "混淆",
+    "span": [
+     318,
+     320
+    ],
+    "native_ids": [
+     119650
+    ],
+    "token_interval": [
+     172,
+     173
+    ],
+    "loss": 0.8110282193241249,
+    "touched": [
+     "淆行",
+     "混淆"
+    ],
+    "resized_loss": 0.7121101900494331
+   },
+   {
+    "text": "实施",
+    "span": [
+     5,
+     7
+    ],
+    "native_ids": [
+     97555
+    ],
+    "token_interval": [
+     2,
+     3
+    ],
+    "loss": 0.5199764512917492,
+    "touched": [
+     "实施"
+    ],
+    "resized_loss": 0.42405590822758654
+   },
+   {
+    "text": "行为",
+    "span": [
+     11,
+     13
+    ],
+    "native_ids": [
+     97157
+    ],
+    "token_interval": [
+     5,
+     6
+    ],
+    "loss": 0.4740416341895107,
+    "touched": [
+     "淆行",
+     "行为"
+    ],
+    "resized_loss": 0.4087655429903947
+   },
+   {
+    "text": "行为",
+    "span": [
+     205,
+     207
+    ],
+    "native_ids": [
+     97157
+    ],
+    "token_interval": [
+     117,
+     118
+    ],
+    "loss": 0.4740416341895107,
+    "touched": [
+     "淆行",
+     "行为"
+    ],
+    "resized_loss": 0.4087655429903947
+   },
+   {
+    "text": "行为",
+    "span": [
+     320,
+     322
+    ],
+    "native_ids": [
+     97157
+    ],
+    "token_interval": [
+     173,
+     174
+    ],
+    "loss": 0.4740416341895107,
+    "touched": [
+     "淆行",
+     "行为"
+    ],
+    "resized_loss": 0.4087655429903947
+   },
+   {
+    "text": "行为",
+    "span": [
+     337,
+     339
+    ],
+    "native_ids": [
+     97157
+    ],
+    "token_interval": [
+     182,
+     183
+    ],
+    "loss": 0.4740416341895107,
+    "touched": [
+     "淆行",
+     "行为"
+    ],
+    "resized_loss": 0.4087655429903947
+   },
+   {
+    "text": "经营者",
+    "span": [
+     0,
+     3
+    ],
+    "native_ids": [
+     105345
+    ],
+    "token_interval": [
+     0,
+     1
+    ],
+    "loss": 0.15825460942084568,
+    "touched": [
+     "经营",
+     "营者"
+    ],
+    "resized_loss": 0.06164796522279303
+   },
+   {
+    "text": "经营者",
+    "span": [
+     324,
+     327
+    ],
+    "native_ids": [
+     105345
+    ],
+    "token_interval": [
+     176,
+     177
+    ],
+    "loss": 0.15825460942084568,
+    "touched": [
+     "经营",
+     "营者"
+    ],
+    "resized_loss": 0.06164796522279303
+   },
+   {
+    "text": "商品",
+    "span": [
+     22,
+     24
+    ],
+    "native_ids": [
+     98820
+    ],
+    "token_interval": [
+     11,
+     12
+    ],
+    "loss": 0.1526719071162847,
+    "touched": [
+     "商品"
+    ],
+    "resized_loss": 0.05520845313629508
+   },
+   {
+    "text": "的商品",
+    "span": [
+     52,
+     55
+    ],
+    "native_ids": [
+     111300
+    ],
+    "token_interval": [
+     27,
+     28
+    ],
+    "loss": 0.1526719071162847,
+    "touched": [
+     "商品"
+    ],
+    "resized_loss": 0.022500220588497655
+   },
+   {
+    "text": "商品",
+    "span": [
+     189,
+     191
+    ],
+    "native_ids": [
+     98820
+    ],
+    "token_interval": [
+     110,
+     111
+    ],
+    "loss": 0.1526719071162847,
+    "touched": [
+     "商品"
+    ],
+    "resized_loss": 0.05520845313629508
+   },
+   {
+    "text": "商品",
+    "span": [
+     245,
+     247
+    ],
+    "native_ids": [
+     98820
+    ],
+    "token_interval": [
+     137,
+     138
+    ],
+    "loss": 0.1526719071162847,
+    "touched": [
+     "商品"
+    ],
+    "resized_loss": 0.05520845313629508
+   },
+   {
+    "text": "商品",
+    "span": [
+     296,
+     298
+    ],
+    "native_ids": [
+     98820
+    ],
+    "token_interval": [
+     162,
+     163
+    ],
+    "loss": 0.1526719071162847,
+    "touched": [
+     "商品"
+    ],
+    "resized_loss": 0.05520845313629508
+   },
+   {
+    "text": "或者",
+    "span": [
+     24,
+     26
+    ],
+    "native_ids": [
+     98815
+    ],
+    "token_interval": [
+     12,
+     13
+    ],
+    "loss": 0.04281964029022088,
+    "touched": [
+     "或者"
+    ],
+    "resized_loss": -0.05427983615831877
+   },
+   {
+    "text": "或者",
+    "span": [
+     66,
+     68
+    ],
+    "native_ids": [
+     98815
+    ],
+    "token_interval": [
+     35,
+     36
+    ],
+    "loss": 0.04281964029022088,
+    "touched": [
+     "或者"
+    ],
+    "resized_loss": -0.05427983615831877
+   },
+   {
+    "text": "或者",
+    "span": [
+     167,
+     169
+    ],
+    "native_ids": [
+     98815
+    ],
+    "token_interval": [
+     96,
+     97
+    ],
+    "loss": 0.04281964029022088,
+    "touched": [
+     "或者"
+    ],
+    "resized_loss": -0.05427983615831877
+   },
+   {
+    "text": "或者",
+    "span": [
+     191,
+     193
+    ],
+    "native_ids": [
+     98815
+    ],
+    "token_interval": [
+     111,
+     112
+    ],
+    "loss": 0.04281964029022088,
+    "touched": [
+     "或者"
+    ],
+    "resized_loss": -0.05427983615831877
+   },
+   {
+    "text": "或者",
+    "span": [
+     240,
+     242
+    ],
+    "native_ids": [
+     98815
+    ],
+    "token_interval": [
+     134,
+     135
+    ],
+    "loss": 0.04281964029022088,
+    "touched": [
+     "或者"
+    ],
+    "resized_loss": -0.021804387977930162
+   },
+   {
+    "text": "或者",
+    "span": [
+     298,
+     300
+    ],
+    "native_ids": [
+     98815
+    ],
+    "token_interval": [
+     163,
+     164
+    ],
+    "loss": 0.04281964029022088,
+    "touched": [
+     "或者"
+    ],
+    "resized_loss": -0.05427983615831877
+   },
+   {
+    "text": "他人",
+    "span": [
+     20,
+     22
+    ],
+    "native_ids": [
+     101732
+    ],
+    "token_interval": [
+     10,
+     11
+    ],
+    "loss": 0.035808670983055645,
+    "touched": [
+     "他人"
+    ],
+    "resized_loss": -0.06134741331354121
+   },
+   {
+    "text": "与他人",
+    "span": [
+     26,
+     29
+    ],
+    "native_ids": [
+     121197
+    ],
+    "token_interval": [
+     13,
+     14
+    ],
+    "loss": 0.035808670983055645,
+    "touched": [
+     "他人"
+    ],
+    "resized_loss": -0.09395126944279042
+   },
+   {
+    "text": "与他人",
+    "span": [
+     44,
+     47
+    ],
+    "native_ids": [
+     121197
+    ],
+    "token_interval": [
+     24,
+     25
+    ],
+    "loss": 0.035808670983055645,
+    "touched": [
+     "他人"
+    ],
+    "resized_loss": -0.09395126944279042
+   },
+   {
+    "text": "他人",
+    "span": [
+     82,
+     84
+    ],
+    "native_ids": [
+     101732
+    ],
+    "token_interval": [
+     46,
+     47
+    ],
+    "loss": 0.035808670983055645,
+    "touched": [
+     "他人"
+    ],
+    "resized_loss": -0.06134741331354121
+   },
+   {
+    "text": "他人",
+    "span": [
+     130,
+     132
+    ],
+    "native_ids": [
+     101732
+    ],
+    "token_interval": [
+     78,
+     79
+    ],
+    "loss": 0.035808670983055645,
+    "touched": [
+     "他人"
+    ],
+    "resized_loss": -0.06134741331354121
+   },
+   {
+    "text": "他人",
+    "span": [
+     187,
+     189
+    ],
+    "native_ids": [
+     101732
+    ],
+    "token_interval": [
+     109,
+     110
+    ],
+    "loss": 0.035808670983055645,
+    "touched": [
+     "他人"
+    ],
+    "resized_loss": -0.06134741331354121
+   },
+   {
+    "text": "与他人",
+    "span": [
+     193,
+     196
+    ],
+    "native_ids": [
+     121197
+    ],
+    "token_interval": [
+     112,
+     113
+    ],
+    "loss": 0.035808670983055645,
+    "touched": [
+     "他人"
+    ],
+    "resized_loss": -0.09395126944279042
+   },
+   {
+    "text": "他人",
+    "span": [
+     212,
+     214
+    ],
+    "native_ids": [
+     101732
+    ],
+    "token_interval": [
+     122,
+     123
+    ],
+    "loss": 0.035808670983055645,
+    "touched": [
+     "他人"
+    ],
+    "resized_loss": -0.06134741331354121
+   },
+   {
+    "text": "他人",
+    "span": [
+     243,
+     245
+    ],
+    "native_ids": [
+     101732
+    ],
+    "token_interval": [
+     136,
+     137
+    ],
+    "loss": 0.035808670983055645,
+    "touched": [
+     "他人"
+    ],
+    "resized_loss": -0.06134741331354121
+   },
+   {
+    "text": "他人",
+    "span": [
+     294,
+     296
+    ],
+    "native_ids": [
+     101732
+    ],
+    "token_interval": [
+     161,
+     162
+    ],
+    "loss": 0.035808670983055645,
+    "touched": [
+     "他人"
+    ],
+    "resized_loss": -0.06134741331354121
+   },
+   {
+    "text": "与他人",
+    "span": [
+     300,
+     303
+    ],
+    "native_ids": [
+     121197
+    ],
+    "token_interval": [
+     164,
+     165
+    ],
+    "loss": 0.035808670983055645,
+    "touched": [
+     "他人"
+    ],
+    "resized_loss": -0.09395126944279042
+   }
+  ],
+  "negations": [
+   {
+    "text": "不得",
+    "span": [
+     3,
+     5
+    ],
+    "native_ids": [
+     97499
+    ],
+    "token_interval": [
+     1,
+     2
+    ],
+    "loss": 0.0,
+    "resized_loss": -0.09690681591675698
+   },
+   {
+    "text": "不得",
+    "span": [
+     327,
+     329
+    ],
+    "native_ids": [
+     97499
+    ],
+    "token_interval": [
+     177,
+     178
+    ],
+    "loss": 0.0,
+    "resized_loss": -0.09690681591675698
+   }
+  ],
+  "group_examples": [
+   {
+    "indices": [
+     179,
+     180
+    ],
+    "sum_of_singles": 7.213857962382667,
+    "joint_loss": 5.63991401732121
+   },
+   {
+    "indices": [
+     178,
+     179,
+     180
+    ],
+    "sum_of_singles": 10.123106879866818,
+    "joint_loss": 6.975218989743906
+   },
+   {
+    "indices": [
+     0,
+     2,
+     4,
+     5,
+     10,
+     11,
+     12,
+     13,
+     24,
+     27,
+     35,
+     46,
+     78,
+     96,
+     109,
+     110,
+     111,
+     112,
+     116,
+     117,
+     122,
+     134,
+     136,
+     137,
+     161,
+     162,
+     163,
+     164,
+     172,
+     173,
+     176,
+     178,
+     179,
+     180,
+     181,
+     182
+    ],
+    "sum_of_singles": 19.450285727114657,
+    "joint_loss": 22.72350321281232
+   }
+  ]
+ },
+ "elapsed_s": 16.3727238,
+ "peak_wset_mib": 225.26953125
+}

@@ -1,0 +1,889 @@
+{
+ "pins": {
+  "plan": "a2bacfe6275c987fcaff17cb9a991ded8b1b1f87888a4f8b0d3b1d3c74489561",
+  "text": "ecea217c7e27750f299aa04b56ea428c7d6412323c322325793990301ae2c727"
+ },
+ "count": 63,
+ "identified": {
+  "sources": [
+   8,
+   9,
+   10,
+   48,
+   49,
+   50
+  ],
+  "other_sources": [],
+  "missing_sources": [],
+  "targets": [
+   13,
+   14,
+   15,
+   53,
+   54,
+   55,
+   59,
+   60
+  ],
+  "other_targets": [
+   0,
+   2,
+   8,
+   9,
+   10,
+   11,
+   16,
+   17,
+   25,
+   32,
+   33,
+   34,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   56,
+   57,
+   58,
+   61,
+   62
+  ],
+  "missing_targets": []
+ },
+ "methods": {
+  "text": {
+   "stream": {
+    "word": {
+     "any": {
+      "rows": {
+       "Pb!": {
+        "ok": true,
+        "rank": 1,
+        "count": 13,
+        "before": 5,
+        "top": [
+         8
+        ]
+       },
+       "Pd!": {
+        "ok": true,
+        "rank": 1,
+        "count": 14,
+        "before": 5,
+        "top": [
+         9
+        ]
+       },
+       "Ps!": {
+        "ok": true,
+        "rank": 1,
+        "count": 15,
+        "before": 5,
+        "top": [
+         10
+        ]
+       },
+       "Pd*": {
+        "ok": true,
+        "rank": 2,
+        "count": 59,
+        "before": 50,
+        "top": [
+         14
+        ]
+       },
+       "Cb!": {
+        "ok": true,
+        "rank": 1,
+        "count": 53,
+        "before": 5,
+        "top": [
+         48
+        ]
+       },
+       "Cd!": {
+        "ok": true,
+        "rank": 4,
+        "count": 54,
+        "before": 5,
+        "top": [
+         9
+        ]
+       },
+       "Cs!": {
+        "ok": true,
+        "rank": 2,
+        "count": 55,
+        "before": 5,
+        "top": [
+         53
+        ]
+       },
+       "Cd*": {
+        "ok": true,
+        "rank": 5,
+        "count": 60,
+        "before": 11,
+        "top": [
+         54
+        ]
+       }
+      },
+      "cut": {
+       "1": {
+        "correct": [
+         "Pb!",
+         "Pd!",
+         "Ps!",
+         "Cb!"
+        ],
+        "with_detection": [
+         "Pb!",
+         "Pd!",
+         "Ps!",
+         "Cb!"
+        ],
+        "both_later": false,
+        "branches": [
+         "P"
+        ],
+        "low_confidence": false
+       },
+       "2": {
+        "correct": [
+         "Pb!",
+         "Pd!",
+         "Ps!",
+         "Pd*",
+         "Cb!",
+         "Cs!"
+        ],
+        "with_detection": [
+         "Pb!",
+         "Pd!",
+         "Ps!",
+         "Pd*",
+         "Cb!",
+         "Cs!"
+        ],
+        "both_later": false,
+        "branches": [
+         "P"
+        ],
+        "low_confidence": true
+       }
+      }
+     },
+     "filtered": {
+      "rows": {
+       "Pb!": {
+        "ok": true,
+        "rank": 1,
+        "count": 3,
+        "before": 5,
+        "top": [
+         8
+        ]
+       },
+       "Pd!": {
+        "ok": true,
+        "rank": 1,
+        "count": 3,
+        "before": 5,
+        "top": [
+         9
+        ]
+       },
+       "Ps!": {
+        "ok": true,
+        "rank": 1,
+        "count": 3,
+        "before": 5,
+        "top": [
+         10
+        ]
+       },
+       "Pd*": {
+        "ok": true,
+        "rank": 1,
+        "count": 6,
+        "before": 50,
+        "top": [
+         9
+        ]
+       },
+       "Cb!": {
+        "ok": true,
+        "rank": 1,
+        "count": 6,
+        "before": 5,
+        "top": [
+         48
+        ]
+       },
+       "Cd!": {
+        "ok": true,
+        "rank": 3,
+        "count": 6,
+        "before": 5,
+        "top": [
+         9
+        ]
+       },
+       "Cs!": {
+        "ok": true,
+        "rank": 1,
+        "count": 6,
+        "before": 5,
+        "top": [
+         50
+        ]
+       },
+       "Cd*": {
+        "ok": true,
+        "rank": 2,
+        "count": 6,
+        "before": 11,
+        "top": [
+         9
+        ]
+       }
+      },
+      "cut": {
+       "1": {
+        "correct": [
+         "Pb!",
+         "Pd!",
+         "Ps!",
+         "Pd*",
+         "Cb!",
+         "Cs!"
+        ],
+        "with_detection": [
+         "Pb!",
+         "Pd!",
+         "Ps!",
+         "Pd*",
+         "Cb!",
+         "Cs!"
+        ],
+        "both_later": false,
+        "branches": [
+         "P"
+        ],
+        "low_confidence": true
+       },
+       "2": {
+        "correct": [
+         "Pb!",
+         "Pd!",
+         "Ps!",
+         "Pd*",
+         "Cb!",
+         "Cs!",
+         "Cd*"
+        ],
+        "with_detection": [
+         "Pb!",
+         "Pd!",
+         "Ps!",
+         "Pd*",
+         "Cb!",
+         "Cs!",
+         "Cd*"
+        ],
+        "both_later": true,
+        "branches": [
+         "P"
+        ],
+        "low_confidence": true
+       }
+      }
+     }
+    },
+    "symbol": {
+     "any": {
+      "rows": {
+       "Pb!": {
+        "ok": true,
+        "rank": 1,
+        "count": 13,
+        "before": 5,
+        "top": [
+         8
+        ]
+       },
+       "Pd!": {
+        "ok": true,
+        "rank": 2,
+        "count": 14,
+        "before": 5,
+        "top": [
+         9,
+         11
+        ]
+       },
+       "Ps!": {
+        "ok": true,
+        "rank": 15,
+        "count": 15,
+        "before": 5,
+        "top": [
+         0,
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14
+        ]
+       },
+       "Pd*": {
+        "ok": true,
+        "rank": 3,
+        "count": 59,
+        "before": 50,
+        "top": [
+         9,
+         11,
+         14
+        ]
+       },
+       "Cb!": {
+        "ok": true,
+        "rank": 1,
+        "count": 53,
+        "before": 5,
+        "top": [
+         48
+        ]
+       },
+       "Cd!": {
+        "ok": true,
+        "rank": 2,
+        "count": 54,
+        "before": 5,
+        "top": [
+         49,
+         51
+        ]
+       },
+       "Cs!": {
+        "ok": true,
+        "rank": 55,
+        "count": 55,
+        "before": 5,
+        "top": [
+         0,
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15,
+         16,
+         17,
+         18,
+         19,
+         20,
+         21,
+         22,
+         23,
+         24,
+         25,
+         26,
+         27,
+         28,
+         29,
+         30,
+         31,
+         32,
+         33,
+         34,
+         35,
+         36,
+         37,
+         38,
+         39,
+         40,
+         41,
+         42,
+         43,
+         44,
+         45,
+         46,
+         47,
+         48,
+         49,
+         50,
+         51,
+         52,
+         53,
+         54
+        ]
+       },
+       "Cd*": {
+        "ok": true,
+        "rank": 3,
+        "count": 60,
+        "before": 11,
+        "top": [
+         49,
+         51,
+         54
+        ]
+       }
+      },
+      "cut": {
+       "1": {
+        "correct": [
+         "Pb!",
+         "Cb!"
+        ],
+        "with_detection": [
+         "Pb!",
+         "Cb!"
+        ],
+        "both_later": false,
+        "branches": [],
+        "low_confidence": false
+       },
+       "2": {
+        "correct": [
+         "Pb!",
+         "Pd!",
+         "Cb!",
+         "Cd!"
+        ],
+        "with_detection": [
+         "Pb!",
+         "Pd!",
+         "Cb!",
+         "Cd!"
+        ],
+        "both_later": false,
+        "branches": [],
+        "low_confidence": false
+       }
+      }
+     },
+     "filtered": {
+      "rows": {
+       "Pb!": {
+        "ok": true,
+        "rank": 1,
+        "count": 3,
+        "before": 5,
+        "top": [
+         8
+        ]
+       },
+       "Pd!": {
+        "ok": true,
+        "rank": 1,
+        "count": 3,
+        "before": 5,
+        "top": [
+         9
+        ]
+       },
+       "Ps!": {
+        "ok": true,
+        "rank": 3,
+        "count": 3,
+        "before": 5,
+        "top": [
+         8,
+         9,
+         10
+        ]
+       },
+       "Pd*": {
+        "ok": true,
+        "rank": 1,
+        "count": 6,
+        "before": 50,
+        "top": [
+         9
+        ]
+       },
+       "Cb!": {
+        "ok": true,
+        "rank": 1,
+        "count": 6,
+        "before": 5,
+        "top": [
+         48
+        ]
+       },
+       "Cd!": {
+        "ok": true,
+        "rank": 1,
+        "count": 6,
+        "before": 5,
+        "top": [
+         49
+        ]
+       },
+       "Cs!": {
+        "ok": true,
+        "rank": 6,
+        "count": 6,
+        "before": 5,
+        "top": [
+         8,
+         9,
+         10,
+         48,
+         49,
+         50
+        ]
+       },
+       "Cd*": {
+        "ok": true,
+        "rank": 1,
+        "count": 6,
+        "before": 11,
+        "top": [
+         49
+        ]
+       }
+      },
+      "cut": {
+       "1": {
+        "correct": [
+         "Pb!",
+         "Pd!",
+         "Pd*",
+         "Cb!",
+         "Cd!",
+         "Cd*"
+        ],
+        "with_detection": [
+         "Pb!",
+         "Pd!",
+         "Pd*",
+         "Cb!",
+         "Cd!",
+         "Cd*"
+        ],
+        "both_later": true,
+        "branches": [],
+        "low_confidence": false
+       },
+       "2": {
+        "correct": [
+         "Pb!",
+         "Pd!",
+         "Pd*",
+         "Cb!",
+         "Cd!",
+         "Cd*"
+        ],
+        "with_detection": [
+         "Pb!",
+         "Pd!",
+         "Pd*",
+         "Cb!",
+         "Cd!",
+         "Cd*"
+        ],
+        "both_later": true,
+        "branches": [],
+        "low_confidence": false
+       }
+      }
+     }
+    },
+    "rule": {
+     "any": {
+      "rows": {
+       "Pb!": {
+        "ok": true,
+        "rank": 1,
+        "count": 13,
+        "before": 5,
+        "top": [
+         8
+        ]
+       },
+       "Pd!": {
+        "ok": true,
+        "rank": 1,
+        "count": 14,
+        "before": 5,
+        "top": [
+         9
+        ]
+       },
+       "Ps!": {
+        "ok": true,
+        "rank": 1,
+        "count": 15,
+        "before": 5,
+        "top": [
+         10
+        ]
+       },
+       "Pd*": {
+        "ok": true,
+        "rank": 3,
+        "count": 59,
+        "before": 50,
+        "top": [
+         9,
+         14,
+         16
+        ]
+       },
+       "Cb!": {
+        "ok": true,
+        "rank": 1,
+        "count": 53,
+        "before": 5,
+        "top": [
+         48
+        ]
+       },
+       "Cd!": {
+        "ok": true,
+        "rank": 1,
+        "count": 54,
+        "before": 5,
+        "top": [
+         49
+        ]
+       },
+       "Cs!": {
+        "ok": true,
+        "rank": 1,
+        "count": 55,
+        "before": 5,
+        "top": [
+         50
+        ]
+       },
+       "Cd*": {
+        "ok": true,
+        "rank": 4,
+        "count": 60,
+        "before": 11,
+        "top": [
+         49,
+         54,
+         56,
+         57
+        ]
+       }
+      },
+      "cut": {
+       "1": {
+        "correct": [
+         "Pb!",
+         "Pd!",
+         "Ps!",
+         "Cb!",
+         "Cd!",
+         "Cs!"
+        ],
+        "with_detection": [
+         "Pb!",
+         "Pd!",
+         "Ps!",
+         "Cb!",
+         "Cd!",
+         "Cs!"
+        ],
+        "both_later": false,
+        "branches": [
+         "P",
+         "C"
+        ],
+        "low_confidence": true
+       },
+       "2": {
+        "correct": [
+         "Pb!",
+         "Pd!",
+         "Ps!",
+         "Cb!",
+         "Cd!",
+         "Cs!"
+        ],
+        "with_detection": [
+         "Pb!",
+         "Pd!",
+         "Ps!",
+         "Cb!",
+         "Cd!",
+         "Cs!"
+        ],
+        "both_later": false,
+        "branches": [
+         "P",
+         "C"
+        ],
+        "low_confidence": true
+       }
+      }
+     },
+     "filtered": {
+      "rows": {
+       "Pb!": {
+        "ok": true,
+        "rank": 1,
+        "count": 3,
+        "before": 5,
+        "top": [
+         8
+        ]
+       },
+       "Pd!": {
+        "ok": true,
+        "rank": 1,
+        "count": 3,
+        "before": 5,
+        "top": [
+         9
+        ]
+       },
+       "Ps!": {
+        "ok": true,
+        "rank": 1,
+        "count": 3,
+        "before": 5,
+        "top": [
+         10
+        ]
+       },
+       "Pd*": {
+        "ok": true,
+        "rank": 1,
+        "count": 6,
+        "before": 50,
+        "top": [
+         9
+        ]
+       },
+       "Cb!": {
+        "ok": true,
+        "rank": 1,
+        "count": 6,
+        "before": 5,
+        "top": [
+         48
+        ]
+       },
+       "Cd!": {
+        "ok": true,
+        "rank": 1,
+        "count": 6,
+        "before": 5,
+        "top": [
+         49
+        ]
+       },
+       "Cs!": {
+        "ok": true,
+        "rank": 1,
+        "count": 6,
+        "before": 5,
+        "top": [
+         50
+        ]
+       },
+       "Cd*": {
+        "ok": true,
+        "rank": 1,
+        "count": 6,
+        "before": 11,
+        "top": [
+         49
+        ]
+       }
+      },
+      "cut": {
+       "1": {
+        "correct": [
+         "Pb!",
+         "Pd!",
+         "Ps!",
+         "Pd*",
+         "Cb!",
+         "Cd!",
+         "Cs!",
+         "Cd*"
+        ],
+        "with_detection": [
+         "Pb!",
+         "Pd!",
+         "Ps!",
+         "Pd*",
+         "Cb!",
+         "Cd!",
+         "Cs!",
+         "Cd*"
+        ],
+        "both_later": true,
+        "branches": [
+         "P",
+         "C"
+        ],
+        "low_confidence": true
+       },
+       "2": {
+        "correct": [
+         "Pb!",
+         "Pd!",
+         "Ps!",
+         "Pd*",
+         "Cb!",
+         "Cd!",
+         "Cs!",
+         "Cd*"
+        ],
+        "with_detection": [
+         "Pb!",
+         "Pd!",
+         "Ps!",
+         "Pd*",
+         "Cb!",
+         "Cd!",
+         "Cs!",
+         "Cd*"
+        ],
+        "both_later": true,
+        "branches": [
+         "P",
+         "C"
+        ],
+        "low_confidence": true
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,1227 @@
+{
+ "code_sha256": "3dcd7275eaa5626b367cf6ad6890b30f6c53a2d15aa2322e96fba2f914e8462c",
+ "corpus_code_sha256": "e6f1fdb824c20d82986d0b432ca7ee0d41faddbd726e76292b3b08f99da9fe86",
+ "language": "CPython 3.12.10",
+ "k": 8,
+ "seed": 487,
+ "repetitions": 7,
+ "precision_guard": 1e-08,
+ "lanes": 20,
+ "scale": 64,
+ "edge_cases": 60,
+ "timing_scope": "First call and warm queries use prepared terms, IDFs and average length. Excludes parsing, source reads, index build, term preparation, verification and diagnostics. Seven interleaved repeats per historical query, query-level median. Warm means repeated identical input, not hardware-cache eviction.",
+ "score_accounting": "Postings stores (doc,tf) pairs. Fast += not assumed bit-exact. Counts of exact docs exclude implicit zeros in postings and bounds. Packets are Python integers. Payload bytes = 4 per 30-bit limb, not CPU bus traffic. Packed update counts omit temporary allocation, read traffic and dict overhead. Forward checks include misses. No inference server.",
+ "source_verify_parse_ms": 80.1991,
+ "build_ms": {
+  "terms": 139.666,
+  "base": 78.651,
+  "one": 167.057,
+  "three": 207.649
+ },
+ "phases": {
+  "at_reference": {
+   "counts": {
+    "queries": 243,
+    "docs": 55485,
+    "max_N": 1102,
+    "max_tf": 39,
+    "max_query_terms": 164,
+    "query_terms": 7336,
+    "tied_cutoff": 32,
+    "positive_tied_cutoff": 2,
+    "no_overlap": 10
+   },
+   "prepare": {
+    "count": 243,
+    "sum_ms": 10.2201,
+    "avg_us": 42.058,
+    "p50_us": 29.8,
+    "p90_us": 94.1
+   },
+   "methods": {
+    "full": {
+     "queries": 243,
+     "exact_term_contributions": 193818,
+     "forward_checks": 1710864,
+     "exact_docs": 55485,
+     "exact_rank_matches": 243,
+     "exact_score_matches": 243,
+     "target_hits": 114,
+     "first_query": {
+      "count": 243,
+      "sum_ms": 140.7841,
+      "avg_us": 579.358,
+      "p50_us": 196.8,
+      "p90_us": 1805.8
+     },
+     "warm": {
+      "count": 243,
+      "sum_ms": 126.4907,
+      "avg_us": 520.538,
+      "p50_us": 174.6,
+      "p90_us": 1608.7
+     }
+    },
+    "postings": {
+     "queries": 243,
+     "exact_term_contributions": 193818,
+     "postings_read": 193818,
+     "exact_docs": 38174,
+     "exact_rank_matches": 243,
+     "exact_score_matches": 243,
+     "target_hits": 114,
+     "first_query": {
+      "count": 243,
+      "sum_ms": 47.3534,
+      "avg_us": 194.87,
+      "p50_us": 79.0,
+      "p90_us": 450.0
+     },
+     "warm": {
+      "count": 243,
+      "sum_ms": 32.58,
+      "avg_us": 134.074,
+      "p50_us": 69.3,
+      "p90_us": 365.0
+     }
+    },
+    "postings_fast": {
+     "queries": 243,
+     "exact_term_contributions": 193818,
+     "postings_read": 193818,
+     "exact_docs": 38174,
+     "exact_rank_matches": 243,
+     "exact_score_matches": 64,
+     "target_hits": 114,
+     "first_query": {
+      "count": 243,
+      "sum_ms": 27.7701,
+      "avg_us": 114.28,
+      "p50_us": 58.8,
+      "p90_us": 284.2
+     },
+     "warm": {
+      "count": 243,
+      "sum_ms": 24.4404,
+      "avg_us": 100.578,
+      "p50_us": 53.2,
+      "p90_us": 254.3
+     }
+    },
+    "plain": {
+     "queries": 243,
+     "postings_read": 193818,
+     "upper_bounds": 55485,
+     "exact_docs": 6775,
+     "forward_checks": 241981,
+     "exact_term_contributions": 77701,
+     "positive_ub": 38174,
+     "exact_rank_matches": 243,
+     "exact_score_matches": 243,
+     "target_hits": 114,
+     "first_query": {
+      "count": 243,
+      "sum_ms": 40.4766,
+      "avg_us": 166.57,
+      "p50_us": 92.4,
+      "p90_us": 385.0
+     },
+     "warm": {
+      "count": 243,
+      "sum_ms": 34.4457,
+      "avg_us": 141.752,
+      "p50_us": 80.9,
+      "p90_us": 302.0
+     }
+    },
+    "packed_one": {
+     "queries": 243,
+     "packed_planes_read": 7336,
+     "plane_payload_bytes": 4242624,
+     "max_lane_budget": 57754,
+     "upper_bounds": 55485,
+     "exact_docs": 6173,
+     "forward_checks": 216148,
+     "exact_term_contributions": 72161,
+     "positive_ub": 38174,
+     "exact_rank_matches": 243,
+     "exact_score_matches": 243,
+     "target_hits": 114,
+     "first_query": {
+      "count": 243,
+      "sum_ms": 37.0589,
+      "avg_us": 152.506,
+      "p50_us": 89.9,
+      "p90_us": 365.4
+     },
+     "warm": {
+      "count": 243,
+      "sum_ms": 31.5937,
+      "avg_us": 130.015,
+      "p50_us": 75.8,
+      "p90_us": 279.8
+     }
+    },
+    "packed_three": {
+     "queries": 243,
+     "packed_planes_read": 14965,
+     "plane_payload_bytes": 8463840,
+     "max_lane_budget": 57754,
+     "upper_bounds": 55485,
+     "exact_docs": 5284,
+     "forward_checks": 183860,
+     "exact_term_contributions": 63870,
+     "positive_ub": 38174,
+     "exact_rank_matches": 243,
+     "exact_score_matches": 243,
+     "target_hits": 114,
+     "first_query": {
+      "count": 243,
+      "sum_ms": 40.3961,
+      "avg_us": 166.239,
+      "p50_us": 107.8,
+      "p90_us": 388.9
+     },
+     "warm": {
+      "count": 243,
+      "sum_ms": 36.0433,
+      "avg_us": 148.326,
+      "p50_us": 86.6,
+      "p90_us": 333.9
+     }
+    }
+   }
+  },
+  "sentence_end": {
+   "counts": {
+    "queries": 243,
+    "docs": 55485,
+    "max_N": 1102,
+    "max_tf": 39,
+    "max_query_terms": 189,
+    "query_terms": 12543,
+    "tied_cutoff": 1,
+    "positive_tied_cutoff": 1
+   },
+   "prepare": {
+    "count": 243,
+    "sum_ms": 17.8608,
+    "avg_us": 73.501,
+    "p50_us": 63.0,
+    "p90_us": 133.0
+   },
+   "methods": {
+    "full": {
+     "queries": 243,
+     "exact_term_contributions": 254894,
+     "forward_checks": 2422679,
+     "exact_docs": 55485,
+     "exact_rank_matches": 243,
+     "exact_score_matches": 243,
+     "target_hits": 152,
+     "first_query": {
+      "count": 243,
+      "sum_ms": 171.0362,
+      "avg_us": 703.853,
+      "p50_us": 335.8,
+      "p90_us": 2136.9
+     },
+     "warm": {
+      "count": 243,
+      "sum_ms": 164.9047,
+      "avg_us": 678.62,
+      "p50_us": 316.2,
+      "p90_us": 2236.9
+     }
+    },
+    "postings": {
+     "queries": 243,
+     "exact_term_contributions": 254894,
+     "postings_read": 254894,
+     "exact_docs": 43752,
+     "exact_rank_matches": 243,
+     "exact_score_matches": 243,
+     "target_hits": 152,
+     "first_query": {
+      "count": 243,
+      "sum_ms": 45.2291,
+      "avg_us": 186.128,
+      "p50_us": 118.0,
+      "p90_us": 466.4
+     },
+     "warm": {
+      "count": 243,
+      "sum_ms": 40.0575,
+      "avg_us": 164.846,
+      "p50_us": 98.9,
+      "p90_us": 405.9
+     }
+    },
+    "postings_fast": {
+     "queries": 243,
+     "exact_term_contributions": 254894,
+     "postings_read": 254894,
+     "exact_docs": 43752,
+     "exact_rank_matches": 243,
+     "exact_score_matches": 7,
+     "target_hits": 152,
+     "first_query": {
+      "count": 243,
+      "sum_ms": 32.7148,
+      "avg_us": 134.629,
+      "p50_us": 86.5,
+      "p90_us": 327.8
+     },
+     "warm": {
+      "count": 243,
+      "sum_ms": 29.6186,
+      "avg_us": 121.887,
+      "p50_us": 77.3,
+      "p90_us": 288.1
+     }
+    },
+    "plain": {
+     "queries": 243,
+     "postings_read": 254894,
+     "upper_bounds": 55485,
+     "exact_docs": 6893,
+     "forward_checks": 354261,
+     "exact_term_contributions": 105953,
+     "positive_ub": 43752,
+     "exact_rank_matches": 243,
+     "exact_score_matches": 243,
+     "target_hits": 152,
+     "first_query": {
+      "count": 243,
+      "sum_ms": 51.0591,
+      "avg_us": 210.12,
+      "p50_us": 156.9,
+      "p90_us": 420.2
+     },
+     "warm": {
+      "count": 243,
+      "sum_ms": 46.2398,
+      "avg_us": 190.287,
+      "p50_us": 135.5,
+      "p90_us": 395.7
+     }
+    },
+    "packed_one": {
+     "queries": 243,
+     "packed_planes_read": 12543,
+     "plane_payload_bytes": 5974080,
+     "max_lane_budget": 66465,
+     "upper_bounds": 55485,
+     "exact_docs": 6107,
+     "forward_checks": 313094,
+     "exact_term_contributions": 97969,
+     "positive_ub": 43752,
+     "exact_rank_matches": 243,
+     "exact_score_matches": 243,
+     "target_hits": 152,
+     "first_query": {
+      "count": 243,
+      "sum_ms": 44.8715,
+      "avg_us": 184.656,
+      "p50_us": 145.5,
+      "p90_us": 350.2
+     },
+     "warm": {
+      "count": 243,
+      "sum_ms": 41.8659,
+      "avg_us": 172.288,
+      "p50_us": 133.3,
+      "p90_us": 348.3
+     }
+    },
+    "packed_three": {
+     "queries": 243,
+     "packed_planes_read": 24330,
+     "plane_payload_bytes": 11432784,
+     "max_lane_budget": 66465,
+     "upper_bounds": 55485,
+     "exact_docs": 5174,
+     "forward_checks": 267198,
+     "exact_term_contributions": 87207,
+     "positive_ub": 43752,
+     "exact_rank_matches": 243,
+     "exact_score_matches": 243,
+     "target_hits": 152,
+     "first_query": {
+      "count": 243,
+      "sum_ms": 52.7942,
+      "avg_us": 217.26,
+      "p50_us": 170.2,
+      "p90_us": 413.2
+     },
+     "warm": {
+      "count": 243,
+      "sum_ms": 47.789,
+      "avg_us": 196.663,
+      "p50_us": 155.3,
+      "p90_us": 384.3
+     }
+    }
+   }
+  }
+ },
+ "index": {
+  "one": {
+   "docs": {
+    "sum": 4595,
+    "max": 1260
+   },
+   "terms": {
+    "sum": 111427,
+    "max": 13672
+   },
+   "postings": {
+    "sum": 300003,
+    "max": 59329
+   },
+   "planes": {
+    "sum": 111427,
+    "max": 13672
+   },
+   "plane_limbs_bytes": {
+    "sum": 46773076,
+    "max": 28364868
+   },
+   "packed_update_written_limb_bytes": {
+    "sum": 151683364,
+    "max": 102563784
+   },
+   "extra_python_bytes_approx": {
+    "sum": 55368252,
+    "max": 29523300
+   }
+  },
+  "three": {
+   "docs": {
+    "sum": 4595,
+    "max": 1260
+   },
+   "terms": {
+    "sum": 111427,
+    "max": 13672
+   },
+   "postings": {
+    "sum": 300003,
+    "max": 59329
+   },
+   "planes": {
+    "sum": 130055,
+    "max": 16625
+   },
+   "plane_limbs_bytes": {
+    "sum": 55768508,
+    "max": 34034636
+   },
+   "packed_update_written_limb_bytes": {
+    "sum": 151683364,
+    "max": 102563784
+   },
+   "extra_python_bytes_approx": {
+    "sum": 83267892,
+    "max": 37475460
+   }
+  }
+ },
+ "index_by_law": [
+  {
+   "doc": 0,
+   "title": "中华人民共和国人民检察院组织法",
+   "one": {
+    "docs": 53,
+    "terms": 1167,
+    "postings": 2209,
+    "planes": 1167,
+    "plane_limbs_bytes": 94244,
+    "packed_update_written_limb_bytes": 160880,
+    "extra_python_bytes_approx": 174316
+   },
+   "three": {
+    "docs": 53,
+    "terms": 1167,
+    "postings": 2209,
+    "planes": 1320,
+    "plane_limbs_bytes": 105828,
+    "packed_update_written_limb_bytes": 160880,
+    "extra_python_bytes_approx": 359252
+   }
+  },
+  {
+   "doc": 1,
+   "title": "中华人民共和国检察官法",
+   "one": {
+    "docs": 70,
+    "terms": 2043,
+    "postings": 3647,
+    "planes": 2043,
+    "plane_limbs_bytes": 198144,
+    "packed_update_written_limb_bytes": 315384,
+    "extra_python_bytes_approx": 351112
+   },
+   "three": {
+    "docs": 70,
+    "terms": 2043,
+    "postings": 3647,
+    "planes": 2286,
+    "plane_limbs_bytes": 217552,
+    "packed_update_written_limb_bytes": 315384,
+    "extra_python_bytes_approx": 676064
+   }
+  },
+  {
+   "doc": 2,
+   "title": "中华人民共和国反不正当竞争法",
+   "one": {
+    "docs": 41,
+    "terms": 1632,
+    "postings": 2993,
+    "planes": 1632,
+    "plane_limbs_bytes": 87428,
+    "packed_update_written_limb_bytes": 149560,
+    "extra_python_bytes_approx": 230532
+   },
+   "three": {
+    "docs": 41,
+    "terms": 1632,
+    "postings": 2993,
+    "planes": 1870,
+    "plane_limbs_bytes": 98500,
+    "packed_update_written_limb_bytes": 149560,
+    "extra_python_bytes_approx": 500436
+   }
+  },
+  {
+   "doc": 3,
+   "title": "中华人民共和国治安管理处罚法",
+   "one": {
+    "docs": 144,
+    "terms": 4543,
+    "postings": 11152,
+    "planes": 4543,
+    "plane_limbs_bytes": 992116,
+    "packed_update_written_limb_bytes": 2163132,
+    "extra_python_bytes_approx": 1308860
+   },
+   "three": {
+    "docs": 144,
+    "terms": 4543,
+    "postings": 11152,
+    "planes": 5264,
+    "plane_limbs_bytes": 1147028,
+    "packed_update_written_limb_bytes": 2163132,
+    "extra_python_bytes_approx": 2158020
+   }
+  },
+  {
+   "doc": 4,
+   "title": "中华人民共和国传染病防治法",
+   "one": {
+    "docs": 115,
+    "terms": 4354,
+    "postings": 11917,
+    "planes": 4354,
+    "plane_limbs_bytes": 821208,
+    "packed_update_written_limb_bytes": 1989100,
+    "extra_python_bytes_approx": 1133416
+   },
+   "three": {
+    "docs": 115,
+    "terms": 4354,
+    "postings": 11917,
+    "planes": 5232,
+    "plane_limbs_bytes": 975740,
+    "packed_update_written_limb_bytes": 1989100,
+    "extra_python_bytes_approx": 1982380
+   }
+  },
+  {
+   "doc": 5,
+   "title": "中华人民共和国民营经济促进法",
+   "one": {
+    "docs": 78,
+    "terms": 3151,
+    "postings": 6202,
+    "planes": 3151,
+    "plane_limbs_bytes": 364348,
+    "packed_update_written_limb_bytes": 659256,
+    "extra_python_bytes_approx": 647684
+   },
+   "three": {
+    "docs": 78,
+    "terms": 3151,
+    "postings": 6202,
+    "planes": 3522,
+    "plane_limbs_bytes": 406008,
+    "packed_update_written_limb_bytes": 659256,
+    "extra_python_bytes_approx": 1180088
+   }
+  },
+  {
+   "doc": 6,
+   "title": "中华人民共和国全国人民代表大会和地方各级人民代表大会代表法",
+   "one": {
+    "docs": 65,
+    "terms": 1911,
+    "postings": 4533,
+    "planes": 1911,
+    "plane_limbs_bytes": 186060,
+    "packed_update_written_limb_bytes": 377984,
+    "extra_python_bytes_approx": 335860
+   },
+   "three": {
+    "docs": 65,
+    "terms": 1911,
+    "postings": 4533,
+    "planes": 2247,
+    "plane_limbs_bytes": 216380,
+    "packed_update_written_limb_bytes": 377984,
+    "extra_python_bytes_approx": 669588
+   }
+  },
+  {
+   "doc": 7,
+   "title": "中华人民共和国监察法",
+   "one": {
+    "docs": 78,
+    "terms": 3104,
+    "postings": 6381,
+    "planes": 3104,
+    "plane_limbs_bytes": 367796,
+    "packed_update_written_limb_bytes": 675528,
+    "extra_python_bytes_approx": 650004
+   },
+   "three": {
+    "docs": 78,
+    "terms": 3104,
+    "postings": 6381,
+    "planes": 3533,
+    "plane_limbs_bytes": 415036,
+    "packed_update_written_limb_bytes": 675528,
+    "extra_python_bytes_approx": 1190612
+   }
+  },
+  {
+   "doc": 8,
+   "title": "中华人民共和国增值税法",
+   "one": {
+    "docs": 38,
+    "terms": 1315,
+    "postings": 2379,
+    "planes": 1315,
+    "plane_limbs_bytes": 77440,
+    "packed_update_written_limb_bytes": 122860,
+    "extra_python_bytes_approx": 161064
+   },
+   "three": {
+    "docs": 38,
+    "terms": 1315,
+    "postings": 2379,
+    "planes": 1503,
+    "plane_limbs_bytes": 86816,
+    "packed_update_written_limb_bytes": 122860,
+    "extra_python_bytes_approx": 438840
+   }
+  },
+  {
+   "doc": 9,
+   "title": "中华人民共和国科学技术普及法",
+   "one": {
+    "docs": 60,
+    "terms": 1962,
+    "postings": 3530,
+    "planes": 1962,
+    "plane_limbs_bytes": 165556,
+    "packed_update_written_limb_bytes": 273516,
+    "extra_python_bytes_approx": 316580
+   },
+   "three": {
+    "docs": 60,
+    "terms": 1962,
+    "postings": 3530,
+    "planes": 2138,
+    "plane_limbs_bytes": 179664,
+    "packed_update_written_limb_bytes": 273516,
+    "extra_python_bytes_approx": 618048
+   }
+  },
+  {
+   "doc": 10,
+   "title": "中华人民共和国能源法",
+   "one": {
+    "docs": 80,
+    "terms": 2616,
+    "postings": 5392,
+    "planes": 2616,
+    "plane_limbs_bytes": 327660,
+    "packed_update_written_limb_bytes": 605728,
+    "extra_python_bytes_approx": 494380
+   },
+   "three": {
+    "docs": 80,
+    "terms": 2616,
+    "postings": 5392,
+    "planes": 2950,
+    "plane_limbs_bytes": 365436,
+    "packed_update_written_limb_bytes": 605728,
+    "extra_python_bytes_approx": 1061724
+   }
+  },
+  {
+   "doc": 11,
+   "title": "中华人民共和国矿产资源法",
+   "one": {
+    "docs": 80,
+    "terms": 2648,
+    "postings": 6394,
+    "planes": 2648,
+    "plane_limbs_bytes": 301672,
+    "packed_update_written_limb_bytes": 685684,
+    "extra_python_bytes_approx": 469160
+   },
+   "three": {
+    "docs": 80,
+    "terms": 2648,
+    "postings": 6394,
+    "planes": 3083,
+    "plane_limbs_bytes": 350048,
+    "packed_update_written_limb_bytes": 685684,
+    "extra_python_bytes_approx": 1064424
+   }
+  },
+  {
+   "doc": 12,
+   "title": "中华人民共和国学前教育法",
+   "one": {
+    "docs": 85,
+    "terms": 3002,
+    "postings": 6286,
+    "planes": 3002,
+    "plane_limbs_bytes": 395864,
+    "packed_update_written_limb_bytes": 743716,
+    "extra_python_bytes_approx": 675624
+   },
+   "three": {
+    "docs": 85,
+    "terms": 3002,
+    "postings": 6286,
+    "planes": 3312,
+    "plane_limbs_bytes": 435204,
+    "packed_update_written_limb_bytes": 743716,
+    "extra_python_bytes_approx": 1180724
+   }
+  },
+  {
+   "doc": 13,
+   "title": "中华人民共和国文物保护法",
+   "one": {
+    "docs": 101,
+    "terms": 3232,
+    "postings": 8250,
+    "planes": 3232,
+    "plane_limbs_bytes": 476808,
+    "packed_update_written_limb_bytes": 1104640,
+    "extra_python_bytes_approx": 762088
+   },
+   "three": {
+    "docs": 101,
+    "terms": 3232,
+    "postings": 8250,
+    "planes": 3893,
+    "plane_limbs_bytes": 571660,
+    "packed_update_written_limb_bytes": 1104640,
+    "extra_python_bytes_approx": 1396196
+   }
+  },
+  {
+   "doc": 14,
+   "title": "中华人民共和国反洗钱法",
+   "one": {
+    "docs": 65,
+    "terms": 2646,
+    "postings": 6100,
+    "planes": 2646,
+    "plane_limbs_bytes": 275016,
+    "packed_update_written_limb_bytes": 566948,
+    "extra_python_bytes_approx": 442456
+   },
+   "three": {
+    "docs": 65,
+    "terms": 2646,
+    "postings": 6100,
+    "planes": 3094,
+    "plane_limbs_bytes": 322132,
+    "packed_update_written_limb_bytes": 566948,
+    "extra_python_bytes_approx": 1038004
+   }
+  },
+  {
+   "doc": 15,
+   "title": "中华人民共和国海洋环境保护法",
+   "one": {
+    "docs": 124,
+    "terms": 4224,
+    "postings": 11395,
+    "planes": 4224,
+    "plane_limbs_bytes": 848648,
+    "packed_update_written_limb_bytes": 1984444,
+    "extra_python_bytes_approx": 1157736
+   },
+   "three": {
+    "docs": 124,
+    "terms": 4224,
+    "postings": 11395,
+    "planes": 4971,
+    "plane_limbs_bytes": 984044,
+    "packed_update_written_limb_bytes": 1984444,
+    "extra_python_bytes_approx": 1955188
+   }
+  },
+  {
+   "doc": 16,
+   "title": "中华人民共和国无障碍环境建设法",
+   "one": {
+    "docs": 72,
+    "terms": 2208,
+    "postings": 4374,
+    "planes": 2208,
+    "plane_limbs_bytes": 224392,
+    "packed_update_written_limb_bytes": 406720,
+    "extra_python_bytes_approx": 381320
+   },
+   "three": {
+    "docs": 72,
+    "terms": 2208,
+    "postings": 4374,
+    "planes": 2445,
+    "plane_limbs_bytes": 248040,
+    "packed_update_written_limb_bytes": 406720,
+    "extra_python_bytes_approx": 728176
+   }
+  },
+  {
+   "doc": 17,
+   "title": "中华人民共和国青藏高原生态保护法",
+   "one": {
+    "docs": 63,
+    "terms": 2927,
+    "postings": 6001,
+    "planes": 2927,
+    "plane_limbs_bytes": 270508,
+    "packed_update_written_limb_bytes": 485896,
+    "extra_python_bytes_approx": 548468
+   },
+   "three": {
+    "docs": 63,
+    "terms": 2927,
+    "postings": 6001,
+    "planes": 3279,
+    "plane_limbs_bytes": 299776,
+    "packed_update_written_limb_bytes": 485896,
+    "extra_python_bytes_approx": 1040808
+   }
+  },
+  {
+   "doc": 18,
+   "title": "中华人民共和国反间谍法",
+   "one": {
+    "docs": 71,
+    "terms": 2262,
+    "postings": 4687,
+    "planes": 2262,
+    "plane_limbs_bytes": 242516,
+    "packed_update_written_limb_bytes": 450572,
+    "extra_python_bytes_approx": 400740
+   },
+   "three": {
+    "docs": 71,
+    "terms": 2262,
+    "postings": 4687,
+    "planes": 2578,
+    "plane_limbs_bytes": 271664,
+    "packed_update_written_limb_bytes": 450572,
+    "extra_python_bytes_approx": 769888
+   }
+  },
+  {
+   "doc": 19,
+   "title": "中华人民共和国立法法",
+   "one": {
+    "docs": 120,
+    "terms": 2756,
+    "postings": 8092,
+    "planes": 2756,
+    "plane_limbs_bytes": 511576,
+    "packed_update_written_limb_bytes": 1323804,
+    "extra_python_bytes_approx": 785432
+   },
+   "three": {
+    "docs": 120,
+    "terms": 2756,
+    "postings": 8092,
+    "planes": 3385,
+    "plane_limbs_bytes": 638036,
+    "packed_update_written_limb_bytes": 1323804,
+    "extra_python_bytes_approx": 1393484
+   }
+  },
+  {
+   "doc": 20,
+   "title": "中华人民共和国野生动物保护法",
+   "one": {
+    "docs": 64,
+    "terms": 2429,
+    "postings": 6269,
+    "planes": 2429,
+    "plane_limbs_bytes": 212376,
+    "packed_update_written_limb_bytes": 529328,
+    "extra_python_bytes_approx": 374608
+   },
+   "three": {
+    "docs": 64,
+    "terms": 2429,
+    "postings": 6269,
+    "planes": 2950,
+    "plane_limbs_bytes": 263900,
+    "packed_update_written_limb_bytes": 529328,
+    "extra_python_bytes_approx": 960188
+   }
+  },
+  {
+   "doc": 21,
+   "title": "中华人民共和国妇女权益保障法",
+   "one": {
+    "docs": 86,
+    "terms": 2767,
+    "postings": 5447,
+    "planes": 2767,
+    "plane_limbs_bytes": 353484,
+    "packed_update_written_limb_bytes": 636660,
+    "extra_python_bytes_approx": 627604
+   },
+   "three": {
+    "docs": 86,
+    "terms": 2767,
+    "postings": 5447,
+    "planes": 3101,
+    "plane_limbs_bytes": 393268,
+    "packed_update_written_limb_bytes": 636660,
+    "extra_python_bytes_approx": 1110092
+   }
+  },
+  {
+   "doc": 22,
+   "title": "中华人民共和国农产品质量安全法",
+   "one": {
+    "docs": 81,
+    "terms": 2476,
+    "postings": 6978,
+    "planes": 2476,
+    "plane_limbs_bytes": 325408,
+    "packed_update_written_limb_bytes": 816240,
+    "extra_python_bytes_approx": 488768
+   },
+   "three": {
+    "docs": 81,
+    "terms": 2476,
+    "postings": 6978,
+    "planes": 2933,
+    "plane_limbs_bytes": 383276,
+    "packed_update_written_limb_bytes": 816240,
+    "extra_python_bytes_approx": 1077252
+   }
+  },
+  {
+   "doc": 23,
+   "title": "中华人民共和国反电信网络诈骗法",
+   "one": {
+    "docs": 50,
+    "terms": 2259,
+    "postings": 4944,
+    "planes": 2259,
+    "plane_limbs_bytes": 163756,
+    "packed_update_written_limb_bytes": 335552,
+    "extra_python_bytes_approx": 321908
+   },
+   "three": {
+    "docs": 50,
+    "terms": 2259,
+    "postings": 4944,
+    "planes": 2566,
+    "plane_limbs_bytes": 184692,
+    "packed_update_written_limb_bytes": 335552,
+    "extra_python_bytes_approx": 681284
+   }
+  },
+  {
+   "doc": 24,
+   "title": "中华人民共和国反有组织犯罪法",
+   "one": {
+    "docs": 77,
+    "terms": 2502,
+    "postings": 5330,
+    "planes": 2502,
+    "plane_limbs_bytes": 285796,
+    "packed_update_written_limb_bytes": 541496,
+    "extra_python_bytes_approx": 449780
+   },
+   "three": {
+    "docs": 77,
+    "terms": 2502,
+    "postings": 5330,
+    "planes": 2874,
+    "plane_limbs_bytes": 327416,
+    "packed_update_written_limb_bytes": 541496,
+    "extra_python_bytes_approx": 1013368
+   }
+  },
+  {
+   "doc": 25,
+   "title": "中华人民共和国家庭教育促进法",
+   "one": {
+    "docs": 55,
+    "terms": 1915,
+    "postings": 3682,
+    "planes": 1915,
+    "plane_limbs_bytes": 148360,
+    "packed_update_written_limb_bytes": 265268,
+    "extra_python_bytes_approx": 298256
+   },
+   "three": {
+    "docs": 55,
+    "terms": 1915,
+    "postings": 3682,
+    "planes": 2083,
+    "plane_limbs_bytes": 162604,
+    "packed_update_written_limb_bytes": 265268,
+    "extra_python_bytes_approx": 593508
+   }
+  },
+  {
+   "doc": 26,
+   "title": "中华人民共和国法律援助法",
+   "one": {
+    "docs": 71,
+    "terms": 1855,
+    "postings": 3994,
+    "planes": 1855,
+    "plane_limbs_bytes": 203040,
+    "packed_update_written_limb_bytes": 389572,
+    "extra_python_bytes_approx": 351496
+   },
+   "three": {
+    "docs": 71,
+    "terms": 1855,
+    "postings": 3994,
+    "planes": 2090,
+    "plane_limbs_bytes": 226808,
+    "packed_update_written_limb_bytes": 389572,
+    "extra_python_bytes_approx": 658664
+   }
+  },
+  {
+   "doc": 27,
+   "title": "中华人民共和国监察官法",
+   "one": {
+    "docs": 68,
+    "terms": 2101,
+    "postings": 3698,
+    "planes": 2101,
+    "plane_limbs_bytes": 203400,
+    "packed_update_written_limb_bytes": 324500,
+    "extra_python_bytes_approx": 357760
+   },
+   "three": {
+    "docs": 68,
+    "terms": 2101,
+    "postings": 3698,
+    "planes": 2298,
+    "plane_limbs_bytes": 221216,
+    "packed_update_written_limb_bytes": 324500,
+    "extra_python_bytes_approx": 681360
+   }
+  },
+  {
+   "doc": 28,
+   "title": "中华人民共和国个人信息保护法",
+   "one": {
+    "docs": 74,
+    "terms": 2214,
+    "postings": 4816,
+    "planes": 2214,
+    "plane_limbs_bytes": 274348,
+    "packed_update_written_limb_bytes": 515684,
+    "extra_python_bytes_approx": 431420
+   },
+   "three": {
+    "docs": 74,
+    "terms": 2214,
+    "postings": 4816,
+    "planes": 2535,
+    "plane_limbs_bytes": 311264,
+    "packed_update_written_limb_bytes": 515684,
+    "extra_python_bytes_approx": 803640
+   }
+  },
+  {
+   "doc": 29,
+   "title": "中华人民共和国预防未成年人犯罪法",
+   "one": {
+    "docs": 68,
+    "terms": 2059,
+    "postings": 4569,
+    "planes": 2059,
+    "plane_limbs_bytes": 207604,
+    "packed_update_written_limb_bytes": 424988,
+    "extra_python_bytes_approx": 360956
+   },
+   "three": {
+    "docs": 68,
+    "terms": 2059,
+    "postings": 4569,
+    "planes": 2282,
+    "plane_limbs_bytes": 230452,
+    "packed_update_written_limb_bytes": 424988,
+    "extra_python_bytes_approx": 688420
+   }
+  },
+  {
+   "doc": 30,
+   "title": "中华人民共和国未成年人保护法",
+   "one": {
+    "docs": 132,
+    "terms": 3940,
+    "postings": 9783,
+    "planes": 3940,
+    "plane_limbs_bytes": 755032,
+    "packed_update_written_limb_bytes": 1712816,
+    "extra_python_bytes_approx": 1057304
+   },
+   "three": {
+    "docs": 132,
+    "terms": 3940,
+    "postings": 9783,
+    "planes": 4487,
+    "plane_limbs_bytes": 859956,
+    "packed_update_written_limb_bytes": 1712816,
+    "extra_python_bytes_approx": 1765276
+   }
+  },
+  {
+   "doc": 31,
+   "title": "中华人民共和国公职人员政务处分法",
+   "one": {
+    "docs": 68,
+    "terms": 2264,
+    "postings": 4656,
+    "planes": 2264,
+    "plane_limbs_bytes": 236040,
+    "packed_update_written_limb_bytes": 431272,
+    "extra_python_bytes_approx": 394312
+   },
+   "three": {
+    "docs": 68,
+    "terms": 2264,
+    "postings": 4656,
+    "planes": 2593,
+    "plane_limbs_bytes": 267752,
+    "packed_update_written_limb_bytes": 431272,
+    "extra_python_bytes_approx": 768016
+   }
+  },
+  {
+   "doc": 32,
+   "title": "中华人民共和国行政诉讼法",
+   "one": {
+    "docs": 103,
+    "terms": 2706,
+    "postings": 6210,
+    "planes": 2706,
+    "plane_limbs_bytes": 428464,
+    "packed_update_written_limb_bytes": 877668,
+    "extra_python_bytes_approx": 597344
+   },
+   "three": {
+    "docs": 103,
+    "terms": 2706,
+    "postings": 6210,
+    "planes": 3200,
+    "plane_limbs_bytes": 502496,
+    "packed_update_written_limb_bytes": 877668,
+    "extra_python_bytes_approx": 1232784
+   }
+  },
+  {
+   "doc": 33,
+   "title": "中华人民共和国刑法（1997年修订）",
+   "one": {
+    "docs": 469,
+    "terms": 7507,
+    "postings": 31300,
+    "planes": 7507,
+    "plane_limbs_bytes": 5169860,
+    "packed_update_written_limb_bytes": 19857996,
+    "extra_python_bytes_approx": 5765260
+   },
+   "three": {
+    "docs": 469,
+    "terms": 7507,
+    "postings": 31300,
+    "planes": 9406,
+    "plane_limbs_bytes": 6428096,
+    "packed_update_written_limb_bytes": 19857996,
+    "extra_python_bytes_approx": 8297296
+   }
+  },
+  {
+   "doc": 34,
+   "title": "中华人民共和国民法典",
+   "one": {
+    "docs": 1260,
+    "terms": 13672,
+    "postings": 59329,
+    "planes": 13672,
+    "plane_limbs_bytes": 28364868,
+    "packed_update_written_limb_bytes": 102563784,
+    "extra_python_bytes_approx": 29523300
+   },
+   "three": {
+    "docs": 1260,
+    "terms": 13672,
+    "postings": 59329,
+    "planes": 16625,
+    "plane_limbs_bytes": 34034636,
+    "packed_update_written_limb_bytes": 102563784,
+    "extra_python_bytes_approx": 37475460
+   }
+  },
+  {
+   "doc": 35,
+   "title": "中华人民共和国公司法",
+   "one": {
+    "docs": 266,
+    "terms": 5058,
+    "postings": 17084,
+    "planes": 5058,
+    "plane_limbs_bytes": 2212240,
+    "packed_update_written_limb_bytes": 6215188,
+    "extra_python_bytes_approx": 2541344
+   },
+   "three": {
+    "docs": 266,
+    "terms": 5058,
+    "postings": 17084,
+    "planes": 6127,
+    "plane_limbs_bytes": 2636084,
+    "packed_update_written_limb_bytes": 6215188,
+    "extra_python_bytes_approx": 4059340
+   }
+  }
+ ],
+ "rank_discrepancies": [],
+ "wall_s": 9.6430668,
+ "peak_process_mib": 181.45703125
+}

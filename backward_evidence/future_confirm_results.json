@@ -1,0 +1,68 @@
+{
+ "lock": "edb0a63394e3230f529a1ceea994a56581b9bdb0fef25034028f638f5cc3d39d",
+ "input": {
+  "path": "proofwriter-dataset-V2020.12.3/OWA/depth-1/meta-test.jsonl",
+  "bytes": 19338142,
+  "zip_offset": 202628614,
+  "compressed_size": 1618533,
+  "crc32": "0x357ff0e5",
+  "sha256": "380bad7c88f5b02ad91b06fbaa4c47a1ea6fe02d6c7841c5bc41f5623a680bab"
+ },
+ "trace": "1974471205f36e5a378c7664f2dca8d4b822579b12903b3c8d2e22dcc1d93aab",
+ "prior_count": 7891,
+ "counts": {
+  "read": 2607,
+  "raw_questions": 20210,
+  "unique": 2607,
+  "unique_questions": 20210,
+  "parsed": 2607,
+  "tokens": 228448,
+  "edits": 30169,
+  "delete": 4662,
+  "ready": 2607,
+  "questions": 20210,
+  "text_singletons": 30169,
+  "affirmative_lexical_verbs": 13504,
+  "generic_attributes": 3956
+ },
+ "jobs": {
+  "delete": {
+   "no_edits": 1436,
+   "eligible": 1171,
+   "questions": 9090,
+   "edits": 4662,
+   "finished": 1171,
+   "extra_texts": 52,
+   "distinct": 7872,
+   "timed_caps": 0,
+   "raw_caps": 0
+  },
+  "all": {
+   "eligible": 2589,
+   "questions": 20066,
+   "edits": 30169,
+   "finished": 2564,
+   "extra_texts": 739,
+   "distinct": 17232,
+   "timed_caps": 85,
+   "raw_caps": 65,
+   "failed": 25,
+   "no_edits": 18
+  }
+ },
+ "errors": [],
+ "tok_load_ns": 1047854800,
+ "seconds": 33.1050569,
+ "cpu": 29.359375,
+ "mem": {
+  "rss": 100052992,
+  "peak": 240308224,
+  "available": 1056768000
+ },
+ "resumed": true,
+ "initial_trace": "ad602d74ca8f80314890c365081b44003a8c3114f4e2966e077b4de25131c047",
+ "bytes_before_failure": 7865356,
+ "last_resume_rows": 2200,
+ "timing_note": "startup, CPU and seconds for final recovery session only; per-document medians retained, no earlier row retimed",
+ "recovery": "1a75a6b47f46e5d774dcb7152a3ef27e84433a87b9012a619a964cf2219dd06c"
+}

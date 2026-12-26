@@ -1,0 +1,394 @@
+{
+ "status": "Exploratory, fixed 36 Chinese laws and 243 citations, 230 distinct sentence-end queries. Exact identity required for each article, positive unit's offset and ID tuple. Loss tolerance 1e-10. No neural inference.",
+ "contract": "The input stream consists of pre-parsed article bodies and externally signalled query end offsets, never the target. Output is body-relative code-point offset pairs and all positive BM25 loss IDs, not absolute token ordinals. The mask never affects the tokenizer input. All historical text has to be read even if it is never tokenized.",
+ "methods": "eager = full article BPE on insertion. article = on first top-8 selection. split = only original pre-tokenizer segments touched by matches. unique = reuse identical segments within law. linear = no positions, adjacent bigram scan. lazypos = rescan selected text to build positions. allpos = store positions during initial scan.",
+ "timings": "Application-cold, tokenizer and inputs resident. Includes masking, indexing, text tokenization for candidates, ranking, native attribution and response tuple construction. Excludes HTML parsing, request generation, tokenizer loading, correctness checks, resource monitoring. Each method measured once with counters, then shuffled per repeat with no counters and empty application caches. Instrumented phases not additive with uninstrumented medians.",
+ "boundary_limits": "Each successful split verified on this pinned corpus, all pretoken segments and per-article sequences. No theorem for other tokenizer/normalizer versions or arbitrary Unicode input; special strings/NFC changes take whole-article path.",
+ "tokenizer_load_ms": 439.9219,
+ "tokenizer_sha": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+ "python": "3.12.10",
+ "script_hashes": {
+  "token_attribution.py": "7989f46469943e710b7d482859a64bab060b55888ea9e45c7d3947f88eeb971b",
+  "natural_ref.py": "e6f1fdb824c20d82986d0b432ca7ee0d41faddbd726e76292b3b08f99da9fe86",
+  "evidence_units.py": "5c9fe7d690006acb54ccaed3cea5e3165f74cb33a1dbafa4ba481d57da8391a9",
+  "demand_native.py": "ea5d9cc296583887522b6f52b9b1ad15fadeec54460c88af4530376b38454cf6",
+  "natural_ref_sources.json": "d1894e8489ddc7daa1bccbdfb39f78eba49928301f1323626d2c18ac35d994a7",
+  "natural_ref_rows.json": "f2c1e81f337af66dd44d5e8e98980ac27d4ef66b9bbc26f1f7e78747c00a8002",
+  "token_attribution_rows.json": "6358f2bef1986d40a681df71d01b8dafba4c8ce4781250c84feae639d4651072"
+ },
+ "boundary_audit": {
+  "pieces": 52980,
+  "max_chars": 60,
+  "articles": 4595,
+  "ids": 264816,
+  "units": 264673
+ },
+ "measurement": {
+  "eager_allpos": {
+   "samples_ms": [
+    848.3259,
+    979.8969,
+    873.5279,
+    878.1264,
+    940.3333
+   ],
+   "cpu_ms": [
+    828.125,
+    984.375,
+    875.0,
+    875.0,
+    921.875
+   ],
+   "counter": {
+    "position_scans": 516279,
+    "pos_records": 4595,
+    "read_chars": 516279,
+    "articles": 4595,
+    "postings": 300003,
+    "occurrences": 411219,
+    "calls": 4595,
+    "encoded_chars": 516279,
+    "ids": 264816,
+    "logical_ids": 264816,
+    "logical_units": 264673,
+    "requests": 230,
+    "emitted_requests": 243,
+    "selected": 1840,
+    "emitted_positive_units": 49320,
+    "calculated_positive_units": 44667,
+    "records_materialized": 4595,
+    "max_materialized_per_law": 1260
+   },
+   "sampled_phases_ms": {
+    "index": 189.7474,
+    "materialize": 497.1276,
+    "ranking": 78.1648,
+    "attribute_and_emit": 48.8878
+   },
+   "max_abs_error": 0.0,
+   "median_ms": 878.1264,
+   "median_cpu_ms": 875.0
+  },
+  "eager_linear": {
+   "samples_ms": [
+    924.9635,
+    937.6008,
+    954.3383,
+    908.3875,
+    933.2563
+   ],
+   "cpu_ms": [
+    921.875,
+    937.5,
+    968.75,
+    906.25,
+    937.5
+   ],
+   "counter": {
+    "read_chars": 516279,
+    "articles": 4595,
+    "postings": 300003,
+    "occurrences": 411219,
+    "calls": 4595,
+    "encoded_chars": 516279,
+    "ids": 264816,
+    "logical_ids": 264816,
+    "logical_units": 264673,
+    "requests": 230,
+    "emitted_requests": 243,
+    "selected": 1840,
+    "emitted_positive_units": 49320,
+    "calculated_positive_units": 44667,
+    "records_materialized": 4595,
+    "max_materialized_per_law": 1260
+   },
+   "sampled_phases_ms": {
+    "index": 219.2514,
+    "materialize": 531.7659,
+    "ranking": 90.0774,
+    "attribute_and_emit": 134.2424
+   },
+   "max_abs_error": 7.105427357601002e-15,
+   "median_ms": 933.2563,
+   "median_cpu_ms": 937.5
+  },
+  "article_linear": {
+   "samples_ms": [
+    539.9788,
+    523.3409,
+    533.9095,
+    569.5162,
+    528.2077
+   ],
+   "cpu_ms": [
+    546.875,
+    515.625,
+    531.25,
+    546.875,
+    531.25
+   ],
+   "counter": {
+    "read_chars": 516279,
+    "articles": 4595,
+    "postings": 300003,
+    "occurrences": 411219,
+    "requests": 230,
+    "emitted_requests": 243,
+    "calls": 952,
+    "encoded_chars": 142028,
+    "ids": 73080,
+    "logical_ids": 73080,
+    "logical_units": 73051,
+    "selected": 1840,
+    "emitted_positive_units": 49320,
+    "calculated_positive_units": 44667,
+    "records_materialized": 952,
+    "max_materialized_per_law": 180
+   },
+   "sampled_phases_ms": {
+    "index": 169.4712,
+    "ranking": 75.0346,
+    "materialize": 143.8801,
+    "attribute_and_emit": 134.6978
+   },
+   "max_abs_error": 7.105427357601002e-15,
+   "median_ms": 533.9095,
+   "median_cpu_ms": 531.25
+  },
+  "article_lazypos": {
+   "samples_ms": [
+    487.6675,
+    503.8056,
+    492.7347,
+    514.3939,
+    496.3191
+   ],
+   "cpu_ms": [
+    484.375,
+    484.375,
+    453.125,
+    515.625,
+    468.75
+   ],
+   "counter": {
+    "read_chars": 516279,
+    "articles": 4595,
+    "postings": 300003,
+    "occurrences": 411219,
+    "requests": 230,
+    "emitted_requests": 243,
+    "position_scans": 142028,
+    "pos_records": 952,
+    "calls": 952,
+    "encoded_chars": 142028,
+    "ids": 73080,
+    "logical_ids": 73080,
+    "logical_units": 73051,
+    "selected": 1840,
+    "emitted_positive_units": 49320,
+    "calculated_positive_units": 44667,
+    "records_materialized": 952,
+    "max_materialized_per_law": 180
+   },
+   "sampled_phases_ms": {
+    "index": 168.4897,
+    "ranking": 74.9005,
+    "materialize": 191.582,
+    "attribute_and_emit": 56.7272
+   },
+   "max_abs_error": 0.0,
+   "median_ms": 496.3191,
+   "median_cpu_ms": 484.375
+  },
+  "article_allpos": {
+   "samples_ms": [
+    470.8701,
+    511.1221,
+    498.9064,
+    478.5631,
+    512.2413
+   ],
+   "cpu_ms": [
+    453.125,
+    515.625,
+    500.0,
+    468.75,
+    515.625
+   ],
+   "counter": {
+    "position_scans": 516279,
+    "pos_records": 4595,
+    "read_chars": 516279,
+    "articles": 4595,
+    "postings": 300003,
+    "occurrences": 411219,
+    "requests": 230,
+    "emitted_requests": 243,
+    "calls": 952,
+    "encoded_chars": 142028,
+    "ids": 73080,
+    "logical_ids": 73080,
+    "logical_units": 73051,
+    "selected": 1840,
+    "emitted_positive_units": 49320,
+    "calculated_positive_units": 44667,
+    "records_materialized": 952,
+    "max_materialized_per_law": 180
+   },
+   "sampled_phases_ms": {
+    "index": 184.3576,
+    "ranking": 74.6208,
+    "materialize": 141.0169,
+    "attribute_and_emit": 57.3298
+   },
+   "max_abs_error": 0.0,
+   "median_ms": 498.9064,
+   "median_cpu_ms": 500.0
+  },
+  "split_allpos": {
+   "samples_ms": [
+    584.7738,
+    545.9406,
+    545.5992,
+    537.8911,
+    523.1218
+   ],
+   "cpu_ms": [
+    578.125,
+    531.25,
+    546.875,
+    546.875,
+    515.625
+   ],
+   "counter": {
+    "position_scans": 516279,
+    "pos_records": 4595,
+    "read_chars": 516279,
+    "articles": 4595,
+    "postings": 300003,
+    "occurrences": 411219,
+    "requests": 230,
+    "emitted_requests": 243,
+    "segments_considered": 14536,
+    "calls": 7782,
+    "encoded_chars": 110520,
+    "ids": 53382,
+    "logical_units": 53363,
+    "logical_ids": 53382,
+    "filled_pieces": 7782,
+    "selected": 1840,
+    "emitted_positive_units": 49320,
+    "calculated_positive_units": 44667,
+    "records_materialized": 952,
+    "max_materialized_per_law": 180
+   },
+   "sampled_phases_ms": {
+    "index": 179.6213,
+    "ranking": 75.0948,
+    "materialize": 236.6375,
+    "attribute_and_emit": 46.0287
+   },
+   "max_abs_error": 0.0,
+   "median_ms": 545.5992,
+   "median_cpu_ms": 546.875
+  },
+  "split_unique_allpos": {
+   "samples_ms": [
+    512.7733,
+    551.7559,
+    527.7756,
+    549.5281,
+    534.2818
+   ],
+   "cpu_ms": [
+    500.0,
+    531.25,
+    531.25,
+    531.25,
+    531.25
+   ],
+   "counter": {
+    "position_scans": 516279,
+    "pos_records": 4595,
+    "read_chars": 516279,
+    "articles": 4595,
+    "postings": 300003,
+    "occurrences": 411219,
+    "requests": 230,
+    "emitted_requests": 243,
+    "segments_considered": 14536,
+    "calls": 6076,
+    "encoded_chars": 92159,
+    "ids": 44443,
+    "logical_units": 53363,
+    "logical_ids": 53382,
+    "filled_pieces": 7782,
+    "identical_piece_reuses": 1706,
+    "selected": 1840,
+    "emitted_positive_units": 49320,
+    "calculated_positive_units": 44667,
+    "records_materialized": 952,
+    "max_materialized_per_law": 180
+   },
+   "sampled_phases_ms": {
+    "index": 196.7377,
+    "ranking": 78.1282,
+    "materialize": 215.5585,
+    "attribute_and_emit": 52.3755
+   },
+   "max_abs_error": 0.0,
+   "median_ms": 534.2818,
+   "median_cpu_ms": 531.25
+  },
+  "split_unique_lazypos": {
+   "samples_ms": [
+    573.1293,
+    546.4074,
+    536.8246,
+    546.5197,
+    540.2476
+   ],
+   "cpu_ms": [
+    578.125,
+    546.875,
+    531.25,
+    546.875,
+    546.875
+   ],
+   "counter": {
+    "read_chars": 516279,
+    "articles": 4595,
+    "postings": 300003,
+    "occurrences": 411219,
+    "requests": 230,
+    "emitted_requests": 243,
+    "position_scans": 142028,
+    "pos_records": 952,
+    "segments_considered": 14536,
+    "calls": 6076,
+    "encoded_chars": 92159,
+    "ids": 44443,
+    "logical_units": 53363,
+    "logical_ids": 53382,
+    "filled_pieces": 7782,
+    "identical_piece_reuses": 1706,
+    "selected": 1840,
+    "emitted_positive_units": 49320,
+    "calculated_positive_units": 44667,
+    "records_materialized": 952,
+    "max_materialized_per_law": 180
+   },
+   "sampled_phases_ms": {
+    "index": 173.272,
+    "ranking": 76.7693,
+    "materialize": 240.1518,
+    "attribute_and_emit": 50.2749
+   },
+   "max_abs_error": 0.0,
+   "median_ms": 546.4074,
+   "median_cpu_ms": 546.875
+  }
+ },
+ "peak_wset_mib": 230.0078125,
+ "elapsed_s": 32.699973
+}

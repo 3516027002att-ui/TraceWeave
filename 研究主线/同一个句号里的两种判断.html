@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>同一个句号里的两种判断 · OpenO1</title>
+<style>
+*{box-sizing:border-box} html{background:#f6f6f0;color:#1b302e;font-family:"Microsoft YaHei UI","PingFang SC",sans-serif}body{margin:0}main{max-width:1110px;margin:0 auto;padding:34px 32px 52px}header{border-top:4px solid #193e39;padding-top:14px}small,.meta{font:600 12px/1.5 Consolas,"Microsoft YaHei UI",sans-serif;letter-spacing:.06em;color:#47625d}.meta{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}h1{font:700 clamp(26px,4.2vw,43px)/1.34 "STSong","SimSun",serif;margin:21px 0 10px}p{font-size:15px;line-height:1.8;margin:6px 0}strong{font-weight:700}nav{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin:21px 0 17px}nav b{font-size:14px;margin-right:10px}button{font:600 15px/1.1 Consolas,monospace;color:#274a42;background:transparent;border:1px solid #b8c8c1;cursor:pointer;min-height:36px;min-width:39px;border-radius:5px}button:hover{background:#e1eae5}button[aria-pressed=true]{color:white;background:#173e38;border-color:#173e38}button:focus-visible,summary:focus-visible{outline:3px solid #cd7a2f;outline-offset:3px}.note{font-size:13px;color:#4b645d}.story{background:#e7ede6;padding:12px 16px;border-left:3px solid #27665a;font-size:15px;margin-bottom:18px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.col{border:1px solid #d4ddd3;background:#fffefa;border-radius:8px;padding:15px 20px 6px}.head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}h2{font-size:18px;font-weight:700;line-height:1.5;margin:2px 0}.n{font:600 28px/1.1 "Consolas",monospace;white-space:nowrap}article{border-top:1px solid #dfe4dd;padding:10px 0 11px;font-size:14px;line-height:1.65}.rowtitle{display:flex;align-items:baseline;gap:8px}.index{font:13px/1.4 Consolas,monospace;color:#778783}mark{background:#f2e7cd;color:#654b19;padding:1px 0}.ruler{height:10px;background:#edf0e9;border-radius:2px;position:relative;margin:10px 0 6px}.ruler:after{content:"";width:1px;position:absolute;left:50%;top:-3px;bottom:-3px;background:#3b5551}.bar{display:block;height:100%;position:absolute;min-width:1px}.yes{color:#086451}.no{color:#ab3e26}.bar.yes{background:#167463}.bar.no{background:#bd5236}.stats{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;font-size:13px}.stats span{font-family:Consolas,monospace;font-size:14px}footer{margin-top:18px}details{border-top:1px solid #c7d2c9;margin-top:20px;padding-top:14px}summary{cursor:pointer;font-weight:600;font-size:14px}details p{font-size:14px;margin-top:12px}code{overflow-wrap:anywhere}#notice{min-height:28px}noscript{color:#ab3e26}
+@media(max-width:855px){main{padding:20px 16px 36px}.grid{grid-template-columns:1fr;gap:12px}nav b{width:100%}nav{gap:5px}button{min-width:34px;padding:6px}.col{padding:13px 14px 5px}.rowtitle{gap:5px}.meta{font-size:11px}article{font-size:14px}.stats{font-size:12px}}@media print{main{padding:0}button[aria-pressed=false]{display:none}.grid{grid-template-columns:1fr 1fr;gap:10px}.col{padding:10px}article{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="meta"><span>OpenO1　／　增量 Token 与逻辑网</span><span>decider-0.8b　·　8 条缓存记录　·　同一场景</span></div>
+<h1>读到最后一个句号，它记住了谁的意见？</h1>
+<p>云组和山组是两个虚构来源。前一句先报云组、再报山组的意见，一方同意，另一方不同意。后一句点名听从一组，正确答案就是这一组的意见。只对调后一句的组名，保留“听从”和“不听从”的位置，答案就会反转。隐藏向量上的读数也会反转吗？</p>
+</header>
+<nav id="layers" aria-label="切换观测层"><b>选择观测层</b></nav>
+<div class="story" aria-live="polite" id="notice"></div>
+<div class="grid"><section class="col" id="left"></section><section class="col" id="right"></section></div>
+<noscript>请在本地浏览器中启用 JavaScript 查看内嵌数据。第 12 层原顺序为 4/4，换序为 0/4。</noscript>
+<footer>
+<p class="note">中线为 0，向右读成同意，向左读成不同意。绿色表示读数与规则一致，橙色表示不一致。同一层左右共用刻度，换层后刻度重算。数值是向量投影，不能解释为概率。</p>
+<p><strong>这里测的是我们读向量的办法。</strong>原顺序的 4 条记录同时用来确定方向和阈值。它们的分数属于样本内拟合。换序后的 4 条才是这次反查。这个例子没有测模型生成的答案。</p>
+<details><summary>查看计算方法与来源</summary>
+<p>每条文字有 17 个 token。以 0 为起点，最后的句号都在位置 16，ID 均为 1710。每一层分别取最后位置的 1,024 维向量。用原顺序 4 条的平均向量作中心，用“同意”两条的均值减去“不同意”两条的均值，除以差向量的长度作为读出方向。两列均使用这个固定的中心与方向。每个投影值等于该句向量减中心后与方向的点积。</p>
+<p>第 12 层是查看过各层后的示例，所有保存的非零层均可切换。输入嵌入层的句号向量完全相同，没有可归一化的方向。两套措辞、两种立场和两组名称都属于一个受控训练场景。不能据此估计跨语料的准确率，也无法单凭它断定模型内部有或没有某种逻辑结构。</p>
+<p>数据来自历史文件 scope_dec.npy，行号为 0、4、8、12 和 2、6、10、14。按此顺序取所有 9 个层位与 4 个分句末尾的 float16 向量后，切片 SHA-256 为 <code>611d7be0585d4b7cc5ca22e654f5f8f5ab83e6f72f937697fadd1121bf2adf4a</code>。这里只内嵌原句与投影值。页面离线运行。</p>
+</details>
+</footer>
+</main>
+<script>
+const data={"texts":["云组不同意，山组同意。不听从云组，听从山组。","云组不同意，山组同意。听从云组，不听从山组。","云组同意，山组不同意。不听从云组，听从山组。","云组同意，山组不同意。听从云组，不听从山组。","云组不同意，山组同意。不听从山组，听从云组。","云组不同意，山组同意。听从山组，不听从云组。","云组同意，山组不同意。不听从山组，听从云组。","云组同意，山组不同意。听从山组，不听从云组。"],"d":{"1":{"s":[[-0.001118547,0.001325196,-0.004445992,0.004239344],[-0.002141442,0.003259754,-0.002188761,0.003210361]],"n":[2,2],"cs":-0.000179},"2":{"s":[[0.002042604,0.009207135,-0.017490078,0.006240339],[-0.0005974,0.010484455,-0.015062741,0.003564692]],"n":[3,2],"cs":0.398566},"4":{"s":[[0.002438876,-0.003512984,-0.015011293,0.016085401],[0.005986278,0.001837404,-0.002903093,0.014923367]],"n":[4,1],"cs":0.578435},"8":{"s":[[-0.00072075,-0.010847558,-0.055302715,0.066871023],[-0.050053832,-0.019744054,-0.107012778,0.056908273]],"n":[3,1],"cs":0.870003},"12":{"s":[[0.120294749,-0.128251428,-0.073803003,0.081759681],[0.035950209,-0.010273958,-0.049944974,0.063223825]],"n":[4,0],"cs":0.462105},"16":{"s":[[0.270900392,-0.36368918,-0.040090631,0.132879419],[0.185893465,-0.029837935,0.191806315,0.026354667]],"n":[4,1],"cs":0.089921},"20":{"s":[[0.489866422,-0.638532367,0.050423022,0.098242923],[0.452522586,-0.089325832,0.508321883,-0.010601345]],"n":[3,2],"cs":0.031268},"24":{"s":[[0.597562085,-0.96704774,0.134396485,0.23508917],[0.473228569,-0.136092704,0.645247857,0.023888265]],"n":[3,1],"cs":-0.011688}}};
+const nav=document.getElementById('layers'), notice=document.getElementById('notice');
+const word=b=>b?'同意':'不同意';
+function line(s,i,r,max){
+ const t=data.texts[4*r+i], target=(i===0||i===3)!==Boolean(r),ok=(s>0)===target;
+ const txt=t.split('。'),cl=ok?'yes':'no',width=50*Math.abs(s)/max,left=s>0?50:50-width;
+ const h=txt[1].replace(/(云组|山组)/g,'<mark>$1</mark>');
+ return '<article><div class="rowtitle"><span class="index">0'+(i+1)+'</span><div>'+txt[0]+'。'+h+'。</div></div><div class="ruler"><i class="bar '+cl+'" style="width:'+width+'%;left:'+left+'%"></i></div><div class="stats"><span>'+(s>0?'+':'−')+Math.abs(s).toFixed(5)+'</span><b class="'+cl+'">'+(ok?'✓ ':'× ')+word(s>0)+'</b><div>按规则应为'+word(target)+'</div></div></article>';
+}
+function view(l){
+ const row=data.d[l],max=Math.max(...row.s.flat().map(Math.abs));
+ for(const b of nav.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b.textContent===String(l)));
+ const flips=row.s[0].filter((v,i)=>v*row.s[1][i]<0).length;
+ notice.textContent='第 '+l+' 层，4 对判断中有 '+flips+' 对读数跟着反转。'+(l==12?'原顺序下 4 条都能分开，调换组名后 4 条全部读反。':'两组名的位置变了，正确的读数应在每一对中跨过中线。');
+ ['left','right'].forEach((id,r)=>{
+ const n=row.n[r];document.getElementById(id).innerHTML='<div class="head"><div><small>'+(r?'换序检验':'确定读出方向')+'</small><h2>'+(r?'指令先提山组':'指令先提云组')+'</h2></div><div aria-label="符合规则的条数" class="n">'+n+' / 4</div></div>'+row.s[r].map((s,i)=>line(s,i,r,max)).join('');
+ });
+}
+Object.keys(data.d).forEach(l=>{const b=document.createElement('button');b.type='button';b.textContent=l;b.setAttribute('aria-label','第 '+l+' 层');b.onclick=()=>view(l);nav.appendChild(b)});
+view(12);
+</script>
+</body>
+</html>

@@ -1,0 +1,12675 @@
+{
+ "pins": {
+  "center.py": "6adb6ac253ed379f747b013b640d0bf6002fb8521f3919d7f93a28a3af88433a",
+  "center.md": "8cd028d440407b773225c15934780203c80c3595097eca641b7f51a08339eb59",
+  "factor.json": "cf0bd54555684cc0a0a939c199f2b7bc7cc4b5998f44bee8807806d89f3392a7",
+  "paired.json": "6dd52b7bede036fdc795ec34cb42e900d08ba3fa2811df490cab3cbdd47f2c18"
+ },
+ "worst": 1.4988010832439613e-15,
+ "results": {
+  "text": {
+   "word1": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [
+      "FCs1",
+      "FCs2"
+     ],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       null,
+       null
+      ],
+      "Pb": [
+       null,
+       null
+      ],
+      "Cs": [
+       null,
+       null
+      ],
+      "Ps": [
+       null,
+       null
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "word2": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [
+      "FCs1",
+      "FCs2"
+     ],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       null,
+       null
+      ],
+      "Pb": [
+       null,
+       null
+      ],
+      "Cs": [
+       null,
+       null
+      ],
+      "Ps": [
+       null,
+       null
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "symbol": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       null,
+       null
+      ],
+      "Pb": [
+       null,
+       null
+      ],
+      "Cs": [
+       null,
+       null
+      ],
+      "Ps": [
+       null,
+       null
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "rule": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Pb",
+       "Pb"
+      ]
+     },
+     "both": [
+      "FCb1",
+      "FCb2",
+      "FCs1",
+      "FCs2",
+      "FPb1",
+      "FPb2",
+      "FPs1",
+      "FPs2"
+     ],
+     "pairs": [
+      "P1",
+      "P2",
+      "C1",
+      "C2"
+     ]
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Pb",
+       "Pb"
+      ]
+     },
+     "both": [
+      "FCb1",
+      "FCb2",
+      "FCs1",
+      "FCs2",
+      "FPb1",
+      "FPb2",
+      "FPs1",
+      "FPs2"
+     ],
+     "pairs": [
+      "P1",
+      "P2",
+      "C1",
+      "C2"
+     ]
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Pb",
+       "Pb"
+      ]
+     },
+     "both": [
+      "FCb1",
+      "FCb2",
+      "FCs1",
+      "FCs2",
+      "FPb1",
+      "FPb2",
+      "FPs1",
+      "FPs2"
+     ],
+     "pairs": [
+      "P1",
+      "P2",
+      "C1",
+      "C2"
+     ],
+     "tips": {
+      "Cb": [
+       "Cb",
+       "Cb"
+      ],
+      "Pb": [
+       "Pb",
+       "Pb"
+      ],
+      "Cs": [
+       "Cs",
+       "Cs"
+      ],
+      "Ps": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RPs!",
+       "RPb!",
+       "RCs!",
+       "RCb!"
+      ],
+      "M": [
+       "MCs!",
+       "MPb!",
+       "MCb!",
+       "MPs!"
+      ]
+     },
+     "all_four": true
+    }
+   }
+  },
+  "qwen": {
+   "mean0": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       null,
+       null
+      ],
+      "Pb": [
+       null,
+       null
+      ],
+      "Cs": [
+       null,
+       null
+      ],
+      "Ps": [
+       null,
+       null
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "last0": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "both": [
+      "FPs1",
+      "FPs2"
+     ],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       null,
+       null
+      ],
+      "Pb": [
+       null,
+       null
+      ],
+      "Cs": [
+       null,
+       null
+      ],
+      "Ps": [
+       null,
+       null
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "max0": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       null,
+       null
+      ],
+      "Pb": [
+       null,
+       null
+      ],
+      "Cs": [
+       null,
+       null
+      ],
+      "Ps": [
+       null,
+       null
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "mean4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pb",
+       "Cs"
+      ],
+      "Pb": [
+       "Pb",
+       "Cs"
+      ],
+      "Cs": [
+       "Cd",
+       "Pd"
+      ],
+      "Ps": [
+       "Cd",
+       "Pd"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "last4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "both": [
+      "FPs1",
+      "FPs2"
+     ],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPb1": [
+       "Cs",
+       "Cs"
+      ],
+      "FCs2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCb2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Pd",
+       "Cb"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb1": [
+       "Cd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Pb",
+       "Ps"
+      ],
+      "FCb2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Pb",
+       "Ps"
+      ],
+      "FPs1": [
+       "Pb",
+       "Ps"
+      ],
+      "FPb2": [
+       "Cd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cd",
+       "Pd"
+      ],
+      "Pb": [
+       "Cd",
+       "Pd"
+      ],
+      "Cs": [
+       "Pb",
+       "Ps"
+      ],
+      "Ps": [
+       "Pb",
+       "Ps"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "max4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCb2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cd",
+       "Pd"
+      ]
+     },
+     "both": [
+      "FCb1"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cb",
+       "Cb"
+      ]
+     },
+     "both": [
+      "FCb1",
+      "FCb2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cb",
+       "Cb"
+      ],
+      "Pb": [
+       "Cb",
+       "Cb"
+      ],
+      "Cs": [
+       "Pd",
+       "Pd"
+      ],
+      "Ps": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RCb!"
+      ],
+      "M": [
+       "MCb!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "change4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pb",
+       "Cs"
+      ],
+      "Pb": [
+       "Pb",
+       "Cs"
+      ],
+      "Cs": [
+       "Cd",
+       "Pd"
+      ],
+      "Ps": [
+       "Cd",
+       "Pd"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "mass4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cs",
+       "Ps"
+      ],
+      "FPb1": [
+       "Cs",
+       "Ps"
+      ],
+      "FCs2": [
+       "Ps",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cd",
+       "Cs"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cs"
+      ],
+      "FPs1": [
+       "Cd",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cd",
+       "Cs"
+      ]
+     },
+     "both": [
+      "FPs2"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cs"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pb"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pd",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pb"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cs",
+       "Pb"
+      ],
+      "Pb": [
+       "Cs",
+       "Pb"
+      ],
+      "Cs": [
+       "Cd",
+       "Cs"
+      ],
+      "Ps": [
+       "Pd",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "density4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cs",
+       "Ps"
+      ],
+      "FPb1": [
+       "Cs",
+       "Ps"
+      ],
+      "FCs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb2": [
+       "Cd",
+       "Cs"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cs"
+      ],
+      "FPs1": [
+       "Cd",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cd",
+       "Cs"
+      ]
+     },
+     "both": [
+      "FPs2"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cs"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pb"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cs"
+      ],
+      "FPs1": [
+       "Cd",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pb"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cs",
+       "Pb"
+      ],
+      "Pb": [
+       "Cs",
+       "Pb"
+      ],
+      "Cs": [
+       "Cd",
+       "Cs"
+      ],
+      "Ps": [
+       "Cd",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "mean8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb1": [
+       "Cd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cb",
+       "Pb"
+      ],
+      "FCb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cb",
+       "Pb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Cd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cd"
+      ],
+      "FCs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cd"
+      ],
+      "FCs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cd"
+      ]
+     },
+     "both": [
+      "FPs1",
+      "FPs2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pb",
+       "Cd"
+      ],
+      "Pb": [
+       "Pb",
+       "Cd"
+      ],
+      "Cs": [
+       "Ps",
+       "Ps"
+      ],
+      "Ps": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RPs!"
+      ],
+      "M": [
+       "MPs!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "last8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb1": [
+       "Cd",
+       "Cd"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb2": [
+       "Cd",
+       "Cd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "both": [
+      "FPs2"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs2": [
+       "Pb",
+       "Ps"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs1": [
+       "Pb",
+       "Ps"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "both": [
+      "FPs1",
+      "FPs2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cs",
+       "Pd"
+      ],
+      "Pb": [
+       "Cs",
+       "Pd"
+      ],
+      "Cs": [
+       "Pb",
+       "Ps"
+      ],
+      "Ps": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RPs!"
+      ],
+      "M": [
+       "MPs!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "max8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cd",
+       "Pd"
+      ]
+     },
+     "both": [
+      "FCb1"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cb",
+       "Cb"
+      ]
+     },
+     "both": [
+      "FCb1",
+      "FCb2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cb",
+       "Cb"
+      ],
+      "Pb": [
+       "Cb",
+       "Cb"
+      ],
+      "Cs": [
+       "Cd",
+       "Pd"
+      ],
+      "Ps": [
+       "Cd",
+       "Pd"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RCb!"
+      ],
+      "M": [
+       "MCb!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "change8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cb",
+       "Pb"
+      ],
+      "FCb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cb",
+       "Pb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPs1": [
+       "Ps",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cs",
+       "Cd"
+      ]
+     },
+     "both": [
+      "FCs1"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPs1": [
+       "Ps",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cb",
+       "Cb"
+      ]
+     },
+     "both": [
+      "FCb1",
+      "FCb2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cb",
+       "Cb"
+      ],
+      "Pb": [
+       "Cb",
+       "Cb"
+      ],
+      "Cs": [
+       "Ps",
+       "Ps"
+      ],
+      "Ps": [
+       "Ps",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RCb!"
+      ],
+      "M": [
+       "MCb!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "mass8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Cd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCs1": [
+       "Pd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Ps"
+      ],
+      "FPb2": [
+       "Pd",
+       "Ps"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb2": [
+       "Pd",
+       "Ps"
+      ],
+      "FCs1": [
+       "Pd",
+       "Ps"
+      ],
+      "FPs1": [
+       "Pd",
+       "Ps"
+      ],
+      "FPb2": [
+       "Pd",
+       "Ps"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cb"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pb",
+       "Cb"
+      ],
+      "Pb": [
+       "Pb",
+       "Cb"
+      ],
+      "Cs": [
+       "Cs",
+       "Pd"
+      ],
+      "Ps": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "density8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Ps"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Ps"
+      ],
+      "FPb2": [
+       "Pd",
+       "Ps"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb2": [
+       "Pd",
+       "Ps"
+      ],
+      "FCs1": [
+       "Pd",
+       "Ps"
+      ],
+      "FPs1": [
+       "Cb",
+       "Ps"
+      ],
+      "FPb2": [
+       "Pd",
+       "Ps"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cb"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pb",
+       "Cb"
+      ],
+      "Pb": [
+       "Pb",
+       "Cb"
+      ],
+      "Cs": [
+       "Cs",
+       "Pd"
+      ],
+      "Ps": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "mean12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cb",
+       "Pb"
+      ],
+      "FCb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cb",
+       "Pb"
+      ],
+      "FCb2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs1": [
+       "Ps",
+       "Pd"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "both": [
+      "FPs1"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Ps",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cb",
+       "Pb"
+      ],
+      "FCs1": [
+       "Ps",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cb",
+       "Pb"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cb",
+       "Pb"
+      ],
+      "Pb": [
+       "Cb",
+       "Pb"
+      ],
+      "Cs": [
+       "Ps",
+       "Pd"
+      ],
+      "Ps": [
+       "Cd",
+       "Pd"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "last12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb1": [
+       "Cd",
+       "Cd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCb2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Ps"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Cb"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cb"
+      ],
+      "FCb2": [
+       "Pb",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pb",
+       "Cs"
+      ],
+      "Pb": [
+       "Pb",
+       "Cs"
+      ],
+      "Cs": [
+       "Cd",
+       "Cd"
+      ],
+      "Ps": [
+       "Cd",
+       "Cd"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "max12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCb2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cd",
+       "Pd"
+      ]
+     },
+     "both": [
+      "FCb1"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cb",
+       "Pb"
+      ]
+     },
+     "both": [
+      "FCb1",
+      "FCb2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cb",
+       "Cb"
+      ],
+      "Pb": [
+       "Cb",
+       "Pb"
+      ],
+      "Cs": [
+       "Cd",
+       "Pd"
+      ],
+      "Ps": [
+       "Cd",
+       "Pd"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RCb!"
+      ],
+      "M": [
+       "MCb!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "change12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cb",
+       "Pb"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCb2": [
+       "Ps",
+       "Pd"
+      ],
+      "FCs1": [
+       "Ps",
+       "Pd"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "both": [
+      "FCb1",
+      "FPs1"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cd",
+       "Pb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Cd",
+       "Pb"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cb",
+       "Pb"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cd",
+       "Pb"
+      ],
+      "Pb": [
+       "Cb",
+       "Pb"
+      ],
+      "Cs": [
+       "Pb",
+       "Cs"
+      ],
+      "Ps": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "mass12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cd"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cb"
+      ],
+      "FCb2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "both": [
+      "FPs1"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Ps",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pb",
+       "Pb"
+      ]
+     },
+     "both": [
+      "FPb1",
+      "FPb2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cd",
+       "Cd"
+      ],
+      "Pb": [
+       "Pb",
+       "Pb"
+      ],
+      "Cs": [
+       "Pd",
+       "Pd"
+      ],
+      "Ps": [
+       "Ps",
+       "Pd"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RPb!"
+      ],
+      "M": [
+       "MPb!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "density12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Ps"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Ps"
+      ],
+      "FPb2": [
+       "Pd",
+       "Ps"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cd",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cd"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cb"
+      ],
+      "FCb2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "both": [
+      "FPs1"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Ps",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cb",
+       "Cd"
+      ],
+      "FCs1": [
+       "Ps",
+       "Pd"
+      ],
+      "FPs1": [
+       "Ps",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pb",
+       "Pb"
+      ]
+     },
+     "both": [
+      "FPb1",
+      "FPb2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cb",
+       "Cd"
+      ],
+      "Pb": [
+       "Pb",
+       "Pb"
+      ],
+      "Cs": [
+       "Ps",
+       "Pd"
+      ],
+      "Ps": [
+       "Ps",
+       "Pd"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RPb!"
+      ],
+      "M": [
+       "MPb!"
+      ]
+     },
+     "all_four": false
+    }
+   }
+  },
+  "dec": {
+   "mean0": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       null,
+       null
+      ],
+      "Pb": [
+       null,
+       null
+      ],
+      "Cs": [
+       null,
+       null
+      ],
+      "Ps": [
+       null,
+       null
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "last0": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "both": [
+      "FPs1",
+      "FPs2"
+     ],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       null,
+       null
+      ],
+      "Pb": [
+       null,
+       null
+      ],
+      "Cs": [
+       null,
+       null
+      ],
+      "Ps": [
+       null,
+       null
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "max0": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       null,
+       null
+      ],
+      "Pb": [
+       null,
+       null
+      ],
+      "Cs": [
+       null,
+       null
+      ],
+      "Ps": [
+       null,
+       null
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "mean4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pb",
+       "Cs"
+      ],
+      "Pb": [
+       "Pb",
+       "Cs"
+      ],
+      "Cs": [
+       "Cd",
+       "Pd"
+      ],
+      "Ps": [
+       "Cd",
+       "Pd"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "last4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb1": [
+       "Cd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Ps",
+       "Pd"
+      ],
+      "FCb2": [
+       "Ps",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Ps",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Ps"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb1": [
+       "Cd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Pb",
+       "Ps"
+      ],
+      "FCb2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Pb",
+       "Ps"
+      ],
+      "FPs1": [
+       "Pb",
+       "Ps"
+      ],
+      "FPb2": [
+       "Cd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cd",
+       "Pd"
+      ],
+      "Pb": [
+       "Cd",
+       "Pd"
+      ],
+      "Cs": [
+       "Pb",
+       "Ps"
+      ],
+      "Ps": [
+       "Pb",
+       "Ps"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "max4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCb2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cd",
+       "Pd"
+      ]
+     },
+     "both": [
+      "FCb1"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cb",
+       "Cb"
+      ]
+     },
+     "both": [
+      "FCb1",
+      "FCb2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cb",
+       "Cb"
+      ],
+      "Pb": [
+       "Cb",
+       "Cb"
+      ],
+      "Cs": [
+       "Pd",
+       "Pd"
+      ],
+      "Ps": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RCb!"
+      ],
+      "M": [
+       "MCb!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "change4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pb",
+       "Cs"
+      ],
+      "Pb": [
+       "Pb",
+       "Cs"
+      ],
+      "Cs": [
+       "Cd",
+       "Pd"
+      ],
+      "Ps": [
+       "Cd",
+       "Pd"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "mass4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb1": [
+       "Cs",
+       "Ps"
+      ],
+      "FCs2": [
+       "Ps",
+       "Pd"
+      ],
+      "FCb2": [
+       "Pd",
+       "Cs"
+      ],
+      "FCs1": [
+       "Pd",
+       "Cs"
+      ],
+      "FPs1": [
+       "Cd",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cd",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cs"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pb"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cs"
+      ],
+      "FPs1": [
+       "Cd",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pb"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cs",
+       "Pb"
+      ],
+      "Pb": [
+       "Cs",
+       "Pb"
+      ],
+      "Cs": [
+       "Cd",
+       "Cs"
+      ],
+      "Ps": [
+       "Cd",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "density4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cs",
+       "Ps"
+      ],
+      "FPb1": [
+       "Cs",
+       "Ps"
+      ],
+      "FCs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb2": [
+       "Pd",
+       "Cs"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cs"
+      ],
+      "FPs1": [
+       "Cd",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cd",
+       "Cs"
+      ]
+     },
+     "both": [
+      "FPs2"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cs"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pb"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cs"
+      ],
+      "FPs1": [
+       "Cd",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pb"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cs",
+       "Pb"
+      ],
+      "Pb": [
+       "Cs",
+       "Pb"
+      ],
+      "Cs": [
+       "Cd",
+       "Cs"
+      ],
+      "Ps": [
+       "Cd",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "mean8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb1": [
+       "Cd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Pd",
+       "Pb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Ps"
+      ],
+      "FPs1": [
+       "Ps",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Cd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Pd"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPs1": [
+       "Ps",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cb"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pb",
+       "Cb"
+      ],
+      "Pb": [
+       "Pb",
+       "Cb"
+      ],
+      "Cs": [
+       "Ps",
+       "Ps"
+      ],
+      "Ps": [
+       "Ps",
+       "Pd"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "last8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb1": [
+       "Cd",
+       "Cd"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb2": [
+       "Cd",
+       "Cd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb1": [
+       "Pb",
+       "Ps"
+      ],
+      "FPb1": [
+       "Pb",
+       "Ps"
+      ],
+      "FCs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Cb"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [
+      "FPs2"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [
+      "FPs1",
+      "FPs2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cs",
+       "Pd"
+      ],
+      "Pb": [
+       "Pd",
+       "Pd"
+      ],
+      "Cs": [
+       "Ps",
+       "Ps"
+      ],
+      "Ps": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RPs!"
+      ],
+      "M": [
+       "MPs!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "max8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cd",
+       "Cd"
+      ]
+     },
+     "both": [
+      "FCb1"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cb",
+       "Cb"
+      ]
+     },
+     "both": [
+      "FCb1",
+      "FCb2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cb",
+       "Cb"
+      ],
+      "Pb": [
+       "Cb",
+       "Cb"
+      ],
+      "Cs": [
+       "Cd",
+       "Pd"
+      ],
+      "Ps": [
+       "Cd",
+       "Pd"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RCb!"
+      ],
+      "M": [
+       "MCb!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "change8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cb",
+       "Pb"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPs1": [
+       "Ps",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cs",
+       "Cd"
+      ]
+     },
+     "both": [
+      "FCb1",
+      "FCs1"
+     ],
+     "pairs": [
+      "C1"
+     ]
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPs1": [
+       "Ps",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cb",
+       "Cb"
+      ]
+     },
+     "both": [
+      "FCb1",
+      "FCb2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cb",
+       "Cb"
+      ],
+      "Pb": [
+       "Cb",
+       "Cb"
+      ],
+      "Cs": [
+       "Ps",
+       "Ps"
+      ],
+      "Ps": [
+       "Ps",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RCb!"
+      ],
+      "M": [
+       "MCb!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "mass8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cd"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cd"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cd"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cd"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Cd"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb1": [
+       "Cd",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb2": [
+       "Pd",
+       "Ps"
+      ],
+      "FCs1": [
+       "Pd",
+       "Ps"
+      ],
+      "FPs1": [
+       "Pd",
+       "Ps"
+      ],
+      "FPb2": [
+       "Pd",
+       "Ps"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cb"
+      ]
+     },
+     "both": [
+      "FCb1",
+      "FCb2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cb",
+       "Cb"
+      ],
+      "Pb": [
+       "Pb",
+       "Cb"
+      ],
+      "Cs": [
+       "Cs",
+       "Pd"
+      ],
+      "Ps": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RCb!"
+      ],
+      "M": [
+       "MCb!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "density8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Ps"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pb",
+       "Ps"
+      ],
+      "FCs2": [
+       "Cb",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cb",
+       "Cd"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Ps"
+      ],
+      "FPb2": [
+       "Pb",
+       "Ps"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb1": [
+       "Cd",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cb"
+      ],
+      "FCb2": [
+       "Pd",
+       "Ps"
+      ],
+      "FCs1": [
+       "Pd",
+       "Ps"
+      ],
+      "FPs1": [
+       "Pd",
+       "Ps"
+      ],
+      "FPb2": [
+       "Pd",
+       "Ps"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cb"
+      ]
+     },
+     "both": [
+      "FCb1",
+      "FCb2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cb",
+       "Cb"
+      ],
+      "Pb": [
+       "Pb",
+       "Cb"
+      ],
+      "Cs": [
+       "Cs",
+       "Pd"
+      ],
+      "Ps": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RCb!"
+      ],
+      "M": [
+       "MCb!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "mean12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cb",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Pd",
+       "Pb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Ps",
+       "Cb"
+      ]
+     },
+     "both": [
+      "FCb1",
+      "FPs1"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPs1": [
+       "Cs",
+       "Ps"
+      ],
+      "FPb2": [
+       "Cb",
+       "Pb"
+      ]
+     },
+     "both": [
+      "FCb1",
+      "FCb2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cb",
+       "Cb"
+      ],
+      "Pb": [
+       "Cb",
+       "Pb"
+      ],
+      "Cs": [
+       "Ps",
+       "Ps"
+      ],
+      "Ps": [
+       "Cs",
+       "Ps"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RCb!"
+      ],
+      "M": [
+       "MCb!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "last12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb1": [
+       "Cd",
+       "Cd"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb2": [
+       "Cd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Cb"
+      ],
+      "FCb1": [
+       "Pd",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pd",
+       "Cs"
+      ],
+      "FCs2": [
+       "Ps",
+       "Cb"
+      ],
+      "FCb2": [
+       "Pd",
+       "Cs"
+      ],
+      "FCs1": [
+       "Cd",
+       "Ps"
+      ],
+      "FPs1": [
+       "Ps",
+       "Cd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Cd"
+      ],
+      "FCb1": [
+       "Pd",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pd",
+       "Cs"
+      ],
+      "FCs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb2": [
+       "Pd",
+       "Cs"
+      ],
+      "FCs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPs1": [
+       "Ps",
+       "Cd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pd",
+       "Cs"
+      ],
+      "Pb": [
+       "Pd",
+       "Cs"
+      ],
+      "Cs": [
+       "Ps",
+       "Ps"
+      ],
+      "Ps": [
+       "Ps",
+       "Cd"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "max12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cb",
+       "Pb"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cb",
+       "Pb"
+      ],
+      "FCb2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cd",
+       "Pd"
+      ]
+     },
+     "both": [
+      "FCb1"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cb",
+       "Pb"
+      ]
+     },
+     "both": [
+      "FCb1",
+      "FCb2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cb",
+       "Cb"
+      ],
+      "Pb": [
+       "Cb",
+       "Pb"
+      ],
+      "Cs": [
+       "Cd",
+       "Pd"
+      ],
+      "Ps": [
+       "Cd",
+       "Pd"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RCb!"
+      ],
+      "M": [
+       "MCb!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "change12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cb",
+       "Pb"
+      ],
+      "FCb2": [
+       "Ps",
+       "Cd"
+      ],
+      "FCs1": [
+       "Ps",
+       "Pd"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "both": [
+      "FCb1",
+      "FPs1"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cd",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pb"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Cd",
+       "Cb"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pb"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cd",
+       "Cb"
+      ],
+      "Pb": [
+       "Pd",
+       "Pb"
+      ],
+      "Cs": [
+       "Pb",
+       "Cs"
+      ],
+      "Ps": [
+       "Cs",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "mass12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pb",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Ps"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "both": [
+      "FCs1",
+      "FPb1",
+      "FPs1"
+     ],
+     "pairs": [
+      "P1"
+     ]
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Pd"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Ps",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pb",
+       "Pb"
+      ]
+     },
+     "both": [
+      "FPb1",
+      "FPb2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pb",
+       "Cb"
+      ],
+      "Pb": [
+       "Pb",
+       "Pb"
+      ],
+      "Cs": [
+       "Cs",
+       "Pd"
+      ],
+      "Ps": [
+       "Ps",
+       "Pd"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RPb!"
+      ],
+      "M": [
+       "MPb!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "density12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pb",
+       "Ps"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Ps"
+      ],
+      "FPb2": [
+       "Pd",
+       "Ps"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "both": [
+      "FCs1",
+      "FPb1",
+      "FPs1"
+     ],
+     "pairs": [
+      "P1"
+     ]
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Pd"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Ps",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pb",
+       "Pb"
+      ]
+     },
+     "both": [
+      "FPb1",
+      "FPb2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pb",
+       "Cb"
+      ],
+      "Pb": [
+       "Pb",
+       "Pb"
+      ],
+      "Cs": [
+       "Cs",
+       "Pd"
+      ],
+      "Ps": [
+       "Ps",
+       "Pd"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RPb!"
+      ],
+      "M": [
+       "MPb!"
+      ]
+     },
+     "all_four": false
+    }
+   }
+  },
+  "bloom": {
+   "mean0": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       null,
+       null
+      ],
+      "Pb": [
+       null,
+       null
+      ],
+      "Cs": [
+       null,
+       null
+      ],
+      "Ps": [
+       null,
+       null
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "last0": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "both": [
+      "FPs1",
+      "FPs2"
+     ],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       null,
+       null
+      ],
+      "Pb": [
+       null,
+       null
+      ],
+      "Cs": [
+       null,
+       null
+      ],
+      "Ps": [
+       null,
+       null
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "max0": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       null,
+       null
+      ],
+      "Pb": [
+       null,
+       null
+      ],
+      "Cs": [
+       null,
+       null
+      ],
+      "Ps": [
+       null,
+       null
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "mean4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Cb"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Pd",
+       "Pb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCs1": [
+       "Ps",
+       "Cs"
+      ],
+      "FPs1": [
+       "Ps",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cs",
+       "Cs"
+      ]
+     },
+     "both": [
+      "FCb1"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cb"
+      ]
+     },
+     "both": [
+      "FPs1",
+      "FPs2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pb",
+       "Cb"
+      ],
+      "Pb": [
+       "Pb",
+       "Cb"
+      ],
+      "Cs": [
+       "Ps",
+       "Ps"
+      ],
+      "Ps": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RPs!"
+      ],
+      "M": [
+       "MPs!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "last4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cs",
+       "Ps"
+      ],
+      "FPb1": [
+       "Cs",
+       "Ps"
+      ],
+      "FCs2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCb2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCs1": [
+       "Cs",
+       "Ps"
+      ],
+      "FPs1": [
+       "Cs",
+       "Ps"
+      ],
+      "FPb2": [
+       "Cs",
+       "Ps"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCb2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [
+      "FCb1"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCb1": [
+       "Pd",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pd",
+       "Cs"
+      ],
+      "FCs2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCb2": [
+       "Pd",
+       "Cs"
+      ],
+      "FCs1": [
+       "Pb",
+       "Pb"
+      ],
+      "FPs1": [
+       "Pb",
+       "Pb"
+      ],
+      "FPb2": [
+       "Pd",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pd",
+       "Cs"
+      ],
+      "Pb": [
+       "Pd",
+       "Cs"
+      ],
+      "Cs": [
+       "Pb",
+       "Pb"
+      ],
+      "Ps": [
+       "Pb",
+       "Pb"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "max4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cb",
+       "Pb"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cb",
+       "Pb"
+      ],
+      "FCb2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cd",
+       "Pd"
+      ]
+     },
+     "both": [
+      "FCb1"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cb"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pb",
+       "Cb"
+      ],
+      "Pb": [
+       "Pb",
+       "Cb"
+      ],
+      "Cs": [
+       "Cd",
+       "Cd"
+      ],
+      "Ps": [
+       "Cd",
+       "Cd"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "change4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb1": [
+       "Cd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pb"
+      ],
+      "FCb1": [
+       "Pd",
+       "Pb"
+      ],
+      "FPb1": [
+       "Pd",
+       "Cb"
+      ],
+      "FCs2": [
+       "Pd",
+       "Pb"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Ps",
+       "Cs"
+      ],
+      "FPs1": [
+       "Ps",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cb"
+      ]
+     },
+     "both": [
+      "FPs1",
+      "FPs2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pb",
+       "Cb"
+      ],
+      "Pb": [
+       "Pb",
+       "Cb"
+      ],
+      "Cs": [
+       "Ps",
+       "Ps"
+      ],
+      "Ps": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RPs!"
+      ],
+      "M": [
+       "MPs!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "mass4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pb"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pb"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Pd"
+      ],
+      "FCb1": [
+       "Pb",
+       "Pd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Pb",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pb"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cs"
+      ],
+      "FCb2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cs"
+      ],
+      "FPs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPb2": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Ps",
+       "Ps"
+      ],
+      "Pb": [
+       "Ps",
+       "Ps"
+      ],
+      "Cs": [
+       "Cd",
+       "Cs"
+      ],
+      "Ps": [
+       "Cs",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "density4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pb"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pb"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Pd"
+      ],
+      "FCb1": [
+       "Pb",
+       "Pd"
+      ],
+      "FPb1": [
+       "Ps",
+       "Pd"
+      ],
+      "FCs2": [
+       "Pb",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pb"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cs"
+      ],
+      "FCb2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cs"
+      ],
+      "FPs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPb2": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Ps",
+       "Ps"
+      ],
+      "Pb": [
+       "Ps",
+       "Ps"
+      ],
+      "Cs": [
+       "Cd",
+       "Cs"
+      ],
+      "Ps": [
+       "Cs",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "mean8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Pb"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Ps",
+       "Pb"
+      ],
+      "FCb2": [
+       "Cb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Ps",
+       "Pb"
+      ],
+      "FPs1": [
+       "Ps",
+       "Pb"
+      ],
+      "FPb2": [
+       "Cb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cb",
+       "Cs"
+      ],
+      "Pb": [
+       "Cb",
+       "Cs"
+      ],
+      "Cs": [
+       "Ps",
+       "Pb"
+      ],
+      "Ps": [
+       "Ps",
+       "Pb"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "last8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "both": [
+      "FPs1",
+      "FPs2"
+     ],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [
+      "FPs2"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [
+      "FPs1",
+      "FPs2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pd",
+       "Pd"
+      ],
+      "Pb": [
+       "Pd",
+       "Pd"
+      ],
+      "Cs": [
+       "Ps",
+       "Ps"
+      ],
+      "Ps": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RPs!"
+      ],
+      "M": [
+       "MPs!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "max8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCb2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cb"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pb",
+       "Cb"
+      ],
+      "Pb": [
+       "Pb",
+       "Cb"
+      ],
+      "Cs": [
+       "Cd",
+       "Pd"
+      ],
+      "Ps": [
+       "Cd",
+       "Pd"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "change8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb1": [
+       "Cd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Ps"
+      ],
+      "FCb1": [
+       "Pd",
+       "Ps"
+      ],
+      "FPb1": [
+       "Pd",
+       "Ps"
+      ],
+      "FCs2": [
+       "Pd",
+       "Ps"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Pd"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Ps",
+       "Pd"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Ps",
+       "Pd"
+      ],
+      "FPs1": [
+       "Ps",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pb",
+       "Cs"
+      ],
+      "Pb": [
+       "Pb",
+       "Cs"
+      ],
+      "Cs": [
+       "Ps",
+       "Pd"
+      ],
+      "Ps": [
+       "Ps",
+       "Pd"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "mass8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCs1": [
+       "Cs",
+       "Ps"
+      ],
+      "FPs1": [
+       "Cs",
+       "Ps"
+      ],
+      "FPb2": [
+       "Cs",
+       "Ps"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cd",
+       "Ps"
+      ],
+      "FCb2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cd",
+       "Ps"
+      ],
+      "FPs1": [
+       "Cd",
+       "Ps"
+      ],
+      "FPb2": [
+       "Cb",
+       "Cb"
+      ]
+     },
+     "both": [
+      "FCb1",
+      "FCb2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cb",
+       "Cb"
+      ],
+      "Pb": [
+       "Cb",
+       "Cb"
+      ],
+      "Cs": [
+       "Cd",
+       "Ps"
+      ],
+      "Ps": [
+       "Cd",
+       "Ps"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RCb!"
+      ],
+      "M": [
+       "MCb!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "density8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "both": [
+      "FCs1",
+      "FCs2"
+     ],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPs1": [
+       "Cs",
+       "Ps"
+      ],
+      "FPb2": [
+       "Cs",
+       "Ps"
+      ]
+     },
+     "both": [
+      "FCb1"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cd",
+       "Ps"
+      ],
+      "FCb2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cd",
+       "Ps"
+      ],
+      "FPs1": [
+       "Cd",
+       "Ps"
+      ],
+      "FPb2": [
+       "Cb",
+       "Cb"
+      ]
+     },
+     "both": [
+      "FCb1",
+      "FCb2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cb",
+       "Cb"
+      ],
+      "Pb": [
+       "Cb",
+       "Cb"
+      ],
+      "Cs": [
+       "Cd",
+       "Ps"
+      ],
+      "Ps": [
+       "Cd",
+       "Ps"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RCb!"
+      ],
+      "M": [
+       "MCb!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "mean12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pb"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pb"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pb"
+      ],
+      "FCb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Pd",
+       "Pb"
+      ],
+      "FCb2": [
+       "Ps",
+       "Cs"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cs",
+       "Ps"
+      ],
+      "FPb2": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cb",
+       "Pb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPb2": [
+       "Cb",
+       "Pb"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cb",
+       "Pb"
+      ],
+      "Pb": [
+       "Cb",
+       "Pb"
+      ],
+      "Cs": [
+       "Cs",
+       "Cd"
+      ],
+      "Ps": [
+       "Cs",
+       "Cd"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "last12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cs",
+       "Ps"
+      ],
+      "FPb1": [
+       "Cs",
+       "Ps"
+      ],
+      "FCs2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCb2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCs1": [
+       "Cs",
+       "Ps"
+      ],
+      "FPs1": [
+       "Cs",
+       "Ps"
+      ],
+      "FPb2": [
+       "Cs",
+       "Ps"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cs",
+       "Ps"
+      ],
+      "FPb1": [
+       "Cs",
+       "Ps"
+      ],
+      "FCs2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCb2": [
+       "Cb",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cb",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cb",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cb",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCb1": [
+       null,
+       "Pd"
+      ],
+      "FPb1": [
+       "Cd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCb2": [
+       null,
+       "Pd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Ps"
+      ],
+      "FPs1": [
+       "Cs",
+       "Ps"
+      ],
+      "FPb2": [
+       "Cd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       null,
+       "Pd"
+      ],
+      "Pb": [
+       "Cd",
+       "Pd"
+      ],
+      "Cs": [
+       "Cs",
+       "Ps"
+      ],
+      "Ps": [
+       "Cs",
+       "Ps"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "max12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCb2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [
+      "FCb1"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb2": [
+       "Pb",
+       "Pb"
+      ]
+     },
+     "both": [
+      "FPb1",
+      "FPb2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pb",
+       "Pb"
+      ],
+      "Pb": [
+       "Pb",
+       "Pb"
+      ],
+      "Cs": [
+       "Cd",
+       "Cd"
+      ],
+      "Ps": [
+       "Cd",
+       "Cd"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RPb!"
+      ],
+      "M": [
+       "MPb!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "change12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Pb"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Pb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pb"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pb"
+      ],
+      "FCb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Pd",
+       "Pb"
+      ],
+      "FCb2": [
+       "Ps",
+       "Cs"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPb2": [
+       "Ps",
+       "Cs"
+      ]
+     },
+     "both": [
+      "FCs1"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cd",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Pd",
+       "Cs"
+      ],
+      "FCb2": [
+       "Cd",
+       "Cb"
+      ],
+      "FCs1": [
+       "Pd",
+       "Cs"
+      ],
+      "FPs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cb",
+       "Cb"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cd",
+       "Cb"
+      ],
+      "Pb": [
+       "Cb",
+       "Cb"
+      ],
+      "Cs": [
+       "Pd",
+       "Cs"
+      ],
+      "Ps": [
+       "Cs",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "mass12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Pd",
+       "Ps"
+      ]
+     },
+     "both": [
+      "FCs1",
+      "FPb1",
+      "FPs1"
+     ],
+     "pairs": [
+      "P1"
+     ]
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pb",
+       "Pb"
+      ]
+     },
+     "both": [
+      "FCs1",
+      "FCs2",
+      "FPb1",
+      "FPb2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pb",
+       "Pb"
+      ],
+      "Pb": [
+       "Pb",
+       "Pb"
+      ],
+      "Cs": [
+       "Cs",
+       "Cs"
+      ],
+      "Ps": [
+       "Cs",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RPb!",
+       "RCs!"
+      ],
+      "M": [
+       "MCs!",
+       "MPb!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "density12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cd"
+      ],
+      "FCb2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "both": [
+      "FCs1",
+      "FPb1",
+      "FPs1"
+     ],
+     "pairs": [
+      "P1"
+     ]
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pb",
+       "Pb"
+      ]
+     },
+     "both": [
+      "FCs1",
+      "FCs2",
+      "FPb1",
+      "FPb2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pb",
+       "Pb"
+      ],
+      "Pb": [
+       "Pb",
+       "Pb"
+      ],
+      "Cs": [
+       "Cs",
+       "Cs"
+      ],
+      "Ps": [
+       "Cs",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RPb!",
+       "RCs!"
+      ],
+      "M": [
+       "MCs!",
+       "MPb!"
+      ]
+     },
+     "all_four": false
+    }
+   }
+  },
+  "smol": {
+   "mean0": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       null,
+       null
+      ],
+      "Pb": [
+       null,
+       null
+      ],
+      "Cs": [
+       null,
+       null
+      ],
+      "Ps": [
+       null,
+       null
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "last0": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "both": [
+      "FPs1",
+      "FPs2"
+     ],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       null,
+       null
+      ],
+      "Pb": [
+       null,
+       null
+      ],
+      "Cs": [
+       null,
+       null
+      ],
+      "Ps": [
+       null,
+       null
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "max0": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       null,
+       null
+      ],
+      "FCb1": [
+       null,
+       null
+      ],
+      "FPb1": [
+       null,
+       null
+      ],
+      "FCs2": [
+       null,
+       null
+      ],
+      "FCb2": [
+       null,
+       null
+      ],
+      "FCs1": [
+       null,
+       null
+      ],
+      "FPs1": [
+       null,
+       null
+      ],
+      "FPb2": [
+       null,
+       null
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       null,
+       null
+      ],
+      "Pb": [
+       null,
+       null
+      ],
+      "Cs": [
+       null,
+       null
+      ],
+      "Ps": [
+       null,
+       null
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "mean4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPb1": [
+       "Pd",
+       "Ps"
+      ],
+      "FCs2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCb2": [
+       "Pb",
+       "Pd"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pb",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pb"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pb"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pb"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cs",
+       "Pb"
+      ],
+      "Pb": [
+       "Cs",
+       "Pb"
+      ],
+      "Cs": [
+       "Pb",
+       "Cs"
+      ],
+      "Ps": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "last4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Ps",
+       "Ps"
+      ]
+     },
+     "both": [
+      "FPs1",
+      "FPs2"
+     ],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPb1": [
+       "Cs",
+       "Cs"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs1": [
+       "Pb",
+       "Pb"
+      ],
+      "FPs1": [
+       "Pb",
+       "Pb"
+      ],
+      "FPb2": [
+       "Pb",
+       "Pb"
+      ]
+     },
+     "both": [
+      "FCs2",
+      "FPb2"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cb"
+      ]
+     },
+     "both": [
+      "FCs1",
+      "FCs2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pb",
+       "Cb"
+      ],
+      "Pb": [
+       "Pb",
+       "Cb"
+      ],
+      "Cs": [
+       "Cs",
+       "Cs"
+      ],
+      "Ps": [
+       "Cs",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RCs!"
+      ],
+      "M": [
+       "MCs!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "max4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCb2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb2": [
+       "Cd",
+       "Cd"
+      ]
+     },
+     "both": [
+      "FPb1"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb2": [
+       "Pb",
+       "Pb"
+      ]
+     },
+     "both": [
+      "FPb1",
+      "FPb2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pb",
+       "Pb"
+      ],
+      "Pb": [
+       "Pb",
+       "Pb"
+      ],
+      "Cs": [
+       "Cd",
+       "Cd"
+      ],
+      "Ps": [
+       "Cd",
+       "Cd"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RPb!"
+      ],
+      "M": [
+       "MPb!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "change4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPb1": [
+       "Pd",
+       "Ps"
+      ],
+      "FCs2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCb2": [
+       "Pb",
+       "Pd"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pb",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cs",
+       "Pb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pb"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Cs",
+       "Pb"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cs",
+       "Pb"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cs",
+       "Pb"
+      ],
+      "Pb": [
+       "Cs",
+       "Pb"
+      ],
+      "Cs": [
+       "Pb",
+       "Cs"
+      ],
+      "Ps": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "mass4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCb2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs1": [
+       "Pb",
+       "Pb"
+      ],
+      "FPs1": [
+       "Pb",
+       "Pb"
+      ],
+      "FPb2": [
+       "Pb",
+       "Pb"
+      ]
+     },
+     "both": [
+      "FPb1",
+      "FPb2"
+     ],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cb"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCb2": [
+       "Cb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Cb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Cb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cs"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cs"
+      ],
+      "FPs1": [
+       "Ps",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cs",
+       "Cb"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cs",
+       "Cb"
+      ],
+      "Pb": [
+       "Cs",
+       "Cb"
+      ],
+      "Cs": [
+       "Cd",
+       "Cs"
+      ],
+      "Ps": [
+       "Ps",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "density4": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FPb1": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCb2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs1": [
+       "Pb",
+       "Pb"
+      ],
+      "FPs1": [
+       "Pb",
+       "Pb"
+      ],
+      "FPb2": [
+       "Pb",
+       "Pb"
+      ]
+     },
+     "both": [
+      "FPb1",
+      "FPb2"
+     ],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCb2": [
+       "Cb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Cb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Cb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs2": [
+       "Ps",
+       "Cs"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs1": [
+       "Ps",
+       "Cs"
+      ],
+      "FPs1": [
+       "Ps",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cs",
+       "Cb"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cs",
+       "Cb"
+      ],
+      "Pb": [
+       "Cs",
+       "Cb"
+      ],
+      "Cs": [
+       "Ps",
+       "Cs"
+      ],
+      "Ps": [
+       "Ps",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "mean8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pb"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pb"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cd",
+       "Cs"
+      ],
+      "FPb1": [
+       "Cd",
+       "Cs"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pb",
+       "Pd"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cb"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cb"
+      ],
+      "FPb2": [
+       "Cb",
+       "Pd"
+      ]
+     },
+     "both": [
+      "FCs2"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pd",
+       "Pd"
+      ],
+      "Pb": [
+       "Pd",
+       "Pd"
+      ],
+      "Cs": [
+       "Pb",
+       "Cs"
+      ],
+      "Ps": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "last8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb1": [
+       "Cd",
+       "Cd"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb2": [
+       "Cd",
+       "Cd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb1": [
+       "Ps",
+       "Ps"
+      ],
+      "FCs2": [
+       "Ps",
+       "Ps"
+      ],
+      "FCb2": [
+       "Cd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb2": [
+       "Cd",
+       "Pd"
+      ]
+     },
+     "both": [
+      "FPs2"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb1": [
+       "Pb",
+       "Ps"
+      ],
+      "FPb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pb",
+       "Ps"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cb",
+       "Pb"
+      ]
+     },
+     "both": [
+      "FCs1",
+      "FCs2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pb",
+       "Ps"
+      ],
+      "Pb": [
+       "Cb",
+       "Pb"
+      ],
+      "Cs": [
+       "Cs",
+       "Cs"
+      ],
+      "Ps": [
+       "Cs",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RCs!"
+      ],
+      "M": [
+       "MCs!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "max8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pd",
+       "Cd"
+      ],
+      "FCs1": [
+       "Pd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Cd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Cd"
+      ]
+     },
+     "both": [
+      "FCb1"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb2": [
+       "Cb",
+       "Cb"
+      ]
+     },
+     "both": [
+      "FCb1",
+      "FCb2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cb",
+       "Cb"
+      ],
+      "Pb": [
+       "Cb",
+       "Cb"
+      ],
+      "Cs": [
+       "Cd",
+       "Cd"
+      ],
+      "Ps": [
+       "Cd",
+       "Cd"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RCb!"
+      ],
+      "M": [
+       "MCb!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "change8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cd",
+       "Cs"
+      ],
+      "FPb1": [
+       "Cd",
+       "Cs"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Pb",
+       "Ps"
+      ],
+      "FPs1": [
+       "Ps",
+       "Ps"
+      ],
+      "FPb2": [
+       "Ps",
+       "Cb"
+      ]
+     },
+     "both": [
+      "FCs2",
+      "FPs1"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPs1": [
+       "Cs",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [
+      "FCs1",
+      "FCs2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pd",
+       "Pd"
+      ],
+      "Pb": [
+       "Pd",
+       "Pd"
+      ],
+      "Cs": [
+       "Cs",
+       "Cs"
+      ],
+      "Ps": [
+       "Cs",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RCs!"
+      ],
+      "M": [
+       "MCs!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "mass8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCb2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs1": [
+       "Pb",
+       "Pb"
+      ],
+      "FPs1": [
+       "Pb",
+       "Pb"
+      ],
+      "FPb2": [
+       "Pb",
+       "Pb"
+      ]
+     },
+     "both": [
+      "FPb2"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pb",
+       "Pb"
+      ],
+      "FPb2": [
+       "Cs",
+       "Cb"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cs",
+       "Cb"
+      ],
+      "Pb": [
+       "Cs",
+       "Cb"
+      ],
+      "Cs": [
+       "Pb",
+       "Cd"
+      ],
+      "Ps": [
+       "Pb",
+       "Pb"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "density8": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCb2": [
+       "Pb",
+       "Pb"
+      ],
+      "FCs1": [
+       "Pb",
+       "Pb"
+      ],
+      "FPs1": [
+       "Pb",
+       "Pb"
+      ],
+      "FPb2": [
+       "Pb",
+       "Pb"
+      ]
+     },
+     "both": [
+      "FPb2"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs2": [
+       "Pb",
+       "Ps"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs1": [
+       "Pb",
+       "Ps"
+      ],
+      "FPs1": [
+       "Pb",
+       "Ps"
+      ],
+      "FPb2": [
+       "Cs",
+       "Cb"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cs",
+       "Cb"
+      ],
+      "Pb": [
+       "Cs",
+       "Cb"
+      ],
+      "Cs": [
+       "Pb",
+       "Ps"
+      ],
+      "Ps": [
+       "Pb",
+       "Ps"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "mean12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cd",
+       "Pb"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Pb",
+       "Ps"
+      ],
+      "FPs1": [
+       "Pb",
+       "Ps"
+      ],
+      "FPb2": [
+       "Cb",
+       "Cb"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Pb",
+       "Ps"
+      ],
+      "FCb2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Pb",
+       "Ps"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pd",
+       "Pd"
+      ],
+      "Pb": [
+       "Pd",
+       "Pd"
+      ],
+      "Cs": [
+       "Pb",
+       "Ps"
+      ],
+      "Ps": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "last12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb1": [
+       "Cd",
+       "Cd"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb2": [
+       "Cd",
+       "Cd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cb",
+       "Ps"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cd",
+       "Pb"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPs1": [
+       "Cd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cd",
+       "Pb"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCb1": [
+       "Pd",
+       "Cs"
+      ],
+      "FPb1": [
+       "Cb",
+       "Pb"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCb2": [
+       "Pd",
+       "Cs"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPb2": [
+       "Cb",
+       "Pb"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pd",
+       "Cs"
+      ],
+      "Pb": [
+       "Cb",
+       "Pb"
+      ],
+      "Cs": [
+       "Cs",
+       "Cd"
+      ],
+      "Ps": [
+       "Cs",
+       "Cd"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "max12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPs1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Cb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCb2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb2": [
+       "Cd",
+       "Cd"
+      ]
+     },
+     "both": [
+      "FCb1"
+     ],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs2": [
+       "Cd",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cb",
+       "Cb"
+      ],
+      "FCs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPs1": [
+       "Cd",
+       "Cd"
+      ],
+      "FPb2": [
+       "Cb",
+       "Cb"
+      ]
+     },
+     "both": [
+      "FCb1",
+      "FCb2"
+     ],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cb",
+       "Cb"
+      ],
+      "Pb": [
+       "Cb",
+       "Cb"
+      ],
+      "Cs": [
+       "Cd",
+       "Cd"
+      ],
+      "Ps": [
+       "Cd",
+       "Cd"
+      ]
+     },
+     "returns": {
+      "R": [
+       "RCb!"
+      ],
+      "M": [
+       "MCb!"
+      ]
+     },
+     "all_four": false
+    }
+   },
+   "change12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPb1": [
+       "Cs",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Cd"
+      ],
+      "FPs1": [
+       "Cs",
+       "Pd"
+      ],
+      "FPb2": [
+       "Cs",
+       "Ps"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Pd",
+       "Cd"
+      ],
+      "FCb1": [
+       "Pd",
+       "Cd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Cd"
+      ],
+      "FCs2": [
+       "Pd",
+       "Cb"
+      ],
+      "FCb2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCs1": [
+       "Cs",
+       "Ps"
+      ],
+      "FPs1": [
+       "Cs",
+       "Ps"
+      ],
+      "FPb2": [
+       "Cs",
+       "Ps"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FPb1": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs2": [
+       "Cs",
+       "Ps"
+      ],
+      "FCb2": [
+       "Pd",
+       "Pd"
+      ],
+      "FCs1": [
+       "Cs",
+       "Ps"
+      ],
+      "FPs1": [
+       "Cs",
+       "Ps"
+      ],
+      "FPb2": [
+       "Pd",
+       "Pd"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Pd",
+       "Pd"
+      ],
+      "Pb": [
+       "Pd",
+       "Pd"
+      ],
+      "Cs": [
+       "Cs",
+       "Ps"
+      ],
+      "Ps": [
+       "Cs",
+       "Ps"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "mass12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Cd"
+      ],
+      "FCb1": [
+       "Ps",
+       "Cd"
+      ],
+      "FPb1": [
+       "Ps",
+       "Cd"
+      ],
+      "FCs2": [
+       "Ps",
+       "Cd"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cs",
+       "Cb"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cs",
+       "Cb"
+      ],
+      "Pb": [
+       "Cs",
+       "Cb"
+      ],
+      "Cs": [
+       "Pb",
+       "Cs"
+      ],
+      "Ps": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   },
+   "density12": {
+    "single": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb1": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "two": {
+     "choices": {
+      "FPs2": [
+       "Ps",
+       "Cd"
+      ],
+      "FCb1": [
+       "Ps",
+       "Cd"
+      ],
+      "FPb1": [
+       "Ps",
+       "Cd"
+      ],
+      "FCs2": [
+       "Ps",
+       "Cd"
+      ],
+      "FCb2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "both": [],
+     "pairs": []
+    },
+    "four": {
+     "choices": {
+      "FPs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FPb1": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs2": [
+       "Pb",
+       "Cs"
+      ],
+      "FCb2": [
+       "Cs",
+       "Cb"
+      ],
+      "FCs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPs1": [
+       "Pb",
+       "Cs"
+      ],
+      "FPb2": [
+       "Cs",
+       "Cb"
+      ]
+     },
+     "both": [],
+     "pairs": [],
+     "tips": {
+      "Cb": [
+       "Cs",
+       "Cb"
+      ],
+      "Pb": [
+       "Cs",
+       "Cb"
+      ],
+      "Cs": [
+       "Pb",
+       "Cs"
+      ],
+      "Ps": [
+       "Pb",
+       "Cs"
+      ]
+     },
+     "returns": {
+      "R": [],
+      "M": []
+     },
+     "all_four": false
+    }
+   }
+  }
+ }
+}

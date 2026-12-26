@@ -1,0 +1,248 @@
+{
+ "seed": 331543,
+ "same": {
+  "optima": [
+   0,
+   1
+  ],
+  "all_reference_equal": true,
+  "all_fixed_equal": true,
+  "singleton_empty_equal": true,
+  "both_local_gain_families_empty": true,
+  "counts": {
+   "cases": 2,
+   "worlds": 4,
+   "contexts": 2048,
+   "pairs": 4096,
+   "all_locks": 4,
+   "shared_cases": 2,
+   "no_compatible": 0,
+   "compatible": 160,
+   "bad_worlds": 1,
+   "tested": 4,
+   "unresolved": 4,
+   "binding_checks": 8,
+   "retained_sources": 2,
+   "components": 2,
+   "states": 4,
+   "branch_states": 0,
+   "forced_states": 2,
+   "safe_despite_gap": 2,
+   "max_component": 1,
+   "disabled_sources": 2,
+   "omitted_source_settings": 4,
+   "all_disabled": 2
+  }
+ },
+ "alternative_heads": {
+  "cases": 1,
+  "worlds": 2,
+  "contexts": 256,
+  "pairs": 512,
+  "all_locks": 2,
+  "shared_cases": 1,
+  "no_compatible": 0,
+  "compatible": 16,
+  "bad_worlds": 0,
+  "tested": 2,
+  "unresolved": 2,
+  "binding_checks": 4,
+  "retained_sources": 2,
+  "components": 2,
+  "states": 4,
+  "branch_states": 2,
+  "forced_states": 0,
+  "safe_despite_gap": 2,
+  "max_component": 2
+ },
+ "triangle": {
+  "sets": [
+   "ab",
+   "ac",
+   "bc"
+  ],
+  "optimum": 3,
+  "cuts": [
+   3,
+   5,
+   6
+  ],
+  "stats": {
+   "tested": 19,
+   "unresolved": 7,
+   "binding_checks": 48,
+   "disabled_sources": 16,
+   "omitted_source_settings": 32,
+   "all_disabled": 7,
+   "fixed_exact": 12
+  }
+ },
+ "rings": [
+  {
+   "n": 1,
+   "worlds": 2,
+   "missing_atoms": 2,
+   "stats": {
+    "tested": 1,
+    "unresolved": 1,
+    "binding_checks": 2,
+    "retained_sources": 1,
+    "components": 1,
+    "max_component": 2,
+    "states": 2,
+    "branch_states": 1,
+    "forced_states": 0,
+    "safe_despite_gap": 1
+   }
+  },
+  {
+   "n": 2,
+   "worlds": 4,
+   "missing_atoms": 4,
+   "stats": {
+    "tested": 1,
+    "unresolved": 1,
+    "binding_checks": 4,
+    "retained_sources": 2,
+    "components": 2,
+    "max_component": 2,
+    "states": 3,
+    "branch_states": 2,
+    "forced_states": 0,
+    "safe_despite_gap": 1,
+    "merged_contexts": 1
+   }
+  },
+  {
+   "n": 4,
+   "worlds": 16,
+   "missing_atoms": 8,
+   "stats": {
+    "tested": 1,
+    "unresolved": 1,
+    "binding_checks": 8,
+    "retained_sources": 4,
+    "components": 4,
+    "max_component": 2,
+    "states": 5,
+    "branch_states": 4,
+    "forced_states": 0,
+    "safe_despite_gap": 1,
+    "merged_contexts": 3
+   }
+  },
+  {
+   "n": 8,
+   "worlds": 256,
+   "missing_atoms": 16,
+   "stats": {
+    "tested": 1,
+    "unresolved": 1,
+    "binding_checks": 16,
+    "retained_sources": 8,
+    "components": 8,
+    "max_component": 2,
+    "states": 9,
+    "branch_states": 8,
+    "forced_states": 0,
+    "safe_despite_gap": 1,
+    "merged_contexts": 7
+   }
+  },
+  {
+   "n": 16,
+   "worlds": 65536,
+   "missing_atoms": 32,
+   "stats": {
+    "tested": 1,
+    "unresolved": 1,
+    "binding_checks": 32,
+    "retained_sources": 16,
+    "components": 16,
+    "max_component": 2,
+    "states": 17,
+    "branch_states": 16,
+    "forced_states": 0,
+    "safe_despite_gap": 1,
+    "merged_contexts": 15
+   }
+  },
+  {
+   "n": 32,
+   "worlds": 4294967296,
+   "missing_atoms": 64,
+   "stats": {
+    "tested": 1,
+    "unresolved": 1,
+    "binding_checks": 64,
+    "retained_sources": 32,
+    "components": 32,
+    "max_component": 2,
+    "states": 33,
+    "branch_states": 32,
+    "forced_states": 0,
+    "safe_despite_gap": 1,
+    "merged_contexts": 31
+   }
+  },
+  {
+   "n": 64,
+   "worlds": 18446744073709551616,
+   "missing_atoms": 128,
+   "stats": {
+    "tested": 1,
+    "unresolved": 1,
+    "binding_checks": 128,
+    "retained_sources": 64,
+    "components": 64,
+    "max_component": 2,
+    "states": 65,
+    "branch_states": 64,
+    "forced_states": 0,
+    "safe_despite_gap": 1,
+    "merged_contexts": 63
+   }
+  }
+ ],
+ "random": {
+  "cases": 512,
+  "worlds": 5532,
+  "contexts": 117296,
+  "pairs": 1312896,
+  "all_locks": 5532,
+  "shared_cases": 399,
+  "no_compatible": 132,
+  "compatible": 7840,
+  "bad_worlds": 1962,
+  "max_component": 1,
+  "tested": 611,
+  "fixed_exact": 431,
+  "unresolved": 180,
+  "binding_checks": 497,
+  "disabled_sources": 249,
+  "omitted_source_settings": 620,
+  "all_disabled": 128,
+  "retained_sources": 56,
+  "components": 54,
+  "states": 92,
+  "proper_closed": 14,
+  "safe_despite_gap": 38,
+  "branch_states": 0,
+  "forced_states": 40,
+  "merged_contexts": 6
+ },
+ "games": {
+  "formulas": 272,
+  "yes": 182,
+  "worlds": 8320,
+  "locks": 8320
+ },
+ "sha": {
+  "future_theory_logic.py": "9a8f59ed01015765ba011ade56b1f3cb20b97ca2ae70e2cc9aa5bcca7d1dcf97",
+  "future_theory_check.py": "cc578281032bf7acd302c7de07f1366f8d17582ac2d2602de30e00121c42695e",
+  "continuation_logic.py": "5845c7e1f7983fc7409e347c001844e402fe4ed54280fb89dcae71564fb6bf7e",
+  "proofext_logic.py": "87bf5923791367467b3561c85352afe2fd5aba62c82f0a48af6933a70ac3f862",
+  "flipworld_logic.py": "34b75e1d502de23ef6487610d85af0451b990b313484e5ac5ef1cd47bf428588",
+  "robust_logic.py": "7204afff3bea6ca404dd60eed8ed182f288270327aa1fea9177768cec33e9145"
+ }
+}

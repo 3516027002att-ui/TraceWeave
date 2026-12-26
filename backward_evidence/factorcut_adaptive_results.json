@@ -1,0 +1,468 @@
+{
+ "hash": "843d7d7cb03993b65a7a03e858c4a3d0276cfae77bedefed726ea15c415c41ce",
+ "algebra": 153228,
+ "random": {
+  "history_with_rows": 6,
+  "history_explicit_pairs": 866,
+  "history_events": 2252,
+  "world_prefixes": 25498,
+  "graphs": 300
+ },
+ "synthetic": [
+  {
+   "kind": "twin",
+   "k": 160,
+   "counts": {
+    "history_with_rows": 1,
+    "history_explicit_pairs": 0,
+    "history_events": 320,
+    "graphs": 1
+   },
+   "times_us": {
+    "factor/state": [
+     488.4,
+     391.6,
+     537.6,
+     522.9,
+     427.8
+    ],
+    "sparse/all": [
+     73903.4,
+     53791.4,
+     59129.9,
+     51615.0,
+     57617.5
+    ],
+    "adaptive/all": [
+     36945.0,
+     36050.6,
+     38257.4,
+     35491.1,
+     36686.5
+    ],
+    "sparse/state": [
+     19215.8,
+     21564.1,
+     17862.5,
+     18720.5,
+     18564.9
+    ],
+    "factor/all": [
+     44943.9,
+     36384.9,
+     37010.3,
+     34072.3,
+     37944.0
+    ],
+    "adaptive/state": [
+     578.1,
+     401.4,
+     462.6,
+     405.9,
+     556.9
+    ]
+   }
+  },
+  {
+   "kind": "ladder",
+   "k": 128,
+   "counts": {
+    "history_with_rows": 0,
+    "history_explicit_pairs": 255,
+    "history_events": 383,
+    "graphs": 1
+   },
+   "times_us": {
+    "factor/state": [
+     4401.9,
+     4488.8,
+     4958.3,
+     4302.4,
+     4473.9
+    ],
+    "factor/all": [
+     11657.5,
+     11419.5,
+     11781.1,
+     14020.5,
+     11317.8
+    ],
+    "sparse/all": [
+     8684.2,
+     8955.9,
+     7868.8,
+     12206.2,
+     8472.3
+    ],
+    "adaptive/all": [
+     10707.3,
+     8469.6,
+     8384.8,
+     8532.7,
+     9303.9
+    ],
+    "sparse/state": [
+     2714.4,
+     2424.9,
+     2621.6,
+     2479.5,
+     2441.0
+    ],
+    "adaptive/state": [
+     2620.3,
+     2407.3,
+     2515.1,
+     2501.8,
+     2977.7
+    ]
+   }
+  },
+  {
+   "kind": "tail",
+   "k": 64,
+   "counts": {
+    "history_with_rows": 33,
+    "history_explicit_pairs": 0,
+    "history_events": 160,
+    "graphs": 1
+   },
+   "times_us": {
+    "sparse/state": [
+     39957.6,
+     40042.7,
+     40087.0
+    ],
+    "factor/state": [
+     230.7,
+     230.6,
+     218.7
+    ],
+    "adaptive/state": [
+     218.2,
+     250.1,
+     186.8
+    ],
+    "adaptive/all": [
+     78802.5,
+     71652.3,
+     66809.1
+    ],
+    "sparse/all": [
+     104989.7,
+     101297.1,
+     113523.8
+    ],
+    "factor/all": [
+     70505.3,
+     67983.4,
+     70961.3
+    ]
+   }
+  },
+  {
+   "kind": "rescue",
+   "k": 64,
+   "counts": {
+    "history_with_rows": 33,
+    "history_explicit_pairs": 0,
+    "history_events": 193,
+    "graphs": 1
+   },
+   "times_us": {
+    "factor/state": [
+     923.3,
+     572.0,
+     637.7
+    ],
+    "sparse/all": [
+     156213.9,
+     152519.5,
+     154844.4
+    ],
+    "factor/all": [
+     124135.6,
+     132136.2,
+     129424.0
+    ],
+    "adaptive/state": [
+     755.1,
+     682.9,
+     632.3
+    ],
+    "adaptive/all": [
+     142359.3,
+     133398.0,
+     120129.4
+    ],
+    "sparse/state": [
+     51216.6,
+     63202.4,
+     52325.4
+    ]
+   }
+  },
+  {
+   "kind": "match",
+   "k": 64,
+   "counts": {
+    "history_with_rows": 0,
+    "history_explicit_pairs": 65,
+    "history_events": 129,
+    "graphs": 1
+   },
+   "times_us": {
+    "sparse/all": [
+     441.9,
+     343.5,
+     350.1,
+     344.1,
+     354.6
+    ],
+    "sparse/state": [
+     229.8,
+     218.6,
+     298.7,
+     319.1,
+     211.6
+    ],
+    "adaptive/state": [
+     205.7,
+     199.2,
+     189.0,
+     196.4,
+     201.4
+    ],
+    "factor/all": [
+     420.9,
+     385.6,
+     533.8,
+     397.4,
+     376.8
+    ],
+    "factor/state": [
+     220.7,
+     232.8,
+     230.2,
+     227.6,
+     218.6
+    ],
+    "adaptive/all": [
+     386.8,
+     395.2,
+     380.8,
+     393.8,
+     369.6
+    ]
+   }
+  },
+  {
+   "kind": "fan",
+   "k": 128,
+   "counts": {
+    "history_with_rows": 1,
+    "history_explicit_pairs": 0,
+    "history_events": 131,
+    "graphs": 1
+   },
+   "times_us": {
+    "sparse/all": [
+     390.7,
+     324.4,
+     320.0,
+     330.8,
+     427.7
+    ],
+    "sparse/state": [
+     205.8,
+     201.8,
+     196.0,
+     193.0,
+     202.3
+    ],
+    "factor/all": [
+     319.1,
+     305.0,
+     297.5,
+     312.0,
+     313.1
+    ],
+    "adaptive/all": [
+     415.4,
+     408.0,
+     513.4,
+     398.3,
+     410.9
+    ],
+    "adaptive/state": [
+     203.5,
+     203.9,
+     213.3,
+     318.3,
+     214.0
+    ],
+    "factor/state": [
+     173.2,
+     168.5,
+     170.2,
+     224.4,
+     197.1
+    ]
+   }
+  },
+  {
+   "kind": "shared",
+   "k": 192,
+   "counts": {
+    "history_with_rows": 0,
+    "history_explicit_pairs": 0,
+    "history_events": 385,
+    "graphs": 1
+   },
+   "times_us": {
+    "factor/state": [
+     678.3,
+     392.5,
+     377.0,
+     405.0,
+     379.4
+    ],
+    "adaptive/all": [
+     1181.8,
+     3367.2,
+     981.8,
+     989.6,
+     989.8
+    ],
+    "factor/all": [
+     964.0,
+     805.9,
+     798.6,
+     800.2,
+     789.6
+    ],
+    "sparse/state": [
+     449.1,
+     417.9,
+     406.7,
+     421.2,
+     413.9
+    ],
+    "adaptive/state": [
+     408.5,
+     437.6,
+     433.2,
+     528.3,
+     432.3
+    ],
+    "sparse/all": [
+     803.5,
+     1029.7,
+     802.6,
+     1023.7,
+     801.3
+    ]
+   }
+  },
+  {
+   "kind": "facts",
+   "k": 256,
+   "counts": {
+    "history_with_rows": 0,
+    "history_explicit_pairs": 0,
+    "history_events": 256,
+    "graphs": 1
+   },
+   "times_us": {
+    "factor/all": [
+     462.5,
+     391.7,
+     376.5,
+     390.7,
+     397.7
+    ],
+    "adaptive/state": [
+     178.4,
+     182.0,
+     429.3,
+     170.0,
+     172.6
+    ],
+    "sparse/state": [
+     170.8,
+     171.7,
+     180.1,
+     186.5,
+     190.7
+    ],
+    "sparse/all": [
+     424.5,
+     502.6,
+     403.9,
+     423.4,
+     421.2
+    ],
+    "adaptive/all": [
+     530.3,
+     527.2,
+     557.1,
+     530.2,
+     536.8
+    ],
+    "factor/state": [
+     169.2,
+     170.4,
+     155.0,
+     167.0,
+     155.8
+    ]
+   }
+  }
+ ],
+ "real": {
+  "counts": {
+   "history_with_rows": 581,
+   "history_explicit_pairs": 4685,
+   "history_events": 22962,
+   "graphs": 948
+  },
+  "times_us": {
+   "sparse/all": [
+    87850.89999999994,
+    84909.59999999993,
+    83856.50000000012
+   ],
+   "sparse/state": [
+    56901.899999999936,
+    53285.49999999998,
+    54531.100000000064
+   ],
+   "adaptive/all": [
+    109606.9999999999,
+    114007.60000000003,
+    104268.60000000006
+   ],
+   "factor/all": [
+    98380.80000000022,
+    93835.49999999996,
+    91488.70000000017
+   ],
+   "factor/state": [
+    61978.80000000003,
+    58731.70000000001,
+    62394.19999999997
+   ],
+   "adaptive/state": [
+    72948.10000000002,
+    62697.49999999996,
+    64865.40000000007
+   ]
+  }
+ },
+ "duration_s": 7.3469154,
+ "process_cpu_s": 6.921875,
+ "memory": {
+  "rss": 34471936,
+  "peak": 54452224,
+  "private": 23457792
+ }
+}

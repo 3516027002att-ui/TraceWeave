@@ -1,0 +1,182 @@
+{
+ "input": "380bad7c88f5b02ad91b06fbaa4c47a1ea6fe02d6c7841c5bc41f5623a680bab",
+ "trace": "1974471205f36e5a378c7664f2dca8d4b822579b12903b3c8d2e22dcc1d93aab",
+ "supplement": "a11534c629f0407c61093730f2bc5896b1437b3de7707cc40ca0928b0a28c0dc",
+ "code": {
+  "future_interval_audit.py": "da917e22f436908482631e1eaf4b8ec869a10d66273c42930e876e3510f12cb7",
+  "future_verify.py": "fe5c74603b2544a4ec3353e8bd6280037e51640578b47641bd668f278fd703d4"
+ },
+ "checks": {
+  "delete": {
+   "given": {
+    "inputs": 1171,
+    "edits_free": 3494,
+    "nodes": 1177,
+    "input_nodes": 1177,
+    "scans": 47514,
+    "documents": 1171,
+    "cuts": 1171,
+    "branched": 3,
+    "max_depth": 1
+   },
+   "atoms": {
+    "inputs": 1171,
+    "edits_free": 1809,
+    "nodes": 1171,
+    "input_nodes": 1171,
+    "scans": 46867,
+    "documents": 1171,
+    "cuts": 2853,
+    "branched": 0,
+    "max_depth": 0
+   },
+   "one": {
+    "inputs": 32816,
+    "edits_free": 971,
+    "nodes": 1171,
+    "input_nodes": 32816,
+    "scans": 49432,
+    "documents": 1171,
+    "cuts": 3691,
+    "branched": 0,
+    "max_depth": 0
+   },
+   "compatible": {
+    "inputs": 1685,
+    "edits_free": 653,
+    "nodes": 1171,
+    "input_nodes": 1685,
+    "scans": 46885,
+    "documents": 1171,
+    "cuts": 4009,
+    "branched": 0,
+    "max_depth": 0
+   },
+   "any": {
+    "inputs": 1995,
+    "edits_free": 251,
+    "nodes": 1171,
+    "input_nodes": 1995,
+    "scans": 47107,
+    "documents": 1171,
+    "cuts": 4411,
+    "branched": 0,
+    "max_depth": 0
+   }
+  },
+  "all": {
+   "given": {
+    "inputs": 2564,
+    "edits_free": 20237,
+    "nodes": 2616,
+    "input_nodes": 2616,
+    "scans": 105149,
+    "documents": 2564,
+    "cuts": 9504,
+    "branched": 4,
+    "max_depth": 5
+   },
+   "atoms": {
+    "inputs": 2564,
+    "edits_free": 7714,
+    "nodes": 2564,
+    "input_nodes": 2564,
+    "scans": 100712,
+    "documents": 2564,
+    "cuts": 21897,
+    "branched": 0,
+    "max_depth": 0
+   },
+   "one": {
+    "inputs": 69588,
+    "edits_free": 3762,
+    "nodes": 2564,
+    "input_nodes": 69588,
+    "scans": 107449,
+    "documents": 2564,
+    "cuts": 25846,
+    "branched": 0,
+    "max_depth": 0
+   },
+   "compatible": {
+    "inputs": 5278,
+    "edits_free": 2521,
+    "nodes": 2564,
+    "input_nodes": 5278,
+    "scans": 101114,
+    "documents": 2564,
+    "cuts": 27088,
+    "branched": 0,
+    "max_depth": 0
+   },
+   "any": {
+    "inputs": 7678,
+    "edits_free": 1650,
+    "nodes": 2564,
+    "input_nodes": 7678,
+    "scans": 101639,
+    "documents": 2564,
+    "cuts": 27945,
+    "branched": 0,
+    "max_depth": 0
+   }
+  },
+  "extended": {
+   "given": {
+    "inputs": 25,
+    "edits_free": 483,
+    "nodes": 25,
+    "input_nodes": 25,
+    "scans": 1285,
+    "documents": 25,
+    "cuts": 102,
+    "branched": 0,
+    "max_depth": 0
+   },
+   "atoms": {
+    "inputs": 25,
+    "edits_free": 391,
+    "nodes": 25,
+    "input_nodes": 25,
+    "scans": 1217,
+    "documents": 25,
+    "cuts": 194,
+    "branched": 0,
+    "max_depth": 0
+   },
+   "one": {
+    "inputs": 861,
+    "edits_free": 191,
+    "nodes": 25,
+    "input_nodes": 861,
+    "scans": 1472,
+    "documents": 25,
+    "cuts": 394,
+    "branched": 0,
+    "max_depth": 0
+   },
+   "compatible": {
+    "inputs": 107,
+    "edits_free": 109,
+    "nodes": 25,
+    "input_nodes": 107,
+    "scans": 1274,
+    "documents": 25,
+    "cuts": 481,
+    "branched": 0,
+    "max_depth": 0
+   },
+   "any": {
+    "inputs": 143,
+    "edits_free": 50,
+    "nodes": 25,
+    "input_nodes": 143,
+    "scans": 1350,
+    "documents": 25,
+    "cuts": 534,
+    "branched": 0,
+    "max_depth": 0
+   }
+  }
+ }
+}

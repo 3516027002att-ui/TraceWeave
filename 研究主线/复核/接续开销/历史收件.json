@@ -1,0 +1,122 @@
+{
+ "全体提议": {
+  "全体提议/run.json": "fde40420b6fd9b03d3bde260791e400162a3b84aab31da2e63e799f8262feaac",
+  "全体提议封存.json": "51314f698bf97e84ee2194ceb1ff0b3154221ed536e9697c64aacb5a474fb28a"
+ },
+ "全文同源复算": {
+  "全文同源复算/run.json": "62e205ea9aa8df1009b01848de854e6d5d5619f91a1aeaac9fab10f5c11e0a70",
+  "全文同源复算交回.json": "7e78e13fbbe67bde8b6498045a69d5989a87a38cb5266ea819224a5afa6dc828"
+ },
+ "再列一段": {
+  "再列一段/run.json": "d39bc809b0996b7e8e838cd2404a20ef1411e6cedb2ff5b864a43bbdffc7432e",
+  "再列一段交回.json": "d8e2ee78726d80849c5718651d8f0d9e52a0f94459716bdb2c7d2d2b53ed2219"
+ },
+ "分句文字": {
+  "分句文字/run.json": "f142b151d18d9ec1880fe1b9501ad8b51f9d9ef869c646ec9ae08ae40ce2839f",
+  "分句文字封存.json": "135dae4b9541c8f9b6b8f0d5dc4302e6263f5d1e4822953a33de5636b228c327"
+ },
+ "分数实现": {
+  "分数实现/run.json": "45efa6daba4bc089ad7fccbc917cf6a4f32cb19525caeb276c82658972a5a117",
+  "分数实现封存.json": "fab9cf07c2567a5a0c2c5d82c571d1a46a13e655ca8890517caee32b6544c090"
+ },
+ "刊本定位": {
+  "刊本定位/run.json": "a6bcdb49295d18409e58dd17e0dd95cfcedf062f68e602b22ef9116a7b774541",
+  "刊本定位交回.json": "af6fee812049166eb3d310a073d23360205199299d6fb29e04b008f382346b5e"
+ },
+ "前两类补取": {
+  "前两类补取/run.json": "9370dd59418f6a47cf62547d41239db64d8c54e0b2ee4a94cf428a1a8c9ac956",
+  "前两类补取封存.json": "dbf3b8c84ffe67ce97f8833a190860fecc25920505671f205b7777606cd20cea"
+ },
+ "原位分数": {
+  "原位分数/run.json": "21165a5fbd4863a996352097928fc9768fbb9bc3f1c2da79133dad516e5af9a6",
+  "原位分数封存.json": "31596134c43c6cb3d0585a6c6b7d8515a4403e4b5bc66e3503008dc8d288eeb5"
+ },
+ "原位续接": {
+  "原位续接/run.json": "25dfadeba2a2b6978c2c554a41f0839126151d56fb52200a622163d4baf36521",
+  "原位续接封存.json": "e841cbb8681cea5d47aac109e525c21b11e59e8992a549009eff3744458d86bb"
+ },
+ "原位续算": {
+  "原位续算/run.json": "b28fef2040a0adc68dd52c5877e663b5f396c6604c1c65de843236fd679a64e8",
+  "原位续算-中止.json": "63bbdd30e96216a3efcc1aa6dd746219e79e5daba8aec23792ae26aec509a88a"
+ },
+ "取材": {
+  "取材/run.json": "0e52cac1890e33d275e4015a97af0d666ae6bfc740061faab38c124a7180fccf",
+  "取材封存.json": "c3f629d49a239299ed8cf96d7738e3ffe8064249c6a615ef99ef9b71e68dd2b3"
+ },
+ "同文距离": {
+  "同文距离/run.json": "c4fe5554da36c1daba9938f66d1ebe6dab41c6cfc2472fdce334973122c03843",
+  "同文距离封存.json": "afe25d3e76f88d21b8de34ed2ac64481b4166d6ffe13b8e77218ea256fb16e82"
+ },
+ "后三类补取": {
+  "后三类补取/run.json": "e9615355b9c83f1f7432647158de7230d000e8838fb566762578511e88e82bb7",
+  "后三类补取封存.json": "6e101f64f89cab755663a598120d1a5b78a7935888c59b286ca3251e24fdad30"
+ },
+ "四窗文字": {
+  "四窗文字/run.json": "12c75a5c7b4438a6fd6d9d92e33efb689347b28179b8f8a9880afc57793606d1",
+  "四窗文字封存.json": "870b701454f9eb0af2184929bca3d909f345f06be46973bbc769abb76b57dd23"
+ },
+ "指派核算": {
+  "指派核算/run.json": "53ca2b8cca4787d0d46f7d5f6ce5e9d86436b05d1b319eeb024236c1d417cc63",
+  "指派核算封存.json": "7ca520b2d4de1d4831610a2c225c5846317d71f58cc12fdc93d2dda2480b3097"
+ },
+ "提议合并实现": {
+  "提议合并实现/run.json": "797a4f64ddc5e9edef9f2a16a4958327699a52b37ce5302ff367bb4cebde40e2",
+  "提议合并实现封存.json": "58df9531fb8a2df834aebe6294b53e8b50f0db630851297b1127d9449d553391"
+ },
+ "提议复算": {
+  "提议复算/run.json": "059ad661aa967eb27c49a81b52e4adcbdf5362f3787776d5797655304d207361",
+  "全体提议封存.json": "51314f698bf97e84ee2194ceb1ff0b3154221ed536e9697c64aacb5a474fb28a"
+ },
+ "改排名范围": {
+  "改排名范围/run.json": "422dd586347fda0a6d86c7c8f73fb9d564056c9530a3ed0ba07680834cb9cae4",
+  "改排名范围交回.json": "54227838c08cc33eebc9b6cd406b9108250af914865d5fa13dd720774dfb17b5"
+ },
+ "旧八篇再列": {
+  "旧八篇再列/run.json": "9d535d45a0ad3e2e474a7beb008225215d7cd4043bd8d4fd59359450adb0e961",
+  "旧八篇再列交回.json": "4d5caa0a6d858e1ae967814ac4e00c9c31a01ee0a2e9e00c61db5910628009cf"
+ },
+ "移位分数": {
+  "移位分数/run.json": "b9fa0e1d4d0fcbe35d59f66170035fa6de1a1ebd7f194333143e648f0c04c112",
+  "移位分数封存.json": "b024be1b68cb8d13b26b79b0681ca3c364ce99b561bc66ce091fee19bc3c3456"
+ },
+ "移位前向": {
+  "移位前向/run.json": "4de8c606ab8bd9ccfb55a10fd7005535c3adf4ae2711f9f0ad4dfe88c2176164",
+  "移位前向-中止.json": "7b99ce352ab8687e0576fb61c7bfa28ee83a42c83f10048b5e936c5d3357286c"
+ },
+ "移位续接": {
+  "移位续接/run.json": "27f15b1d7fefa845fbf5c5e0553e0ab80fe7dba61aa159aadebc5683ce5509e0",
+  "移位续接封存.json": "416856075406f4e095b727c7103de6217dfaf5840bf30b7e9558e17d58186f9b"
+ },
+ "移位续算": {
+  "移位续算/run.json": "40a7fa45cc058913d66b0bc79d6fe8c41984c819d49a7f90043598fee7605501",
+  "移位续算-中止.json": "084d3ce233cb0a07b40127ddef5d9fbae0145b47bd519a015fbe43b7ec8778f1"
+ },
+ "词片前向": {
+  "词片前向/run.json": "17547c1dc54e3b6028c41b79de6f131837d8e6655ecd756338d9b83c681f0b4e",
+  "词片前向-中止.json": "99007c0eace3625b1d11037e131c65c5f4e0a326c149327ce41b39450c0859c2"
+ },
+ "词片读出实现": {
+  "词片读出实现/run.json": "f4bb21005dbdac7857fd31c6059d8f188c2d0c4c0c3c0f247c657310cc23d63e",
+  "词片读出实现封存.json": "ad38068ca35261901d3bd12dd50c8fd69a1d77cc3ae20f681d58f88f4a3a4976"
+ },
+ "距离分数": {
+  "距离分数/run.json": "dce34b594231a886e274b72687738b287b4aaa6b456ae5587ec04ee49953be2d",
+  "距离分数封存.json": "d49d15a9c0302ddd1583948de146f03500aae8a8253a2fcb2e25a8a1629afb4b"
+ },
+ "距离复算": {
+  "距离复算/run.json": "dd1716b6a812d7721c1f483b00b4ef2cea696184af9d56180405d4db7f4b9e6e",
+  "距离分数封存.json": "d49d15a9c0302ddd1583948de146f03500aae8a8253a2fcb2e25a8a1629afb4b"
+ },
+ "距离实现": {
+  "距离实现/run.json": "30b05a503da455182909eeff972b5e0febb43aac1a7f245c53e0cb8f858e7129",
+  "距离实现封存.json": "7cbd917504cc9dc2b0212963fc632b2bd99ebc6f50ac103b2baf66574aea87fa"
+ },
+ "重查逐字定位": {
+  "重查逐字定位/run.json": "cbbabdd55397f7afb4bde785c531c37c299844b6c4d56abfe672acf176c8aa38",
+  "重查逐字定位交回.json": "9a7c401f6f0f9b1686556a4e65191936142b1222c87e58ec9df72c4fea62307d"
+ },
+ "首块同文检查": {
+  "首块同文检查/run.json": "62005eb8dbeec9fae25691317a230aa905685546870720448f7d0e7a7be67fed",
+  "首块同文检查交回.json": "de779de0be1012846145649c34c2725c5ce85876fe8f1efcc1632fefb754efe1"
+ }
+}

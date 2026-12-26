@@ -1,0 +1,4615 @@
+{
+ "dev": {
+  "cases": [
+   {
+    "broken": [
+     {
+      "attribute": "rough",
+      "depth": 1,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q3",
+      "sign": "+",
+      "subject": "gary"
+     },
+     {
+      "attribute": "cold",
+      "depth": 2,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q5",
+      "sign": "+",
+      "subject": "gary"
+     }
+    ],
+    "extra": [
+     [
+      [
+       1,
+       2
+      ],
+      "fred",
+      [],
+      "big"
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "fred",
+      [],
+      "blue"
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "fred",
+      [],
+      "green"
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "fred",
+      [],
+      "rough"
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "fred",
+      [],
+      "round"
+     ],
+     [
+      [
+       3
+      ],
+      "gary",
+      [],
+      "kind"
+     ],
+     [
+      [
+       3
+      ],
+      "gary",
+      [],
+      "nice"
+     ],
+     [
+      [
+       3
+      ],
+      "gary",
+      [],
+      "young"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-22",
+    "lost": [
+     [
+      [
+       1
+      ],
+      "fred",
+      [],
+      "big"
+     ],
+     [
+      [
+       1
+      ],
+      "fred",
+      [],
+      "blue"
+     ],
+     [
+      [
+       1
+      ],
+      "fred",
+      [],
+      "rough"
+     ],
+     [
+      [
+       2,
+       3
+      ],
+      "gary",
+      [],
+      "green"
+     ],
+     [
+      [
+       2,
+       3
+      ],
+      "gary",
+      [],
+      "kind"
+     ],
+     [
+      [
+       2,
+       3
+      ],
+      "gary",
+      [],
+      "nice"
+     ],
+     [
+      [
+       2,
+       3
+      ],
+      "gary",
+      [],
+      "round"
+     ],
+     [
+      [
+       2,
+       3
+      ],
+      "gary",
+      [],
+      "young"
+     ]
+    ],
+    "minimal_changes_order": {
+     "ambiguity": [
+      5,
+      11
+     ],
+     "natbudget": [
+      2,
+      8
+     ]
+    },
+    "unasked_lost": [
+     [
+      "gary",
+      "green"
+     ],
+     [
+      "gary",
+      "red"
+     ],
+     [
+      "gary",
+      "round"
+     ]
+    ],
+    "unasked_spurious": [
+     [
+      "fred",
+      "green"
+     ],
+     [
+      "fred",
+      "round"
+     ]
+    ],
+    "unsupported": [],
+    "wrong_boundaries": [
+     1,
+     2
+    ]
+   },
+   {
+    "broken": [
+     {
+      "attribute": "big",
+      "depth": 1,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q3",
+      "sign": "+",
+      "subject": "charlie"
+     },
+     {
+      "attribute": "big",
+      "depth": 1,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q4",
+      "sign": "-",
+      "subject": "charlie"
+     },
+     {
+      "attribute": "young",
+      "depth": 1,
+      "official": "Unknown",
+      "predicted": true,
+      "qid": "Q10",
+      "sign": "+",
+      "subject": "gary"
+     },
+     {
+      "attribute": "green",
+      "depth": 0,
+      "official": "Unknown",
+      "predicted": true,
+      "qid": "Q16",
+      "sign": "+",
+      "subject": "gary"
+     }
+    ],
+    "extra": [
+     [
+      [
+       0
+      ],
+      "*",
+      [
+       "round"
+      ],
+      "green"
+     ],
+     [
+      [
+       1
+      ],
+      "charlie",
+      [],
+      "kind"
+     ],
+     [
+      [
+       1
+      ],
+      "charlie",
+      [],
+      "nice"
+     ],
+     [
+      [
+       1
+      ],
+      "charlie",
+      [],
+      "young"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-68",
+    "lost": [
+     [
+      [
+       0,
+       1
+      ],
+      "charlie",
+      [],
+      "green"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "charlie",
+      [],
+      "kind"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "charlie",
+      [],
+      "nice"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "charlie",
+      [],
+      "round"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "charlie",
+      [],
+      "young"
+     ]
+    ],
+    "minimal_changes_order": {
+     "ambiguity": [
+      1,
+      3,
+      12
+     ],
+     "natbudget": [
+      1,
+      3,
+      6
+     ]
+    },
+    "unasked_lost": [
+     [
+      "charlie",
+      "green"
+     ],
+     [
+      "charlie",
+      "round"
+     ]
+    ],
+    "unasked_spurious": [],
+    "unsupported": [
+     "Q1",
+     "Q10",
+     "Q16"
+    ],
+    "wrong_boundaries": [
+     0
+    ]
+   },
+   {
+    "broken": [
+     {
+      "attribute": "big",
+      "depth": 1,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q3",
+      "sign": "+",
+      "subject": "alan"
+     },
+     {
+      "attribute": "red",
+      "depth": 2,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q5",
+      "sign": "+",
+      "subject": "alan"
+     },
+     {
+      "attribute": "red",
+      "depth": 2,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q6",
+      "sign": "-",
+      "subject": "alan"
+     },
+     {
+      "attribute": "cold",
+      "depth": 3,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q7",
+      "sign": "+",
+      "subject": "alan"
+     },
+     {
+      "attribute": "cold",
+      "depth": 3,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q8",
+      "sign": "-",
+      "subject": "alan"
+     },
+     {
+      "attribute": "blue",
+      "depth": 4,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q9",
+      "sign": "+",
+      "subject": "alan"
+     },
+     {
+      "attribute": "blue",
+      "depth": 4,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q10",
+      "sign": "-",
+      "subject": "alan"
+     },
+     {
+      "attribute": "big",
+      "depth": 2,
+      "official": "Unknown",
+      "predicted": false,
+      "qid": "Q13",
+      "sign": "-",
+      "subject": "fred"
+     }
+    ],
+    "extra": [
+     [
+      [
+       0
+      ],
+      "*",
+      [
+       "round"
+      ],
+      "green"
+     ],
+     [
+      [
+       1
+      ],
+      "alan",
+      [],
+      "kind"
+     ],
+     [
+      [
+       1
+      ],
+      "alan",
+      [],
+      "nice"
+     ],
+     [
+      [
+       1
+      ],
+      "alan",
+      [],
+      "young"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-62",
+    "lost": [
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "green"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "kind"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "nice"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "round"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "young"
+     ]
+    ],
+    "minimal_changes_order": {
+     "ambiguity": [
+      2,
+      7,
+      9,
+      10,
+      11
+     ],
+     "natbudget": [
+      1,
+      3,
+      5,
+      10,
+      13
+     ]
+    },
+    "unasked_lost": [
+     [
+      "alan",
+      "green"
+     ],
+     [
+      "alan",
+      "rough"
+     ],
+     [
+      "alan",
+      "round"
+     ]
+    ],
+    "unasked_spurious": [
+     [
+      "fred",
+      "green"
+     ],
+     [
+      "fred",
+      "red"
+     ],
+     [
+      "fred",
+      "rough"
+     ]
+    ],
+    "unsupported": [
+     "Q13"
+    ],
+    "wrong_boundaries": [
+     0
+    ]
+   },
+   {
+    "broken": [
+     {
+      "attribute": "young",
+      "depth": 2,
+      "official": "Unknown",
+      "predicted": false,
+      "qid": "Q9",
+      "sign": "-",
+      "subject": "eric"
+     }
+    ],
+    "extra": [
+     [
+      [
+       1,
+       2
+      ],
+      "eric",
+      [],
+      "blue"
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "eric",
+      [],
+      "green"
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "eric",
+      [],
+      "red"
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "eric",
+      [],
+      "round"
+     ],
+     [
+      [
+       3
+      ],
+      "harry",
+      [],
+      "kind"
+     ],
+     [
+      [
+       3
+      ],
+      "harry",
+      [],
+      "nice"
+     ],
+     [
+      [
+       3
+      ],
+      "harry",
+      [],
+      "young"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-159",
+    "lost": [
+     [
+      [
+       1
+      ],
+      "eric",
+      [],
+      "blue"
+     ],
+     [
+      [
+       1
+      ],
+      "eric",
+      [],
+      "green"
+     ],
+     [
+      [
+       1
+      ],
+      "eric",
+      [],
+      "red"
+     ],
+     [
+      [
+       2,
+       3
+      ],
+      "harry",
+      [],
+      "green"
+     ],
+     [
+      [
+       2,
+       3
+      ],
+      "harry",
+      [],
+      "kind"
+     ],
+     [
+      [
+       2,
+       3
+      ],
+      "harry",
+      [],
+      "nice"
+     ],
+     [
+      [
+       2,
+       3
+      ],
+      "harry",
+      [],
+      "round"
+     ],
+     [
+      [
+       2,
+       3
+      ],
+      "harry",
+      [],
+      "young"
+     ]
+    ],
+    "minimal_changes_order": {
+     "ambiguity": [
+      6
+     ],
+     "natbudget": [
+      2
+     ]
+    },
+    "unasked_lost": [],
+    "unasked_spurious": [
+     [
+      "eric",
+      "round"
+     ]
+    ],
+    "unsupported": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q5",
+     "Q6",
+     "Q7",
+     "Q8",
+     "Q9"
+    ],
+    "wrong_boundaries": [
+     1,
+     2
+    ]
+   },
+   {
+    "broken": [
+     {
+      "attribute": "big",
+      "depth": 1,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q3",
+      "sign": "+",
+      "subject": "dave"
+     },
+     {
+      "attribute": "big",
+      "depth": 1,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q4",
+      "sign": "-",
+      "subject": "dave"
+     },
+     {
+      "attribute": "blue",
+      "depth": 2,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q5",
+      "sign": "+",
+      "subject": "dave"
+     },
+     {
+      "attribute": "blue",
+      "depth": 2,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q6",
+      "sign": "-",
+      "subject": "dave"
+     },
+     {
+      "attribute": "red",
+      "depth": 3,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q7",
+      "sign": "+",
+      "subject": "dave"
+     },
+     {
+      "attribute": "red",
+      "depth": 3,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q8",
+      "sign": "-",
+      "subject": "dave"
+     }
+    ],
+    "extra": [
+     [
+      [
+       0,
+       1
+      ],
+      "bob",
+      [],
+      "blue"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "bob",
+      [],
+      "green"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "bob",
+      [],
+      "red"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "bob",
+      [],
+      "round"
+     ],
+     [
+      [
+       2
+      ],
+      "dave",
+      [],
+      "kind"
+     ],
+     [
+      [
+       2
+      ],
+      "dave",
+      [],
+      "nice"
+     ],
+     [
+      [
+       2
+      ],
+      "dave",
+      [],
+      "young"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-219",
+    "lost": [
+     [
+      [
+       0
+      ],
+      "bob",
+      [],
+      "blue"
+     ],
+     [
+      [
+       0
+      ],
+      "bob",
+      [],
+      "green"
+     ],
+     [
+      [
+       0
+      ],
+      "bob",
+      [],
+      "red"
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "dave",
+      [],
+      "green"
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "dave",
+      [],
+      "kind"
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "dave",
+      [],
+      "nice"
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "dave",
+      [],
+      "round"
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "dave",
+      [],
+      "young"
+     ]
+    ],
+    "minimal_changes_order": {
+     "ambiguity": [
+      2,
+      4,
+      9
+     ],
+     "natbudget": [
+      2,
+      3,
+      7
+     ]
+    },
+    "unasked_lost": [
+     [
+      "dave",
+      "green"
+     ],
+     [
+      "dave",
+      "round"
+     ]
+    ],
+    "unasked_spurious": [
+     [
+      "bob",
+      "round"
+     ]
+    ],
+    "unsupported": [
+     "Q1",
+     "Q2"
+    ],
+    "wrong_boundaries": [
+     0,
+     1
+    ]
+   },
+   {
+    "broken": [
+     {
+      "attribute": "big",
+      "depth": 1,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q3",
+      "sign": "+",
+      "subject": "gary"
+     },
+     {
+      "attribute": "big",
+      "depth": 1,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q4",
+      "sign": "-",
+      "subject": "gary"
+     },
+     {
+      "attribute": "rough",
+      "depth": 2,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q5",
+      "sign": "+",
+      "subject": "gary"
+     },
+     {
+      "attribute": "rough",
+      "depth": 2,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q6",
+      "sign": "-",
+      "subject": "gary"
+     },
+     {
+      "attribute": "cold",
+      "depth": 3,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q7",
+      "sign": "+",
+      "subject": "gary"
+     },
+     {
+      "attribute": "cold",
+      "depth": 3,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q8",
+      "sign": "-",
+      "subject": "gary"
+     }
+    ],
+    "extra": [
+     [
+      [
+       0
+      ],
+      "*",
+      [
+       "round"
+      ],
+      "green"
+     ],
+     [
+      [
+       1
+      ],
+      "gary",
+      [],
+      "kind"
+     ],
+     [
+      [
+       1
+      ],
+      "gary",
+      [],
+      "nice"
+     ],
+     [
+      [
+       1
+      ],
+      "gary",
+      [],
+      "young"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-77",
+    "lost": [
+     [
+      [
+       0,
+       1
+      ],
+      "gary",
+      [],
+      "green"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "gary",
+      [],
+      "kind"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "gary",
+      [],
+      "nice"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "gary",
+      [],
+      "round"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "gary",
+      [],
+      "young"
+     ]
+    ],
+    "minimal_changes_order": {
+     "ambiguity": [
+      2,
+      4,
+      7
+     ],
+     "natbudget": [
+      3,
+      4,
+      5
+     ]
+    },
+    "unasked_lost": [
+     [
+      "gary",
+      "green"
+     ],
+     [
+      "gary",
+      "round"
+     ]
+    ],
+    "unasked_spurious": [],
+    "unsupported": [
+     "Q1",
+     "Q2"
+    ],
+    "wrong_boundaries": [
+     0
+    ]
+   },
+   {
+    "broken": [
+     {
+      "attribute": "rough",
+      "depth": 2,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q5",
+      "sign": "+",
+      "subject": "alan"
+     },
+     {
+      "attribute": "cold",
+      "depth": 3,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q7",
+      "sign": "+",
+      "subject": "alan"
+     },
+     {
+      "attribute": "cold",
+      "depth": 3,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q8",
+      "sign": "-",
+      "subject": "alan"
+     }
+    ],
+    "extra": [
+     [
+      [
+       0
+      ],
+      "*",
+      [
+       "round"
+      ],
+      "green"
+     ],
+     [
+      [
+       1
+      ],
+      "alan",
+      [],
+      "kind"
+     ],
+     [
+      [
+       1
+      ],
+      "alan",
+      [],
+      "nice"
+     ],
+     [
+      [
+       1
+      ],
+      "alan",
+      [],
+      "young"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-79",
+    "lost": [
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "green"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "kind"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "nice"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "round"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "young"
+     ]
+    ],
+    "minimal_changes_order": {
+     "ambiguity": [
+      5,
+      6
+     ],
+     "natbudget": [
+      2,
+      8
+     ]
+    },
+    "unasked_lost": [
+     [
+      "alan",
+      "green"
+     ],
+     [
+      "alan",
+      "round"
+     ]
+    ],
+    "unasked_spurious": [],
+    "unsupported": [
+     "Q3"
+    ],
+    "wrong_boundaries": [
+     0
+    ]
+   },
+   {
+    "broken": [
+     {
+      "attribute": "green",
+      "depth": 0,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q2",
+      "sign": "-",
+      "subject": "bob"
+     },
+     {
+      "attribute": "blue",
+      "depth": 1,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q3",
+      "sign": "+",
+      "subject": "bob"
+     },
+     {
+      "attribute": "red",
+      "depth": 2,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q5",
+      "sign": "+",
+      "subject": "bob"
+     },
+     {
+      "attribute": "red",
+      "depth": 2,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q6",
+      "sign": "-",
+      "subject": "bob"
+     },
+     {
+      "attribute": "cold",
+      "depth": 3,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q7",
+      "sign": "+",
+      "subject": "bob"
+     },
+     {
+      "attribute": "cold",
+      "depth": 3,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q8",
+      "sign": "-",
+      "subject": "bob"
+     },
+     {
+      "attribute": "green",
+      "depth": 0,
+      "official": "Unknown",
+      "predicted": false,
+      "qid": "Q15",
+      "sign": "-",
+      "subject": "alan"
+     }
+    ],
+    "extra": [
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "big"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "green"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "kind"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "nice"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "round"
+     ],
+     [
+      [
+       2
+      ],
+      "bob",
+      [],
+      "kind"
+     ],
+     [
+      [
+       2
+      ],
+      "bob",
+      [],
+      "nice"
+     ],
+     [
+      [
+       2
+      ],
+      "bob",
+      [],
+      "young"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-66",
+    "lost": [
+     [
+      [
+       0
+      ],
+      "alan",
+      [],
+      "big"
+     ],
+     [
+      [
+       0
+      ],
+      "alan",
+      [],
+      "kind"
+     ],
+     [
+      [
+       0
+      ],
+      "alan",
+      [],
+      "nice"
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "bob",
+      [],
+      "green"
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "bob",
+      [],
+      "kind"
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "bob",
+      [],
+      "nice"
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "bob",
+      [],
+      "round"
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "bob",
+      [],
+      "young"
+     ]
+    ],
+    "minimal_changes_order": {
+     "ambiguity": [
+      1,
+      2,
+      6,
+      7,
+      9
+     ],
+     "natbudget": [
+      1,
+      2,
+      3,
+      7,
+      11
+     ]
+    },
+    "unasked_lost": [
+     [
+      "bob",
+      "big"
+     ],
+     [
+      "bob",
+      "round"
+     ]
+    ],
+    "unasked_spurious": [
+     [
+      "alan",
+      "blue"
+     ],
+     [
+      "alan",
+      "round"
+     ]
+    ],
+    "unsupported": [
+     "Q15"
+    ],
+    "wrong_boundaries": [
+     0,
+     1
+    ]
+   },
+   {
+    "broken": [
+     {
+      "attribute": "rough",
+      "depth": 1,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q3",
+      "sign": "+",
+      "subject": "bob"
+     },
+     {
+      "attribute": "cold",
+      "depth": 2,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q5",
+      "sign": "+",
+      "subject": "bob"
+     },
+     {
+      "attribute": "cold",
+      "depth": 2,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q6",
+      "sign": "-",
+      "subject": "bob"
+     },
+     {
+      "attribute": "blue",
+      "depth": 3,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q7",
+      "sign": "+",
+      "subject": "bob"
+     },
+     {
+      "attribute": "blue",
+      "depth": 3,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q8",
+      "sign": "-",
+      "subject": "bob"
+     }
+    ],
+    "extra": [
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "big"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "green"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "round"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "young"
+     ],
+     [
+      [
+       2
+      ],
+      "bob",
+      [],
+      "kind"
+     ],
+     [
+      [
+       2
+      ],
+      "bob",
+      [],
+      "nice"
+     ],
+     [
+      [
+       2
+      ],
+      "bob",
+      [],
+      "young"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-12",
+    "lost": [
+     [
+      [
+       0
+      ],
+      "alan",
+      [],
+      "big"
+     ],
+     [
+      [
+       0
+      ],
+      "alan",
+      [],
+      "round"
+     ],
+     [
+      [
+       0
+      ],
+      "alan",
+      [],
+      "young"
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "bob",
+      [],
+      "green"
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "bob",
+      [],
+      "kind"
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "bob",
+      [],
+      "nice"
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "bob",
+      [],
+      "round"
+     ],
+     [
+      [
+       1,
+       2
+      ],
+      "bob",
+      [],
+      "young"
+     ]
+    ],
+    "minimal_changes_order": {
+     "ambiguity": [
+      4,
+      10,
+      13
+     ],
+     "natbudget": [
+      2,
+      10,
+      13
+     ]
+    },
+    "unasked_lost": [
+     [
+      "bob",
+      "green"
+     ],
+     [
+      "bob",
+      "round"
+     ]
+    ],
+    "unasked_spurious": [],
+    "unsupported": [
+     "Q4"
+    ],
+    "wrong_boundaries": [
+     0,
+     1
+    ]
+   },
+   {
+    "broken": [
+     {
+      "attribute": "red",
+      "depth": 2,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q5",
+      "sign": "+",
+      "subject": "eric"
+     },
+     {
+      "attribute": "red",
+      "depth": 2,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q6",
+      "sign": "-",
+      "subject": "eric"
+     },
+     {
+      "attribute": "big",
+      "depth": 3,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q7",
+      "sign": "+",
+      "subject": "eric"
+     },
+     {
+      "attribute": "big",
+      "depth": 3,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q8",
+      "sign": "-",
+      "subject": "eric"
+     }
+    ],
+    "extra": [
+     [
+      [
+       2,
+       3
+      ],
+      "charlie",
+      [],
+      "big"
+     ],
+     [
+      [
+       2,
+       3
+      ],
+      "charlie",
+      [],
+      "green"
+     ],
+     [
+      [
+       2,
+       3
+      ],
+      "charlie",
+      [],
+      "round"
+     ],
+     [
+      [
+       2,
+       3
+      ],
+      "charlie",
+      [],
+      "young"
+     ],
+     [
+      [
+       4
+      ],
+      "eric",
+      [],
+      "kind"
+     ],
+     [
+      [
+       4
+      ],
+      "eric",
+      [],
+      "nice"
+     ],
+     [
+      [
+       4
+      ],
+      "eric",
+      [],
+      "young"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-240",
+    "lost": [
+     [
+      [
+       2
+      ],
+      "charlie",
+      [],
+      "big"
+     ],
+     [
+      [
+       2
+      ],
+      "charlie",
+      [],
+      "young"
+     ],
+     [
+      [
+       3,
+       4
+      ],
+      "eric",
+      [],
+      "green"
+     ],
+     [
+      [
+       3,
+       4
+      ],
+      "eric",
+      [],
+      "kind"
+     ],
+     [
+      [
+       3,
+       4
+      ],
+      "eric",
+      [],
+      "nice"
+     ],
+     [
+      [
+       3,
+       4
+      ],
+      "eric",
+      [],
+      "round"
+     ],
+     [
+      [
+       3,
+       4
+      ],
+      "eric",
+      [],
+      "young"
+     ]
+    ],
+    "minimal_changes_order": {
+     "ambiguity": [
+      3,
+      7
+     ],
+     "natbudget": [
+      8,
+      13
+     ]
+    },
+    "unasked_lost": [
+     [
+      "eric",
+      "green"
+     ],
+     [
+      "eric",
+      "round"
+     ]
+    ],
+    "unasked_spurious": [
+     [
+      "charlie",
+      "green"
+     ],
+     [
+      "charlie",
+      "round"
+     ]
+    ],
+    "unsupported": [
+     "Q1",
+     "Q3",
+     "Q4"
+    ],
+    "wrong_boundaries": [
+     2,
+     3
+    ]
+   }
+  ],
+  "counts": {
+   "all_pairs": 9570,
+   "boundaries": 2246,
+   "boundary_error_docs": 10,
+   "boundary_errors": 16,
+   "coarse": 486,
+   "coarse_distinct_closures": 944,
+   "coarse_excludes": 0,
+   "coarse_worlds": 1433,
+   "distinct": 3345,
+   "docs": 240,
+   "fixed_graph_discrepancy_docs": 0,
+   "no_complete_support": 22,
+   "people": 957,
+   "queries": 4004,
+   "right_without_support": 17,
+   "segments": 2486,
+   "skipped_groups": 0,
+   "tight_distinct_closures": 245,
+   "tight_worlds": 258
+  },
+  "depths": {
+   "0": {
+    "lost": 1,
+    "n": 480
+   },
+   "1": {
+    "lost": 10,
+    "n": 480
+   },
+   "2": {
+    "lost": 14,
+    "n": 480
+   },
+   "3": {
+    "lost": 14,
+    "n": 480
+   },
+   "4": {
+    "lost": 2,
+    "n": 76
+   },
+   "5": {
+    "lost": 0,
+    "n": 6
+   }
+  },
+  "edits": {
+   "attribute": {
+    "all_supplement_differences": 20233692,
+    "ambiguity_k1": 2344,
+    "ambiguity_k12": 12380,
+    "ambiguity_k4": 6665,
+    "ambiguity_k8": 9997,
+    "asked": 13343,
+    "asked_detectable": 13343,
+    "current_detectable": 22381,
+    "current_pair_changes": 55196,
+    "duplicate_equivalent": 363,
+    "duplicate_target": 6156,
+    "equivalent": 686,
+    "expected_k1": 1779.0070875720405,
+    "expected_k12": 12365.962533029437,
+    "expected_k4": 6016.53897670984,
+    "expected_k8": 9823.708501508821,
+    "future_detectable": 22381,
+    "lost_pairs": 19627,
+    "min_added_0": 22381,
+    "natbudget_k1": 2124,
+    "natbudget_k12": 12326,
+    "natbudget_k4": 6555,
+    "natbudget_k8": 10005,
+    "paired_supplements_affected_people": 23620608,
+    "paired_supplements_all_people": 94233600,
+    "paired_supplements_up_to_one": 1012275,
+    "paired_supplements_up_to_three": 16196400,
+    "scalar_full_scan_calls": 46134,
+    "single_or_empty": 22381,
+    "spurious_pairs": 5248,
+    "unasked": 9038,
+    "variants": 23067
+   },
+   "direction": {
+    "all_supplement_differences": 4798631,
+    "ambiguity_k1": 480,
+    "ambiguity_k12": 1943,
+    "ambiguity_k4": 1294,
+    "ambiguity_k8": 1743,
+    "asked": 2017,
+    "asked_detectable": 2017,
+    "calls_to_first_or_all": 5651,
+    "current_detectable": 2305,
+    "current_pair_changes": 5136,
+    "duplicate_equivalent": 0,
+    "duplicate_target": 24,
+    "equivalent": 12,
+    "expected_k1": 293.837452794883,
+    "expected_k12": 1907.5940722847824,
+    "expected_k4": 982.9657474276675,
+    "expected_k8": 1566.932530386704,
+    "extra_witness_0": 1301,
+    "extra_witness_1": 65,
+    "future_detectable": 3671,
+    "lost_pairs": 3924,
+    "min_added_0": 2305,
+    "min_added_1": 927,
+    "min_added_2": 383,
+    "min_added_3": 56,
+    "natbudget_k1": 410,
+    "natbudget_k12": 1958,
+    "natbudget_k4": 1237,
+    "natbudget_k8": 1769,
+    "paired_supplements_affected_people": 15050752,
+    "paired_supplements_all_people": 15050752,
+    "paired_supplements_up_to_one": 161678,
+    "paired_supplements_up_to_three": 2586848,
+    "requires_new_facts": 1366,
+    "scalar_full_scan_calls": 29396,
+    "single_or_empty": 3232,
+    "spurious_pairs": 233,
+    "unasked": 288,
+    "variants": 3683
+   },
+   "subject": {
+    "all_supplement_differences": 7824156,
+    "ambiguity_k1": 951,
+    "ambiguity_k12": 4238,
+    "ambiguity_k4": 2502,
+    "ambiguity_k8": 3528,
+    "asked": 4513,
+    "asked_detectable": 4513,
+    "current_detectable": 7518,
+    "current_pair_changes": 21142,
+    "duplicate_equivalent": 65,
+    "duplicate_target": 2178,
+    "equivalent": 144,
+    "expected_k1": 712.5305813081063,
+    "expected_k12": 4230.9127399948475,
+    "expected_k4": 2262.766949905944,
+    "expected_k8": 3481.685172137842,
+    "future_detectable": 7518,
+    "lost_pairs": 7743,
+    "min_added_0": 7518,
+    "natbudget_k1": 849,
+    "natbudget_k12": 4199,
+    "natbudget_k4": 2427,
+    "natbudget_k8": 3546,
+    "paired_supplements_affected_people": 15691776,
+    "paired_supplements_all_people": 31328256,
+    "paired_supplements_up_to_one": 336534,
+    "paired_supplements_up_to_three": 5384544,
+    "scalar_full_scan_calls": 30648,
+    "single_or_empty": 7518,
+    "spurious_pairs": 2234,
+    "unasked": 3005,
+    "variants": 7662
+   }
+  },
+  "errors": {
+   "all_pairs": {
+    "docs": 240,
+    "error_docs": 10,
+    "lost": 44,
+    "lost_docs": 9,
+    "n": 9570,
+    "proved": 3650,
+    "spurious": 16,
+    "spurious_docs": 7,
+    "unknown": 5920
+   },
+   "ambiguity_after_clean1": {
+    "docs": 238,
+    "error_docs": 8,
+    "lost": 19,
+    "lost_docs": 7,
+    "n": 3080,
+    "proved": 1205,
+    "spurious": 2,
+    "spurious_docs": 2,
+    "unknown": 1875
+   },
+   "ambiguity_after_clean12": {
+    "docs": 230,
+    "error_docs": 0,
+    "lost": 0,
+    "lost_docs": 0,
+    "n": 447,
+    "proved": 133,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 314
+   },
+   "ambiguity_after_clean4": {
+    "docs": 233,
+    "error_docs": 3,
+    "lost": 4,
+    "lost_docs": 2,
+    "n": 2319,
+    "proved": 859,
+    "spurious": 1,
+    "spurious_docs": 1,
+    "unknown": 1460
+   },
+   "ambiguity_after_clean8": {
+    "docs": 230,
+    "error_docs": 0,
+    "lost": 0,
+    "lost_docs": 0,
+    "n": 1367,
+    "proved": 461,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 906
+   },
+   "ambiguity_k1": {
+    "docs": 240,
+    "error_docs": 2,
+    "lost": 1,
+    "lost_docs": 1,
+    "n": 240,
+    "proved": 128,
+    "spurious": 1,
+    "spurious_docs": 1,
+    "unknown": 112
+   },
+   "ambiguity_k12": {
+    "docs": 240,
+    "error_docs": 10,
+    "lost": 23,
+    "lost_docs": 9,
+    "n": 2880,
+    "proved": 1202,
+    "spurious": 5,
+    "spurious_docs": 4,
+    "unknown": 1678
+   },
+   "ambiguity_k4": {
+    "docs": 240,
+    "error_docs": 7,
+    "lost": 8,
+    "lost_docs": 6,
+    "n": 960,
+    "proved": 459,
+    "spurious": 3,
+    "spurious_docs": 3,
+    "unknown": 501
+   },
+   "ambiguity_k8": {
+    "docs": 240,
+    "error_docs": 10,
+    "lost": 16,
+    "lost_docs": 9,
+    "n": 1920,
+    "proved": 861,
+    "spurious": 4,
+    "spurious_docs": 4,
+    "unknown": 1059
+   },
+   "ambiguity_next1": {
+    "docs": 240,
+    "error_docs": 10,
+    "lost": 23,
+    "lost_docs": 9,
+    "n": 3105,
+    "proved": 1215,
+    "spurious": 4,
+    "spurious_docs": 4,
+    "unknown": 1890
+   },
+   "ambiguity_next12": {
+    "docs": 240,
+    "error_docs": 1,
+    "lost": 1,
+    "lost_docs": 1,
+    "n": 465,
+    "proved": 141,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 324
+   },
+   "ambiguity_next4": {
+    "docs": 240,
+    "error_docs": 10,
+    "lost": 16,
+    "lost_docs": 8,
+    "n": 2385,
+    "proved": 884,
+    "spurious": 2,
+    "spurious_docs": 2,
+    "unknown": 1501
+   },
+   "ambiguity_next8": {
+    "docs": 240,
+    "error_docs": 6,
+    "lost": 8,
+    "lost_docs": 5,
+    "n": 1425,
+    "proved": 482,
+    "spurious": 1,
+    "spurious_docs": 1,
+    "unknown": 943
+   },
+   "distinct_all": {
+    "docs": 240,
+    "error_docs": 10,
+    "lost": 24,
+    "lost_docs": 9,
+    "n": 3345,
+    "proved": 1343,
+    "spurious": 5,
+    "spurious_docs": 4,
+    "unknown": 2002
+   },
+   "fixed_groups_all": {
+    "docs": 240,
+    "error_docs": 0,
+    "lost": 0,
+    "lost_docs": 0,
+    "n": 4004,
+    "proved": 2002,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 2002
+   },
+   "fixed_groups_pairs": {
+    "docs": 240,
+    "error_docs": 0,
+    "lost": 0,
+    "lost_docs": 0,
+    "n": 9570,
+    "proved": 3650,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 5920
+   },
+   "natbudget_after_clean1": {
+    "docs": 237,
+    "error_docs": 7,
+    "lost": 15,
+    "lost_docs": 6,
+    "n": 3064,
+    "proved": 1213,
+    "spurious": 1,
+    "spurious_docs": 1,
+    "unknown": 1851
+   },
+   "natbudget_after_clean12": {
+    "docs": 230,
+    "error_docs": 0,
+    "lost": 0,
+    "lost_docs": 0,
+    "n": 447,
+    "proved": 152,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 295
+   },
+   "natbudget_after_clean4": {
+    "docs": 231,
+    "error_docs": 1,
+    "lost": 2,
+    "lost_docs": 1,
+    "n": 2296,
+    "proved": 858,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 1438
+   },
+   "natbudget_after_clean8": {
+    "docs": 230,
+    "error_docs": 0,
+    "lost": 0,
+    "lost_docs": 0,
+    "n": 1367,
+    "proved": 465,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 902
+   },
+   "natbudget_k1": {
+    "docs": 240,
+    "error_docs": 3,
+    "lost": 3,
+    "lost_docs": 3,
+    "n": 240,
+    "proved": 115,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 125
+   },
+   "natbudget_k12": {
+    "docs": 240,
+    "error_docs": 10,
+    "lost": 21,
+    "lost_docs": 9,
+    "n": 2880,
+    "proved": 1182,
+    "spurious": 5,
+    "spurious_docs": 4,
+    "unknown": 1698
+   },
+   "natbudget_k4": {
+    "docs": 240,
+    "error_docs": 9,
+    "lost": 13,
+    "lost_docs": 8,
+    "n": 960,
+    "proved": 457,
+    "spurious": 2,
+    "spurious_docs": 2,
+    "unknown": 503
+   },
+   "natbudget_k8": {
+    "docs": 240,
+    "error_docs": 10,
+    "lost": 20,
+    "lost_docs": 9,
+    "n": 1920,
+    "proved": 859,
+    "spurious": 3,
+    "spurious_docs": 2,
+    "unknown": 1061
+   },
+   "natbudget_next1": {
+    "docs": 240,
+    "error_docs": 10,
+    "lost": 21,
+    "lost_docs": 8,
+    "n": 3105,
+    "proved": 1228,
+    "spurious": 5,
+    "spurious_docs": 4,
+    "unknown": 1877
+   },
+   "natbudget_next12": {
+    "docs": 240,
+    "error_docs": 3,
+    "lost": 3,
+    "lost_docs": 3,
+    "n": 465,
+    "proved": 161,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 304
+   },
+   "natbudget_next4": {
+    "docs": 240,
+    "error_docs": 9,
+    "lost": 11,
+    "lost_docs": 8,
+    "n": 2385,
+    "proved": 886,
+    "spurious": 3,
+    "spurious_docs": 3,
+    "unknown": 1499
+   },
+   "natbudget_next8": {
+    "docs": 240,
+    "error_docs": 4,
+    "lost": 4,
+    "lost_docs": 3,
+    "n": 1425,
+    "proved": 484,
+    "spurious": 2,
+    "spurious_docs": 2,
+    "unknown": 941
+   },
+   "reverse_all": {
+    "docs": 240,
+    "error_docs": 240,
+    "lost": 1462,
+    "lost_docs": 240,
+    "n": 4004,
+    "proved": 2002,
+    "spurious": 73,
+    "spurious_docs": 63,
+    "unknown": 2002
+   },
+   "signed_all": {
+    "docs": 240,
+    "error_docs": 10,
+    "lost": 41,
+    "lost_docs": 9,
+    "n": 4004,
+    "proved": 2002,
+    "spurious": 5,
+    "spurious_docs": 4,
+    "unknown": 2002
+   },
+   "unasked": {
+    "docs": 240,
+    "error_docs": 10,
+    "lost": 20,
+    "lost_docs": 9,
+    "n": 6225,
+    "proved": 2307,
+    "spurious": 11,
+    "spurious_docs": 6,
+    "unknown": 3918
+   }
+  },
+  "examples": {
+   "attribute_asked": {
+    "asked_changed": [
+     [
+      "bob",
+      "big"
+     ],
+     [
+      "bob",
+      "blue"
+     ]
+    ],
+    "change": [
+     "bob",
+     "blue",
+     "big"
+    ],
+    "changed_pairs": [
+     [
+      "bob",
+      "big"
+     ],
+     [
+      "bob",
+      "blue"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-146",
+    "min_extra": 0
+   },
+   "attribute_unasked": {
+    "asked_changed": [],
+    "change": [
+     "bob",
+     "green",
+     "blue"
+    ],
+    "changed_pairs": [
+     [
+      "bob",
+      "green"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-146",
+    "min_extra": 0
+   },
+   "direction_asked": {
+    "asked_changed": [
+     [
+      "gary",
+      "cold"
+     ],
+     [
+      "gary",
+      "young"
+     ]
+    ],
+    "change": [
+     0,
+     "young",
+     "red"
+    ],
+    "changed_body": [
+     "round",
+     "young"
+    ],
+    "changed_pairs": [
+     [
+      "gary",
+      "cold"
+     ],
+     [
+      "gary",
+      "young"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-146",
+    "min_extra": 0,
+    "original_body": [
+     "red",
+     "round"
+    ]
+   },
+   "direction_requires_new_facts": {
+    "asked_changed": [],
+    "change": [
+     1,
+     "blue",
+     "cold"
+    ],
+    "changed_body": [
+     "blue",
+     "green",
+     "red"
+    ],
+    "changed_pairs": [],
+    "extra": [
+     "red"
+    ],
+    "id": "AttNonegNatLang-OWA-146",
+    "lost": [],
+    "min_extra": 1,
+    "original_body": [
+     "cold",
+     "green",
+     "red"
+    ],
+    "spurious": [
+     "cold"
+    ],
+    "subject": "bob"
+   },
+   "direction_unasked": {
+    "asked_changed": [],
+    "change": [
+     1,
+     "blue",
+     "green"
+    ],
+    "changed_body": [
+     "blue",
+     "cold",
+     "red"
+    ],
+    "changed_pairs": [
+     [
+      "gary",
+      "big"
+     ],
+     [
+      "gary",
+      "green"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-146",
+    "min_extra": 0,
+    "original_body": [
+     "cold",
+     "green",
+     "red"
+    ]
+   },
+   "subject_asked": {
+    "asked_changed": [
+     [
+      "bob",
+      "blue"
+     ],
+     [
+      "dave",
+      "blue"
+     ]
+    ],
+    "change": [
+     "bob",
+     "dave",
+     "blue"
+    ],
+    "changed_pairs": [
+     [
+      "bob",
+      "blue"
+     ],
+     [
+      "dave",
+      "blue"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-146",
+    "min_extra": 0
+   },
+   "subject_unasked": {
+    "asked_changed": [],
+    "change": [
+     "bob",
+     "dave",
+     "green"
+    ],
+    "changed_pairs": [
+     [
+      "bob",
+      "green"
+     ],
+     [
+      "dave",
+      "green"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-146",
+    "min_extra": 0
+   }
+  },
+  "fields": {
+   "fact_attr": {
+    "documents_unequal": 10,
+    "extra": 56,
+    "matched": 2496,
+    "missing": 67,
+    "predicted": 2552,
+    "reference": 2563
+   },
+   "fact_binding": {
+    "documents_unequal": 10,
+    "extra": 56,
+    "matched": 2496,
+    "missing": 67,
+    "predicted": 2552,
+    "reference": 2563
+   },
+   "fact_content": {
+    "documents_unequal": 10,
+    "extra": 9,
+    "matched": 2543,
+    "missing": 20,
+    "predicted": 2552,
+    "reference": 2563
+   },
+   "fact_subject": {
+    "documents_unequal": 10,
+    "extra": 16,
+    "matched": 825,
+    "missing": 16,
+    "predicted": 841,
+    "reference": 841
+   },
+   "rule_attrs": {
+    "documents_unequal": 4,
+    "extra": 4,
+    "matched": 1513,
+    "missing": 0,
+    "predicted": 1517,
+    "reference": 1513
+   },
+   "rule_body": {
+    "documents_unequal": 4,
+    "extra": 4,
+    "matched": 1513,
+    "missing": 0,
+    "predicted": 1517,
+    "reference": 1513
+   },
+   "rule_content": {
+    "documents_unequal": 4,
+    "extra": 4,
+    "matched": 1513,
+    "missing": 0,
+    "predicted": 1517,
+    "reference": 1513
+   },
+   "rule_directed": {
+    "documents_unequal": 4,
+    "extra": 4,
+    "matched": 1513,
+    "missing": 0,
+    "predicted": 1517,
+    "reference": 1513
+   },
+   "rule_edges": {
+    "documents_unequal": 4,
+    "extra": 4,
+    "matched": 3683,
+    "missing": 0,
+    "predicted": 3687,
+    "reference": 3683
+   },
+   "rule_head": {
+    "documents_unequal": 4,
+    "extra": 4,
+    "matched": 1513,
+    "missing": 0,
+    "predicted": 1517,
+    "reference": 1513
+   },
+   "source_props": {
+    "documents_unequal": 10,
+    "extra": 64,
+    "matched": 7692,
+    "missing": 67,
+    "predicted": 7756,
+    "reference": 7759
+   }
+  },
+  "finite_extensions": {
+   "changed_pair_somewhere": 92,
+   "changed_subject_worlds": 11312,
+   "lost": 12704,
+   "only_after_supplement": 32,
+   "only_after_supplement_among_asked": 16,
+   "pair_supplements": 9799680,
+   "spurious": 9360,
+   "subject_worlds": 979968
+  },
+  "lexical": {
+   "arity_1": 133,
+   "arity_2": 590,
+   "arity_3": 790,
+   "facts": 2563,
+   "raw_names": 841,
+   "raw_names_found": 841,
+   "raw_props": 7759,
+   "raw_props_found": 7759,
+   "raw_rule_attr_set": 1513,
+   "rules": 1513,
+   "same_bag_direction_wrong": 0,
+   "same_rule_bag": 1513
+  },
+  "local_checks": {
+   "calls": 32,
+   "changed_sets": 10,
+   "docs": 240,
+   "exhaustive_pairs": 979968,
+   "goals": 45,
+   "misses": 35,
+   "non_equivalent_docs": 10,
+   "subjects": 957
+  },
+  "natbudget_full": {
+   "answered": 1166,
+   "confirmed": 1151,
+   "proved": 1182,
+   "unknown": 1698,
+   "wrong_on_unknown": 5
+  },
+  "source": {
+   "bytes": 3930469,
+   "compressed_size": 297248,
+   "crc32": "0xc39580f8",
+   "path": "proofwriter-dataset-V2020.12.3/OWA/NatLang/meta-dev.jsonl",
+   "sha256": "6783af449c35eb9bf43afc245041117a796b8cecdf88d77c5f10e7027b0fa962",
+   "zip_offset": 211161721
+  },
+  "warnings": {
+   "coarse_complete": {
+    "caught": 60,
+    "correct_flagged": 1336,
+    "documents": 240,
+    "errors": 60,
+    "flagged": 1396,
+    "flagged_docs": 201,
+    "lost_caught": 44,
+    "n": 9570,
+    "spurious_caught": 16,
+    "unflagged_errors": 0
+   },
+   "coarse_distinct": {
+    "caught": 29,
+    "correct_flagged": 647,
+    "documents": 240,
+    "errors": 29,
+    "flagged": 676,
+    "flagged_docs": 185,
+    "lost_caught": 24,
+    "n": 3345,
+    "spurious_caught": 5,
+    "unflagged_errors": 0
+   },
+   "coarse_k1": {
+    "caught": 3,
+    "correct_flagged": 60,
+    "documents": 240,
+    "errors": 3,
+    "flagged": 63,
+    "flagged_docs": 63,
+    "lost_caught": 3,
+    "n": 240,
+    "spurious_caught": 0,
+    "unflagged_errors": 0
+   },
+   "coarse_k12": {
+    "caught": 26,
+    "correct_flagged": 580,
+    "documents": 240,
+    "errors": 26,
+    "flagged": 606,
+    "flagged_docs": 182,
+    "lost_caught": 21,
+    "n": 2880,
+    "spurious_caught": 5,
+    "unflagged_errors": 0
+   },
+   "coarse_k4": {
+    "caught": 15,
+    "correct_flagged": 233,
+    "documents": 240,
+    "errors": 15,
+    "flagged": 248,
+    "flagged_docs": 147,
+    "lost_caught": 13,
+    "n": 960,
+    "spurious_caught": 2,
+    "unflagged_errors": 0
+   },
+   "coarse_k8": {
+    "caught": 23,
+    "correct_flagged": 432,
+    "documents": 240,
+    "errors": 23,
+    "flagged": 455,
+    "flagged_docs": 173,
+    "lost_caught": 20,
+    "n": 1920,
+    "spurious_caught": 3,
+    "unflagged_errors": 0
+   },
+   "coarse_signed": {
+    "caught": 46,
+    "correct_flagged": 977,
+    "documents": 240,
+    "errors": 46,
+    "flagged": 1023,
+    "flagged_docs": 185,
+    "lost_caught": 41,
+    "n": 4004,
+    "spurious_caught": 5,
+    "unflagged_errors": 0
+   },
+   "tight_complete": {
+    "caught": 0,
+    "correct_flagged": 20,
+    "documents": 240,
+    "errors": 60,
+    "flagged": 20,
+    "flagged_docs": 4,
+    "lost_caught": 0,
+    "n": 9570,
+    "spurious_caught": 0,
+    "unflagged_errors": 60
+   },
+   "tight_distinct": {
+    "caught": 0,
+    "correct_flagged": 8,
+    "documents": 240,
+    "errors": 29,
+    "flagged": 8,
+    "flagged_docs": 3,
+    "lost_caught": 0,
+    "n": 3345,
+    "spurious_caught": 0,
+    "unflagged_errors": 29
+   },
+   "tight_signed": {
+    "caught": 0,
+    "correct_flagged": 11,
+    "documents": 240,
+    "errors": 46,
+    "flagged": 11,
+    "flagged_docs": 3,
+    "lost_caught": 0,
+    "n": 4004,
+    "spurious_caught": 0,
+    "unflagged_errors": 46
+   }
+  }
+ },
+ "domain": "已见 OWA/NatLang，保留源范围，枚举正一元属性和单处改写。",
+ "files": {
+  "ambiguity_check.py": "4c2ce163f643a757fcfe94ed900091ba01883b7d3dfcc4a7d29b693fdaa34627",
+  "ambiguity_logic.py": "acb8b39dd3e31b5c696ae6351a66fd387c10ee5b019347b19d629f8ff053f099",
+  "ambiguity_results.json": "5620196dcac4c73d4c61a25e902317474e0b4cd6d93b843a4632a01781157c33",
+  "natbudget_audit.py": "60029c61aa3593d732e9e97195318260eddc2e5c327799591b5e90508d9b3a27",
+  "natbudget_audit_dev.json": "b619bacf1f30bdc457bcf708a49bd5fbc5583777d8a61348135a5926df96cd23",
+  "natbudget_audit_test.json": "c44a031126175bbbb02bfac6094f5d9776cc4738350db79c5f77fe463808ac07",
+  "natbudget_main.py": "0f8ae79e9f553c5fd0927883c96b6fd605e2bcab5620f3e07823b0bfd04983c5",
+  "natbudget_pool.py": "3648d4a3976c4a8c2dc4631c446fcde0c94c6ba0d6faf36550c143262b92a43e",
+  "natbudget_select.py": "4e21bc69bef845920a5b7e023c02963495ef7d13e0d243a772f0a677b24a6720",
+  "natbudget_wire.py": "b56dec5014ee00cf15a4a5e8e90182889fed687d7870d4689523beb38e89c6a7",
+  "natrelation_audit.py": "0f7974b8311d3986c868a5fe195ee181f8819cf6a0304e3a480dc6c70cdf0961",
+  "natrewrite_dev.json": "85552246925b047ae1cf8c164ad1c48308eb129de245302713225a2439aadb09",
+  "natrewrite_eval.py": "e202db8b589d0b2f408a575f6a81891ee48ed2a70779038942eeaf42ced3d775",
+  "natrewrite_frozen.json": "65c335def2e8584744bb7d8bd6c2f577e5d6fdc46c881bab4fb830578420d6c8",
+  "natrewrite_logic.py": "19e833d1294830cee5bd636cd8e8e433100209553914837cc94057e473db56f6",
+  "natrewrite_main.py": "d6979d5424d440062d0e0a2f22fda6d05426a89cd76d75c07d59714ba73f53b0",
+  "natrewrite_model.json": "73169a9f15af83a00cfb7c2bffc080237ffd62fce050f7894561354989afed62",
+  "natrewrite_test.json": "73f945bc536afeed145926640c7c44c1ddf87f707f9f146b18194c7b8f72eaa5",
+  "proofext_fetch.py": "ada12f54e4da81f538b04473da98d2ff3bf6c73a291e22565f47cf70dec88d92",
+  "proofext_logic.py": "87bf5923791367467b3561c85352afe2fd5aba62c82f0a48af6933a70ac3f862",
+  "resource_run.py": "7f386e3252c28e2784030f5722a69c93036a47b73ba904a2f84ceaf217b88904"
+ },
+ "test": {
+  "cases": [
+   {
+    "broken": [
+     {
+      "attribute": "kind",
+      "depth": 1,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q4",
+      "sign": "-",
+      "subject": "gary"
+     },
+     {
+      "attribute": "blue",
+      "depth": 2,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q5",
+      "sign": "+",
+      "subject": "eric"
+     },
+     {
+      "attribute": "cold",
+      "depth": 2,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q6",
+      "sign": "-",
+      "subject": "gary"
+     },
+     {
+      "attribute": "nice",
+      "depth": 3,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q7",
+      "sign": "+",
+      "subject": "eric"
+     },
+     {
+      "attribute": "nice",
+      "depth": 3,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q8",
+      "sign": "-",
+      "subject": "eric"
+     }
+    ],
+    "extra": [
+     [
+      [
+       6,
+       7
+      ],
+      "*",
+      [
+       "big",
+       "green",
+       "young"
+      ],
+      "kind"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-132",
+    "lost": [
+     [
+      [
+       6
+      ],
+      "*",
+      [
+       "big"
+      ],
+      "green"
+     ],
+     [
+      [
+       7
+      ],
+      "*",
+      [
+       "young"
+      ],
+      "kind"
+     ]
+    ],
+    "minimal_changes_order": {
+     "ambiguity": [
+      1,
+      2,
+      11,
+      12
+     ],
+     "natbudget": [
+      2,
+      5,
+      7,
+      12
+     ]
+    },
+    "unasked_lost": [
+     [
+      "eric",
+      "green"
+     ],
+     [
+      "gary",
+      "blue"
+     ],
+     [
+      "gary",
+      "green"
+     ]
+    ],
+    "unasked_spurious": [],
+    "unsupported": [],
+    "wrong_boundaries": [
+     6
+    ]
+   },
+   {
+    "broken": [
+     {
+      "attribute": "rough",
+      "depth": 0,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q1",
+      "sign": "+",
+      "subject": "alan"
+     },
+     {
+      "attribute": "kind",
+      "depth": 0,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q2",
+      "sign": "-",
+      "subject": "dave"
+     },
+     {
+      "attribute": "young",
+      "depth": 1,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q3",
+      "sign": "+",
+      "subject": "alan"
+     },
+     {
+      "attribute": "young",
+      "depth": 1,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q4",
+      "sign": "-",
+      "subject": "alan"
+     },
+     {
+      "attribute": "cold",
+      "depth": 2,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q5",
+      "sign": "+",
+      "subject": "alan"
+     },
+     {
+      "attribute": "cold",
+      "depth": 2,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q6",
+      "sign": "-",
+      "subject": "alan"
+     },
+     {
+      "attribute": "round",
+      "depth": 3,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q7",
+      "sign": "+",
+      "subject": "alan"
+     },
+     {
+      "attribute": "round",
+      "depth": 3,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q8",
+      "sign": "-",
+      "subject": "alan"
+     }
+    ],
+    "extra": [],
+    "id": "AttNonegNatLang-OWA-200",
+    "lost": [
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "big"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "blue"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "kind"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "nice"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "red"
+     ],
+     [
+      [
+       0,
+       1
+      ],
+      "alan",
+      [],
+      "rough"
+     ],
+     [
+      [
+       2,
+       3,
+       4
+      ],
+      "dave",
+      [],
+      "cold"
+     ],
+     [
+      [
+       2,
+       3,
+       4
+      ],
+      "dave",
+      [],
+      "kind"
+     ],
+     [
+      [
+       2,
+       3,
+       4
+      ],
+      "dave",
+      [],
+      "red"
+     ],
+     [
+      [
+       2,
+       3,
+       4
+      ],
+      "dave",
+      [],
+      "round"
+     ]
+    ],
+    "minimal_changes_order": {
+     "ambiguity": [
+      3,
+      5,
+      9,
+      10,
+      11
+     ],
+     "natbudget": [
+      2,
+      3,
+      5,
+      6,
+      7
+     ]
+    },
+    "unasked_lost": [
+     [
+      "alan",
+      "big"
+     ],
+     [
+      "alan",
+      "blue"
+     ],
+     [
+      "alan",
+      "kind"
+     ],
+     [
+      "alan",
+      "nice"
+     ],
+     [
+      "alan",
+      "red"
+     ],
+     [
+      "dave",
+      "cold"
+     ],
+     [
+      "dave",
+      "red"
+     ],
+     [
+      "dave",
+      "round"
+     ],
+     [
+      "dave",
+      "young"
+     ]
+    ],
+    "unasked_spurious": [],
+    "unsupported": [],
+    "wrong_boundaries": [
+     1
+    ]
+   },
+   {
+    "broken": [
+     {
+      "attribute": "green",
+      "depth": 2,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q5",
+      "sign": "+",
+      "subject": "alan"
+     },
+     {
+      "attribute": "green",
+      "depth": 2,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q6",
+      "sign": "-",
+      "subject": "dave"
+     },
+     {
+      "attribute": "red",
+      "depth": 3,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q7",
+      "sign": "+",
+      "subject": "alan"
+     },
+     {
+      "attribute": "red",
+      "depth": 3,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q8",
+      "sign": "-",
+      "subject": "alan"
+     }
+    ],
+    "extra": [
+     [
+      [
+       4,
+       5
+      ],
+      "*",
+      [
+       "big",
+       "green",
+       "young"
+      ],
+      "kind"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-455",
+    "lost": [
+     [
+      [
+       4
+      ],
+      "*",
+      [
+       "big"
+      ],
+      "green"
+     ],
+     [
+      [
+       5
+      ],
+      "*",
+      [
+       "young"
+      ],
+      "kind"
+     ]
+    ],
+    "minimal_changes_order": {
+     "ambiguity": [
+      6,
+      10,
+      14
+     ],
+     "natbudget": [
+      6,
+      12,
+      14
+     ]
+    },
+    "unasked_lost": [
+     [
+      "charlie",
+      "kind"
+     ]
+    ],
+    "unasked_spurious": [],
+    "unsupported": [],
+    "wrong_boundaries": [
+     4
+    ]
+   },
+   {
+    "broken": [
+     {
+      "attribute": "kind",
+      "depth": 0,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q1",
+      "sign": "+",
+      "subject": "gary"
+     },
+     {
+      "attribute": "nice",
+      "depth": 1,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q4",
+      "sign": "-",
+      "subject": "harry"
+     },
+     {
+      "attribute": "big",
+      "depth": 3,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q7",
+      "sign": "+",
+      "subject": "harry"
+     },
+     {
+      "attribute": "big",
+      "depth": 3,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q8",
+      "sign": "-",
+      "subject": "harry"
+     }
+    ],
+    "extra": [],
+    "id": "AttNonegNatLang-OWA-363",
+    "lost": [
+     [
+      [
+       2,
+       3
+      ],
+      "gary",
+      [],
+      "blue"
+     ],
+     [
+      [
+       2,
+       3
+      ],
+      "gary",
+      [],
+      "kind"
+     ],
+     [
+      [
+       2,
+       3
+      ],
+      "gary",
+      [],
+      "red"
+     ],
+     [
+      [
+       2,
+       3
+      ],
+      "gary",
+      [],
+      "round"
+     ],
+     [
+      [
+       4
+      ],
+      "harry",
+      [],
+      "cold"
+     ],
+     [
+      [
+       4
+      ],
+      "harry",
+      [],
+      "kind"
+     ]
+    ],
+    "minimal_changes_order": {
+     "ambiguity": [
+      1,
+      9,
+      13
+     ],
+     "natbudget": [
+      1,
+      10,
+      14
+     ]
+    },
+    "unasked_lost": [
+     [
+      "gary",
+      "blue"
+     ],
+     [
+      "gary",
+      "red"
+     ],
+     [
+      "gary",
+      "round"
+     ],
+     [
+      "harry",
+      "cold"
+     ],
+     [
+      "harry",
+      "kind"
+     ],
+     [
+      "harry",
+      "rough"
+     ]
+    ],
+    "unasked_spurious": [],
+    "unsupported": [],
+    "wrong_boundaries": [
+     3
+    ]
+   },
+   {
+    "broken": [
+     {
+      "attribute": "rough",
+      "depth": 1,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q3",
+      "sign": "+",
+      "subject": "dave"
+     },
+     {
+      "attribute": "kind",
+      "depth": 3,
+      "official": true,
+      "predicted": "Unknown",
+      "qid": "Q7",
+      "sign": "+",
+      "subject": "dave"
+     },
+     {
+      "attribute": "kind",
+      "depth": 3,
+      "official": false,
+      "predicted": "Unknown",
+      "qid": "Q8",
+      "sign": "-",
+      "subject": "dave"
+     }
+    ],
+    "extra": [
+     [
+      [
+       5,
+       6
+      ],
+      "*",
+      [
+       "red",
+       "rough",
+       "young"
+      ],
+      "kind"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-270",
+    "lost": [
+     [
+      [
+       5
+      ],
+      "*",
+      [
+       "red"
+      ],
+      "rough"
+     ],
+     [
+      [
+       6
+      ],
+      "*",
+      [
+       "young"
+      ],
+      "kind"
+     ]
+    ],
+    "minimal_changes_order": {
+     "ambiguity": [
+      4,
+      14
+     ],
+     "natbudget": [
+      2,
+      3
+     ]
+    },
+    "unasked_lost": [
+     [
+      "dave",
+      "nice"
+     ]
+    ],
+    "unasked_spurious": [],
+    "unsupported": [],
+    "wrong_boundaries": [
+     5
+    ]
+   }
+  ],
+  "counts": {
+   "all_pairs": 19280,
+   "boundaries": 4615,
+   "boundary_error_docs": 5,
+   "boundary_errors": 5,
+   "coarse": 1059,
+   "coarse_distinct_closures": 2458,
+   "coarse_excludes": 0,
+   "coarse_worlds": 3717,
+   "distinct": 6670,
+   "docs": 482,
+   "fixed_graph_discrepancy_docs": 0,
+   "no_complete_support": 0,
+   "people": 1928,
+   "queries": 8008,
+   "right_without_support": 0,
+   "segments": 5097,
+   "skipped_groups": 2,
+   "tight_distinct_closures": 524,
+   "tight_worlds": 531
+  },
+  "depths": {
+   "0": {
+    "lost": 3,
+    "n": 964
+   },
+   "1": {
+    "lost": 5,
+    "n": 964
+   },
+   "2": {
+    "lost": 6,
+    "n": 964
+   },
+   "3": {
+    "lost": 10,
+    "n": 964
+   },
+   "4": {
+    "lost": 0,
+    "n": 136
+   },
+   "5": {
+    "lost": 0,
+    "n": 12
+   }
+  },
+  "edits": {
+   "attribute": {
+    "all_supplement_differences": 38038574,
+    "ambiguity_k1": 4179,
+    "ambiguity_k12": 23178,
+    "ambiguity_k4": 12699,
+    "ambiguity_k8": 18805,
+    "asked": 24885,
+    "asked_detectable": 24885,
+    "current_detectable": 42111,
+    "current_pair_changes": 103250,
+    "duplicate_equivalent": 805,
+    "duplicate_target": 11432,
+    "equivalent": 1548,
+    "expected_k1": 3389.6649664786387,
+    "expected_k12": 23223.931240997743,
+    "expected_k4": 11403.215029516075,
+    "expected_k8": 18514.27468094266,
+    "future_detectable": 42111,
+    "lost_pairs": 37555,
+    "min_added_0": 42111,
+    "natbudget_k1": 4205,
+    "natbudget_k12": 23188,
+    "natbudget_k4": 12625,
+    "natbudget_k8": 18893,
+    "paired_supplements_affected_people": 44706816,
+    "paired_supplements_all_people": 178827264,
+    "paired_supplements_up_to_one": 1920996,
+    "paired_supplements_up_to_three": 30735936,
+    "scalar_full_scan_calls": 87318,
+    "single_or_empty": 42111,
+    "spurious_pairs": 9440,
+    "unasked": 17226,
+    "variants": 43659
+   },
+   "direction": {
+    "all_supplement_differences": 9446662,
+    "ambiguity_k1": 806,
+    "ambiguity_k12": 3784,
+    "ambiguity_k4": 2485,
+    "ambiguity_k8": 3404,
+    "asked": 3909,
+    "asked_detectable": 3909,
+    "calls_to_first_or_all": 10944,
+    "current_detectable": 4444,
+    "current_pair_changes": 9628,
+    "duplicate_equivalent": 0,
+    "duplicate_target": 22,
+    "equivalent": 19,
+    "expected_k1": 567.5162877499196,
+    "expected_k12": 3702.0519687227606,
+    "expected_k4": 1901.0599932059527,
+    "expected_k8": 3035.7506146760516,
+    "extra_witness_0": 2405,
+    "extra_witness_1": 237,
+    "extra_witness_2": 4,
+    "future_detectable": 7090,
+    "lost_pairs": 7589,
+    "min_added_0": 4444,
+    "min_added_1": 1734,
+    "min_added_2": 789,
+    "min_added_3": 123,
+    "natbudget_k1": 825,
+    "natbudget_k12": 3808,
+    "natbudget_k4": 2423,
+    "natbudget_k8": 3435,
+    "paired_supplements_affected_people": 29118464,
+    "paired_supplements_all_people": 29118464,
+    "paired_supplements_up_to_one": 312796,
+    "paired_supplements_up_to_three": 5004736,
+    "requires_new_facts": 2646,
+    "scalar_full_scan_calls": 56872,
+    "single_or_empty": 6178,
+    "spurious_pairs": 366,
+    "unasked": 535,
+    "variants": 7109
+   },
+   "subject": {
+    "all_supplement_differences": 14978837,
+    "ambiguity_k1": 1678,
+    "ambiguity_k12": 7901,
+    "ambiguity_k4": 4754,
+    "ambiguity_k8": 6614,
+    "asked": 8444,
+    "asked_detectable": 8444,
+    "current_detectable": 14293,
+    "current_pair_changes": 39919,
+    "duplicate_equivalent": 146,
+    "duplicate_target": 3890,
+    "equivalent": 260,
+    "expected_k1": 1371.6177280494803,
+    "expected_k12": 7948.207007904844,
+    "expected_k4": 4312.983364330867,
+    "expected_k8": 6573.770034918619,
+    "future_detectable": 14293,
+    "lost_pairs": 14850,
+    "min_added_0": 14293,
+    "natbudget_k1": 1693,
+    "natbudget_k12": 7916,
+    "natbudget_k4": 4722,
+    "natbudget_k8": 6619,
+    "paired_supplements_affected_people": 29804544,
+    "paired_supplements_all_people": 59609088,
+    "paired_supplements_up_to_one": 640332,
+    "paired_supplements_up_to_three": 10245312,
+    "scalar_full_scan_calls": 58212,
+    "single_or_empty": 14293,
+    "spurious_pairs": 4181,
+    "unasked": 5849,
+    "variants": 14553
+   }
+  },
+  "errors": {
+   "all_pairs": {
+    "docs": 482,
+    "error_docs": 5,
+    "lost": 37,
+    "lost_docs": 5,
+    "n": 19280,
+    "proved": 6897,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 12383
+   },
+   "ambiguity_after_clean1": {
+    "docs": 480,
+    "error_docs": 3,
+    "lost": 10,
+    "lost_docs": 3,
+    "n": 6160,
+    "proved": 2425,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 3735
+   },
+   "ambiguity_after_clean12": {
+    "docs": 477,
+    "error_docs": 0,
+    "lost": 0,
+    "lost_docs": 0,
+    "n": 875,
+    "proved": 286,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 589
+   },
+   "ambiguity_after_clean4": {
+    "docs": 478,
+    "error_docs": 1,
+    "lost": 3,
+    "lost_docs": 1,
+    "n": 4701,
+    "proved": 1717,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 2984
+   },
+   "ambiguity_after_clean8": {
+    "docs": 477,
+    "error_docs": 0,
+    "lost": 0,
+    "lost_docs": 0,
+    "n": 2783,
+    "proved": 942,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 1841
+   },
+   "ambiguity_k1": {
+    "docs": 482,
+    "error_docs": 2,
+    "lost": 2,
+    "lost_docs": 2,
+    "n": 482,
+    "proved": 229,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 253
+   },
+   "ambiguity_k12": {
+    "docs": 482,
+    "error_docs": 5,
+    "lost": 14,
+    "lost_docs": 5,
+    "n": 5784,
+    "proved": 2375,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 3409
+   },
+   "ambiguity_k4": {
+    "docs": 482,
+    "error_docs": 4,
+    "lost": 5,
+    "lost_docs": 4,
+    "n": 1928,
+    "proved": 931,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 997
+   },
+   "ambiguity_k8": {
+    "docs": 482,
+    "error_docs": 5,
+    "lost": 7,
+    "lost_docs": 5,
+    "n": 3856,
+    "proved": 1708,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 2148
+   },
+   "ambiguity_next1": {
+    "docs": 482,
+    "error_docs": 5,
+    "lost": 15,
+    "lost_docs": 5,
+    "n": 6188,
+    "proved": 2437,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 3751
+   },
+   "ambiguity_next12": {
+    "docs": 482,
+    "error_docs": 3,
+    "lost": 3,
+    "lost_docs": 3,
+    "n": 886,
+    "proved": 291,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 595
+   },
+   "ambiguity_next4": {
+    "docs": 482,
+    "error_docs": 5,
+    "lost": 12,
+    "lost_docs": 5,
+    "n": 4742,
+    "proved": 1735,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 3007
+   },
+   "ambiguity_next8": {
+    "docs": 482,
+    "error_docs": 5,
+    "lost": 10,
+    "lost_docs": 5,
+    "n": 2814,
+    "proved": 958,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 1856
+   },
+   "distinct_all": {
+    "docs": 482,
+    "error_docs": 5,
+    "lost": 17,
+    "lost_docs": 5,
+    "n": 6670,
+    "proved": 2666,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 4004
+   },
+   "fixed_groups_all": {
+    "docs": 482,
+    "error_docs": 0,
+    "lost": 0,
+    "lost_docs": 0,
+    "n": 8008,
+    "proved": 4004,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 4004
+   },
+   "fixed_groups_pairs": {
+    "docs": 482,
+    "error_docs": 0,
+    "lost": 0,
+    "lost_docs": 0,
+    "n": 19280,
+    "proved": 6897,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 12383
+   },
+   "natbudget_after_clean1": {
+    "docs": 481,
+    "error_docs": 4,
+    "lost": 14,
+    "lost_docs": 4,
+    "n": 6174,
+    "proved": 2428,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 3746
+   },
+   "natbudget_after_clean12": {
+    "docs": 477,
+    "error_docs": 0,
+    "lost": 0,
+    "lost_docs": 0,
+    "n": 875,
+    "proved": 273,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 602
+   },
+   "natbudget_after_clean4": {
+    "docs": 478,
+    "error_docs": 1,
+    "lost": 3,
+    "lost_docs": 1,
+    "n": 4701,
+    "proved": 1726,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 2975
+   },
+   "natbudget_after_clean8": {
+    "docs": 477,
+    "error_docs": 0,
+    "lost": 0,
+    "lost_docs": 0,
+    "n": 2783,
+    "proved": 905,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 1878
+   },
+   "natbudget_k1": {
+    "docs": 482,
+    "error_docs": 1,
+    "lost": 1,
+    "lost_docs": 1,
+    "n": 482,
+    "proved": 232,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 250
+   },
+   "natbudget_k12": {
+    "docs": 482,
+    "error_docs": 5,
+    "lost": 15,
+    "lost_docs": 5,
+    "n": 5784,
+    "proved": 2388,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 3396
+   },
+   "natbudget_k4": {
+    "docs": 482,
+    "error_docs": 4,
+    "lost": 6,
+    "lost_docs": 4,
+    "n": 1928,
+    "proved": 924,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 1004
+   },
+   "natbudget_k8": {
+    "docs": 482,
+    "error_docs": 5,
+    "lost": 12,
+    "lost_docs": 5,
+    "n": 3856,
+    "proved": 1751,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 2105
+   },
+   "natbudget_next1": {
+    "docs": 482,
+    "error_docs": 5,
+    "lost": 16,
+    "lost_docs": 5,
+    "n": 6188,
+    "proved": 2434,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 3754
+   },
+   "natbudget_next12": {
+    "docs": 482,
+    "error_docs": 2,
+    "lost": 2,
+    "lost_docs": 2,
+    "n": 886,
+    "proved": 278,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 608
+   },
+   "natbudget_next4": {
+    "docs": 482,
+    "error_docs": 4,
+    "lost": 11,
+    "lost_docs": 4,
+    "n": 4742,
+    "proved": 1742,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 3000
+   },
+   "natbudget_next8": {
+    "docs": 482,
+    "error_docs": 3,
+    "lost": 5,
+    "lost_docs": 3,
+    "n": 2814,
+    "proved": 915,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 1899
+   },
+   "reverse_all": {
+    "docs": 482,
+    "error_docs": 480,
+    "lost": 2860,
+    "lost_docs": 479,
+    "n": 8008,
+    "proved": 4004,
+    "spurious": 124,
+    "spurious_docs": 100,
+    "unknown": 4004
+   },
+   "signed_all": {
+    "docs": 482,
+    "error_docs": 5,
+    "lost": 24,
+    "lost_docs": 5,
+    "n": 8008,
+    "proved": 4004,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 4004
+   },
+   "unasked": {
+    "docs": 482,
+    "error_docs": 5,
+    "lost": 20,
+    "lost_docs": 5,
+    "n": 12610,
+    "proved": 4231,
+    "spurious": 0,
+    "spurious_docs": 0,
+    "unknown": 8379
+   }
+  },
+  "examples": {
+   "attribute_asked": {
+    "asked_changed": [
+     [
+      "charlie",
+      "blue"
+     ],
+     [
+      "charlie",
+      "nice"
+     ],
+     [
+      "charlie",
+      "rough"
+     ]
+    ],
+    "change": [
+     "charlie",
+     "blue",
+     "big"
+    ],
+    "changed_pairs": [
+     [
+      "charlie",
+      "blue"
+     ],
+     [
+      "charlie",
+      "nice"
+     ],
+     [
+      "charlie",
+      "rough"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-291",
+    "min_extra": 0
+   },
+   "attribute_unasked": {
+    "asked_changed": [],
+    "change": [
+     "charlie",
+     "cold",
+     "round"
+    ],
+    "changed_pairs": [
+     [
+      "charlie",
+      "round"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-291",
+    "min_extra": 0
+   },
+   "direction_asked": {
+    "asked_changed": [
+     [
+      "charlie",
+      "rough"
+     ],
+     [
+      "fred",
+      "big"
+     ],
+     [
+      "fred",
+      "cold"
+     ]
+    ],
+    "change": [
+     1,
+     "rough",
+     "blue"
+    ],
+    "changed_body": [
+     "kind",
+     "rough"
+    ],
+    "changed_pairs": [
+     [
+      "charlie",
+      "rough"
+     ],
+     [
+      "fred",
+      "big"
+     ],
+     [
+      "fred",
+      "cold"
+     ],
+     [
+      "fred",
+      "rough"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-291",
+    "min_extra": 0,
+    "original_body": [
+     "blue",
+     "kind"
+    ]
+   },
+   "direction_requires_new_facts": {
+    "asked_changed": [],
+    "change": [
+     0,
+     "green",
+     "nice"
+    ],
+    "changed_body": [
+     "green",
+     "round",
+     "young"
+    ],
+    "changed_pairs": [],
+    "extra": [
+     "green",
+     "young"
+    ],
+    "id": "AttNonegNatLang-OWA-291",
+    "lost": [],
+    "min_extra": 2,
+    "original_body": [
+     "nice",
+     "round",
+     "young"
+    ],
+    "spurious": [
+     "nice"
+    ],
+    "subject": "harry"
+   },
+   "direction_unasked": {
+    "asked_changed": [],
+    "change": [
+     5,
+     "big",
+     "round"
+    ],
+    "changed_body": [
+     "big",
+     "kind"
+    ],
+    "changed_pairs": [
+     [
+      "charlie",
+      "round"
+     ],
+     [
+      "fred",
+      "round"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-291",
+    "min_extra": 0,
+    "original_body": [
+     "kind",
+     "round"
+    ]
+   },
+   "subject_asked": {
+    "asked_changed": [
+     [
+      "charlie",
+      "blue"
+     ],
+     [
+      "charlie",
+      "nice"
+     ],
+     [
+      "charlie",
+      "rough"
+     ]
+    ],
+    "change": [
+     "charlie",
+     "dave",
+     "blue"
+    ],
+    "changed_pairs": [
+     [
+      "charlie",
+      "big"
+     ],
+     [
+      "charlie",
+      "blue"
+     ],
+     [
+      "charlie",
+      "nice"
+     ],
+     [
+      "charlie",
+      "rough"
+     ],
+     [
+      "dave",
+      "blue"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-291",
+    "min_extra": 0
+   },
+   "subject_unasked": {
+    "asked_changed": [],
+    "change": [
+     "charlie",
+     "harry",
+     "cold"
+    ],
+    "changed_pairs": [
+     [
+      "harry",
+      "cold"
+     ]
+    ],
+    "id": "AttNonegNatLang-OWA-291",
+    "min_extra": 0
+   }
+  },
+  "fields": {
+   "fact_attr": {
+    "documents_unequal": 2,
+    "extra": 0,
+    "matched": 4835,
+    "missing": 16,
+    "predicted": 4835,
+    "reference": 4851
+   },
+   "fact_binding": {
+    "documents_unequal": 2,
+    "extra": 0,
+    "matched": 4835,
+    "missing": 16,
+    "predicted": 4835,
+    "reference": 4851
+   },
+   "fact_content": {
+    "documents_unequal": 2,
+    "extra": 0,
+    "matched": 4835,
+    "missing": 16,
+    "predicted": 4835,
+    "reference": 4851
+   },
+   "fact_subject": {
+    "documents_unequal": 2,
+    "extra": 0,
+    "matched": 1789,
+    "missing": 4,
+    "predicted": 1789,
+    "reference": 1793
+   },
+   "rule_attrs": {
+    "documents_unequal": 3,
+    "extra": 3,
+    "matched": 2965,
+    "missing": 6,
+    "predicted": 2968,
+    "reference": 2971
+   },
+   "rule_body": {
+    "documents_unequal": 3,
+    "extra": 3,
+    "matched": 2965,
+    "missing": 6,
+    "predicted": 2968,
+    "reference": 2971
+   },
+   "rule_content": {
+    "documents_unequal": 3,
+    "extra": 3,
+    "matched": 2963,
+    "missing": 6,
+    "predicted": 2966,
+    "reference": 2969
+   },
+   "rule_directed": {
+    "documents_unequal": 3,
+    "extra": 3,
+    "matched": 2965,
+    "missing": 6,
+    "predicted": 2968,
+    "reference": 2971
+   },
+   "rule_edges": {
+    "documents_unequal": 3,
+    "extra": 9,
+    "matched": 7103,
+    "missing": 6,
+    "predicted": 7112,
+    "reference": 7109
+   },
+   "rule_head": {
+    "documents_unequal": 3,
+    "extra": 3,
+    "matched": 2965,
+    "missing": 6,
+    "predicted": 2968,
+    "reference": 2971
+   },
+   "source_props": {
+    "documents_unequal": 5,
+    "extra": 12,
+    "matched": 14903,
+    "missing": 28,
+    "predicted": 14915,
+    "reference": 14931
+   }
+  },
+  "finite_extensions": {
+   "changed_pair_somewhere": 60,
+   "changed_subject_worlds": 7944,
+   "lost": 17328,
+   "only_after_supplement": 23,
+   "only_after_supplement_among_asked": 10,
+   "pair_supplements": 19742720,
+   "spurious": 0,
+   "subject_worlds": 1974272
+  },
+  "lexical": {
+   "arity_1": 304,
+   "arity_2": 1196,
+   "arity_3": 1471,
+   "facts": 4851,
+   "raw_names": 1793,
+   "raw_names_found": 1793,
+   "raw_props": 14931,
+   "raw_props_found": 14931,
+   "raw_rule_attr_set": 2971,
+   "rules": 2971,
+   "same_bag_direction_wrong": 0,
+   "same_rule_bag": 2965
+  },
+  "local_checks": {
+   "calls": 40,
+   "changed_sets": 5,
+   "docs": 482,
+   "exhaustive_pairs": 1974272,
+   "goals": 52,
+   "misses": 31,
+   "non_equivalent_docs": 5,
+   "subjects": 1928
+  },
+  "natbudget_full": {
+   "answered": 2373,
+   "confirmed": 2373,
+   "proved": 2388,
+   "unknown": 3396,
+   "wrong_on_unknown": 0
+  },
+  "source": {
+   "bytes": 7455083,
+   "compressed_size": 583862,
+   "crc32": "0x91dca453",
+   "path": "proofwriter-dataset-V2020.12.3/OWA/NatLang/meta-test.jsonl",
+   "sha256": "2be19f980e9ccde1ff26e7a0787b61f0c85264a400cad501866df575accade2b",
+   "zip_offset": 211459084
+  },
+  "warnings": {
+   "coarse_complete": {
+    "caught": 37,
+    "correct_flagged": 3384,
+    "documents": 482,
+    "errors": 37,
+    "flagged": 3421,
+    "flagged_docs": 416,
+    "lost_caught": 37,
+    "n": 19280,
+    "spurious_caught": 0,
+    "unflagged_errors": 0
+   },
+   "coarse_distinct": {
+    "caught": 17,
+    "correct_flagged": 1634,
+    "documents": 482,
+    "errors": 17,
+    "flagged": 1651,
+    "flagged_docs": 390,
+    "lost_caught": 17,
+    "n": 6670,
+    "spurious_caught": 0,
+    "unflagged_errors": 0
+   },
+   "coarse_k1": {
+    "caught": 1,
+    "correct_flagged": 136,
+    "documents": 482,
+    "errors": 1,
+    "flagged": 137,
+    "flagged_docs": 137,
+    "lost_caught": 1,
+    "n": 482,
+    "spurious_caught": 0,
+    "unflagged_errors": 0
+   },
+   "coarse_k12": {
+    "caught": 15,
+    "correct_flagged": 1473,
+    "documents": 482,
+    "errors": 15,
+    "flagged": 1488,
+    "flagged_docs": 385,
+    "lost_caught": 15,
+    "n": 5784,
+    "spurious_caught": 0,
+    "unflagged_errors": 0
+   },
+   "coarse_k4": {
+    "caught": 6,
+    "correct_flagged": 553,
+    "documents": 482,
+    "errors": 6,
+    "flagged": 559,
+    "flagged_docs": 321,
+    "lost_caught": 6,
+    "n": 1928,
+    "spurious_caught": 0,
+    "unflagged_errors": 0
+   },
+   "coarse_k8": {
+    "caught": 12,
+    "correct_flagged": 1063,
+    "documents": 482,
+    "errors": 12,
+    "flagged": 1075,
+    "flagged_docs": 364,
+    "lost_caught": 12,
+    "n": 3856,
+    "spurious_caught": 0,
+    "unflagged_errors": 0
+   },
+   "coarse_signed": {
+    "caught": 24,
+    "correct_flagged": 2375,
+    "documents": 482,
+    "errors": 24,
+    "flagged": 2399,
+    "flagged_docs": 390,
+    "lost_caught": 24,
+    "n": 8008,
+    "spurious_caught": 0,
+    "unflagged_errors": 0
+   },
+   "tight_complete": {
+    "caught": 23,
+    "correct_flagged": 147,
+    "documents": 482,
+    "errors": 37,
+    "flagged": 170,
+    "flagged_docs": 41,
+    "lost_caught": 23,
+    "n": 19280,
+    "spurious_caught": 0,
+    "unflagged_errors": 14
+   },
+   "tight_distinct": {
+    "caught": 8,
+    "correct_flagged": 95,
+    "documents": 482,
+    "errors": 17,
+    "flagged": 103,
+    "flagged_docs": 38,
+    "lost_caught": 8,
+    "n": 6670,
+    "spurious_caught": 0,
+    "unflagged_errors": 9
+   },
+   "tight_signed": {
+    "caught": 12,
+    "correct_flagged": 146,
+    "documents": 482,
+    "errors": 24,
+    "flagged": 158,
+    "flagged_docs": 38,
+    "lost_caught": 12,
+    "n": 8008,
+    "spurious_caught": 0,
+    "unflagged_errors": 12
+   }
+  }
+ }
+}

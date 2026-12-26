@@ -1,0 +1,133 @@
+{
+ "lock": "bac00882eddde8e81e15bd0cb7091cc89a3060b6500863838ca69dbab16bc867",
+ "reports": {
+  "delete": {
+   "counts": {
+    "docs": 421,
+    "total_arrivals": 1684,
+    "distinct_arrivals": 1684,
+    "reuse_faster": 421,
+    "packed_faster": 421
+   },
+   "times": {
+    "reuse": {
+     "rows": 4791,
+     "steps": 25186,
+     "master_states": 11,
+     "interval_builds": 827,
+     "inherited": 5467,
+     "same_low": 848,
+     "reused_interval": 857,
+     "ns": 40608300,
+     "nodes": 56,
+     "apply": 16,
+     "operations": 126,
+     "opt_states": 3,
+     "opt_shared": 2,
+     "oracle_visits": 0,
+     "cegis_rounds": 0,
+     "fallback": 3
+    },
+    "rebuild": {
+     "steps": 68144,
+     "rows": 19190,
+     "edges": 16,
+     "master_states": 16,
+     "unresolved": 4,
+     "fallback": 3,
+     "ns": 91959900,
+     "nodes": 56,
+     "apply": 16,
+     "operations": 126,
+     "opt_states": 3,
+     "opt_shared": 2,
+     "oracle_visits": 0,
+     "cegis_rounds": 0
+    },
+    "packed": {
+     "rows": 4791,
+     "steps": 41746,
+     "master_states": 11,
+     "interval_builds": 1684,
+     "same_low": 848,
+     "ns": 54154000,
+     "nodes": 56,
+     "apply": 16,
+     "operations": 126,
+     "opt_states": 3,
+     "opt_shared": 2,
+     "oracle_visits": 0,
+     "cegis_rounds": 0,
+     "fallback": 3
+    }
+   }
+  },
+  "all": {
+   "counts": {
+    "docs": 948,
+    "total_arrivals": 3792,
+    "distinct_arrivals": 3785,
+    "reuse_faster": 947,
+    "packed_faster": 948
+   },
+   "times": {
+    "rebuild": {
+     "steps": 196426,
+     "rows": 736551,
+     "edges": 1452,
+     "master_states": 1499,
+     "unresolved": 102,
+     "fallback": 93,
+     "ns": 473263100,
+     "nodes": 29226,
+     "apply": 34895,
+     "operations": 89952,
+     "opt_states": 1182,
+     "opt_shared": 805,
+     "oracle_visits": 0,
+     "cegis_rounds": 0
+    },
+    "reuse": {
+     "rows": 183540,
+     "steps": 98217,
+     "master_states": 1245,
+     "interval_builds": 2995,
+     "inherited": 11449,
+     "ns": 267439100,
+     "same_low": 763,
+     "reused_interval": 790,
+     "nodes": 29226,
+     "apply": 34895,
+     "operations": 89952,
+     "opt_states": 1182,
+     "opt_shared": 805,
+     "oracle_visits": 0,
+     "cegis_rounds": 0,
+     "fallback": 93,
+     "bypass": 7
+    },
+    "packed": {
+     "rows": 183540,
+     "steps": 115042,
+     "master_states": 1245,
+     "interval_builds": 3792,
+     "ns": 284765100,
+     "same_low": 763,
+     "nodes": 29226,
+     "apply": 34895,
+     "operations": 89952,
+     "opt_states": 1182,
+     "opt_shared": 805,
+     "oracle_visits": 0,
+     "cegis_rounds": 0,
+     "fallback": 93
+    }
+   }
+  }
+ },
+ "end": {
+  "rss": 34242560,
+  "peak": 52826112,
+  "available": 3397963776
+ }
+}

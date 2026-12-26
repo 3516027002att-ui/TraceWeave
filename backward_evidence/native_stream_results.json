@@ -1,0 +1,334 @@
+{
+ "plan": "Canonical prerecorded record IDs and valid alternative ID sequences. Every eighth in-scope record retokenized per code point to construct a different legal stream. Not a sample of actual model decoding. Same vocabulary, no control tokens, no normalization changes, complete UTF8 at record end. Re-encoding assesses canonical cost only.",
+ "scope": "Per-record CPU alignment from pre-loaded text or IDs to native intervals. No ranking, model, network, IPC or token generation. Hot uses a precomputed observed-ID dictionary. Offsets supplied is a reference-only lower bound, costs to produce/transfer the alignment are excluded. Reuse rows across methods but allocation and table cold start included unless marked hot.",
+ "source_sha": {
+  "native_stream.py": "fbd0cfe24534d6fe238f0e8c8f3cbb7875f86ede4838cf3b733746f051dd23f9",
+  "stream_results.json": "8fb8714f6931fcbb86678f41525178ae6912c685c967e8e0884a859fb62b1de9",
+  "evidence_units.py": "5c9fe7d690006acb54ccaed3cea5e3165f74cb33a1dbafa4ba481d57da8391a9",
+  "natural_ref_sources.json": "d1894e8489ddc7daa1bccbdfb39f78eba49928301f1323626d2c18ac35d994a7"
+ },
+ "tokenizer": "1ea54127d3bd52f6d753d9257b32a6380b873907",
+ "python": "3.12.10",
+ "inputs": {
+  "laws": {
+   "excluded": {},
+   "checked": {
+    "canonical_records": 4595,
+    "canonical_ids": 264816,
+    "canonical_units": 264673,
+    "shared_character_units": 143,
+    "alternatives": 575,
+    "alternative_ids": 62950,
+    "roundtrip_alters_ids": 575,
+    "roundtrip_alters_count": 575,
+    "vocabulary_entries": 10615,
+    "partial_bytes_entries": 48
+   },
+   "ms": {
+    "text_bpe": {
+     "ms": 463.1093,
+     "samples_ms": [
+      444.1419,
+      481.6099,
+      493.493,
+      463.1093,
+      461.6314
+     ]
+    },
+    "ids_cold": {
+     "ms": 133.2166,
+     "samples_ms": [
+      141.1543,
+      133.2166,
+      120.8781,
+      128.3313,
+      142.8828
+     ]
+    },
+    "ids_hot": {
+     "ms": 105.8237,
+     "samples_ms": [
+      115.4678,
+      105.8237,
+      104.3972,
+      120.8464,
+      97.7363
+     ]
+    },
+    "decode_reencode": {
+     "ms": 522.7673,
+     "samples_ms": [
+      519.2086,
+      510.0617,
+      526.6154,
+      522.7673,
+      537.8567
+     ]
+    },
+    "offsets_supplied": {
+     "ms": 0.6815,
+     "samples_ms": [
+      0.6035,
+      0.7501,
+      0.6815,
+      0.6149,
+      0.6965
+     ]
+    }
+   },
+   "proof_sha256": "89729f0429263cabd48a92ffc73595b617f19f14e1a8a08ecd79bca1ef229534",
+   "distinct_observed_ids": 10238,
+   "u32_id_bytes": 1059264,
+   "u32_two_offset_bytes": 2118528
+  },
+  "markdown": {
+   "excluded": {},
+   "checked": {
+    "canonical_records": 2955,
+    "canonical_ids": 92310,
+    "canonical_units": 92267,
+    "shared_character_units": 39,
+    "alternatives": 370,
+    "alternative_ids": 27122,
+    "roundtrip_alters_ids": 370,
+    "roundtrip_alters_count": 370,
+    "vocabulary_entries": 9330,
+    "partial_bytes_entries": 30
+   },
+   "ms": {
+    "text_bpe": {
+     "ms": 185.1724,
+     "samples_ms": [
+      199.2012,
+      182.9252,
+      182.9401,
+      196.5004,
+      185.1724
+     ]
+    },
+    "ids_cold": {
+     "ms": 54.3412,
+     "samples_ms": [
+      44.9851,
+      56.8467,
+      54.6156,
+      54.3412,
+      53.983
+     ]
+    },
+    "ids_hot": {
+     "ms": 40.9653,
+     "samples_ms": [
+      40.1671,
+      40.9653,
+      41.7465,
+      43.6019,
+      39.5486
+     ]
+    },
+    "decode_reencode": {
+     "ms": 209.9684,
+     "samples_ms": [
+      212.8418,
+      209.9684,
+      204.1108,
+      211.0109,
+      201.4774
+     ]
+    },
+    "offsets_supplied": {
+     "ms": 0.4153,
+     "samples_ms": [
+      0.4048,
+      7.58,
+      0.3382,
+      0.4153,
+      0.435
+     ]
+    }
+   },
+   "proof_sha256": "ca56035c1425416879fd2a02e1d0a4e430f73b4732a5e9d847326c34cad70894",
+   "distinct_observed_ids": 9010,
+   "u32_id_bytes": 369240,
+   "u32_two_offset_bytes": 738480
+  }
+ },
+ "markdown_files": {
+  "API_V1.md": "a2eb3eb1bdb58c779aea4c0b56c74425eabd5c33992338844192aa5577cd13ce",
+  "BACKEND_LIGHTWEIGHT_AGENT_TASKS.md": "d5f84824cfdab8a1090bbcd7cecb5390d3d2c533997ec61ea5366bb43fd682b2",
+  "decisions/2026-12-15-heraclitus-boost-architecture.md": "b1ec895ca7569f5a3821eb6e13656a024823be2f5df5000b60f46c0dc2a65cb4",
+  "DESIGN_DECISIONS.md": "fa763186410858861082719b289a4365b5973e94f3d363cbe140d91509e467c5",
+  "discussions/2026-07-30-tiered-execution-environments.md": "2f66d2537fcaa2ffa01802df84fa8df445326c1e0c8d0f7afe03a64f473f0ed2",
+  "discussions/2026-08-13-dsh-harness-design-notes.md": "d3cc1797030ecc9158fd43aaae60d502cf9532ec0cb61be8d4711804f1e485c7",
+  "discussions/2026-08-13-model-operable-session-tree.md": "e63db6d8afdf69ada30ccae73921e438517aa5ea257155fbce29d809bc834132",
+  "discussions/2026-08-13-no-blind-delegation.md": "d16c7e8071c93f0a38a2b70507bd6425d30144b6de4ecf2a729e458e4a7783dd",
+  "discussions/2026-08-13-spatiotemporal-composability-notes.md": "c460f0e3a501bbbe0bd93ab743ac5be20773be21b5d368bb6ec592e59287e06a",
+  "discussions/2026-08-14-heraclitus-runtime-gates.md": "f510b8a1abdb0fdb221c618a013c77e566cfcc4f757d99f5baa8f17358b9e679",
+  "discussions/2026-10-10-generative-ui-native-capability.md": "3caea15c1c2e42fed4db52c6928b92fdaf5d5bfaa345cef72805f02bf18d56f9",
+  "discussions/2026-12-17-fluid-motion-physics-and-apple-skill-research.md": "bded5001cb52c5a2b948e253f35f465dd88a97b6f6ffa9d94f6d7b7fd2092d0b",
+  "FRONTEND_REVIEW.md": "43484130bdbbaaf21025370e8feff8ba464483652d4125cce4a211f51e3c16f5",
+  "FRONTEND_SPEC.md": "3c3988e9f1c73cfce5ca585a0a01fc44c38fc3c184bb0f3ea7f1ddfe01ea3ebc",
+  "PERFORMANCE_OPEN_QUESTIONS.md": "a8a671f7fb16f552de59b1336d5a0d45904716764faab8ca62310dd6256924a8",
+  "PRD.md": "ae27f393b05f69a3962fc0b91245d289f49d08be57ce59f34e50ba0e4f9effe3"
+ },
+ "changes_from_first_stream": [
+  "API_V1.md",
+  "FRONTEND_REVIEW.md",
+  "PRD.md"
+ ],
+ "witnesses": [
+  {
+   "text": "不得",
+   "canonical": [
+    97499
+   ],
+   "alternative": [
+    95753,
+    95930
+   ],
+   "units": [
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     1,
+     2
+    ]
+   ]
+  },
+  {
+   "text": "只有",
+   "canonical": [
+    98606
+   ],
+   "alternative": [
+    96227,
+    95762
+   ],
+   "units": [
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     1,
+     2
+    ]
+   ]
+  },
+  {
+   "text": "经营者",
+   "canonical": [
+    105345
+   ],
+   "alternative": [
+    95910,
+    96180,
+    96043
+   ],
+   "units": [
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     2,
+     3
+    ]
+   ]
+  },
+  {
+   "text": "甲囧𨫥",
+   "canonical": [
+    96927,
+    95752,
+    100,
+    172,
+    101,
+    104,
+    98
+   ],
+   "alternative": [
+    96927,
+    95752,
+    100,
+    172,
+    101,
+    104,
+    98
+   ],
+   "units": [
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     1,
+     3
+    ],
+    [
+     2,
+     3,
+     3,
+     7
+    ]
+   ]
+  },
+  {
+   "text": "不支持",
+   "canonical": [
+    115881
+   ],
+   "alternative": [
+    95753,
+    96331,
+    96256
+   ],
+   "units": [
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     2,
+     1,
+     2
+    ],
+    [
+     2,
+     3,
+     2,
+     3
+    ]
+   ]
+  }
+ ],
+ "peak_mib": 225.84375,
+ "elapsed_s": 13.6083474
+}

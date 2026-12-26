@@ -1,0 +1,2585 @@
+{
+ "lock": "1f26b7d26f8c59a1f36a34842094b2bf18bb98dacf375d05ca06b9c9fa781417",
+ "trace": "d88d15471a879fe6573e45f2d8ce1cc70a9dc6f107696f6b7424f9a51d975754",
+ "stress": "0a4ee8d4c9f91f3ffa0a22bc62733f04e7dfa34154efb3f4f0bd0706a9635f2e",
+ "data": {
+  "delete": {
+   "sizes": {
+    "5": 59,
+    "3": 80,
+    "7": 19,
+    "1": 46,
+    "4": 86,
+    "6": 30,
+    "2": 84,
+    "8": 10,
+    "9": 6,
+    "10": 1
+   },
+   "totals": {
+    "1": {
+     "one_cert": {
+      "steps": 17329,
+      "rows": 1971,
+      "unresolved": 4,
+      "fallback": 4,
+      "docs": 421,
+      "ns": 20734200,
+      "queries": 421,
+      "kept": 86,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 0,
+      "nodes": 57,
+      "apply": 26,
+      "operations": 167,
+      "opt_states": 9,
+      "opt_shared": 5,
+      "oracle_visits": 0,
+      "master_states": 0,
+      "cegis_rounds": 0
+     },
+     "two_cert": {
+      "steps": 17347,
+      "rows": 4797,
+      "edges": 3,
+      "master_states": 3,
+      "unresolved": 1,
+      "fallback": 1,
+      "docs": 421,
+      "ns": 22596900,
+      "queries": 421,
+      "kept": 86,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 26,
+      "nodes": 19,
+      "apply": 10,
+      "operations": 53,
+      "opt_states": 3,
+      "opt_shared": 2,
+      "oracle_visits": 0,
+      "cegis_rounds": 0
+     },
+     "low": {
+      "steps": 8774,
+      "rows": 4791,
+      "edges": 3,
+      "master_states": 3,
+      "docs": 421,
+      "ns": 11874400,
+      "queries": 421,
+      "kept": 85,
+      "failed": 1,
+      "over": 0,
+      "wins_one": 420
+     },
+     "cube": {
+      "rows": 15340,
+      "steps": 8777,
+      "layers": 210,
+      "docs": 421,
+      "ns": 11445800,
+      "queries": 421,
+      "kept": 86,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 421
+     }
+    },
+    "4": {
+     "one_cert": {
+      "steps": 17144,
+      "rows": 1971,
+      "unresolved": 3,
+      "fallback": 3,
+      "docs": 421,
+      "ns": 20423500,
+      "queries": 1684,
+      "kept": 245,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 0,
+      "nodes": 43,
+      "apply": 16,
+      "operations": 113,
+      "opt_states": 6,
+      "opt_shared": 3,
+      "oracle_visits": 0,
+      "master_states": 0,
+      "cegis_rounds": 0
+     },
+     "two_cert": {
+      "steps": 17144,
+      "rows": 4791,
+      "edges": 3,
+      "master_states": 3,
+      "unresolved": 0,
+      "fallback": 0,
+      "docs": 421,
+      "ns": 22338100,
+      "queries": 1684,
+      "kept": 245,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 24
+     },
+     "low": {
+      "steps": 8774,
+      "rows": 4791,
+      "edges": 3,
+      "master_states": 3,
+      "docs": 421,
+      "ns": 11857000,
+      "queries": 1684,
+      "kept": 245,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 420
+     },
+     "cube": {
+      "rows": 15340,
+      "steps": 8777,
+      "layers": 483,
+      "docs": 421,
+      "ns": 12014800,
+      "queries": 1684,
+      "kept": 245,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 419
+     }
+    },
+    "8": {
+     "one_cert": {
+      "steps": 16994,
+      "rows": 1971,
+      "unresolved": 7,
+      "fallback": 5,
+      "docs": 421,
+      "ns": 20612200,
+      "queries": 3368,
+      "kept": 431,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 0,
+      "nodes": 91,
+      "apply": 23,
+      "operations": 207,
+      "opt_states": 8,
+      "opt_shared": 4,
+      "oracle_visits": 0,
+      "master_states": 0,
+      "cegis_rounds": 0
+     },
+     "two_cert": {
+      "steps": 17037,
+      "rows": 4801,
+      "edges": 4,
+      "master_states": 4,
+      "unresolved": 1,
+      "fallback": 1,
+      "docs": 421,
+      "ns": 22501100,
+      "queries": 3368,
+      "kept": 431,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 16,
+      "nodes": 20,
+      "apply": 5,
+      "operations": 41,
+      "opt_states": 0,
+      "opt_shared": 0,
+      "oracle_visits": 0,
+      "cegis_rounds": 0
+     },
+     "low": {
+      "steps": 8774,
+      "rows": 4791,
+      "edges": 4,
+      "master_states": 4,
+      "docs": 421,
+      "ns": 12282200,
+      "queries": 3368,
+      "kept": 431,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 421
+     },
+     "cube": {
+      "rows": 15340,
+      "steps": 8777,
+      "layers": 687,
+      "docs": 421,
+      "ns": 12597700,
+      "queries": 3368,
+      "kept": 431,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 420
+     }
+    },
+    "all": {
+     "one_cert": {
+      "steps": 16627,
+      "rows": 1971,
+      "unresolved": 11,
+      "fallback": 7,
+      "docs": 421,
+      "ns": 22612200,
+      "queries": 7564,
+      "kept": 590,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 0,
+      "nodes": 111,
+      "apply": 24,
+      "operations": 235,
+      "opt_states": 12,
+      "opt_shared": 6,
+      "oracle_visits": 0,
+      "master_states": 0,
+      "cegis_rounds": 0
+     },
+     "two_cert": {
+      "steps": 16616,
+      "rows": 4801,
+      "edges": 6,
+      "master_states": 6,
+      "unresolved": 2,
+      "fallback": 1,
+      "docs": 421,
+      "ns": 24623100,
+      "queries": 7564,
+      "kept": 590,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 27,
+      "nodes": 17,
+      "apply": 1,
+      "operations": 32,
+      "opt_states": 0,
+      "opt_shared": 0,
+      "oracle_visits": 0,
+      "cegis_rounds": 0
+     },
+     "low": {
+      "steps": 8774,
+      "rows": 4791,
+      "edges": 6,
+      "master_states": 6,
+      "docs": 421,
+      "ns": 13889100,
+      "queries": 7564,
+      "kept": 590,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 421
+     },
+     "direct": {
+      "steps": 8777,
+      "cut_count": 0,
+      "nodes": 5544,
+      "apply": 2161,
+      "operations": 13046,
+      "opt_states": 604,
+      "opt_shared": 8,
+      "oracle_visits": 0,
+      "master_states": 0,
+      "cegis_rounds": 0,
+      "docs": 421,
+      "ns": 19289200,
+      "queries": 7564,
+      "kept": 590,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 349
+     },
+     "ordered": {
+      "steps": 8777,
+      "nodes": 5492,
+      "apply": 2122,
+      "operations": 12987,
+      "opt_states": 617,
+      "opt_shared": 27,
+      "oracle_visits": 0,
+      "master_states": 0,
+      "cegis_rounds": 0,
+      "docs": 421,
+      "ns": 32869200,
+      "queries": 7564,
+      "kept": 590,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 2
+     },
+     "shared_union": {
+      "steps": 8777,
+      "cut_count": 0,
+      "nodes": 5544,
+      "apply": 2160,
+      "operations": 13094,
+      "opt_states": 743,
+      "opt_shared": 58,
+      "oracle_visits": 0,
+      "master_states": 0,
+      "cegis_rounds": 0,
+      "docs": 421,
+      "ns": 20409600,
+      "queries": 7564,
+      "kept": 594,
+      "failed": 0,
+      "over": 4,
+      "wins_one": 329
+     },
+     "cube": {
+      "rows": 15340,
+      "steps": 8777,
+      "layers": 812,
+      "docs": 421,
+      "ns": 14135700,
+      "queries": 7564,
+      "kept": 590,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 419
+     }
+    }
+   },
+   "validation": {
+    "cases": 1684,
+    "witnesses": 1352,
+    "lower": 1684,
+    "upper": 1690,
+    "steps": 189968,
+    "split": 2,
+    "ns": 832761900
+   },
+   "failures": [],
+   "counter": [
+    [
+     "AttNeg-OWA-D5-748",
+     "1",
+     2,
+     28,
+     6
+    ]
+   ],
+   "by_n": {
+    "5": {
+     "one_cert": {
+      "docs": 59,
+      "ns": 3234600,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 59,
+      "ns": 3579200,
+      "failed": 0
+     },
+     "low": {
+      "docs": 59,
+      "ns": 2084100,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 59,
+      "ns": 3114700,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 59,
+      "ns": 5168100,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 59,
+      "ns": 3328800,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 59,
+      "ns": 2292100,
+      "failed": 0
+     }
+    },
+    "3": {
+     "one_cert": {
+      "docs": 80,
+      "ns": 4042500,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 80,
+      "ns": 4306300,
+      "failed": 0
+     },
+     "low": {
+      "docs": 80,
+      "ns": 2405700,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 80,
+      "ns": 3108700,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 80,
+      "ns": 5663300,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 80,
+      "ns": 3316300,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 80,
+      "ns": 2407600,
+      "failed": 0
+     }
+    },
+    "7": {
+     "one_cert": {
+      "docs": 19,
+      "ns": 1104000,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 19,
+      "ns": 1258600,
+      "failed": 0
+     },
+     "low": {
+      "docs": 19,
+      "ns": 737700,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 19,
+      "ns": 1193800,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 19,
+      "ns": 1850500,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 19,
+      "ns": 1237400,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 19,
+      "ns": 866500,
+      "failed": 0
+     }
+    },
+    "1": {
+     "one_cert": {
+      "docs": 46,
+      "ns": 2327700,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 46,
+      "ns": 2586600,
+      "failed": 0
+     },
+     "low": {
+      "docs": 46,
+      "ns": 1310400,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 46,
+      "ns": 1496000,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 46,
+      "ns": 2817700,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 46,
+      "ns": 1623200,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 46,
+      "ns": 1200700,
+      "failed": 0
+     }
+    },
+    "4": {
+     "one_cert": {
+      "docs": 86,
+      "ns": 4611500,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 86,
+      "ns": 5059800,
+      "failed": 0
+     },
+     "low": {
+      "docs": 86,
+      "ns": 2959100,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 86,
+      "ns": 4036800,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 86,
+      "ns": 6877700,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 86,
+      "ns": 4274900,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 86,
+      "ns": 2923100,
+      "failed": 0
+     }
+    },
+    "6": {
+     "one_cert": {
+      "docs": 30,
+      "ns": 1785200,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 30,
+      "ns": 1932400,
+      "failed": 0
+     },
+     "low": {
+      "docs": 30,
+      "ns": 1109900,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 30,
+      "ns": 1802400,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 30,
+      "ns": 2852700,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 30,
+      "ns": 1851500,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 30,
+      "ns": 1284500,
+      "failed": 0
+     }
+    },
+    "2": {
+     "one_cert": {
+      "docs": 84,
+      "ns": 4256500,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 84,
+      "ns": 4508800,
+      "failed": 0
+     },
+     "low": {
+      "docs": 84,
+      "ns": 2475600,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 84,
+      "ns": 3132500,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 84,
+      "ns": 5603300,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 84,
+      "ns": 3318600,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 84,
+      "ns": 2294700,
+      "failed": 0
+     }
+    },
+    "8": {
+     "one_cert": {
+      "docs": 10,
+      "ns": 577800,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 10,
+      "ns": 693300,
+      "failed": 0
+     },
+     "low": {
+      "docs": 10,
+      "ns": 422300,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 10,
+      "ns": 625200,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 10,
+      "ns": 967200,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 10,
+      "ns": 660900,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 10,
+      "ns": 429600,
+      "failed": 0
+     }
+    },
+    "9": {
+     "one_cert": {
+      "docs": 6,
+      "ns": 605700,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 6,
+      "ns": 616900,
+      "failed": 0
+     },
+     "low": {
+      "docs": 6,
+      "ns": 335700,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 6,
+      "ns": 706300,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 6,
+      "ns": 964800,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 6,
+      "ns": 722400,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 6,
+      "ns": 377700,
+      "failed": 0
+     }
+    },
+    "10": {
+     "one_cert": {
+      "docs": 1,
+      "ns": 66700,
+      "failed": false
+     },
+     "two_cert": {
+      "docs": 1,
+      "ns": 81200,
+      "failed": false
+     },
+     "low": {
+      "docs": 1,
+      "ns": 48600,
+      "failed": false
+     },
+     "direct": {
+      "docs": 1,
+      "ns": 72800,
+      "failed": false
+     },
+     "ordered": {
+      "docs": 1,
+      "ns": 103900,
+      "failed": false
+     },
+     "shared_union": {
+      "docs": 1,
+      "ns": 75600,
+      "failed": false
+     },
+     "cube": {
+      "docs": 1,
+      "ns": 59200,
+      "failed": false
+     }
+    }
+   },
+   "prefix": {
+    "separate": 61705800,
+    "reused": 18282100
+   }
+  },
+  "all": {
+   "sizes": {
+    "13": 46,
+    "16": 25,
+    "26": 41,
+    "22": 47,
+    "14": 40,
+    "9": 46,
+    "21": 62,
+    "23": 55,
+    "19": 30,
+    "11": 50,
+    "7": 27,
+    "8": 30,
+    "15": 32,
+    "27": 31,
+    "25": 41,
+    "24": 39,
+    "6": 12,
+    "10": 73,
+    "18": 31,
+    "12": 37,
+    "30": 14,
+    "29": 17,
+    "20": 45,
+    "28": 21,
+    "32": 8,
+    "17": 22,
+    "37": 2,
+    "31": 8,
+    "5": 4,
+    "33": 2,
+    "4": 3,
+    "34": 4,
+    "3": 2,
+    "35": 1
+   },
+   "totals": {
+    "1": {
+     "one_cert": {
+      "steps": 45447,
+      "rows": 17846,
+      "unresolved": 19,
+      "fallback": 19,
+      "docs": 948,
+      "ns": 105020700,
+      "queries": 948,
+      "kept": 954,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 0,
+      "nodes": 16336,
+      "apply": 19490,
+      "operations": 42294,
+      "opt_states": 254,
+      "opt_shared": 221,
+      "oracle_visits": 0,
+      "master_states": 0,
+      "cegis_rounds": 0
+     },
+     "two_cert": {
+      "steps": 46662,
+      "rows": 183568,
+      "edges": 36,
+      "master_states": 36,
+      "unresolved": 1,
+      "fallback": 1,
+      "docs": 948,
+      "ns": 102032300,
+      "queries": 948,
+      "kept": 954,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 29,
+      "nodes": 1129,
+      "apply": 1099,
+      "operations": 2387,
+      "opt_states": 19,
+      "opt_shared": 18,
+      "oracle_visits": 0,
+      "cegis_rounds": 0
+     },
+     "low": {
+      "steps": 25902,
+      "rows": 183540,
+      "edges": 36,
+      "master_states": 36,
+      "docs": 948,
+      "ns": 62853600,
+      "queries": 948,
+      "kept": 954,
+      "failed": 1,
+      "over": 0,
+      "wins_one": 907
+     },
+     "cube": {
+      "rows": 27676480,
+      "steps": 8872,
+      "layers": 879,
+      "docs": 475,
+      "ns": 345835400,
+      "queries": 475,
+      "kept": 240,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 238
+     }
+    },
+    "4": {
+     "one_cert": {
+      "steps": 54649,
+      "rows": 17846,
+      "unresolved": 308,
+      "fallback": 243,
+      "docs": 948,
+      "ns": 315723300,
+      "queries": 3792,
+      "kept": 5458,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 0,
+      "nodes": 123430,
+      "apply": 155871,
+      "operations": 360615,
+      "opt_states": 2175,
+      "opt_shared": 1235,
+      "oracle_visits": 0,
+      "master_states": 0,
+      "cegis_rounds": 0
+     },
+     "two_cert": {
+      "steps": 49595,
+      "rows": 184346,
+      "edges": 620,
+      "master_states": 654,
+      "unresolved": 32,
+      "fallback": 31,
+      "docs": 948,
+      "ns": 143636300,
+      "queries": 3792,
+      "kept": 5458,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 218,
+      "nodes": 20844,
+      "apply": 26396,
+      "operations": 60701,
+      "opt_states": 628,
+      "opt_shared": 449,
+      "oracle_visits": 0,
+      "cegis_rounds": 0
+     },
+     "low": {
+      "steps": 25902,
+      "rows": 183540,
+      "edges": 620,
+      "master_states": 654,
+      "docs": 948,
+      "ns": 66322400,
+      "queries": 3792,
+      "kept": 5433,
+      "failed": 30,
+      "over": 0,
+      "wins_one": 928
+     },
+     "cube": {
+      "rows": 27676480,
+      "steps": 8872,
+      "layers": 1854,
+      "docs": 475,
+      "ns": 350969000,
+      "queries": 1900,
+      "kept": 1675,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 188
+     }
+    },
+    "8": {
+     "one_cert": {
+      "steps": 53868,
+      "rows": 17846,
+      "unresolved": 422,
+      "fallback": 224,
+      "docs": 948,
+      "ns": 133371900,
+      "queries": 7583,
+      "kept": 9419,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 0,
+      "nodes": 26349,
+      "apply": 24642,
+      "operations": 89238,
+      "opt_states": 1093,
+      "opt_shared": 617,
+      "oracle_visits": 0,
+      "master_states": 0,
+      "cegis_rounds": 0
+     },
+     "two_cert": {
+      "steps": 50348,
+      "rows": 184353,
+      "edges": 407,
+      "master_states": 414,
+      "unresolved": 36,
+      "fallback": 32,
+      "docs": 948,
+      "ns": 112654300,
+      "queries": 7583,
+      "kept": 9419,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 198,
+      "nodes": 3786,
+      "apply": 3832,
+      "operations": 13993,
+      "opt_states": 278,
+      "opt_shared": 177,
+      "oracle_visits": 0,
+      "cegis_rounds": 0
+     },
+     "low": {
+      "steps": 25902,
+      "rows": 183540,
+      "edges": 407,
+      "master_states": 414,
+      "docs": 948,
+      "ns": 65451300,
+      "queries": 7583,
+      "kept": 9391,
+      "failed": 30,
+      "over": 0,
+      "wins_one": 928
+     },
+     "cube": {
+      "rows": 27676480,
+      "steps": 8872,
+      "layers": 1899,
+      "docs": 475,
+      "ns": 357242200,
+      "queries": 3800,
+      "kept": 2928,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 197
+     }
+    },
+    "all": {
+     "one_cert": {
+      "steps": 53205,
+      "rows": 17846,
+      "unresolved": 427,
+      "fallback": 219,
+      "docs": 948,
+      "ns": 143264300,
+      "queries": 16359,
+      "kept": 9832,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 0,
+      "nodes": 23286,
+      "apply": 21102,
+      "operations": 80263,
+      "opt_states": 1024,
+      "opt_shared": 576,
+      "oracle_visits": 0,
+      "master_states": 0,
+      "cegis_rounds": 0
+     },
+     "two_cert": {
+      "steps": 49821,
+      "rows": 184284,
+      "edges": 389,
+      "master_states": 395,
+      "unresolved": 33,
+      "fallback": 29,
+      "docs": 948,
+      "ns": 129990700,
+      "queries": 16359,
+      "kept": 9832,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 194,
+      "nodes": 3467,
+      "apply": 3568,
+      "operations": 12871,
+      "opt_states": 257,
+      "opt_shared": 161,
+      "oracle_visits": 0,
+      "cegis_rounds": 0
+     },
+     "low": {
+      "steps": 25902,
+      "rows": 183540,
+      "edges": 389,
+      "master_states": 395,
+      "docs": 948,
+      "ns": 77739300,
+      "queries": 16359,
+      "kept": 9806,
+      "failed": 28,
+      "over": 0,
+      "wins_one": 915
+     },
+     "direct": {
+      "steps": 27357,
+      "cut_count": 0,
+      "nodes": 1309752,
+      "apply": 1916401,
+      "operations": 3979663,
+      "opt_states": 13747,
+      "opt_shared": 1694,
+      "oracle_visits": 0,
+      "master_states": 0,
+      "cegis_rounds": 0,
+      "docs": 947,
+      "ns": 2831979700,
+      "queries": 16351,
+      "kept": 9810,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 33,
+      "capped": 1,
+      "stop_ns": 142017500
+     },
+     "ordered": {
+      "steps": 27165,
+      "nodes": 1350609,
+      "apply": 2398750,
+      "operations": 4941975,
+      "opt_states": 11618,
+      "opt_shared": 780,
+      "oracle_visits": 0,
+      "master_states": 0,
+      "cegis_rounds": 0,
+      "docs": 945,
+      "ns": 3576986900,
+      "queries": 16330,
+      "kept": 9781,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 1,
+      "capped": 3,
+      "stop_ns": 618824000
+     },
+     "shared_union": {
+      "steps": 27357,
+      "cut_count": 0,
+      "nodes": 1333522,
+      "apply": 2005940,
+      "operations": 4169055,
+      "opt_states": 38347,
+      "opt_shared": 12008,
+      "oracle_visits": 0,
+      "master_states": 0,
+      "cegis_rounds": 0,
+      "docs": 947,
+      "ns": 2954883500,
+      "queries": 16351,
+      "kept": 10106,
+      "failed": 0,
+      "over": 213,
+      "wins_one": 27,
+      "capped": 1,
+      "stop_ns": 147623500
+     },
+     "cube": {
+      "rows": 27676480,
+      "steps": 8872,
+      "layers": 1903,
+      "docs": 475,
+      "ns": 366148500,
+      "queries": 9177,
+      "kept": 3027,
+      "failed": 0,
+      "over": 0,
+      "wins_one": 216
+     }
+    }
+   },
+   "validation": {
+    "cases": 3792,
+    "witnesses": 25946,
+    "lower": 3856,
+    "upper": 3802,
+    "steps": 438456,
+    "split": 4,
+    "ns": 6385782300
+   },
+   "failures": [
+    [
+     "AttNoneg-OWA-D5-1380",
+     "all",
+     "ordered",
+     {
+      "reason": "BDD_nodes",
+      "stop_ns": 223347200
+     }
+    ],
+    [
+     "AttNoneg-OWA-D5-283",
+     "all",
+     "direct",
+     {
+      "reason": "BDD_nodes",
+      "stop_ns": 142017500
+     }
+    ],
+    [
+     "AttNoneg-OWA-D5-283",
+     "all",
+     "ordered",
+     {
+      "reason": "BDD_nodes",
+      "stop_ns": 179725400
+     }
+    ],
+    [
+     "AttNoneg-OWA-D5-283",
+     "all",
+     "shared_union",
+     {
+      "reason": "BDD_nodes",
+      "stop_ns": 147623500
+     }
+    ],
+    [
+     "AttNoneg-OWA-D5-1025",
+     "all",
+     "ordered",
+     {
+      "reason": "BDD_nodes",
+      "stop_ns": 215751400
+     }
+    ]
+   ],
+   "counter": [
+    [
+     "AttNoneg-OWA-D5-709",
+     "8",
+     16695941,
+     3328,
+     16696197
+    ],
+    [
+     "AttNoneg-OWA-D5-709",
+     "all",
+     16695941,
+     3328,
+     16696197
+    ],
+    [
+     "AttNoneg-OWA-D5-250",
+     "4",
+     2039824,
+     4194309,
+     1908817
+    ],
+    [
+     "AttNoneg-OWA-D5-250",
+     "8",
+     8349712,
+     1856,
+     8349776
+    ],
+    [
+     "AttNoneg-OWA-D5-250",
+     "all",
+     8349712,
+     1856,
+     8349776
+    ],
+    [
+     "AttNeg-OWA-D5-410",
+     "8",
+     16370179,
+     1120,
+     16370211
+    ],
+    [
+     "AttNeg-OWA-D5-410",
+     "all",
+     16370179,
+     1120,
+     16370211
+    ],
+    [
+     "AttNeg-OWA-D5-651",
+     "8",
+     261888,
+     120,
+     261896
+    ],
+    [
+     "AttNeg-OWA-D5-201",
+     "4",
+     26227276,
+     33554562,
+     26227660
+    ],
+    [
+     "AttNoneg-OWA-D5-645",
+     "8",
+     2095155,
+     448,
+     2095379
+    ],
+    [
+     "AttNoneg-OWA-D5-645",
+     "all",
+     2095155,
+     448,
+     2095379
+    ],
+    [
+     "AttNeg-OWA-D5-1154",
+     "8",
+     6651412,
+     480,
+     6651444
+    ],
+    [
+     "AttNeg-OWA-D5-1154",
+     "all",
+     6651413,
+     480,
+     6651445
+    ],
+    [
+     "AttNeg-OWA-D5-88",
+     "8",
+     8273667,
+     224,
+     8273699
+    ],
+    [
+     "AttNeg-OWA-D5-937",
+     "4",
+     251926,
+     2097416,
+     251934
+    ],
+    [
+     "AttNoneg-OWA-D5-795",
+     "4",
+     103242795525,
+     336,
+     103242795589
+    ],
+    [
+     "AttNoneg-OWA-D5-795",
+     "8",
+     137422178325,
+     448,
+     137422178453
+    ],
+    [
+     "AttNoneg-OWA-D5-795",
+     "all",
+     137422178325,
+     448,
+     137422178453
+    ],
+    [
+     "AttNoneg-OWA-D5-430",
+     "4",
+     97320,
+     131078,
+     97322
+    ],
+    [
+     "AttNoneg-OWA-D5-49",
+     "8",
+     4266803494,
+     47104,
+     4266807590
+    ],
+    [
+     "AttNoneg-OWA-D5-49",
+     "all",
+     4291969318,
+     47104,
+     4291973414
+    ],
+    [
+     "AttNoneg-OWA-D5-1220",
+     "4",
+     138823728,
+     14,
+     138823730
+    ],
+    [
+     "AttNoneg-OWA-D5-1220",
+     "8",
+     469649457,
+     14,
+     469649459
+    ],
+    [
+     "AttNoneg-OWA-D5-1220",
+     "all",
+     469649457,
+     14,
+     469649459
+    ],
+    [
+     "AttNoneg-OWA-D5-1224",
+     "4",
+     1708641,
+     264320,
+     1710689
+    ],
+    [
+     "AttNoneg-OWA-D5-1125",
+     "8",
+     443662478,
+     304,
+     443662494
+    ],
+    [
+     "AttNoneg-OWA-D5-1125",
+     "all",
+     443662478,
+     304,
+     443662494
+    ],
+    [
+     "AttNeg-OWA-D5-439",
+     "8",
+     4188053,
+     2088,
+     4188061
+    ],
+    [
+     "AttNeg-OWA-D5-439",
+     "all",
+     4188053,
+     2088,
+     4188061
+    ],
+    [
+     "AttNeg-OWA-D5-874",
+     "8",
+     31356934,
+     960,
+     31356998
+    ]
+   ],
+   "by_n": {
+    "13": {
+     "one_cert": {
+      "docs": 46,
+      "ns": 3347400,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 46,
+      "ns": 4068300,
+      "failed": 0
+     },
+     "low": {
+      "docs": 46,
+      "ns": 2548500,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 46,
+      "ns": 10203900,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 46,
+      "ns": 11685200,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 46,
+      "ns": 10747600,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 46,
+      "ns": 5770600,
+      "failed": 0
+     }
+    },
+    "16": {
+     "one_cert": {
+      "docs": 25,
+      "ns": 2246900,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 25,
+      "ns": 2810500,
+      "failed": 0
+     },
+     "low": {
+      "docs": 25,
+      "ns": 1639800,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 25,
+      "ns": 11782700,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 25,
+      "ns": 12303500,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 25,
+      "ns": 12848700,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 25,
+      "ns": 13719700,
+      "failed": 0
+     }
+    },
+    "26": {
+     "one_cert": {
+      "docs": 41,
+      "ns": 9077500,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 41,
+      "ns": 7426400,
+      "failed": 0
+     },
+     "low": {
+      "docs": 41,
+      "ns": 4860700,
+      "failed": 1
+     },
+     "direct": {
+      "docs": 41,
+      "ns": 245748400,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 41,
+      "ns": 350542600,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 41,
+      "ns": 249072400,
+      "failed": 0
+     }
+    },
+    "22": {
+     "one_cert": {
+      "docs": 47,
+      "ns": 8180600,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 47,
+      "ns": 8001100,
+      "failed": 0
+     },
+     "low": {
+      "docs": 47,
+      "ns": 4802400,
+      "failed": 3
+     },
+     "direct": {
+      "docs": 47,
+      "ns": 149769900,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 47,
+      "ns": 180968300,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 47,
+      "ns": 154731100,
+      "failed": 0
+     }
+    },
+    "14": {
+     "one_cert": {
+      "docs": 40,
+      "ns": 3223300,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 40,
+      "ns": 3800900,
+      "failed": 0
+     },
+     "low": {
+      "docs": 40,
+      "ns": 2363500,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 40,
+      "ns": 15182200,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 40,
+      "ns": 13388900,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 40,
+      "ns": 16786900,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 40,
+      "ns": 7434600,
+      "failed": 0
+     }
+    },
+    "9": {
+     "one_cert": {
+      "docs": 46,
+      "ns": 3027100,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 46,
+      "ns": 3491400,
+      "failed": 0
+     },
+     "low": {
+      "docs": 46,
+      "ns": 2123000,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 46,
+      "ns": 6907300,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 46,
+      "ns": 7800700,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 46,
+      "ns": 7051500,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 46,
+      "ns": 2497300,
+      "failed": 0
+     }
+    },
+    "21": {
+     "one_cert": {
+      "docs": 62,
+      "ns": 10383700,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 62,
+      "ns": 10686400,
+      "failed": 0
+     },
+     "low": {
+      "docs": 62,
+      "ns": 5878100,
+      "failed": 7
+     },
+     "direct": {
+      "docs": 62,
+      "ns": 130966900,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 62,
+      "ns": 144407900,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 62,
+      "ns": 140998700,
+      "failed": 0
+     }
+    },
+    "23": {
+     "one_cert": {
+      "docs": 55,
+      "ns": 10216900,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 55,
+      "ns": 8815000,
+      "failed": 0
+     },
+     "low": {
+      "docs": 55,
+      "ns": 5542600,
+      "failed": 1
+     },
+     "direct": {
+      "docs": 55,
+      "ns": 153037400,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 55,
+      "ns": 174428700,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 55,
+      "ns": 151104900,
+      "failed": 0
+     }
+    },
+    "19": {
+     "one_cert": {
+      "docs": 30,
+      "ns": 4250500,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 30,
+      "ns": 4320400,
+      "failed": 0
+     },
+     "low": {
+      "docs": 30,
+      "ns": 2705300,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 30,
+      "ns": 50432600,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 30,
+      "ns": 50703100,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 30,
+      "ns": 46609400,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 12,
+      "ns": 96067600,
+      "failed": 0
+     }
+    },
+    "11": {
+     "one_cert": {
+      "docs": 50,
+      "ns": 3363500,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 50,
+      "ns": 4063300,
+      "failed": 0
+     },
+     "low": {
+      "docs": 50,
+      "ns": 2524300,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 50,
+      "ns": 8607500,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 50,
+      "ns": 9790300,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 50,
+      "ns": 8928200,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 50,
+      "ns": 3378400,
+      "failed": 0
+     }
+    },
+    "7": {
+     "one_cert": {
+      "docs": 27,
+      "ns": 1505600,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 27,
+      "ns": 1772500,
+      "failed": 0
+     },
+     "low": {
+      "docs": 27,
+      "ns": 974600,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 27,
+      "ns": 2438600,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 27,
+      "ns": 3279500,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 27,
+      "ns": 2543500,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 27,
+      "ns": 1173800,
+      "failed": 0
+     }
+    },
+    "8": {
+     "one_cert": {
+      "docs": 30,
+      "ns": 1754900,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 30,
+      "ns": 2062200,
+      "failed": 0
+     },
+     "low": {
+      "docs": 30,
+      "ns": 1261100,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 30,
+      "ns": 3236300,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 30,
+      "ns": 4164000,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 30,
+      "ns": 3271700,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 30,
+      "ns": 1404000,
+      "failed": 0
+     }
+    },
+    "15": {
+     "one_cert": {
+      "docs": 32,
+      "ns": 2385000,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 32,
+      "ns": 2960300,
+      "failed": 0
+     },
+     "low": {
+      "docs": 32,
+      "ns": 1868600,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 32,
+      "ns": 9760700,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 32,
+      "ns": 10160700,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 32,
+      "ns": 10152200,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 32,
+      "ns": 9198000,
+      "failed": 0
+     }
+    },
+    "27": {
+     "one_cert": {
+      "docs": 31,
+      "ns": 7139200,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 31,
+      "ns": 7538100,
+      "failed": 0
+     },
+     "low": {
+      "docs": 31,
+      "ns": 3868400,
+      "failed": 3
+     },
+     "direct": {
+      "docs": 31,
+      "ns": 287217000,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 31,
+      "ns": 409660700,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 31,
+      "ns": 313519300,
+      "failed": 0
+     }
+    },
+    "25": {
+     "one_cert": {
+      "docs": 41,
+      "ns": 9489700,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 41,
+      "ns": 7852100,
+      "failed": 0
+     },
+     "low": {
+      "docs": 41,
+      "ns": 4786000,
+      "failed": 3
+     },
+     "direct": {
+      "docs": 41,
+      "ns": 176102400,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 41,
+      "ns": 243211600,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 41,
+      "ns": 180353500,
+      "failed": 0
+     }
+    },
+    "24": {
+     "one_cert": {
+      "docs": 39,
+      "ns": 8261400,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 39,
+      "ns": 7983700,
+      "failed": 0
+     },
+     "low": {
+      "docs": 39,
+      "ns": 4531000,
+      "failed": 4
+     },
+     "direct": {
+      "docs": 39,
+      "ns": 176149000,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 39,
+      "ns": 220543500,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 39,
+      "ns": 193749800,
+      "failed": 0
+     }
+    },
+    "6": {
+     "one_cert": {
+      "docs": 12,
+      "ns": 635800,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 12,
+      "ns": 720700,
+      "failed": 0
+     },
+     "low": {
+      "docs": 12,
+      "ns": 408900,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 12,
+      "ns": 821500,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 12,
+      "ns": 1283200,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 12,
+      "ns": 870500,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 12,
+      "ns": 473400,
+      "failed": 0
+     }
+    },
+    "10": {
+     "one_cert": {
+      "docs": 73,
+      "ns": 4867900,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 73,
+      "ns": 5786800,
+      "failed": 0
+     },
+     "low": {
+      "docs": 73,
+      "ns": 3519300,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 73,
+      "ns": 11371400,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 73,
+      "ns": 13132100,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 73,
+      "ns": 11770000,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 73,
+      "ns": 4457900,
+      "failed": 0
+     }
+    },
+    "18": {
+     "one_cert": {
+      "docs": 31,
+      "ns": 3548600,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 31,
+      "ns": 3576600,
+      "failed": 0
+     },
+     "low": {
+      "docs": 31,
+      "ns": 2411500,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 31,
+      "ns": 24431400,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 31,
+      "ns": 22891500,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 31,
+      "ns": 26005800,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 12,
+      "ns": 36076900,
+      "failed": 0
+     }
+    },
+    "12": {
+     "one_cert": {
+      "docs": 37,
+      "ns": 2535400,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 37,
+      "ns": 3197100,
+      "failed": 0
+     },
+     "low": {
+      "docs": 37,
+      "ns": 1911300,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 37,
+      "ns": 7507500,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 37,
+      "ns": 8087100,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 37,
+      "ns": 7723900,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 37,
+      "ns": 3453200,
+      "failed": 0
+     }
+    },
+    "30": {
+     "one_cert": {
+      "docs": 14,
+      "ns": 6128600,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 14,
+      "ns": 3319100,
+      "failed": 0
+     },
+     "low": {
+      "docs": 14,
+      "ns": 2071200,
+      "failed": 1
+     },
+     "direct": {
+      "docs": 14,
+      "ns": 216671400,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 14,
+      "ns": 335565000,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 14,
+      "ns": 226463500,
+      "failed": 0
+     }
+    },
+    "29": {
+     "one_cert": {
+      "docs": 17,
+      "ns": 5279200,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 17,
+      "ns": 3966500,
+      "failed": 0
+     },
+     "low": {
+      "docs": 17,
+      "ns": 2270700,
+      "failed": 2
+     },
+     "direct": {
+      "docs": 17,
+      "ns": 140964800,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 17,
+      "ns": 219317900,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 17,
+      "ns": 140830100,
+      "failed": 0
+     }
+    },
+    "20": {
+     "one_cert": {
+      "docs": 45,
+      "ns": 6903700,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 45,
+      "ns": 6345900,
+      "failed": 0
+     },
+     "low": {
+      "docs": 45,
+      "ns": 4090900,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 45,
+      "ns": 78964200,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 45,
+      "ns": 93214800,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 45,
+      "ns": 83309200,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 12,
+      "ns": 166362400,
+      "failed": 0
+     }
+    },
+    "28": {
+     "one_cert": {
+      "docs": 21,
+      "ns": 6350300,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 21,
+      "ns": 4549700,
+      "failed": 0
+     },
+     "low": {
+      "docs": 21,
+      "ns": 2704800,
+      "failed": 1
+     },
+     "direct": {
+      "docs": 21,
+      "ns": 196149600,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 21,
+      "ns": 280212900,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 21,
+      "ns": 211391100,
+      "failed": 0
+     }
+    },
+    "32": {
+     "one_cert": {
+      "docs": 8,
+      "ns": 5655000,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 8,
+      "ns": 3035700,
+      "failed": 0
+     },
+     "low": {
+      "docs": 8,
+      "ns": 1401500,
+      "failed": 1
+     },
+     "direct": {
+      "docs": 8,
+      "ns": 377659300,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 8,
+      "ns": 375784900,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 7,
+      "ns": 408695400,
+      "failed": 0
+     }
+    },
+    "17": {
+     "one_cert": {
+      "docs": 22,
+      "ns": 2355900,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 22,
+      "ns": 2528800,
+      "failed": 0
+     },
+     "low": {
+      "docs": 22,
+      "ns": 1590900,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 22,
+      "ns": 17187100,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 22,
+      "ns": 15525500,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 22,
+      "ns": 17695900,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 12,
+      "ns": 14415600,
+      "failed": 0
+     }
+    },
+    "37": {
+     "one_cert": {
+      "docs": 2,
+      "ns": 1253100,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 2,
+      "ns": 1137800,
+      "failed": 0
+     },
+     "low": {
+      "docs": 2,
+      "ns": 366500,
+      "failed": 1
+     },
+     "direct": {
+      "docs": 2,
+      "ns": 30364500,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 2,
+      "ns": 22716300,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 2,
+      "ns": 35570200,
+      "failed": 0
+     }
+    },
+    "31": {
+     "one_cert": {
+      "docs": 8,
+      "ns": 5909700,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 8,
+      "ns": 1994800,
+      "failed": 0
+     },
+     "low": {
+      "docs": 8,
+      "ns": 1351500,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 8,
+      "ns": 188424500,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 7,
+      "ns": 180509000,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 8,
+      "ns": 192477500,
+      "failed": 0
+     }
+    },
+    "5": {
+     "one_cert": {
+      "docs": 4,
+      "ns": 195100,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 4,
+      "ns": 216400,
+      "failed": 0
+     },
+     "low": {
+      "docs": 4,
+      "ns": 125700,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 4,
+      "ns": 183200,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 4,
+      "ns": 303600,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 4,
+      "ns": 190300,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 4,
+      "ns": 134300,
+      "failed": 0
+     }
+    },
+    "33": {
+     "one_cert": {
+      "docs": 2,
+      "ns": 563900,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 2,
+      "ns": 432800,
+      "failed": 0
+     },
+     "low": {
+      "docs": 2,
+      "ns": 258700,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 2,
+      "ns": 20072600,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 2,
+      "ns": 29205900,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 2,
+      "ns": 33859700,
+      "failed": 0
+     }
+    },
+    "4": {
+     "one_cert": {
+      "docs": 3,
+      "ns": 140800,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 3,
+      "ns": 161200,
+      "failed": 0
+     },
+     "low": {
+      "docs": 3,
+      "ns": 94000,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 3,
+      "ns": 105800,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 3,
+      "ns": 206600,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 3,
+      "ns": 106200,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 3,
+      "ns": 79700,
+      "failed": 0
+     }
+    },
+    "34": {
+     "one_cert": {
+      "docs": 4,
+      "ns": 2382800,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 4,
+      "ns": 1003900,
+      "failed": 0
+     },
+     "low": {
+      "docs": 4,
+      "ns": 675100,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 3,
+      "ns": 61597400,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 3,
+      "ns": 81236200,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 3,
+      "ns": 65195800,
+      "failed": 0
+     }
+    },
+    "3": {
+     "one_cert": {
+      "docs": 2,
+      "ns": 97200,
+      "failed": 0
+     },
+     "two_cert": {
+      "docs": 2,
+      "ns": 100300,
+      "failed": 0
+     },
+     "low": {
+      "docs": 2,
+      "ns": 56500,
+      "failed": 0
+     },
+     "direct": {
+      "docs": 2,
+      "ns": 94100,
+      "failed": 0
+     },
+     "ordered": {
+      "docs": 2,
+      "ns": 162600,
+      "failed": 0
+     },
+     "shared_union": {
+      "docs": 2,
+      "ns": 87200,
+      "failed": 0
+     },
+     "cube": {
+      "docs": 2,
+      "ns": 51100,
+      "failed": 0
+     }
+    },
+    "35": {
+     "one_cert": {
+      "docs": 1,
+      "ns": 608100,
+      "failed": false
+     },
+     "two_cert": {
+      "docs": 1,
+      "ns": 264000,
+      "failed": false
+     },
+     "low": {
+      "docs": 1,
+      "ns": 152400,
+      "failed": false
+     },
+     "direct": {
+      "docs": 1,
+      "ns": 21866600,
+      "failed": false
+     },
+     "ordered": {
+      "docs": 1,
+      "ns": 17682100,
+      "failed": false
+     },
+     "shared_union": {
+      "docs": 1,
+      "ns": 23082300,
+      "failed": false
+     }
+    }
+   },
+   "prefix": {}
+  }
+ },
+ "end": {
+  "rss": 54411264,
+  "peak": 71102464,
+  "available": 3448537088
+ },
+ "elapsed": 58.3188553,
+ "cpu": 53.265625
+}

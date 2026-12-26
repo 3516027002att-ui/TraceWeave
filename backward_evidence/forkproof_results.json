@@ -1,0 +1,4500 @@
+{
+ "hash": "731c81c15a79e570a18c1ffdc6637f08900cad46ea6a6e3f8c0c308ce7e3e4a4",
+ "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+ "affinity": [
+  19
+ ],
+ "platform": "Windows-11-10.0.26300-SP0",
+ "direct": {
+  "versions": 647,
+  "history_wrong_versions": 280,
+  "proof_status_wrong_atoms": 182,
+  "same_status_wrong_cuts": 334,
+  "current_comparisons": 1543,
+  "current_wrong_versions": 293,
+  "trees": 145,
+  "nodes": 792,
+  "local_events": 1200,
+  "world_prefixes": 18749,
+  "source_queries": 23866,
+  "pair_loss_differs_from_minimal": 3803,
+  "foreign_rejected": 848
+ },
+ "example": {
+  "0": {
+   "parent": -1,
+   "path": [
+    0
+   ],
+   "single_A_good": [
+    2,
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "single_A_wrong": [
+    2,
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "events_good": "[(2, (3, frozenset()))]",
+   "events_wrong": "[(2, (3, frozenset()))]"
+  },
+  "1": {
+   "parent": 0,
+   "path": [
+    0,
+    1
+   ],
+   "single_A_good": [
+    2,
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "single_A_wrong": [
+    2,
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "events_good": "[(3, (0, frozenset({5, 6})))]",
+   "events_wrong": "[(3, (0, frozenset({5, 6})))]"
+  },
+  "2": {
+   "parent": 0,
+   "path": [
+    0,
+    2
+   ],
+   "single_A_good": [
+    2,
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "single_A_wrong": [
+    2,
+    [
+     2,
+     5
+    ],
+    [
+     2,
+     5
+    ]
+   ],
+   "events_good": "[(4, (0, frozenset({9, 10})))]",
+   "events_wrong": "None"
+  },
+  "3": {
+   "parent": 1,
+   "path": [
+    0,
+    1,
+    3
+   ],
+   "single_A_good": [
+    2,
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "single_A_wrong": [
+    2,
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "events_good": "[(5, (0, frozenset()))]",
+   "events_wrong": "[(5, (0, frozenset()))]"
+  },
+  "4": {
+   "parent": 2,
+   "path": [
+    0,
+    2,
+    4
+   ],
+   "single_A_good": [
+    2,
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   "single_A_wrong": [
+    2,
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     6
+    ]
+   ],
+   "events_good": "None",
+   "events_wrong": "None"
+  }
+ },
+ "synthetic": [
+  {
+   "width": 32,
+   "depth": 1,
+   "mode": "sparse",
+   "checked": {
+    "versions": 2,
+    "history_wrong_versions": 1,
+    "proof_status_wrong_atoms": 0,
+    "same_status_wrong_cuts": 2,
+    "current_comparisons": 68,
+    "current_wrong_versions": 1,
+    "trees": 1,
+    "nodes": 3,
+    "local_events": 38
+   },
+   "work": {
+    "independent": {
+     "attempt": 102,
+     "change": 102,
+     "sources": 100,
+     "events": 102
+    },
+    "copy": {
+     "attempt": 38,
+     "change": 38,
+     "sources": 36,
+     "events": 38,
+     "copy_slots": 128,
+     "peak_extra_slots": 128
+    },
+    "rollback": {
+     "attempt": 38,
+     "change": 38,
+     "sources": 36,
+     "events": 38,
+     "undo_slots": 4,
+     "peak_extra_slots": 4
+    }
+   },
+   "times_us": {
+    "independent/index": [
+     91.3,
+     83.2,
+     94.3,
+     86.6,
+     83.8
+    ],
+    "rollback/index": [
+     49.0,
+     67.2,
+     45.7,
+     44.4,
+     42.9
+    ],
+    "rollback/state": [
+     107.8,
+     37.3,
+     36.2,
+     36.2,
+     299.4
+    ],
+    "independent/state": [
+     80.5,
+     76.9,
+     70.0,
+     69.8,
+     71.9
+    ],
+    "copy/index": [
+     53.0,
+     50.5,
+     48.5,
+     45.1,
+     47.3
+    ],
+    "copy/state": [
+     49.8,
+     37.6,
+     39.0,
+     39.6,
+     37.6
+    ],
+    "post/lookup": [
+     40.0,
+     27.6,
+     24.8,
+     23.8,
+     23.6
+    ],
+    "post/stream_all": [
+     180.1,
+     161.6,
+     180.8,
+     167.7,
+     169.8
+    ]
+   },
+   "output": {
+    "proved": 100,
+    "singles": 102,
+    "pairs": 4,
+    "queries": 6
+   },
+   "atoms": 64,
+   "versions": 3,
+   "max_depth": 1,
+   "leaf_count": 2,
+   "groups": 36
+  },
+  {
+   "width": 32,
+   "depth": 1,
+   "mode": "dense",
+   "checked": {
+    "versions": 2,
+    "history_wrong_versions": 1,
+    "proof_status_wrong_atoms": 0,
+    "same_status_wrong_cuts": 32,
+    "current_comparisons": 128,
+    "current_wrong_versions": 1,
+    "trees": 1,
+    "nodes": 3,
+    "local_events": 98
+   },
+   "work": {
+    "independent": {
+     "attempt": 162,
+     "change": 162,
+     "sources": 100,
+     "events": 162
+    },
+    "copy": {
+     "attempt": 98,
+     "change": 98,
+     "sources": 36,
+     "events": 98,
+     "copy_slots": 128,
+     "peak_extra_slots": 128
+    },
+    "rollback": {
+     "attempt": 98,
+     "change": 98,
+     "sources": 36,
+     "events": 98,
+     "undo_slots": 64,
+     "peak_extra_slots": 64
+    }
+   },
+   "times_us": {
+    "copy/state": [
+     80.7,
+     67.8,
+     74.6,
+     68.8,
+     79.2
+    ],
+    "independent/state": [
+     150.7,
+     132.1,
+     102.6,
+     108.1,
+     108.5
+    ],
+    "rollback/index": [
+     97.0,
+     90.5,
+     97.3,
+     93.4,
+     95.1
+    ],
+    "copy/index": [
+     89.2,
+     87.9,
+     81.5,
+     111.0,
+     110.4
+    ],
+    "independent/index": [
+     134.8,
+     141.0,
+     127.0,
+     134.0,
+     134.3
+    ],
+    "rollback/state": [
+     78.7,
+     81.1,
+     98.7,
+     81.6,
+     80.3
+    ],
+    "post/lookup": [
+     35.8,
+     85.1,
+     24.4,
+     25.2,
+     24.8
+    ],
+    "post/stream_all": [
+     301.5,
+     273.3,
+     269.1,
+     276.1,
+     267.3
+    ]
+   },
+   "output": {
+    "proved": 160,
+    "singles": 222,
+    "pairs": 4,
+    "queries": 6
+   },
+   "atoms": 64,
+   "versions": 3,
+   "max_depth": 1,
+   "leaf_count": 2,
+   "groups": 36
+  },
+  {
+   "width": 32,
+   "depth": 3,
+   "mode": "sparse",
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 28,
+    "same_status_wrong_cuts": 14,
+    "current_comparisons": 516,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 74
+   },
+   "work": {
+    "independent": {
+     "attempt": 582,
+     "change": 582,
+     "sources": 548,
+     "events": 582
+    },
+    "copy": {
+     "attempt": 74,
+     "change": 74,
+     "sources": 60,
+     "events": 74,
+     "copy_slots": 1792,
+     "peak_extra_slots": 768
+    },
+    "rollback": {
+     "attempt": 74,
+     "change": 74,
+     "sources": 60,
+     "events": 74,
+     "undo_slots": 44,
+     "peak_extra_slots": 12
+    }
+   },
+   "times_us": {
+    "copy/index": [
+     183.1,
+     163.3,
+     169.4,
+     167.1,
+     160.1
+    ],
+    "rollback/state": [
+     169.7,
+     146.9,
+     149.5,
+     145.4,
+     149.6
+    ],
+    "copy/state": [
+     164.9,
+     148.3,
+     152.8,
+     149.6,
+     148.4
+    ],
+    "independent/index": [
+     585.1,
+     574.4,
+     568.7,
+     562.2,
+     507.6
+    ],
+    "rollback/index": [
+     176.6,
+     164.8,
+     159.5,
+     167.3,
+     311.2
+    ],
+    "independent/state": [
+     549.1,
+     598.1,
+     548.5,
+     533.4,
+     506.7
+    ],
+    "post/lookup": [
+     125.7,
+     105.4,
+     96.1,
+     97.9,
+     97.1
+    ],
+    "post/stream_all": [
+     981.4,
+     928.7,
+     938.1,
+     995.1,
+     912.1
+    ]
+   },
+   "output": {
+    "proved": 548,
+    "singles": 582,
+    "pairs": 92,
+    "queries": 30
+   },
+   "atoms": 128,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 60
+  },
+  {
+   "width": 32,
+   "depth": 3,
+   "mode": "dense",
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 388,
+    "same_status_wrong_cuts": 344,
+    "current_comparisons": 1536,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 494
+   },
+   "work": {
+    "independent": {
+     "attempt": 1602,
+     "change": 1602,
+     "sources": 548,
+     "events": 1602
+    },
+    "copy": {
+     "attempt": 494,
+     "change": 494,
+     "sources": 60,
+     "events": 494,
+     "copy_slots": 1792,
+     "peak_extra_slots": 768
+    },
+    "rollback": {
+     "attempt": 494,
+     "change": 494,
+     "sources": 60,
+     "events": 494,
+     "undo_slots": 704,
+     "peak_extra_slots": 192
+    }
+   },
+   "times_us": {
+    "independent/index": [
+     1361.0,
+     1784.6,
+     1180.8,
+     1188.6,
+     1386.4
+    ],
+    "rollback/index": [
+     862.8,
+     553.3,
+     524.0,
+     528.9,
+     544.4
+    ],
+    "copy/index": [
+     581.7,
+     467.1,
+     475.8,
+     461.5,
+     688.5
+    ],
+    "rollback/state": [
+     539.2,
+     448.1,
+     582.5,
+     440.7,
+     534.8
+    ],
+    "independent/state": [
+     1288.3,
+     1059.1,
+     1095.7,
+     1119.9,
+     1290.8
+    ],
+    "copy/state": [
+     464.5,
+     469.9,
+     389.5,
+     386.3,
+     419.2
+    ],
+    "post/lookup": [
+     163.8,
+     123.4,
+     110.8,
+     116.3,
+     118.2
+    ],
+    "post/stream_all": [
+     3494.3,
+     3445.7,
+     3625.9,
+     3567.2,
+     3459.7
+    ]
+   },
+   "output": {
+    "proved": 1568,
+    "singles": 3462,
+    "pairs": 92,
+    "queries": 30
+   },
+   "atoms": 128,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 60
+  },
+  {
+   "width": 32,
+   "depth": 5,
+   "mode": "sparse",
+   "checked": {
+    "versions": 62,
+    "history_wrong_versions": 57,
+    "proof_status_wrong_atoms": 314,
+    "same_status_wrong_cuts": 62,
+    "current_comparisons": 2500,
+    "current_wrong_versions": 57,
+    "trees": 1,
+    "nodes": 63,
+    "local_events": 218
+   },
+   "work": {
+    "independent": {
+     "attempt": 2790,
+     "change": 2790,
+     "sources": 2532,
+     "events": 2790
+    },
+    "copy": {
+     "attempt": 218,
+     "change": 218,
+     "sources": 156,
+     "events": 218,
+     "copy_slots": 11904,
+     "peak_extra_slots": 1920
+    },
+    "rollback": {
+     "attempt": 218,
+     "change": 218,
+     "sources": 156,
+     "events": 218,
+     "undo_slots": 228,
+     "peak_extra_slots": 20
+    }
+   },
+   "times_us": {
+    "independent/state": [
+     3357.5,
+     2890.7,
+     3272.9
+    ],
+    "copy/state": [
+     747.7,
+     608.0,
+     612.5
+    ],
+    "rollback/state": [
+     748.9,
+     634.8,
+     632.1
+    ],
+    "rollback/index": [
+     711.8,
+     647.0,
+     720.6
+    ],
+    "copy/index": [
+     755.8,
+     708.2,
+     698.0
+    ],
+    "independent/index": [
+     3494.4,
+     3059.5,
+     3245.2
+    ],
+    "post/lookup": [
+     428.0,
+     393.9,
+     592.8
+    ],
+    "post/stream_all": [
+     4874.2,
+     4803.5,
+     5408.7
+    ]
+   },
+   "output": {
+    "proved": 2532,
+    "singles": 2790,
+    "pairs": 804,
+    "queries": 126
+   },
+   "atoms": 192,
+   "versions": 63,
+   "max_depth": 5,
+   "leaf_count": 32,
+   "groups": 156
+  },
+  {
+   "width": 32,
+   "depth": 5,
+   "mode": "dense",
+   "checked": {
+    "versions": 62,
+    "history_wrong_versions": 57,
+    "proof_status_wrong_atoms": 4634,
+    "same_status_wrong_cuts": 1772,
+    "current_comparisons": 10240,
+    "current_wrong_versions": 57,
+    "trees": 1,
+    "nodes": 63,
+    "local_events": 2078
+   },
+   "work": {
+    "independent": {
+     "attempt": 10530,
+     "change": 10530,
+     "sources": 2532,
+     "events": 10530
+    },
+    "copy": {
+     "attempt": 2078,
+     "change": 2078,
+     "sources": 156,
+     "events": 2078,
+     "copy_slots": 11904,
+     "peak_extra_slots": 1920
+    },
+    "rollback": {
+     "attempt": 2078,
+     "change": 2078,
+     "sources": 156,
+     "events": 2078,
+     "undo_slots": 3648,
+     "peak_extra_slots": 320
+    }
+   },
+   "times_us": {
+    "copy/index": [
+     2732.6,
+     3347.5,
+     4366.8
+    ],
+    "rollback/index": [
+     2976.6,
+     20561.0,
+     5011.2
+    ],
+    "rollback/state": [
+     2026.0,
+     3356.6,
+     3063.8
+    ],
+    "independent/state": [
+     7799.9,
+     9323.4,
+     11826.5
+    ],
+    "independent/index": [
+     9221.2,
+     12221.8,
+     13103.7
+    ],
+    "copy/state": [
+     1762.6,
+     1815.5,
+     2418.5
+    ],
+    "post/lookup": [
+     845.5,
+     476.7,
+     525.3
+    ],
+    "post/stream_all": [
+     26000.8,
+     25278.3,
+     26263.6
+    ]
+   },
+   "output": {
+    "proved": 10272,
+    "singles": 31590,
+    "pairs": 804,
+    "queries": 126
+   },
+   "atoms": 192,
+   "versions": 63,
+   "max_depth": 5,
+   "leaf_count": 32,
+   "groups": 156
+  },
+  {
+   "width": 128,
+   "depth": 1,
+   "mode": "sparse",
+   "checked": {
+    "versions": 2,
+    "history_wrong_versions": 1,
+    "proof_status_wrong_atoms": 0,
+    "same_status_wrong_cuts": 2,
+    "current_comparisons": 260,
+    "current_wrong_versions": 1,
+    "trees": 1,
+    "nodes": 3,
+    "local_events": 134
+   },
+   "work": {
+    "independent": {
+     "attempt": 390,
+     "change": 390,
+     "sources": 100,
+     "events": 390
+    },
+    "copy": {
+     "attempt": 134,
+     "change": 134,
+     "sources": 36,
+     "events": 134,
+     "copy_slots": 512,
+     "peak_extra_slots": 512
+    },
+    "rollback": {
+     "attempt": 134,
+     "change": 134,
+     "sources": 36,
+     "events": 134,
+     "undo_slots": 4,
+     "peak_extra_slots": 4
+    }
+   },
+   "times_us": {
+    "independent/index": [
+     212.9,
+     217.9,
+     204.8,
+     228.1,
+     218.0
+    ],
+    "rollback/index": [
+     107.8,
+     93.9,
+     120.6,
+     99.0,
+     100.1
+    ],
+    "copy/index": [
+     94.9,
+     100.4,
+     101.1,
+     97.3,
+     94.2
+    ],
+    "independent/state": [
+     184.1,
+     210.2,
+     186.1,
+     208.1,
+     205.9
+    ],
+    "rollback/state": [
+     96.3,
+     76.2,
+     75.8,
+     77.4,
+     74.7
+    ],
+    "copy/state": [
+     75.4,
+     75.5,
+     75.5,
+     79.3,
+     92.1
+    ],
+    "post/lookup": [
+     40.4,
+     28.9,
+     31.6,
+     25.6,
+     28.2
+    ],
+    "post/stream_all": [
+     621.8,
+     758.4,
+     622.9,
+     691.0,
+     622.7
+    ]
+   },
+   "output": {
+    "proved": 388,
+    "singles": 390,
+    "pairs": 4,
+    "queries": 6
+   },
+   "atoms": 256,
+   "versions": 3,
+   "max_depth": 1,
+   "leaf_count": 2,
+   "groups": 36
+  },
+  {
+   "width": 128,
+   "depth": 1,
+   "mode": "dense",
+   "checked": {
+    "versions": 2,
+    "history_wrong_versions": 1,
+    "proof_status_wrong_atoms": 0,
+    "same_status_wrong_cuts": 128,
+    "current_comparisons": 512,
+    "current_wrong_versions": 1,
+    "trees": 1,
+    "nodes": 3,
+    "local_events": 386
+   },
+   "work": {
+    "independent": {
+     "attempt": 642,
+     "change": 642,
+     "sources": 100,
+     "events": 642
+    },
+    "copy": {
+     "attempt": 386,
+     "change": 386,
+     "sources": 36,
+     "events": 386,
+     "copy_slots": 512,
+     "peak_extra_slots": 512
+    },
+    "rollback": {
+     "attempt": 386,
+     "change": 386,
+     "sources": 36,
+     "events": 386,
+     "undo_slots": 256,
+     "peak_extra_slots": 256
+    }
+   },
+   "times_us": {
+    "copy/state": [
+     296.8,
+     263.9,
+     605.7,
+     278.4,
+     280.7
+    ],
+    "copy/index": [
+     361.2,
+     385.8,
+     343.7,
+     336.7,
+     324.2
+    ],
+    "independent/index": [
+     506.4,
+     490.6,
+     479.9,
+     474.6,
+     511.9
+    ],
+    "rollback/index": [
+     371.1,
+     341.0,
+     394.0,
+     366.8,
+     349.6
+    ],
+    "independent/state": [
+     452.2,
+     2584.6,
+     513.6,
+     414.2,
+     430.8
+    ],
+    "rollback/state": [
+     284.3,
+     337.2,
+     281.6,
+     283.7,
+     286.4
+    ],
+    "post/lookup": [
+     47.2,
+     34.3,
+     30.8,
+     29.0,
+     27.9
+    ],
+    "post/stream_all": [
+     1252.7,
+     1234.6,
+     1170.2,
+     1160.2,
+     1230.7
+    ]
+   },
+   "output": {
+    "proved": 640,
+    "singles": 894,
+    "pairs": 4,
+    "queries": 6
+   },
+   "atoms": 256,
+   "versions": 3,
+   "max_depth": 1,
+   "leaf_count": 2,
+   "groups": 36
+  },
+  {
+   "width": 128,
+   "depth": 3,
+   "mode": "sparse",
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 28,
+    "same_status_wrong_cuts": 14,
+    "current_comparisons": 1860,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 170
+   },
+   "work": {
+    "independent": {
+     "attempt": 2022,
+     "change": 2022,
+     "sources": 548,
+     "events": 2022
+    },
+    "copy": {
+     "attempt": 170,
+     "change": 170,
+     "sources": 60,
+     "events": 170,
+     "copy_slots": 7168,
+     "peak_extra_slots": 3072
+    },
+    "rollback": {
+     "attempt": 170,
+     "change": 170,
+     "sources": 60,
+     "events": 170,
+     "undo_slots": 44,
+     "peak_extra_slots": 12
+    }
+   },
+   "times_us": {
+    "rollback/state": [
+     252.0,
+     232.9,
+     212.3,
+     210.7,
+     214.0
+    ],
+    "copy/state": [
+     231.8,
+     226.2,
+     221.6,
+     224.0,
+     229.7
+    ],
+    "copy/index": [
+     290.3,
+     261.3,
+     267.7,
+     266.2,
+     267.7
+    ],
+    "independent/index": [
+     1367.1,
+     1359.1,
+     1608.7,
+     1317.8,
+     1382.9
+    ],
+    "independent/state": [
+     1270.8,
+     1299.7,
+     1278.7,
+     1271.8,
+     1308.4
+    ],
+    "rollback/index": [
+     304.1,
+     237.8,
+     244.6,
+     226.0,
+     264.9
+    ],
+    "post/lookup": [
+     138.6,
+     182.8,
+     107.5,
+     104.6,
+     101.9
+    ],
+    "post/stream_all": [
+     3649.0,
+     3967.5,
+     3268.2,
+     3117.1,
+     3136.1
+    ]
+   },
+   "output": {
+    "proved": 1988,
+    "singles": 2022,
+    "pairs": 92,
+    "queries": 30
+   },
+   "atoms": 512,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 60
+  },
+  {
+   "width": 128,
+   "depth": 3,
+   "mode": "dense",
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 1540,
+    "same_status_wrong_cuts": 1400,
+    "current_comparisons": 6144,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 1934
+   },
+   "work": {
+    "independent": {
+     "attempt": 6306,
+     "change": 6306,
+     "sources": 548,
+     "events": 6306
+    },
+    "copy": {
+     "attempt": 1934,
+     "change": 1934,
+     "sources": 60,
+     "events": 1934,
+     "copy_slots": 7168,
+     "peak_extra_slots": 3072
+    },
+    "rollback": {
+     "attempt": 1934,
+     "change": 1934,
+     "sources": 60,
+     "events": 1934,
+     "undo_slots": 2816,
+     "peak_extra_slots": 768
+    }
+   },
+   "times_us": {
+    "independent/index": [
+     5164.9,
+     5116.0,
+     5398.6,
+     5637.5,
+     5534.4
+    ],
+    "rollback/state": [
+     1858.6,
+     1749.7,
+     2073.8,
+     1584.1,
+     1856.7
+    ],
+    "rollback/index": [
+     3345.1,
+     2549.2,
+     2575.3,
+     3134.1,
+     2398.2
+    ],
+    "copy/state": [
+     1384.1,
+     1279.5,
+     1533.4,
+     1413.7,
+     1381.9
+    ],
+    "copy/index": [
+     1943.6,
+     3504.2,
+     17227.1,
+     2068.9,
+     2640.4
+    ],
+    "independent/state": [
+     4072.5,
+     4314.3,
+     4113.8,
+     3807.8,
+     4165.0
+    ],
+    "post/lookup": [
+     127.8,
+     166.1,
+     224.2,
+     126.7,
+     127.8
+    ],
+    "post/stream_all": [
+     15128.0,
+     13743.4,
+     15172.9,
+     12834.5,
+     13175.1
+    ]
+   },
+   "output": {
+    "proved": 6272,
+    "singles": 14118,
+    "pairs": 92,
+    "queries": 30
+   },
+   "atoms": 512,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 60
+  },
+  {
+   "width": 128,
+   "depth": 5,
+   "mode": "sparse",
+   "checked": {
+    "versions": 62,
+    "history_wrong_versions": 57,
+    "proof_status_wrong_atoms": 314,
+    "same_status_wrong_cuts": 62,
+    "current_comparisons": 8452,
+    "current_wrong_versions": 57,
+    "trees": 1,
+    "nodes": 63,
+    "local_events": 314
+   },
+   "work": {
+    "independent": {
+     "attempt": 8838,
+     "change": 8838,
+     "sources": 2532,
+     "events": 8838
+    },
+    "copy": {
+     "attempt": 314,
+     "change": 314,
+     "sources": 156,
+     "events": 314,
+     "copy_slots": 47616,
+     "peak_extra_slots": 7680
+    },
+    "rollback": {
+     "attempt": 314,
+     "change": 314,
+     "sources": 156,
+     "events": 314,
+     "undo_slots": 228,
+     "peak_extra_slots": 20
+    }
+   },
+   "times_us": {
+    "independent/index": [
+     6655.5,
+     6063.6,
+     5846.5
+    ],
+    "independent/state": [
+     5766.2,
+     6109.0,
+     5967.8
+    ],
+    "copy/state": [
+     806.1,
+     751.1,
+     765.2
+    ],
+    "rollback/state": [
+     663.6,
+     616.7,
+     648.9
+    ],
+    "rollback/index": [
+     759.2,
+     725.4,
+     788.2
+    ],
+    "copy/index": [
+     825.6,
+     837.5,
+     879.8
+    ],
+    "post/lookup": [
+     434.9,
+     949.1,
+     513.9
+    ],
+    "post/stream_all": [
+     17027.2,
+     17226.0,
+     20699.1
+    ]
+   },
+   "output": {
+    "proved": 8580,
+    "singles": 8838,
+    "pairs": 804,
+    "queries": 126
+   },
+   "atoms": 768,
+   "versions": 63,
+   "max_depth": 5,
+   "leaf_count": 32,
+   "groups": 156
+  },
+  {
+   "width": 128,
+   "depth": 5,
+   "mode": "dense",
+   "checked": {
+    "versions": 62,
+    "history_wrong_versions": 57,
+    "proof_status_wrong_atoms": 18458,
+    "same_status_wrong_cuts": 7244,
+    "current_comparisons": 40960,
+    "current_wrong_versions": 57,
+    "trees": 1,
+    "nodes": 63,
+    "local_events": 8126
+   },
+   "work": {
+    "independent": {
+     "attempt": 41346,
+     "change": 41346,
+     "sources": 2532,
+     "events": 41346
+    },
+    "copy": {
+     "attempt": 8126,
+     "change": 8126,
+     "sources": 156,
+     "events": 8126,
+     "copy_slots": 47616,
+     "peak_extra_slots": 7680
+    },
+    "rollback": {
+     "attempt": 8126,
+     "change": 8126,
+     "sources": 156,
+     "events": 8126,
+     "undo_slots": 14592,
+     "peak_extra_slots": 1280
+    }
+   },
+   "times_us": {
+    "rollback/index": [
+     11851.5,
+     13754.8,
+     25190.6
+    ],
+    "copy/state": [
+     8321.6,
+     6408.0,
+     7651.7
+    ],
+    "independent/state": [
+     36731.6,
+     27482.6,
+     26698.8
+    ],
+    "rollback/state": [
+     10835.7,
+     8419.8,
+     7705.2
+    ],
+    "independent/index": [
+     41703.2,
+     33857.4,
+     31704.6
+    ],
+    "copy/index": [
+     53314.7,
+     43545.9,
+     10443.8
+    ],
+    "post/lookup": [
+     593.0,
+     564.6,
+     504.5
+    ],
+    "post/stream_all": [
+     126162.9,
+     118658.8,
+     112221.5
+    ]
+   },
+   "output": {
+    "proved": 41088,
+    "singles": 129798,
+    "pairs": 804,
+    "queries": 126
+   },
+   "atoms": 768,
+   "versions": 63,
+   "max_depth": 5,
+   "leaf_count": 32,
+   "groups": 156
+  },
+  {
+   "width": 512,
+   "depth": 1,
+   "mode": "sparse",
+   "checked": {
+    "versions": 2,
+    "history_wrong_versions": 1,
+    "proof_status_wrong_atoms": 0,
+    "same_status_wrong_cuts": 2,
+    "current_comparisons": 1028,
+    "current_wrong_versions": 1,
+    "trees": 1,
+    "nodes": 3,
+    "local_events": 518
+   },
+   "work": {
+    "independent": {
+     "attempt": 1542,
+     "change": 1542,
+     "sources": 100,
+     "events": 1542
+    },
+    "copy": {
+     "attempt": 518,
+     "change": 518,
+     "sources": 36,
+     "events": 518,
+     "copy_slots": 2048,
+     "peak_extra_slots": 2048
+    },
+    "rollback": {
+     "attempt": 518,
+     "change": 518,
+     "sources": 36,
+     "events": 518,
+     "undo_slots": 4,
+     "peak_extra_slots": 4
+    }
+   },
+   "times_us": {
+    "rollback/index": [
+     363.2,
+     341.0,
+     359.5
+    ],
+    "copy/state": [
+     286.8,
+     266.6,
+     440.8
+    ],
+    "independent/state": [
+     747.6,
+     925.2,
+     826.9
+    ],
+    "copy/index": [
+     343.4,
+     366.9,
+     340.8
+    ],
+    "independent/index": [
+     869.4,
+     830.4,
+     838.0
+    ],
+    "rollback/state": [
+     276.2,
+     264.1,
+     254.4
+    ],
+    "post/lookup": [
+     44.8,
+     40.5,
+     44.6
+    ],
+    "post/stream_all": [
+     3111.6,
+     2510.6,
+     2466.5
+    ]
+   },
+   "output": {
+    "proved": 1540,
+    "singles": 1542,
+    "pairs": 4,
+    "queries": 6
+   },
+   "atoms": 1024,
+   "versions": 3,
+   "max_depth": 1,
+   "leaf_count": 2,
+   "groups": 36
+  },
+  {
+   "width": 512,
+   "depth": 1,
+   "mode": "dense",
+   "checked": {
+    "versions": 2,
+    "history_wrong_versions": 1,
+    "proof_status_wrong_atoms": 0,
+    "same_status_wrong_cuts": 512,
+    "current_comparisons": 2048,
+    "current_wrong_versions": 1,
+    "trees": 1,
+    "nodes": 3,
+    "local_events": 1538
+   },
+   "work": {
+    "independent": {
+     "attempt": 2562,
+     "change": 2562,
+     "sources": 100,
+     "events": 2562
+    },
+    "copy": {
+     "attempt": 1538,
+     "change": 1538,
+     "sources": 36,
+     "events": 1538,
+     "copy_slots": 2048,
+     "peak_extra_slots": 2048
+    },
+    "rollback": {
+     "attempt": 1538,
+     "change": 1538,
+     "sources": 36,
+     "events": 1538,
+     "undo_slots": 1024,
+     "peak_extra_slots": 1024
+    }
+   },
+   "times_us": {
+    "copy/state": [
+     926.0,
+     845.5,
+     1084.0
+    ],
+    "rollback/state": [
+     1298.1,
+     963.2,
+     2912.9
+    ],
+    "independent/state": [
+     1422.2,
+     1334.4,
+     1471.1
+    ],
+    "independent/index": [
+     2388.8,
+     1809.6,
+     2402.8
+    ],
+    "copy/index": [
+     1414.3,
+     1525.7,
+     1511.8
+    ],
+    "rollback/index": [
+     2061.3,
+     1911.5,
+     2325.5
+    ],
+    "post/lookup": [
+     44.6,
+     40.5,
+     36.3
+    ],
+    "post/stream_all": [
+     5160.1,
+     4574.1,
+     4461.0
+    ]
+   },
+   "output": {
+    "proved": 2560,
+    "singles": 3582,
+    "pairs": 4,
+    "queries": 6
+   },
+   "atoms": 1024,
+   "versions": 3,
+   "max_depth": 1,
+   "leaf_count": 2,
+   "groups": 36
+  },
+  {
+   "width": 512,
+   "depth": 3,
+   "mode": "sparse",
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 28,
+    "same_status_wrong_cuts": 14,
+    "current_comparisons": 7236,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 554
+   },
+   "work": {
+    "independent": {
+     "attempt": 7782,
+     "change": 7782,
+     "sources": 548,
+     "events": 7782
+    },
+    "copy": {
+     "attempt": 554,
+     "change": 554,
+     "sources": 60,
+     "events": 554,
+     "copy_slots": 28672,
+     "peak_extra_slots": 12288
+    },
+    "rollback": {
+     "attempt": 554,
+     "change": 554,
+     "sources": 60,
+     "events": 554,
+     "undo_slots": 44,
+     "peak_extra_slots": 12
+    }
+   },
+   "times_us": {
+    "copy/index": [
+     1946.2,
+     1563.3,
+     746.6
+    ],
+    "copy/state": [
+     431.1,
+     418.8,
+     614.5
+    ],
+    "independent/index": [
+     3965.4,
+     3820.1,
+     4105.3
+    ],
+    "rollback/index": [
+     499.0,
+     536.6,
+     685.7
+    ],
+    "independent/state": [
+     3732.5,
+     5598.4,
+     5858.0
+    ],
+    "rollback/state": [
+     351.6,
+     376.5,
+     391.9
+    ],
+    "post/lookup": [
+     117.4,
+     112.5,
+     138.5
+    ],
+    "post/stream_all": [
+     12986.4,
+     16464.0,
+     16263.5
+    ]
+   },
+   "output": {
+    "proved": 7748,
+    "singles": 7782,
+    "pairs": 92,
+    "queries": 30
+   },
+   "atoms": 2048,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 60
+  },
+  {
+   "width": 512,
+   "depth": 3,
+   "mode": "dense",
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 6148,
+    "same_status_wrong_cuts": 5624,
+    "current_comparisons": 24576,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 7694
+   },
+   "work": {
+    "independent": {
+     "attempt": 25122,
+     "change": 25122,
+     "sources": 548,
+     "events": 25122
+    },
+    "copy": {
+     "attempt": 7694,
+     "change": 7694,
+     "sources": 60,
+     "events": 7694,
+     "copy_slots": 28672,
+     "peak_extra_slots": 12288
+    },
+    "rollback": {
+     "attempt": 7694,
+     "change": 7694,
+     "sources": 60,
+     "events": 7694,
+     "undo_slots": 11264,
+     "peak_extra_slots": 3072
+    }
+   },
+   "times_us": {
+    "rollback/state": [
+     6649.2,
+     5561.4,
+     7577.7
+    ],
+    "copy/index": [
+     9224.9,
+     10165.9,
+     10442.3
+    ],
+    "rollback/index": [
+     10238.5,
+     9467.4,
+     40369.1
+    ],
+    "independent/state": [
+     16600.9,
+     13955.9,
+     16867.9
+    ],
+    "independent/index": [
+     46185.6,
+     20125.3,
+     20186.4
+    ],
+    "copy/state": [
+     5383.8,
+     6174.2,
+     5926.7
+    ],
+    "post/lookup": [
+     156.9,
+     151.0,
+     143.3
+    ],
+    "post/stream_all": [
+     140737.1,
+     59471.3,
+     56744.0
+    ]
+   },
+   "output": {
+    "proved": 25088,
+    "singles": 56742,
+    "pairs": 92,
+    "queries": 30
+   },
+   "atoms": 2048,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 60
+  },
+  {
+   "width": 512,
+   "depth": 5,
+   "mode": "sparse",
+   "checked": {
+    "versions": 62,
+    "history_wrong_versions": 57,
+    "proof_status_wrong_atoms": 314,
+    "same_status_wrong_cuts": 62,
+    "current_comparisons": 32260,
+    "current_wrong_versions": 57,
+    "trees": 1,
+    "nodes": 63,
+    "local_events": 698
+   },
+   "work": {
+    "independent": {
+     "attempt": 33030,
+     "change": 33030,
+     "sources": 2532,
+     "events": 33030
+    },
+    "copy": {
+     "attempt": 698,
+     "change": 698,
+     "sources": 156,
+     "events": 698,
+     "copy_slots": 190464,
+     "peak_extra_slots": 30720
+    },
+    "rollback": {
+     "attempt": 698,
+     "change": 698,
+     "sources": 156,
+     "events": 698,
+     "undo_slots": 228,
+     "peak_extra_slots": 20
+    }
+   },
+   "times_us": {
+    "rollback/index": [
+     1182.1,
+     1848.8,
+     2053.8
+    ],
+    "independent/index": [
+     19109.5,
+     17366.7,
+     27210.0
+    ],
+    "independent/state": [
+     17712.4,
+     17200.9,
+     25601.5
+    ],
+    "copy/index": [
+     1909.4,
+     1625.7,
+     2179.8
+    ],
+    "copy/state": [
+     1273.5,
+     1173.1,
+     1729.3
+    ],
+    "rollback/state": [
+     907.3,
+     813.5,
+     1133.8
+    ],
+    "post/lookup": [
+     573.0,
+     464.6,
+     492.0
+    ],
+    "post/stream_all": [
+     60551.9,
+     60200.3,
+     63906.1
+    ]
+   },
+   "output": {
+    "proved": 32772,
+    "singles": 33030,
+    "pairs": 804,
+    "queries": 126
+   },
+   "atoms": 3072,
+   "versions": 63,
+   "max_depth": 5,
+   "leaf_count": 32,
+   "groups": 156
+  },
+  {
+   "width": 512,
+   "depth": 5,
+   "mode": "dense",
+   "checked": {
+    "versions": 62,
+    "history_wrong_versions": 57,
+    "proof_status_wrong_atoms": 73754,
+    "same_status_wrong_cuts": 29132,
+    "current_comparisons": 163840,
+    "current_wrong_versions": 57,
+    "trees": 1,
+    "nodes": 63,
+    "local_events": 32318
+   },
+   "work": {
+    "independent": {
+     "attempt": 164610,
+     "change": 164610,
+     "sources": 2532,
+     "events": 164610
+    },
+    "copy": {
+     "attempt": 32318,
+     "change": 32318,
+     "sources": 156,
+     "events": 32318,
+     "copy_slots": 190464,
+     "peak_extra_slots": 30720
+    },
+    "rollback": {
+     "attempt": 32318,
+     "change": 32318,
+     "sources": 156,
+     "events": 32318,
+     "undo_slots": 58368,
+     "peak_extra_slots": 5120
+    }
+   },
+   "times_us": {
+    "rollback/state": [
+     29394.4,
+     30367.7,
+     26218.1
+    ],
+    "copy/state": [
+     21981.3,
+     25496.0,
+     27679.2
+    ],
+    "independent/index": [
+     135719.5,
+     152691.3,
+     146983.7
+    ],
+    "independent/state": [
+     131793.0,
+     134653.7,
+     115578.7
+    ],
+    "copy/index": [
+     48548.9,
+     62446.2,
+     59769.4
+    ],
+    "rollback/index": [
+     67449.7,
+     67823.1,
+     71480.2
+    ],
+    "post/lookup": [
+     522.5,
+     516.3,
+     578.4
+    ],
+    "post/stream_all": [
+     488946.0,
+     401377.1,
+     424663.9
+    ]
+   },
+   "output": {
+    "proved": 164352,
+    "singles": 522630,
+    "pairs": 804,
+    "queries": 126
+   },
+   "atoms": 3072,
+   "versions": 63,
+   "max_depth": 5,
+   "leaf_count": 32,
+   "groups": 156
+  },
+  {
+   "width": 2048,
+   "depth": 5,
+   "mode": "sparse",
+   "checked": {
+    "versions": 62,
+    "history_wrong_versions": 57,
+    "proof_status_wrong_atoms": 314,
+    "same_status_wrong_cuts": 62,
+    "current_comparisons": 127492,
+    "current_wrong_versions": 57,
+    "trees": 1,
+    "nodes": 63,
+    "local_events": 2234
+   },
+   "work": {
+    "independent": {
+     "attempt": 129798,
+     "change": 129798,
+     "sources": 2532,
+     "events": 129798
+    },
+    "copy": {
+     "attempt": 2234,
+     "change": 2234,
+     "sources": 156,
+     "events": 2234,
+     "copy_slots": 761856,
+     "peak_extra_slots": 122880
+    },
+    "rollback": {
+     "attempt": 2234,
+     "change": 2234,
+     "sources": 156,
+     "events": 2234,
+     "undo_slots": 228,
+     "peak_extra_slots": 20
+    }
+   },
+   "times_us": {
+    "rollback/state": [
+     1494.7,
+     1646.3,
+     2772.6
+    ],
+    "copy/index": [
+     6062.4,
+     6600.0,
+     6386.1
+    ],
+    "rollback/index": [
+     2517.5,
+     3262.2,
+     2309.7
+    ],
+    "copy/state": [
+     5840.8,
+     4010.9,
+     5388.1
+    ],
+    "independent/state": [
+     68483.7,
+     67975.1,
+     65221.6
+    ],
+    "independent/index": [
+     88398.3,
+     66999.7,
+     68287.9
+    ],
+    "post/lookup": [
+     497.4,
+     492.2,
+     464.9
+    ],
+    "post/stream_all": [
+     249955.9,
+     235135.0,
+     236575.7
+    ]
+   },
+   "output": {
+    "proved": 129540,
+    "singles": 129798,
+    "pairs": 804,
+    "queries": 126
+   },
+   "atoms": 12288,
+   "versions": 63,
+   "max_depth": 5,
+   "leaf_count": 32,
+   "groups": 156
+  },
+  {
+   "width": 8192,
+   "depth": 5,
+   "mode": "sparse",
+   "checked": {
+    "versions": 62,
+    "history_wrong_versions": 57,
+    "proof_status_wrong_atoms": 314,
+    "same_status_wrong_cuts": 62,
+    "current_comparisons": 508420,
+    "current_wrong_versions": 57,
+    "trees": 1,
+    "nodes": 63,
+    "local_events": 8378
+   },
+   "work": {
+    "independent": {
+     "attempt": 516870,
+     "change": 516870,
+     "sources": 2532,
+     "events": 516870
+    },
+    "copy": {
+     "attempt": 8378,
+     "change": 8378,
+     "sources": 156,
+     "events": 8378,
+     "copy_slots": 3047424,
+     "peak_extra_slots": 491520
+    },
+    "rollback": {
+     "attempt": 8378,
+     "change": 8378,
+     "sources": 156,
+     "events": 8378,
+     "undo_slots": 228,
+     "peak_extra_slots": 20
+    }
+   },
+   "times_us": {
+    "independent/index": [
+     421183.9,
+     388460.5,
+     382842.8
+    ],
+    "copy/state": [
+     21105.2,
+     25271.5,
+     20391.5
+    ],
+    "rollback/index": [
+     11133.0,
+     9374.1,
+     9537.0
+    ],
+    "independent/state": [
+     431894.8,
+     361510.3,
+     366127.7
+    ],
+    "rollback/state": [
+     10230.1,
+     6626.5,
+     6209.8
+    ],
+    "copy/index": [
+     24366.4,
+     37233.0,
+     23865.7
+    ],
+    "post/lookup": [
+     454.1,
+     517.2,
+     476.5
+    ],
+    "post/stream_all": [
+     1110150.9,
+     1108891.3,
+     1285630.9
+    ]
+   },
+   "output": {
+    "proved": 516612,
+    "singles": 516870,
+    "pairs": 804,
+    "queries": 126
+   },
+   "atoms": 49152,
+   "versions": 63,
+   "max_depth": 5,
+   "leaf_count": 32,
+   "groups": 156
+  }
+ ],
+ "real": [
+  {
+   "line": 0,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 38,
+    "same_status_wrong_cuts": 24,
+    "current_comparisons": 230,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 74
+   },
+   "work": {
+    "independent": {
+     "attempt": 585,
+     "change": 246,
+     "sources": 277,
+     "events": 246
+    },
+    "copy": {
+     "attempt": 251,
+     "change": 74,
+     "sources": 67,
+     "events": 74,
+     "copy_slots": 658,
+     "peak_extra_slots": 282
+    },
+    "rollback": {
+     "attempt": 251,
+     "change": 74,
+     "sources": 67,
+     "events": 74,
+     "undo_slots": 182,
+     "peak_extra_slots": 44
+    }
+   },
+   "times_us": {
+    "independent/state": [
+     418.1,
+     503.1,
+     334.8
+    ],
+    "copy/state": [
+     174.5,
+     179.8,
+     152.1
+    ],
+    "independent/index": [
+     824.2,
+     373.9,
+     350.2
+    ],
+    "rollback/index": [
+     203.8,
+     198.5,
+     211.1
+    ],
+    "rollback/state": [
+     189.9,
+     175.4,
+     170.4
+    ],
+    "copy/index": [
+     177.0,
+     175.1,
+     162.2
+    ],
+    "post/lookup": [
+     107.3,
+     85.7,
+     118.3
+    ],
+    "post/stream_all": [
+     487.0,
+     426.3,
+     457.0
+    ]
+   },
+   "output": {
+    "proved": 236,
+    "singles": 355,
+    "pairs": 11,
+    "queries": 30
+   },
+   "atoms": 47,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 67
+  },
+  {
+   "line": 1,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 33,
+    "same_status_wrong_cuts": 33,
+    "current_comparisons": 185,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 58
+   },
+   "work": {
+    "independent": {
+     "attempt": 394,
+     "change": 187,
+     "sources": 183,
+     "events": 184
+    },
+    "copy": {
+     "attempt": 168,
+     "change": 61,
+     "sources": 49,
+     "events": 58,
+     "copy_slots": 350,
+     "peak_extra_slots": 150
+    },
+    "rollback": {
+     "attempt": 168,
+     "change": 61,
+     "sources": 49,
+     "events": 58,
+     "undo_slots": 162,
+     "peak_extra_slots": 40
+    }
+   },
+   "times_us": {
+    "independent/state": [
+     348.6,
+     405.5,
+     422.9
+    ],
+    "copy/index": [
+     207.1,
+     227.2,
+     188.9
+    ],
+    "rollback/state": [
+     192.1,
+     216.4,
+     289.3
+    ],
+    "independent/index": [
+     355.9,
+     431.6,
+     354.2
+    ],
+    "rollback/index": [
+     199.1,
+     227.3,
+     210.4
+    ],
+    "copy/state": [
+     606.4,
+     189.4,
+     194.4
+    ],
+    "post/lookup": [
+     105.1,
+     94.4,
+     89.0
+    ],
+    "post/stream_all": [
+     391.7,
+     359.8,
+     350.9
+    ]
+   },
+   "output": {
+    "proved": 163,
+    "singles": 285,
+    "pairs": 48,
+    "queries": 30
+   },
+   "atoms": 25,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 49
+  },
+  {
+   "line": 2,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 67,
+    "same_status_wrong_cuts": 107,
+    "current_comparisons": 302,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 227
+   },
+   "work": {
+    "independent": {
+     "attempt": 717,
+     "change": 501,
+     "sources": 289,
+     "events": 501
+    },
+    "copy": {
+     "attempt": 403,
+     "change": 227,
+     "sources": 71,
+     "events": 227,
+     "copy_slots": 392,
+     "peak_extra_slots": 168
+    },
+    "rollback": {
+     "attempt": 403,
+     "change": 227,
+     "sources": 71,
+     "events": 227,
+     "undo_slots": 263,
+     "peak_extra_slots": 55
+    }
+   },
+   "times_us": {
+    "rollback/state": [
+     718.1,
+     669.5,
+     697.1
+    ],
+    "rollback/index": [
+     772.1,
+     793.9,
+     767.2
+    ],
+    "copy/state": [
+     637.4,
+     646.2,
+     866.3
+    ],
+    "independent/state": [
+     1008.0,
+     1006.2,
+     937.6
+    ],
+    "copy/index": [
+     757.9,
+     684.7,
+     668.7
+    ],
+    "independent/index": [
+     1159.0,
+     1099.5,
+     1037.2
+    ],
+    "post/lookup": [
+     115.5,
+     99.4,
+     114.2
+    ],
+    "post/stream_all": [
+     783.8,
+     706.7,
+     713.5
+    ]
+   },
+   "output": {
+    "proved": 291,
+    "singles": 459,
+    "pairs": 308,
+    "queries": 30
+   },
+   "atoms": 28,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 71
+  },
+  {
+   "line": 3,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 61,
+    "same_status_wrong_cuts": 110,
+    "current_comparisons": 298,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 245
+   },
+   "work": {
+    "independent": {
+     "attempt": 872,
+     "change": 474,
+     "sources": 254,
+     "events": 465
+    },
+    "copy": {
+     "attempt": 502,
+     "change": 254,
+     "sources": 58,
+     "events": 245,
+     "copy_slots": 392,
+     "peak_extra_slots": 168
+    },
+    "rollback": {
+     "attempt": 502,
+     "change": 254,
+     "sources": 58,
+     "events": 245,
+     "undo_slots": 315,
+     "peak_extra_slots": 68
+    }
+   },
+   "times_us": {
+    "copy/index": [
+     782.5,
+     845.9,
+     918.9
+    ],
+    "copy/state": [
+     727.1,
+     813.2,
+     826.1
+    ],
+    "independent/state": [
+     1155.1,
+     1201.6,
+     1236.8
+    ],
+    "independent/index": [
+     1130.2,
+     1436.7,
+     1284.7
+    ],
+    "rollback/index": [
+     849.4,
+     820.0,
+     936.3
+    ],
+    "rollback/state": [
+     790.3,
+     868.1,
+     859.0
+    ],
+    "post/lookup": [
+     121.5,
+     107.4,
+     107.3
+    ],
+    "post/stream_all": [
+     860.0,
+     807.3,
+     791.6
+    ]
+   },
+   "output": {
+    "proved": 290,
+    "singles": 642,
+    "pairs": 265,
+    "queries": 30
+   },
+   "atoms": 28,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 58
+  },
+  {
+   "line": 4,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 10,
+    "proof_status_wrong_atoms": 35,
+    "same_status_wrong_cuts": 29,
+    "current_comparisons": 239,
+    "current_wrong_versions": 10,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 89
+   },
+   "work": {
+    "independent": {
+     "attempt": 549,
+     "change": 275,
+     "sources": 289,
+     "events": 265
+    },
+    "copy": {
+     "attempt": 233,
+     "change": 99,
+     "sources": 71,
+     "events": 89,
+     "copy_slots": 574,
+     "peak_extra_slots": 246
+    },
+    "rollback": {
+     "attempt": 233,
+     "change": 99,
+     "sources": 71,
+     "events": 89,
+     "undo_slots": 181,
+     "peak_extra_slots": 40
+    }
+   },
+   "times_us": {
+    "independent/index": [
+     490.1,
+     422.1,
+     437.9
+    ],
+    "copy/index": [
+     231.5,
+     207.7,
+     206.3
+    ],
+    "rollback/state": [
+     293.5,
+     230.7,
+     234.3
+    ],
+    "copy/state": [
+     196.1,
+     192.1,
+     190.8
+    ],
+    "independent/state": [
+     416.3,
+     378.4,
+     390.4
+    ],
+    "rollback/index": [
+     258.2,
+     252.9,
+     234.8
+    ],
+    "post/lookup": [
+     104.3,
+     89.0,
+     87.7
+    ],
+    "post/stream_all": [
+     518.3,
+     485.3,
+     456.7
+    ]
+   },
+   "output": {
+    "proved": 245,
+    "singles": 404,
+    "pairs": 32,
+    "queries": 30
+   },
+   "atoms": 41,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 71
+  },
+  {
+   "line": 5,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 54,
+    "same_status_wrong_cuts": 29,
+    "current_comparisons": 253,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 83
+   },
+   "work": {
+    "independent": {
+     "attempt": 454,
+     "change": 273,
+     "sources": 262,
+     "events": 273
+    },
+    "copy": {
+     "attempt": 184,
+     "change": 83,
+     "sources": 66,
+     "events": 83,
+     "copy_slots": 574,
+     "peak_extra_slots": 246
+    },
+    "rollback": {
+     "attempt": 184,
+     "change": 83,
+     "sources": 66,
+     "events": 83,
+     "undo_slots": 185,
+     "peak_extra_slots": 39
+    }
+   },
+   "times_us": {
+    "copy/state": [
+     172.1,
+     202.1,
+     182.1
+    ],
+    "independent/state": [
+     339.2,
+     448.4,
+     315.9
+    ],
+    "independent/index": [
+     346.2,
+     590.4,
+     341.4
+    ],
+    "copy/index": [
+     179.3,
+     185.0,
+     177.8
+    ],
+    "rollback/state": [
+     187.5,
+     186.3,
+     186.7
+    ],
+    "rollback/index": [
+     205.9,
+     276.1,
+     198.1
+    ],
+    "post/lookup": [
+     104.2,
+     94.1,
+     89.7
+    ],
+    "post/stream_all": [
+     521.9,
+     531.8,
+     518.1
+    ]
+   },
+   "output": {
+    "proved": 255,
+    "singles": 420,
+    "pairs": 34,
+    "queries": 30
+   },
+   "atoms": 41,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 66
+  },
+  {
+   "line": 6,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 60,
+    "same_status_wrong_cuts": 49,
+    "current_comparisons": 246,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 109
+   },
+   "work": {
+    "independent": {
+     "attempt": 438,
+     "change": 274,
+     "sources": 225,
+     "events": 271
+    },
+    "copy": {
+     "attempt": 212,
+     "change": 112,
+     "sources": 55,
+     "events": 109,
+     "copy_slots": 448,
+     "peak_extra_slots": 192
+    },
+    "rollback": {
+     "attempt": 212,
+     "change": 112,
+     "sources": 55,
+     "events": 109,
+     "undo_slots": 228,
+     "peak_extra_slots": 47
+    }
+   },
+   "times_us": {
+    "independent/state": [
+     423.4,
+     408.3,
+     436.3
+    ],
+    "independent/index": [
+     461.9,
+     574.7,
+     467.8
+    ],
+    "copy/index": [
+     312.8,
+     315.5,
+     322.7
+    ],
+    "rollback/state": [
+     308.3,
+     334.2,
+     338.5
+    ],
+    "rollback/index": [
+     427.3,
+     338.3,
+     314.0
+    ],
+    "copy/state": [
+     302.5,
+     266.6,
+     275.3
+    ],
+    "post/lookup": [
+     138.3,
+     95.7,
+     92.6
+    ],
+    "post/stream_all": [
+     565.2,
+     537.1,
+     514.6
+    ]
+   },
+   "output": {
+    "proved": 234,
+    "singles": 424,
+    "pairs": 102,
+    "queries": 30
+   },
+   "atoms": 32,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 55
+  },
+  {
+   "line": 7,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 25,
+    "same_status_wrong_cuts": 33,
+    "current_comparisons": 178,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 63
+   },
+   "work": {
+    "independent": {
+     "attempt": 498,
+     "change": 199,
+     "sources": 225,
+     "events": 199
+    },
+    "copy": {
+     "attempt": 192,
+     "change": 63,
+     "sources": 55,
+     "events": 63,
+     "copy_slots": 560,
+     "peak_extra_slots": 240
+    },
+    "rollback": {
+     "attempt": 192,
+     "change": 63,
+     "sources": 55,
+     "events": 63,
+     "undo_slots": 214,
+     "peak_extra_slots": 46
+    }
+   },
+   "times_us": {
+    "rollback/index": [
+     256.8,
+     250.1,
+     242.5
+    ],
+    "rollback/state": [
+     227.7,
+     285.8,
+     213.2
+    ],
+    "independent/state": [
+     401.3,
+     410.4,
+     394.6
+    ],
+    "copy/index": [
+     211.6,
+     200.7,
+     201.5
+    ],
+    "copy/state": [
+     185.6,
+     194.3,
+     182.6
+    ],
+    "independent/index": [
+     471.6,
+     418.5,
+     404.2
+    ],
+    "post/lookup": [
+     105.0,
+     93.1,
+     90.2
+    ],
+    "post/stream_all": [
+     395.9,
+     378.0,
+     363.8
+    ]
+   },
+   "output": {
+    "proved": 175,
+    "singles": 313,
+    "pairs": 64,
+    "queries": 30
+   },
+   "atoms": 40,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 55
+  },
+  {
+   "line": 8,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 27,
+    "same_status_wrong_cuts": 47,
+    "current_comparisons": 233,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 84
+   },
+   "work": {
+    "independent": {
+     "attempt": 597,
+     "change": 256,
+     "sources": 277,
+     "events": 256
+    },
+    "copy": {
+     "attempt": 275,
+     "change": 84,
+     "sources": 67,
+     "events": 84,
+     "copy_slots": 532,
+     "peak_extra_slots": 228
+    },
+    "rollback": {
+     "attempt": 275,
+     "change": 84,
+     "sources": 67,
+     "events": 84,
+     "undo_slots": 227,
+     "peak_extra_slots": 48
+    }
+   },
+   "times_us": {
+    "independent/state": [
+     457.0,
+     423.1,
+     428.5
+    ],
+    "independent/index": [
+     465.4,
+     476.5,
+     480.0
+    ],
+    "rollback/index": [
+     307.7,
+     310.0,
+     301.6
+    ],
+    "rollback/state": [
+     269.8,
+     272.8,
+     351.3
+    ],
+    "copy/index": [
+     268.7,
+     276.8,
+     272.6
+    ],
+    "copy/state": [
+     253.8,
+     244.5,
+     243.0
+    ],
+    "post/lookup": [
+     108.0,
+     97.8,
+     106.1
+    ],
+    "post/stream_all": [
+     511.5,
+     464.8,
+     459.7
+    ]
+   },
+   "output": {
+    "proved": 234,
+    "singles": 430,
+    "pairs": 45,
+    "queries": 30
+   },
+   "atoms": 38,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 67
+  },
+  {
+   "line": 9,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 30,
+    "same_status_wrong_cuts": 36,
+    "current_comparisons": 193,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 67
+   },
+   "work": {
+    "independent": {
+     "attempt": 583,
+     "change": 216,
+     "sources": 225,
+     "events": 213
+    },
+    "copy": {
+     "attempt": 237,
+     "change": 70,
+     "sources": 55,
+     "events": 67,
+     "copy_slots": 448,
+     "peak_extra_slots": 192
+    },
+    "rollback": {
+     "attempt": 237,
+     "change": 70,
+     "sources": 55,
+     "events": 67,
+     "undo_slots": 191,
+     "peak_extra_slots": 50
+    }
+   },
+   "times_us": {
+    "copy/state": [
+     237.2,
+     221.1,
+     232.8
+    ],
+    "copy/index": [
+     239.7,
+     268.3,
+     239.9
+    ],
+    "rollback/index": [
+     300.7,
+     278.4,
+     352.4
+    ],
+    "independent/state": [
+     433.1,
+     438.8,
+     440.6
+    ],
+    "rollback/state": [
+     257.5,
+     252.8,
+     249.7
+    ],
+    "independent/index": [
+     478.7,
+     469.3,
+     463.7
+    ],
+    "post/lookup": [
+     111.0,
+     94.1,
+     87.4
+    ],
+    "post/stream_all": [
+     441.2,
+     404.4,
+     436.9
+    ]
+   },
+   "output": {
+    "proved": 195,
+    "singles": 372,
+    "pairs": 29,
+    "queries": 30
+   },
+   "atoms": 32,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 55
+  },
+  {
+   "line": 10,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 67,
+    "same_status_wrong_cuts": 75,
+    "current_comparisons": 263,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 156
+   },
+   "work": {
+    "independent": {
+     "attempt": 625,
+     "change": 352,
+     "sources": 239,
+     "events": 350
+    },
+    "copy": {
+     "attempt": 329,
+     "change": 158,
+     "sources": 57,
+     "events": 156,
+     "copy_slots": 392,
+     "peak_extra_slots": 168
+    },
+    "rollback": {
+     "attempt": 329,
+     "change": 158,
+     "sources": 57,
+     "events": 156,
+     "undo_slots": 267,
+     "peak_extra_slots": 58
+    }
+   },
+   "times_us": {
+    "rollback/index": [
+     548.1,
+     526.8,
+     517.8
+    ],
+    "copy/index": [
+     474.9,
+     498.0,
+     465.8
+    ],
+    "independent/state": [
+     729.4,
+     698.4,
+     676.9
+    ],
+    "copy/state": [
+     430.5,
+     452.2,
+     442.4
+    ],
+    "independent/index": [
+     845.5,
+     772.0,
+     741.5
+    ],
+    "rollback/state": [
+     515.2,
+     493.9,
+     485.1
+    ],
+    "post/lookup": [
+     108.8,
+     83.8,
+     85.7
+    ],
+    "post/stream_all": [
+     629.2,
+     588.1,
+     770.5
+    ]
+   },
+   "output": {
+    "proved": 261,
+    "singles": 441,
+    "pairs": 213,
+    "queries": 30
+   },
+   "atoms": 28,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 57
+  },
+  {
+   "line": 11,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 59,
+    "same_status_wrong_cuts": 65,
+    "current_comparisons": 297,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 131
+   },
+   "work": {
+    "independent": {
+     "attempt": 481,
+     "change": 349,
+     "sources": 304,
+     "events": 349
+    },
+    "copy": {
+     "attempt": 223,
+     "change": 131,
+     "sources": 72,
+     "events": 131,
+     "copy_slots": 448,
+     "peak_extra_slots": 192
+    },
+    "rollback": {
+     "attempt": 223,
+     "change": 131,
+     "sources": 72,
+     "events": 131,
+     "undo_slots": 195,
+     "peak_extra_slots": 35
+    }
+   },
+   "times_us": {
+    "copy/state": [
+     267.1,
+     272.9,
+     249.7
+    ],
+    "independent/index": [
+     444.5,
+     485.1,
+     472.2
+    ],
+    "independent/state": [
+     1009.2,
+     404.8,
+     413.9
+    ],
+    "rollback/state": [
+     305.4,
+     282.3,
+     301.6
+    ],
+    "copy/index": [
+     285.7,
+     298.4,
+     285.9
+    ],
+    "rollback/index": [
+     311.6,
+     309.9,
+     316.9
+    ],
+    "post/lookup": [
+     151.6,
+     96.2,
+     103.6
+    ],
+    "post/stream_all": [
+     689.4,
+     613.3,
+     605.5
+    ]
+   },
+   "output": {
+    "proved": 300,
+    "singles": 437,
+    "pairs": 120,
+    "queries": 30
+   },
+   "atoms": 32,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 72
+  },
+  {
+   "line": 12,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 26,
+    "same_status_wrong_cuts": 14,
+    "current_comparisons": 163,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 44
+   },
+   "work": {
+    "independent": {
+     "attempt": 418,
+     "change": 180,
+     "sources": 198,
+     "events": 180
+    },
+    "copy": {
+     "attempt": 148,
+     "change": 44,
+     "sources": 50,
+     "events": 44,
+     "copy_slots": 518,
+     "peak_extra_slots": 222
+    },
+    "rollback": {
+     "attempt": 148,
+     "change": 44,
+     "sources": 50,
+     "events": 44,
+     "undo_slots": 159,
+     "peak_extra_slots": 43
+    }
+   },
+   "times_us": {
+    "rollback/index": [
+     186.7,
+     302.0,
+     165.6
+    ],
+    "copy/state": [
+     143.4,
+     128.4,
+     127.4
+    ],
+    "independent/index": [
+     322.1,
+     327.8,
+     345.2
+    ],
+    "independent/state": [
+     313.4,
+     311.1,
+     306.8
+    ],
+    "rollback/state": [
+     166.2,
+     153.9,
+     159.3
+    ],
+    "copy/index": [
+     148.1,
+     147.7,
+     142.6
+    ],
+    "post/lookup": [
+     101.6,
+     93.1,
+     87.4
+    ],
+    "post/stream_all": [
+     364.1,
+     343.4,
+     338.4
+    ]
+   },
+   "output": {
+    "proved": 168,
+    "singles": 368,
+    "pairs": 18,
+    "queries": 30
+   },
+   "atoms": 37,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 50
+  },
+  {
+   "line": 13,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 10,
+    "proof_status_wrong_atoms": 49,
+    "same_status_wrong_cuts": 47,
+    "current_comparisons": 235,
+    "current_wrong_versions": 10,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 120
+   },
+   "work": {
+    "independent": {
+     "attempt": 609,
+     "change": 262,
+     "sources": 225,
+     "events": 238
+    },
+    "copy": {
+     "attempt": 259,
+     "change": 144,
+     "sources": 55,
+     "events": 120,
+     "copy_slots": 546,
+     "peak_extra_slots": 234
+    },
+    "rollback": {
+     "attempt": 259,
+     "change": 144,
+     "sources": 55,
+     "events": 120,
+     "undo_slots": 213,
+     "peak_extra_slots": 46
+    }
+   },
+   "times_us": {
+    "independent/state": [
+     503.8,
+     478.5,
+     481.2
+    ],
+    "copy/index": [
+     346.9,
+     310.3,
+     303.7
+    ],
+    "independent/index": [
+     516.4,
+     545.4,
+     478.6
+    ],
+    "copy/state": [
+     282.0,
+     274.0,
+     268.8
+    ],
+    "rollback/state": [
+     329.4,
+     324.7,
+     297.6
+    ],
+    "rollback/index": [
+     361.5,
+     328.5,
+     349.7
+    ],
+    "post/lookup": [
+     100.3,
+     85.4,
+     85.0
+    ],
+    "post/stream_all": [
+     504.5,
+     494.2,
+     479.2
+    ]
+   },
+   "output": {
+    "proved": 225,
+    "singles": 476,
+    "pairs": 93,
+    "queries": 30
+   },
+   "atoms": 39,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 55
+  },
+  {
+   "line": 14,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 31,
+    "same_status_wrong_cuts": 40,
+    "current_comparisons": 203,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 71
+   },
+   "work": {
+    "independent": {
+     "attempt": 656,
+     "change": 257,
+     "sources": 225,
+     "events": 237
+    },
+    "copy": {
+     "attempt": 244,
+     "change": 83,
+     "sources": 55,
+     "events": 71,
+     "copy_slots": 630,
+     "peak_extra_slots": 270
+    },
+    "rollback": {
+     "attempt": 244,
+     "change": 83,
+     "sources": 55,
+     "events": 71,
+     "undo_slots": 211,
+     "peak_extra_slots": 59
+    }
+   },
+   "times_us": {
+    "rollback/state": [
+     310.9,
+     290.6,
+     471.5
+    ],
+    "copy/index": [
+     297.3,
+     276.9,
+     292.8
+    ],
+    "rollback/index": [
+     310.3,
+     605.2,
+     320.2
+    ],
+    "copy/state": [
+     261.2,
+     269.7,
+     259.3
+    ],
+    "independent/state": [
+     567.6,
+     557.1,
+     605.2
+    ],
+    "independent/index": [
+     567.0,
+     557.1,
+     1183.5
+    ],
+    "post/lookup": [
+     118.8,
+     85.9,
+     84.1
+    ],
+    "post/stream_all": [
+     541.3,
+     451.1,
+     452.6
+    ]
+   },
+   "output": {
+    "proved": 208,
+    "singles": 538,
+    "pairs": 88,
+    "queries": 30
+   },
+   "atoms": 45,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 55
+  },
+  {
+   "line": 15,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 39,
+    "same_status_wrong_cuts": 31,
+    "current_comparisons": 237,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 76
+   },
+   "work": {
+    "independent": {
+     "attempt": 581,
+     "change": 258,
+     "sources": 277,
+     "events": 258
+    },
+    "copy": {
+     "attempt": 263,
+     "change": 76,
+     "sources": 67,
+     "events": 76,
+     "copy_slots": 686,
+     "peak_extra_slots": 294
+    },
+    "rollback": {
+     "attempt": 263,
+     "change": 76,
+     "sources": 67,
+     "events": 76,
+     "undo_slots": 270,
+     "peak_extra_slots": 59
+    }
+   },
+   "times_us": {
+    "copy/state": [
+     249.1,
+     235.8,
+     255.0
+    ],
+    "copy/index": [
+     249.8,
+     248.4,
+     241.6
+    ],
+    "independent/index": [
+     439.6,
+     420.3,
+     516.3
+    ],
+    "rollback/index": [
+     276.7,
+     273.5,
+     641.9
+    ],
+    "rollback/state": [
+     254.3,
+     255.1,
+     266.8
+    ],
+    "independent/state": [
+     421.1,
+     392.8,
+     399.8
+    ],
+    "post/lookup": [
+     170.8,
+     87.7,
+     85.8
+    ],
+    "post/stream_all": [
+     518.5,
+     484.6,
+     480.8
+    ]
+   },
+   "output": {
+    "proved": 239,
+    "singles": 421,
+    "pairs": 70,
+    "queries": 30
+   },
+   "atoms": 49,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 67
+  },
+  {
+   "line": 16,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 51,
+    "same_status_wrong_cuts": 38,
+    "current_comparisons": 275,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 84
+   },
+   "work": {
+    "independent": {
+     "attempt": 585,
+     "change": 332,
+     "sources": 304,
+     "events": 308
+    },
+    "copy": {
+     "attempt": 255,
+     "change": 92,
+     "sources": 72,
+     "events": 84,
+     "copy_slots": 630,
+     "peak_extra_slots": 270
+    },
+    "rollback": {
+     "attempt": 255,
+     "change": 92,
+     "sources": 72,
+     "events": 84,
+     "undo_slots": 242,
+     "peak_extra_slots": 50
+    }
+   },
+   "times_us": {
+    "copy/state": [
+     318.2,
+     292.0,
+     308.1
+    ],
+    "rollback/index": [
+     367.9,
+     384.1,
+     363.0
+    ],
+    "independent/index": [
+     559.9,
+     541.7,
+     574.9
+    ],
+    "copy/index": [
+     322.9,
+     323.8,
+     331.5
+    ],
+    "rollback/state": [
+     323.6,
+     510.8,
+     411.6
+    ],
+    "independent/state": [
+     526.9,
+     525.7,
+     548.8
+    ],
+    "post/lookup": [
+     101.0,
+     92.3,
+     96.2
+    ],
+    "post/stream_all": [
+     588.5,
+     572.2,
+     540.7
+    ]
+   },
+   "output": {
+    "proved": 281,
+    "singles": 435,
+    "pairs": 113,
+    "queries": 30
+   },
+   "atoms": 45,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 72
+  },
+  {
+   "line": 17,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 48,
+    "same_status_wrong_cuts": 26,
+    "current_comparisons": 225,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 70
+   },
+   "work": {
+    "independent": {
+     "attempt": 364,
+     "change": 238,
+     "sources": 239,
+     "events": 238
+    },
+    "copy": {
+     "attempt": 156,
+     "change": 70,
+     "sources": 57,
+     "events": 70,
+     "copy_slots": 504,
+     "peak_extra_slots": 216
+    },
+    "rollback": {
+     "attempt": 156,
+     "change": 70,
+     "sources": 57,
+     "events": 70,
+     "undo_slots": 169,
+     "peak_extra_slots": 34
+    }
+   },
+   "times_us": {
+    "independent/state": [
+     267.6,
+     288.5,
+     259.3
+    ],
+    "copy/index": [
+     147.0,
+     144.5,
+     176.4
+    ],
+    "copy/state": [
+     154.4,
+     129.2,
+     204.9
+    ],
+    "rollback/index": [
+     168.7,
+     160.8,
+     230.1
+    ],
+    "independent/index": [
+     287.2,
+     272.9,
+     300.0
+    ],
+    "rollback/state": [
+     151.0,
+     150.9,
+     241.3
+    ],
+    "post/lookup": [
+     135.9,
+     125.0,
+     118.1
+    ],
+    "post/stream_all": [
+     662.9,
+     931.9,
+     650.5
+    ]
+   },
+   "output": {
+    "proved": 228,
+    "singles": 370,
+    "pairs": 13,
+    "queries": 30
+   },
+   "atoms": 36,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 57
+  },
+  {
+   "line": 18,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 35,
+    "same_status_wrong_cuts": 25,
+    "current_comparisons": 219,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 59
+   },
+   "work": {
+    "independent": {
+     "attempt": 517,
+     "change": 233,
+     "sources": 254,
+     "events": 229
+    },
+    "copy": {
+     "attempt": 187,
+     "change": 63,
+     "sources": 58,
+     "events": 59,
+     "copy_slots": 658,
+     "peak_extra_slots": 282
+    },
+    "rollback": {
+     "attempt": 187,
+     "change": 63,
+     "sources": 58,
+     "events": 59,
+     "undo_slots": 181,
+     "peak_extra_slots": 47
+    }
+   },
+   "times_us": {
+    "copy/index": [
+     287.3,
+     253.0,
+     254.9
+    ],
+    "independent/index": [
+     532.7,
+     554.0,
+     500.5
+    ],
+    "independent/state": [
+     502.9,
+     483.1,
+     477.9
+    ],
+    "rollback/state": [
+     259.1,
+     254.3,
+     257.2
+    ],
+    "rollback/index": [
+     275.6,
+     274.8,
+     278.1
+    ],
+    "copy/state": [
+     264.1,
+     229.7,
+     232.3
+    ],
+    "post/lookup": [
+     130.7,
+     115.4,
+     113.5
+    ],
+    "post/stream_all": [
+     594.8,
+     691.0,
+     684.7
+    ]
+   },
+   "output": {
+    "proved": 222,
+    "singles": 332,
+    "pairs": 29,
+    "queries": 30
+   },
+   "atoms": 47,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 58
+  },
+  {
+   "line": 19,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 10,
+    "proof_status_wrong_atoms": 24,
+    "same_status_wrong_cuts": 21,
+    "current_comparisons": 154,
+    "current_wrong_versions": 10,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 52
+   },
+   "work": {
+    "independent": {
+     "attempt": 564,
+     "change": 175,
+     "sources": 225,
+     "events": 174
+    },
+    "copy": {
+     "attempt": 200,
+     "change": 53,
+     "sources": 55,
+     "events": 52,
+     "copy_slots": 392,
+     "peak_extra_slots": 168
+    },
+    "rollback": {
+     "attempt": 200,
+     "change": 53,
+     "sources": 55,
+     "events": 52,
+     "undo_slots": 144,
+     "peak_extra_slots": 45
+    }
+   },
+   "times_us": {
+    "rollback/index": [
+     310.7,
+     300.4,
+     313.7
+    ],
+    "copy/index": [
+     293.7,
+     311.2,
+     282.6
+    ],
+    "rollback/state": [
+     284.1,
+     283.2,
+     301.6
+    ],
+    "copy/state": [
+     262.9,
+     271.2,
+     282.0
+    ],
+    "independent/index": [
+     613.4,
+     595.9,
+     678.1
+    ],
+    "independent/state": [
+     578.4,
+     572.8,
+     850.1
+    ],
+    "post/lookup": [
+     128.1,
+     119.2,
+     112.4
+    ],
+    "post/stream_all": [
+     452.8,
+     442.9,
+     423.5
+    ]
+   },
+   "output": {
+    "proved": 157,
+    "singles": 273,
+    "pairs": 41,
+    "queries": 30
+   },
+   "atoms": 28,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 55
+  },
+  {
+   "line": 20,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 9,
+    "proof_status_wrong_atoms": 34,
+    "same_status_wrong_cuts": 29,
+    "current_comparisons": 170,
+    "current_wrong_versions": 10,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 88
+   },
+   "work": {
+    "independent": {
+     "attempt": 553,
+     "change": 234,
+     "sources": 225,
+     "events": 226
+    },
+    "copy": {
+     "attempt": 233,
+     "change": 96,
+     "sources": 55,
+     "events": 88,
+     "copy_slots": 392,
+     "peak_extra_slots": 168
+    },
+    "rollback": {
+     "attempt": 233,
+     "change": 96,
+     "sources": 55,
+     "events": 88,
+     "undo_slots": 214,
+     "peak_extra_slots": 48
+    }
+   },
+   "times_us": {
+    "independent/state": [
+     691.8,
+     665.5,
+     689.9
+    ],
+    "rollback/index": [
+     396.5,
+     389.6,
+     419.4
+    ],
+    "independent/index": [
+     694.7,
+     980.2,
+     690.6
+    ],
+    "copy/state": [
+     339.8,
+     352.8,
+     330.9
+    ],
+    "copy/index": [
+     370.2,
+     371.3,
+     385.2
+    ],
+    "rollback/state": [
+     387.8,
+     402.9,
+     379.9
+    ],
+    "post/lookup": [
+     129.9,
+     120.6,
+     115.7
+    ],
+    "post/stream_all": [
+     557.4,
+     553.2,
+     555.2
+    ]
+   },
+   "output": {
+    "proved": 177,
+    "singles": 337,
+    "pairs": 112,
+    "queries": 30
+   },
+   "atoms": 28,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 55
+  },
+  {
+   "line": 21,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 44,
+    "same_status_wrong_cuts": 47,
+    "current_comparisons": 250,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 131
+   },
+   "work": {
+    "independent": {
+     "attempt": 618,
+     "change": 311,
+     "sources": 262,
+     "events": 311
+    },
+    "copy": {
+     "attempt": 350,
+     "change": 131,
+     "sources": 66,
+     "events": 131,
+     "copy_slots": 518,
+     "peak_extra_slots": 222
+    },
+    "rollback": {
+     "attempt": 350,
+     "change": 131,
+     "sources": 66,
+     "events": 131,
+     "undo_slots": 273,
+     "peak_extra_slots": 55
+    }
+   },
+   "times_us": {
+    "independent/index": [
+     900.8,
+     688.7,
+     700.6
+    ],
+    "copy/state": [
+     667.6,
+     431.9,
+     458.2
+    ],
+    "rollback/state": [
+     744.1,
+     511.6,
+     497.4
+    ],
+    "rollback/index": [
+     692.6,
+     534.0,
+     536.6
+    ],
+    "independent/state": [
+     645.7,
+     633.9,
+     616.7
+    ],
+    "copy/index": [
+     481.8,
+     474.6,
+     479.3
+    ],
+    "post/lookup": [
+     115.8,
+     113.5,
+     95.7
+    ],
+    "post/stream_all": [
+     947.5,
+     598.6,
+     602.5
+    ]
+   },
+   "output": {
+    "proved": 248,
+    "singles": 402,
+    "pairs": 276,
+    "queries": 30
+   },
+   "atoms": 37,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 66
+  },
+  {
+   "line": 22,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 59,
+    "same_status_wrong_cuts": 60,
+    "current_comparisons": 284,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 98
+   },
+   "work": {
+    "independent": {
+     "attempt": 594,
+     "change": 286,
+     "sources": 254,
+     "events": 282
+    },
+    "copy": {
+     "attempt": 280,
+     "change": 102,
+     "sources": 58,
+     "events": 98,
+     "copy_slots": 518,
+     "peak_extra_slots": 222
+    },
+    "rollback": {
+     "attempt": 280,
+     "change": 102,
+     "sources": 58,
+     "events": 98,
+     "undo_slots": 217,
+     "peak_extra_slots": 48
+    }
+   },
+   "times_us": {
+    "independent/state": [
+     466.1,
+     427.9,
+     601.5
+    ],
+    "rollback/index": [
+     336.3,
+     329.8,
+     312.2
+    ],
+    "independent/index": [
+     481.1,
+     462.4,
+     481.9
+    ],
+    "rollback/state": [
+     290.8,
+     287.0,
+     313.4
+    ],
+    "copy/state": [
+     284.9,
+     272.6,
+     267.6
+    ],
+    "copy/index": [
+     276.0,
+     297.8,
+     435.2
+    ],
+    "post/lookup": [
+     130.7,
+     94.6,
+     94.0
+    ],
+    "post/stream_all": [
+     620.2,
+     613.2,
+     591.7
+    ]
+   },
+   "output": {
+    "proved": 267,
+    "singles": 624,
+    "pairs": 166,
+    "queries": 30
+   },
+   "atoms": 37,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 58
+  },
+  {
+   "line": 23,
+   "checked": {
+    "versions": 14,
+    "history_wrong_versions": 11,
+    "proof_status_wrong_atoms": 65,
+    "same_status_wrong_cuts": 89,
+    "current_comparisons": 291,
+    "current_wrong_versions": 11,
+    "trees": 1,
+    "nodes": 15,
+    "local_events": 156
+   },
+   "work": {
+    "independent": {
+     "attempt": 530,
+     "change": 374,
+     "sources": 262,
+     "events": 374
+    },
+    "copy": {
+     "attempt": 268,
+     "change": 156,
+     "sources": 66,
+     "events": 156,
+     "copy_slots": 392,
+     "peak_extra_slots": 168
+    },
+    "rollback": {
+     "attempt": 268,
+     "change": 156,
+     "sources": 66,
+     "events": 156,
+     "undo_slots": 228,
+     "peak_extra_slots": 44
+    }
+   },
+   "times_us": {
+    "rollback/index": [
+     3615.1,
+     496.8,
+     479.0
+    ],
+    "rollback/state": [
+     422.0,
+     416.1,
+     412.5
+    ],
+    "copy/index": [
+     667.6,
+     433.3,
+     444.4
+    ],
+    "independent/state": [
+     712.9,
+     634.0,
+     684.7
+    ],
+    "copy/state": [
+     406.7,
+     412.4,
+     404.9
+    ],
+    "independent/index": [
+     699.6,
+     734.8,
+     715.2
+    ],
+    "post/lookup": [
+     139.6,
+     92.8,
+     98.6
+    ],
+    "post/stream_all": [
+     701.4,
+     714.4,
+     659.8
+    ]
+   },
+   "output": {
+    "proved": 288,
+    "singles": 509,
+    "pairs": 164,
+    "queries": 30
+   },
+   "atoms": 28,
+   "versions": 15,
+   "max_depth": 3,
+   "leaf_count": 8,
+   "groups": 66
+  }
+ ],
+ "fresh": [
+  {
+   "width": 8192,
+   "depth": 5,
+   "mode": "sparse",
+   "alg": "independent",
+   "base": {
+    "rss": 31457280,
+    "peak": 31457280
+   },
+   "end": {
+    "rss": 33718272,
+    "peak": 35287040
+   },
+   "output_slots": 8316
+  },
+  {
+   "width": 8192,
+   "depth": 5,
+   "mode": "sparse",
+   "alg": "copy",
+   "base": {
+    "rss": 31551488,
+    "peak": 31551488
+   },
+   "end": {
+    "rss": 33566720,
+    "peak": 38088704
+   },
+   "output_slots": 8316
+  },
+  {
+   "width": 8192,
+   "depth": 5,
+   "mode": "sparse",
+   "alg": "rollback",
+   "base": {
+    "rss": 31637504,
+    "peak": 31637504
+   },
+   "end": {
+    "rss": 33316864,
+    "peak": 34369536
+   },
+   "output_slots": 8316
+  },
+  {
+   "width": 512,
+   "depth": 5,
+   "mode": "dense",
+   "alg": "independent",
+   "base": {
+    "rss": 37793792,
+    "peak": 37793792
+   },
+   "end": {
+    "rss": 45481984,
+    "peak": 45481984
+   },
+   "output_slots": 32256
+  },
+  {
+   "width": 512,
+   "depth": 5,
+   "mode": "dense",
+   "alg": "copy",
+   "base": {
+    "rss": 37593088,
+    "peak": 37593088
+   },
+   "end": {
+    "rss": 45129728,
+    "peak": 45129728
+   },
+   "output_slots": 32256
+  },
+  {
+   "width": 512,
+   "depth": 5,
+   "mode": "dense",
+   "alg": "rollback",
+   "base": {
+    "rss": 37900288,
+    "peak": 37900288
+   },
+   "end": {
+    "rss": 45408256,
+    "peak": 45408256
+   },
+   "output_slots": 32256
+  },
+  {
+   "width": 128,
+   "depth": 5,
+   "mode": "dense",
+   "alg": "independent",
+   "base": {
+    "rss": 30400512,
+    "peak": 30400512
+   },
+   "end": {
+    "rss": 32428032,
+    "peak": 32428032
+   },
+   "output_slots": 8064
+  },
+  {
+   "width": 128,
+   "depth": 5,
+   "mode": "dense",
+   "alg": "copy",
+   "base": {
+    "rss": 30339072,
+    "peak": 30339072
+   },
+   "end": {
+    "rss": 32337920,
+    "peak": 32337920
+   },
+   "output_slots": 8064
+  },
+  {
+   "width": 128,
+   "depth": 5,
+   "mode": "dense",
+   "alg": "rollback",
+   "base": {
+    "rss": 30515200,
+    "peak": 30515200
+   },
+   "end": {
+    "rss": 32464896,
+    "peak": 32464896
+   },
+   "output_slots": 8064
+  }
+ ],
+ "duration_s": 25.5049517,
+ "parent_cpu_s": 20.984375,
+ "parent_mem": {
+  "rss": 53723136,
+  "peak": 69079040
+ }
+}

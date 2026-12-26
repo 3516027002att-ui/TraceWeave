@@ -1,0 +1,213 @@
+{
+ "lock": "64966e1da30973406b2f42699570e0cfb7cfb87a3af52badddaef91da3cc9890",
+ "index": "15450d558ee01b3f5c8b178c687da246a170fe0dec69e14ac78dc231da0036cd",
+ "bytes": 1886897,
+ "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+ "tokenizers": "0.23.2",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "affinity": [
+  19
+ ],
+ "counts": {
+  "affirmative_lexical_verbs": 8597,
+  "documents": 948,
+  "queries": 20030,
+  "native_ids": 133787,
+  "edits": 16898,
+  "slots": 28939,
+  "clauses": 17849,
+  "fact_delete": 750,
+  "fact_insert": 6226,
+  "head_insert": 5057,
+  "premise_insert": 4065,
+  "original_True": 5688,
+  "original_False": 5688,
+  "original_Unknown": 8654,
+  "ground_rules": 27274,
+  "signed_atom_slots": 68980,
+  "steps": 25902,
+  "provable": 3423075,
+  "atom_world_checks": 11472076,
+  "worlds": 183540,
+  "query_checks": 3557586,
+  "worlds_0": 948,
+  "worlds_1": 16898,
+  "worlds_2": 165694,
+  "generic_attributes": 3444,
+  "same_source_pairs": 4374,
+  "head_delete": 477,
+  "premise_delete": 323
+ },
+ "times_ns": {
+  "tokenizer_load": 772245100,
+  "parse": 166583600,
+  "tokenize_once": 318573200,
+  "map_edits": 147005900,
+  "ground": 273764600,
+  "signed_worlds": 73394000,
+  "compact_query": 3614100,
+  "audit_full_retokenize_parse_replay": 106773460200,
+  "dump_jsonl": 91343000
+ },
+ "samples": [
+  [
+   0,
+   {
+    "rss": 90042368,
+    "peak": 235651072,
+    "available": 3724849152
+   }
+  ],
+  [
+   50,
+   {
+    "rss": 92438528,
+    "peak": 235651072,
+    "available": 3449892864
+   }
+  ],
+  [
+   100,
+   {
+    "rss": 92823552,
+    "peak": 235651072,
+    "available": 3820429312
+   }
+  ],
+  [
+   150,
+   {
+    "rss": 93229056,
+    "peak": 235651072,
+    "available": 3435634688
+   }
+  ],
+  [
+   200,
+   {
+    "rss": 93245440,
+    "peak": 235651072,
+    "available": 2965983232
+   }
+  ],
+  [
+   250,
+   {
+    "rss": 93265920,
+    "peak": 235651072,
+    "available": 3030470656
+   }
+  ],
+  [
+   300,
+   {
+    "rss": 93536256,
+    "peak": 235651072,
+    "available": 3871428608
+   }
+  ],
+  [
+   350,
+   {
+    "rss": 93552640,
+    "peak": 235651072,
+    "available": 3956776960
+   }
+  ],
+  [
+   400,
+   {
+    "rss": 94031872,
+    "peak": 235651072,
+    "available": 4094717952
+   }
+  ],
+  [
+   450,
+   {
+    "rss": 93884416,
+    "peak": 235651072,
+    "available": 4095987712
+   }
+  ],
+  [
+   500,
+   {
+    "rss": 94175232,
+    "peak": 235651072,
+    "available": 4019675136
+   }
+  ],
+  [
+   550,
+   {
+    "rss": 94171136,
+    "peak": 235651072,
+    "available": 4110753792
+   }
+  ],
+  [
+   600,
+   {
+    "rss": 94617600,
+    "peak": 235651072,
+    "available": 4047400960
+   }
+  ],
+  [
+   650,
+   {
+    "rss": 94056448,
+    "peak": 235651072,
+    "available": 4147302400
+   }
+  ],
+  [
+   700,
+   {
+    "rss": 94228480,
+    "peak": 235651072,
+    "available": 3779338240
+   }
+  ],
+  [
+   750,
+   {
+    "rss": 94588928,
+    "peak": 235651072,
+    "available": 3615408128
+   }
+  ],
+  [
+   800,
+   {
+    "rss": 94588928,
+    "peak": 235651072,
+    "available": 3618250752
+   }
+  ],
+  [
+   850,
+   {
+    "rss": 95629312,
+    "peak": 235651072,
+    "available": 3477237760
+   }
+  ],
+  [
+   900,
+   {
+    "rss": 100511744,
+    "peak": 235651072,
+    "available": 3583987712
+   }
+  ]
+ ],
+ "end": {
+  "rss": 101908480,
+  "peak": 235651072,
+  "available": 3676712960
+ },
+ "elapsed": 109.27082559990231,
+ "cpu": 102.28125
+}
