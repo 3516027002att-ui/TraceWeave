@@ -3,7 +3,18 @@
 
 [研究证据索引](证据/索引.md) · [理论详稿](研究主线/开放式研究的证据与可辨识性详稿.md) · [实验设计](研究主线/独立验证规范详稿.md) · [平台方案](研究主线/研究平台取舍与状态留存.md)
 
-这是从 OpenO1 研究工作区整理的首份研究快照，原始记录截至 2026 年 12 月 26 日。现有工具支持按编号查证、离线核验和合成评分测试。统一的模型调度、实验数据库和交互界面仍在设计中。
+TraceWeave 是供研究 Agent 调用的**非交互式 CLI**。每次执行输出一行 UTF-8 JSON。研究快照源自 OpenO1，原始记录截至 2026 年 12 月 26 日。默认离线，支持研究登记、证据查询、磁盘预算、跨盘索引、词片观测、状态复用和旧池排名回放。
+
+[命令与错误码](CLI.md) · [加密实验包清单](data/manifest.json) · [恢复与核验](data/README.md) · [登记示例](examples/replay-study.json)
+
+```sh
+python -B tw.py verify
+python -B tw.py evidence --id 277 --lines
+python -B tw.py budget --each 100000
+python -B tw.py data list --sha 01152c527507
+```
+
+上述命令只需 Python 3.12 标准库。运行 `python -B tw.py --help` 或任一子命令的 `--help` 可读取 JSON 帮助。数据与 Git 历史分开保存，源代码检出不会下载模型状态。
 
 ## 先看一条会接错的边
 
@@ -28,6 +39,19 @@
 
 [279 条索引](证据/索引.md)指到 150 份文档的具体行。早期假设、失败与订正均保留。判断当前证据范围时请优先查看后续复核。完整逻辑网的自动恢复，以及广度、深度对未见追问表现的预测力，仍待独立检验。
 
+## 从远端复现一窗
+
+持有仓库权限和独立 age 身份文件时，按[数据说明](data/README.md)配置 GitHub CLI、age、NumPy 和 zstandard。下面只取约 20.1 MB 的开发样包，复算四个模型在同一窗上的排名。
+
+```sh
+python -B tw.py data sync --package mediation-demo --dest .traceweave/demo --max-download-bytes 21000000
+python -B tw.py replay --source .traceweave/demo/source --cache .traceweave/demo/cache --sha 01152c527507
+python -B tw.py scan --db .traceweave/demo/index.sqlite3 --source .traceweave/demo/source --cache .traceweave/demo/cache --full
+python -B tw.py probe --db .traceweave/demo/index.sqlite3 --sha 01152c527507 --model qwen --span 0:13 --array h12
+```
+
+预期 `rank_lists=864`，`forward_calls=0`。九种读法中只有四种属于[精简状态留存实验](研究主线/研究平台取舍与状态留存.md)，该项分母为 384。前者检验重放是否一致，后者检验保留部分读数的效果。二者都无法单独判定逻辑关系是否正确。
+
 ## 本地查证
 
 使用 Python 3.12，在仓库根目录运行。以下命令只依赖标准库，无需联网、模型、GPU 或原始数据盘。
@@ -51,5 +75,5 @@ python -B -X utf8 核验.py --tests
 ## 收录范围
 
 - 收录研究稿、历史日志、实验设计、研究代码、阶段报告、图表及选定的已评分结果。[开发复核摘要](证据/开发复核摘要.json)给出旧池的计数和原文件 SHA-256，[提取程序](证据/提取旧池统计.py)可在持有对应原件的本机复算。
-- 第三方全文库、私有参考图、逐条盲测提交、模型权重、内部状态、临时目录和本机协作指令留在原工作区。历史文稿中的部分相对链接指向这些本地材料。原有 `读.py --check` 用于完整工作区，独立检出请使用 `核验.py`。
+- 私有参考图、未评外刊材料、模型权重、第三方全文库、密钥与本机运行目录不随仓库分发。已完成的原生状态、已评分旧池提议和选定历史数组以加密附件提供，范围以当前提交的清单为准。历史文稿部分链接指向原工作区，独立检出请使用 `tw.py verify`。
 - 已封存的文件按原始字节保留。每个实验的开发集、验证集和观察时点分别解释。同一批文章在不同方法下反复使用，样本量不能相加。

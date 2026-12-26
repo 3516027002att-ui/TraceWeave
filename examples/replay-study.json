@@ -1,0 +1,30 @@
+{
+  "id": "old-window-ranking-v1",
+  "hypothesis": "首窗 01152c527507 只保留约定位置和统计量，四模型 384 份内部读法的排名仍逐份不变。",
+  "falsifier": "任意一个词的排名改变，或任何一个所需位置缺失。",
+  "control": "相同窗口和位置，使用原八组数组回放已封提议。",
+  "visible_prefix": "旧池该窗的连续原文，保留原顺序与因果掩码。",
+  "scoring_unit": "一模型、一数字、一角色、一读法的一份排名",
+  "denominator": 384,
+  "split": "development",
+  "private_graph_sha256": "46471e7bf144c82b0aa91ad811ad6000aa2ede43824f625db5c3b2e0d2b55e8c",
+  "dependencies": [
+    {
+      "path": "研究主线/复核/状态留存回放.py",
+      "stage": "readout",
+      "sha256": "c6c9eebdfb81f4c9b0d1642ce5624525ec041271dc999ab094629e7dc06b463a"
+    },
+    {
+      "path": "研究主线/复核/同段分工复验/预织局部网/raw/scale/follow/revisit/mediation/locate.py",
+      "stage": "readout"
+    },
+    {
+      "path": "研究主线/复核/同段分工复验/预织局部网/raw/scale/follow/revisit/mediation/surface.py",
+      "stage": "readout"
+    },
+    {
+      "stage": "capture",
+      "path": "研究主线/复核/同段分工复验/预织局部网/raw/scale/record.py"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# 数据包流式解压。另需 age CLI 1.4+，从私有 Release 下载时需已登录的 GitHub CLI。
+zstandard==0.25.0

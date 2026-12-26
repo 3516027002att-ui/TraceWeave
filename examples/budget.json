@@ -1,0 +1,17 @@
+{
+  "targets": [
+    {
+      "path": ".",
+      "tokens": {"qwen": 100000, "dec": 100000, "bloom": 100000, "smol": 100000},
+      "cached": {"qwen": 20000},
+      "container_bytes": 5000000,
+      "native_bytes": 150000000,
+      "proposal_bytes": 25000000,
+      "temp_path": ".",
+      "temp_bytes": 300000000,
+      "parallel": 2
+    }
+  ],
+  "reserve_bytes": 1073741824,
+  "budget_bytes": 16106127360
+}

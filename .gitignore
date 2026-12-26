@@ -48,3 +48,15 @@ credentials/
 **/receipt.json
 **/observations.npz
 **/output.json
+
+# Agent 所用的本地目录与私有恢复件
+.traceweave/
+*.age
+*.agekey
+*.zst
+*.part
+!requirements-data.txt
+!data/manifest.json
+!examples/replay-study.json
+!examples/budget.json
+!data/anchors.json
