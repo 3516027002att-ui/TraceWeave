@@ -1,4 +1,4 @@
-"""独立实验包的定位、校验和按需恢复。只允许从固定私库显式下载。"""
+"""独立实验包的定位、校验和按需恢复。只允许从指定仓库的未发布草稿显式下载。"""
 from __future__ import annotations
 
 from contextlib import contextmanager, nullcontext
@@ -14,6 +14,7 @@ import tempfile
 from .common import HEX, ROOT, Problem, below, digest, linked, parse_json, parts, read_json, sha_prefix
 
 REPO = '3516027002att-ui/TraceWeave'
+REPO_ID = 1512039175
 RELEASE = 497999844
 TAG = 'v0.1.0'
 FILE = ROOT / 'data/manifest.json'
@@ -34,7 +35,7 @@ def register(subparsers):
     ls.add_argument('--inputs', action='store_true', help='包含完整窗口 SHA-256')
     audit = sub.add_parser('audit', help='离线核对当前清单与独立分包计划')
     audit.add_argument('--require-complete', action='store_true', help='缺包返回非零')
-    sub.add_parser('remote', help='联网，逐份比较 GitHub 私有 Release 的大小和 SHA-256')
+    sub.add_parser('remote', help='联网，逐份比较 GitHub 草稿附件的大小和 SHA-256，需草稿访问权限')
     for op, label in [('verify', '离线核验本地密文'), ('restore', '离线解密、校验后恢复'),
                       ('fetch', '联网，下载并校验，可选直接恢复')]:
         item = sub.add_parser(op, help=label)
@@ -132,19 +133,28 @@ def github(endpoint, out=subprocess.PIPE):
     except subprocess.TimeoutExpired as exc:
         raise Problem('timeout', 'GitHub 请求超时', 7) from exc
     if proc.returncode:
-        raise Problem('github', '无法访问私有附件，请核对网络、gh 登录账号和读取权限', 7)
+        raise Problem('github', '无法访问 GitHub 仓库或附件，请核对网络、gh 登录账号和发布草稿读取权限', 7)
     if out is subprocess.PIPE:
         return parse_json(proc.stdout)
 
 
-def private_target():
+def draft_target():
+    """分别核对仓库身份和草稿状态。GitHub 负责判定当前账号的草稿访问权限。"""
     info = github('')
-    check(info.get('private') is True and info.get('full_name') == REPO and info.get('id') == 1512039175,
-          '远端已变更或不再私有')
+    check(isinstance(info, dict) and info.get('full_name') == REPO and info.get('id') == REPO_ID,
+          '远端仓库名称或编号不符')
+    private = info.get('private')
+    check((private is True and info.get('visibility', 'private') == 'private') or
+          (private is False and info.get('visibility') == 'public'), '仓库可见性不明')
+    release = github(f'/releases/{RELEASE}')
+    check(isinstance(release, dict) and release.get('id') == RELEASE and release.get('tag_name') == TAG
+          and release.get('draft') is True and release.get('published_at') is None,
+          '实验包必须来自指定的未发布草稿')
+    return private
 
 
 def remote(items):
-    private_target()
+    private = draft_target()
     rows = {}
     ids = set()
     for page in range(1, 12):
@@ -166,7 +176,7 @@ def remote(items):
             bad.append(slug)
     check(not bad, '部分收录附件与 GitHub 不一致', failed=bad)
     return dict(matched=len(items), remote_assets=len(rows), bytes=sum(i['bytes'] for i in items.values()),
-                extra=sorted(set(rows) - {i['name'] for i in items.values()}), private=True,
+                extra=sorted(set(rows) - {i['name'] for i in items.values()}), private=private, draft=True,
                 verification='GitHub asset ID, size, state, SHA-256')
 
 
@@ -287,7 +297,7 @@ def room(dest, required):
 @contextmanager
 def payload(args, info, tmp):
     if args.op == 'fetch':
-        private_target()
+        draft_target()
         file = tmp / info['name']
         with file.open('xb') as output:
             github(f"/releases/assets/{info['asset_id']}", output)

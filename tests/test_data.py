@@ -26,6 +26,8 @@ SLUG = "tiny-demo"
 CIPHER = b"synthetic-cipher"
 FILES = [("source/a", b"one"), ("cache/b", b"two")]
 PRIVATE = dict(private=True, full_name=data.REPO, id=1512039175)
+PUBLIC = dict(PRIVATE, private=False, visibility="public")
+DRAFT = dict(id=data.RELEASE, tag_name=data.TAG, draft=True, published_at=None)
 
 
 def sha(blob):
@@ -95,11 +97,12 @@ class DataTest(unittest.TestCase):
         self.assertEqual(ctx.exception.code, code)
         return ctx.exception
 
-    def download(self, blob=CIPHER, rc=0):
+    def download(self, blob=CIPHER, rc=0, repository=PRIVATE):
         def reply(cmd, *, stdout, **kwargs):
             if stdout == subprocess.PIPE:
-                self.assertEqual(cmd[-1], "repos/" + data.REPO)
-                return subprocess.CompletedProcess(cmd, 0, json.dumps(PRIVATE).encode())
+                repo = "repos/" + data.REPO
+                responses = {repo: repository, f"{repo}/releases/{data.RELEASE}": DRAFT}
+                return subprocess.CompletedProcess(cmd, 0, json.dumps(responses[cmd[-1]]).encode())
             self.assertIn("repos/" + data.REPO + "/releases/assets/5", cmd)
             self.assertIn("Accept: application/octet-stream", cmd)
             stdout.write(blob)
@@ -189,26 +192,57 @@ class DataTest(unittest.TestCase):
         row = dict(name=self.info["name"], id=5, size=len(CIPHER), state="uploaded",
                    digest="sha256:" + sha(CIPHER))
         extra = [dict(row, name=f"other-{i}", id=i + 100) for i in range(100)]
-        with patch.object(data, "github", side_effect=[PRIVATE, extra, [row]]) as api:
+        with patch.object(data, "github", side_effect=[PRIVATE, DRAFT, extra, [row]]) as api:
             result = self.invoke("remote")
             self.assertEqual((result["matched"], result["remote_assets"], len(result["extra"])), (1, 101, 100))
+            self.assertTrue(result["private"])
+            self.assertTrue(result["draft"])
             self.assertIn("page=2", api.call_args.args[0])
         for change in (dict(digest="wrong"), dict(id=6), dict(size=0), dict(state="new")):
-            with self.subTest(change=change), patch.object(data, "github", side_effect=[PRIVATE, [dict(row, **change)]]):
+            with self.subTest(change=change), patch.object(data, "github", side_effect=[PRIVATE, DRAFT, [dict(row, **change)]]):
                 self.assertEqual(self.fail_with("integrity", "remote").detail["failed"], [SLUG])
 
     def test_remote_rejects_duplicate_name_even_if_last_row_matches(self):
         row = dict(name=self.info["name"], id=5, size=len(CIPHER), state="uploaded",
                    digest="sha256:" + sha(CIPHER))
-        with patch.object(data, "github", side_effect=[PRIVATE, [dict(row, id=99), row]]):
+        with patch.object(data, "github", side_effect=[PRIVATE, DRAFT, [dict(row, id=99), row]]):
             self.fail_with("integrity", "remote")
 
-    def test_public_or_wrong_repository_stops_before_any_asset_request(self):
-        for change in (dict(private=False), dict(id=0), dict(full_name="wrong/name")):
+    def test_unknown_visibility_or_wrong_repository_stops_before_any_asset_request(self):
+        for change in (dict(private=False), dict(private=False, visibility="internal"),
+                       dict(private=None), dict(id=0), dict(full_name="wrong/name")):
             with self.subTest(change=change), patch.object(data, "github", return_value=dict(PRIVATE, **change)) as api:
                 self.fail_with("integrity", *self.fetch)
                 api.assert_called_once_with("")
                 self.assertEqual(list(self.dest.iterdir()), [])
+
+    def test_public_repository_with_authorized_draft_access(self):
+        row = dict(name=self.info["name"], id=5, size=len(CIPHER), state="uploaded",
+                   digest="sha256:" + sha(CIPHER))
+        with patch.object(data, "github", side_effect=[PUBLIC, DRAFT, [row]]):
+            result = self.invoke("remote")
+            self.assertFalse(result["private"])
+            self.assertTrue(result["draft"])
+            self.assertEqual(result["matched"], 1)
+        self.download(repository=PUBLIC)
+        self.assertEqual(self.invoke(*self.fetch)["verified"], "ciphertext")
+
+    def test_wrong_or_published_release_stops_before_assets(self):
+        for release in (None, {}, dict(DRAFT, draft=False), dict(DRAFT, published_at="2026-01-01"),
+                        dict(DRAFT, id=0), dict(DRAFT, tag_name="other")):
+            for args in (["remote"], self.fetch):
+                with self.subTest(release=release, args=args), patch.object(
+                    data, "github", side_effect=[PUBLIC, release]
+                ) as api:
+                    self.fail_with("integrity", *args)
+                    self.assertEqual(api.call_count, 2)
+                    api.assert_called_with(f"/releases/{data.RELEASE}")
+
+    def test_no_draft_access_stops_before_assets(self):
+        with patch.object(data, "github", side_effect=[PUBLIC, Problem("github", "无权读取草稿", 7)]) as api:
+            self.fail_with("github", *self.fetch)
+            self.assertEqual(api.call_count, 2)
+            self.assertEqual(list(self.dest.iterdir()), [])
 
     def test_fetch_cipher_needs_no_identity_and_does_not_overwrite(self):
         self.identity.unlink()

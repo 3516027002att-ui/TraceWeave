@@ -64,7 +64,9 @@ class SyncTest(unittest.TestCase):
 
     def fetch(self, endpoint, output=None):
         if endpoint == "":
-            return {"private": True, "full_name": data.REPO, "id": 1512039175}
+            return {"private": False, "visibility": "public", "full_name": data.REPO, "id": 1512039175}
+        if endpoint == f"/releases/{data.RELEASE}":
+            return {"id": data.RELEASE, "tag_name": data.TAG, "draft": True, "published_at": None}
         slug = next(k for k, a in self.assets.items() if endpoint == f"/releases/assets/{a['asset_id']}")
         self.requests.append(slug)
         if slug == self.fail_on:

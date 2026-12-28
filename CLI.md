@@ -4,6 +4,8 @@
 
 在仓库内执行 `python -B -m traceweave` 或从任意工作目录执行 `python -B /path/to/TraceWeave/tw.py`。推荐 Python 3.12。相对路径以调用目录为准。默认索引和研究登记在 TraceWeave 仓库下的 `.traceweave/`，不进入 Git。无后台服务、模型调用或自动上传。
 
+公开检出可离线运行 `verify`、`evidence`、`data list`、`data audit` 和 `data plan`。远程核对和下载需要 GitHub 发布草稿访问权限，恢复明文还需要独立身份文件。下文的跨盘索引、探测和回放示例依赖相应的本地材料，详见[数据说明](data/README.md)。
+
 ## 调用约定
 
 每次在标准输出写一行 UTF-8 JSON。读取 `schema`、`version`、`command`、`ok`。成功读取 `result`，失败读取 `error.code`、`error.message` 和可选详情 `error.detail`。帮助同样输出 JSON。禁止参数缩写。只在显式指定 `--file -` 或 `--plan -` 时从管道读取单个 JSON 对象。报错后由调用方决定是否重试。
